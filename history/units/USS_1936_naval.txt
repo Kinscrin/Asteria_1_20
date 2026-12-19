@@ -1,0 +1,83 @@
+﻿units= {
+
+	fleet = {
+		name = "Оканический кулак США"			
+		naval_base = 3113 # Геленджик
+		task_force = {
+			name = "Гордость США"
+			location = 3113 # Геленджик
+			ship = { name = "USS Киров" pride_of_the_fleet = yes definition = battleship equipment = { battleship_1 = { amount = 1 owner = USS version_name = "Pennsylvania Class" } } }				
+			# Авианосец ship = { name = "USS Форт Люкс" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USS } } }
+		}
+	}
+	
+	fleet = {
+		name = "Речной кулак США"			
+		naval_base = 687 # Вашингтон
+		task_force = {
+			name = "Защитник рек-1"
+			location = 687 # Вашингтон				
+			ship = { name = "USS Вашингтон" definition = heavy_cruiser equipment = { heavy_cruiser_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS Нью-Вашингтон" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS Неаполь" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = USS } } }
+		}
+		task_force = {
+			name = "Защитник рек-2"
+			location = 687 # Вашингтон
+			ship = { name = "USS Джорджтаун" definition = light_cruiser equipment = { light_cruiser_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS Альвариум" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS Грозный" definition = destroyer equipment = { destroyer_1 = { amount = 1 owner = USS } } }
+		}
+	}
+	
+	fleet = {
+		name = "Океаническое охранение"			
+		naval_base = 3113 # Геленджик
+		task_force = {					
+			name = "Селёдка-1"			
+			location = 3113 # Геленджик
+			ship = { name = "USS Восток" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS version_name = "Barracuda Class" } } }
+			ship = { name = "USS S-1" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS S-18" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS S-23" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+		}
+		task_force = {					
+			name = "Рыба меч-2"			
+			location = 3113 # Геленджик
+			ship = { name = "USS S-27" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS S-28" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS S-34" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+			ship = { name = "USS S-35" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
+		}
+	}
+	
+}
+
+## STARTING PRODUCTION ##
+instant_effect = {
+
+	### Under Construction Notes ###
+	# SS: Porpoise class (x1) ("USS Tarpon")
+	add_equipment_production = {
+		equipment = {
+			type = submarine_2
+			creator = "USA"
+		}
+		requested_factories = 1
+		progress = 0.50
+		amount = 1
+		industrial_manufacturer = mio:USA_electric_boat_company_organization
+	}
+	# CA: Quincy (New Orleans class, Comm. 9-Jun, 1936)
+	add_equipment_production = {
+		equipment = {
+			type = heavy_cruiser_1
+			creator = "USA"
+			version_name = "Portland Class"
+		}
+		requested_factories = 2
+		progress = 0.85
+		amount = 1
+		industrial_manufacturer = mio:USA_norfolk_naval_yard_organization
+	}
+}

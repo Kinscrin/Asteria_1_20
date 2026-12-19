@@ -1,0 +1,26 @@
+state = {
+	id = 140
+	name = "STATE_140"
+	provinces = {
+		173 285 344 408 738 761 850 894 956 1210 1446 1660 1737 1914 2913 2941 
+	}
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = CUM
+		victory_points = { 2941 5 }
+		victory_points = { 408 10 }
+		buildings = {
+            infrastructure = 4
+            industrial_complex = 4
+            arms_factory = 2
+			air_base = 2
+        }
+	}
+	buildings_max_level_factor = 1.000
+    manpower = 4936000
+    state_category = metropolis
+	resources = {
+        steel = 18
+    }
+}

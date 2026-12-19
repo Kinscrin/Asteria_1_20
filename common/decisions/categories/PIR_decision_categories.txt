@@ -1,0 +1,39 @@
+Bitva_za_Sealand = {
+
+	icon = border_conflicts
+	
+	priority = 5
+	
+	available = {
+
+	}
+	
+	visible = {
+
+	}
+	
+	allowed = {
+		original_tag = PIR
+	}
+
+}
+
+Sealand_vozvrashaet_metro = {
+
+	icon = GFX_decision_category_generic_crisis
+	
+	priority = 5
+	
+	available = {
+
+	}
+	
+	visible = {
+		always = no	
+	}
+	
+	allowed = {
+		original_tag = PIR
+	}
+
+}

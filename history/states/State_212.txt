@@ -1,0 +1,23 @@
+
+state={
+	id=212
+	name="STATE_212"
+
+	history={
+		owner = USR
+		buildings = {
+			infrastructure = 1
+			10044 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10044
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

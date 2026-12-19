@@ -1,0 +1,41 @@
+ideas = {
+	
+	country = {
+
+		YAG_Veldan = {
+			picture = idea_generic_communist_south_america
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = 0.1
+				war_support_factor = -0.05
+				production_speed_industrial_complex_factor = 0.1
+			}
+				
+		}
+		
+		YAG_OZON = {
+			picture = idea_general_staff
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_core_defence_factor = 0.05
+				#war_support_factor = 0.05
+			}
+		}
+		
+		YAG_Paneli = {
+			picture = idea_gaz
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_industrial_complex_factor = 1
+			}
+		}
+		
+	}
+	
+}

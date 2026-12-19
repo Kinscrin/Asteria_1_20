@@ -1,0 +1,57 @@
+
+FRN_orujie_category = {
+
+	FRN_Vintovka_Decision = {
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FRN
+		}
+		available = {
+			has_completed_focus = FRN_podderzhkavertlanda
+		}
+		cost = 35
+		days_re_enable = 90
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 500
+			}
+		}
+	}
+	
+	FRN_Atrilleria_Decision = {
+		icon = generic_prepare_civil_war
+		
+		allowed = {
+			original_tag = FRN
+		}
+		available = {
+			has_completed_focus = FRN_podderzhkavertlanda
+		}
+		cost = 35
+		days_re_enable = 90
+		complete_effect = {
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 50
+			}
+		}
+	}
+	
+	FRN_Opolchenie = {
+		icon = generic_civil_support
+		
+		allowed = {
+			original_tag = FRN
+		}
+		available = {
+			has_completed_focus = FRN_podnyatopolcheniya
+		}
+		cost = 50
+		days_re_enable = 90
+		complete_effect = {
+			add_manpower = 4000
+		}
+	}
+}

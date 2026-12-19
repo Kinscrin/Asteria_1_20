@@ -1,0 +1,465 @@
+debug_decisions = {
+	
+	SEA_test_otkrivaish_focusov = {
+		
+		icon = infiltrate_state
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			SEA = {
+				set_country_flag = Italia_soglasna
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	
+	}
+	
+	
+	
+	SEA_test_dydki = {
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			sound_effect = "dydka_1_se"
+		}
+	
+	}
+	
+	SEA_tanki_tech = {
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			set_technology = { gwtank_chassis = 1 }
+			set_technology = { basic_light_tank_chassis = 1 }
+			set_technology = { basic_heavy_tank_chassis = 1 }
+		}
+	
+	}
+	
+	SEA_proverka_avtonomii = {
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			YAG = { release = BEF }
+			
+			SEA = {
+				set_autonomy = {
+					target = BEF
+					autonomy_state = Sealand_autonomy_town
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+		}
+	
+	}
+	
+	SEA_proverka_kurska = { 
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			KUS_bebra_effect = yes
+		}
+	
+	}
+
+	SEA_proverka_dinamicheskogo_modifikatora_na_Kursk = { 
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			171 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+			
+			105 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+		}
+	
+	}
+	
+	HRO_proverka_focusov = {
+		
+		icon = generic_prepare_civil_war
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			ROOT = { load_focus_tree = HRO_focus }
+		}
+	
+	}
+
+	KUS_Kursk_vernyt_normalnii_tag = { 
+			
+		icon = infiltrate_state
+
+		available = {
+			is_debug = yes
+			KUS = { has_cosmetic_tag = KUS_J }
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			KUS = { drop_cosmetic_tag = yes }
+		}
+	
+	}
+	
+
+	KUS_Kursk_j = { 
+			
+		icon = infiltrate_state
+
+		available = {
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+		
+		complete_effect = {
+			KUS = { set_cosmetic_tag = KUS_J }
+		}
+	
+	}
+
+
+	WER_proverka_idei_na_razdroblenost_regionov = { 
+	
+	icon = generic_prepare_civil_war
+
+	available = {
+		is_ai = no
+		is_debug = yes
+		WER = { NOT = { has_idea = WER_razdroblenost_regionov} }
+	}
+
+	visible = {
+		always = yes
+	}
+
+	fire_only_once = no
+	cost = 0
+	
+	complete_effect = {
+		WER = {
+			add_ideas = { WER_razdroblenost_regionov }
+		}
+	}
+	
+	}
+	
+	SEA_legendary_finka_NKVD_against_pirates_proverka = {
+	
+	icon = generic_prepare_civil_war
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+			
+		complete_effect = {
+		SEA = {
+			add_timed_idea = {
+				idea = SEA_legendary_finka_NKVD_against_pirates
+				days = 170
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PIR
+			}
+			if = {
+				limit = { NOT = { has_dlc = "Man the Guns" } }
+				set_technology = { transport = 1 }
+			}
+			if = {
+				limit = { has_dlc = "Man the Guns"  }
+				set_technology = { mtg_transport = 1 }
+			}
+			}
+		}
+	
+	}
+	
+	
+	SEA_proverka_mnenii = { 
+			
+		icon = generic_civil_support
+
+		available = {
+			is_ai = no
+			is_debug = yes
+		}
+
+		visible = {
+			always = yes
+		}
+
+		fire_only_once = no
+		cost = 0
+			
+	
+	
+		complete_effect = {
+			SEA = {
+				add_opinion_modifier = {
+					target = USR
+					modifier = net_informacii
+				}
+			}
+		
+			USR = {
+				add_opinion_modifier = {
+				target = SEA
+				modifier = net_informacii
+				}
+			}
+			
+			SEA = {
+				add_opinion_modifier = {
+					target = ERU
+					modifier = net_informacii
+				}
+			}
+			
+			ERU = { 
+				add_opinion_modifier = {
+				target = SEA
+				modifier = net_informacii
+				}
+			}
+			
+			SEA = {
+				add_opinion_modifier = {
+				target = KOT
+				modifier = plohoe_otnoshenie
+				}
+			}
+			
+			SEA = {
+				add_opinion_modifier = {
+					target = KNR
+					modifier = horoshie_dip_otnoshenia
+				}
+			}
+			
+			KNR = { 
+				add_opinion_modifier = {
+				target = SEA
+				modifier = horoshie_dip_otnoshenia
+				}
+			}
+		
+		}
+	
+	}
+	
+	SEA_styl_imperia_ystanovit = {
+			icon = generic_civil_support
+
+			available = {
+				is_ai = no
+				is_debug = yes
+			}
+
+			visible = {
+				always = yes
+			}
+
+			fire_only_once = no
+			cost = 0
+
+			complete_effect = {
+				SEA = {
+				set_politics = {
+						ruling_party = fascism
+        				elections_allowed = no
+					}
+				retire_ideology_leader = fascism
+				promote_character = {
+    					character = SEA_styl_imperia
+    					ideology = falangism
+					}
+				}
+		}
+	}
+
+	SEA_styl_osnova_ystanovit = {
+			icon = generic_civil_support
+
+			available = {
+				is_ai = no
+				is_debug = yes
+			}
+
+			visible = {
+				always = yes
+			}
+
+			fire_only_once = no
+			cost = 0
+
+			complete_effect = {
+				SEA = {
+				set_politics = {
+						ruling_party = communism
+        				elections_allowed = no
+					}
+				retire_ideology_leader = communism
+				promote_character = {
+    					character = SEA_styl_osnovnoi
+    					ideology = leninism
+					}
+				}
+				}
+		}
+	
+
+
+	SEA_proverka_pervogo_novostnogo_iventa = {
+			icon = hol_radio_oranje
+
+			available = {
+				is_ai = no
+				is_debug = yes
+			}
+
+			visible = {
+				always = yes
+			}
+
+			fire_only_once = no
+			cost = 0
+
+			complete_effect = {
+				news_event = {
+					id = sealandnews.1
+					days = 1
+					random_hours = 1
+					random_days = 1
+			}
+		}
+	}
+	
+	SEA_vtoraya_stranica_focusov = {
+			icon = generic_industry
+
+			available = {
+				is_ai = no
+				is_debug = yes
+			}
+
+			visible = {
+				always = yes
+			}
+
+			fire_only_once = no
+			cost = 0
+
+			complete_effect = {
+				SEA = { load_focus_tree = Sealand2 }
+			}
+		}
+}
+

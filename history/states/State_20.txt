@@ -1,0 +1,26 @@
+state={
+	id=20
+	name="STATE_20"
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = LES
+		buildings = {
+            infrastructure = 1
+            #industrial_complex = 1
+            #arms_factory = 1
+			3590 = {
+                naval_base = 2
+            }
+        }
+	}
+	provinces={
+		1069 1582 2180 3587 3590 3591 3592 3597 
+	}
+	buildings_max_level_factor=1.000
+    manpower=18600
+    state_category = town
+	resources = {
+        chromium = 5
+    }
+}

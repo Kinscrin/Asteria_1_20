@@ -1,0 +1,25 @@
+state = {
+	id = 179
+	name = "STATE_179"
+	provinces = { 
+		84 861 999 1340 1743 1913 1956 2580 2883 2884
+	}
+	history = {
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = FRN
+		victory_points = {
+			1913 10
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			1913 = {
+                naval_base = 1
+			}
+        }
+	}
+	buildings_max_level_factor = 1.000
+	manpower = 572000
+	state_category = town
+}

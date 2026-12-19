@@ -1,0 +1,45 @@
+
+state={
+	id=115
+	name="STATE_115"
+	resources={
+		aluminium=6.000
+	}
+
+	history={
+		victory_points = {
+			2243 20 
+		}
+		victory_points = {
+			1498 15 
+		}
+		victory_points = {
+			2902 5 
+		}
+		victory_points = {
+			1826 5 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = TAL
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 3
+			2902 = {
+				naval_base = 4
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		365 1218 1367 1406 1589 1602 1861 1973 2243 2252 2267 2307 2381 2543 2890 2897 2899 2901 2902 2907 2917 
+	}
+	manpower=1380000
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

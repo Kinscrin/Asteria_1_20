@@ -1,0 +1,36 @@
+
+state={
+	id=43
+	name="STATE_43"
+	resources={
+		steel=24.000
+	}
+
+	history={
+		victory_points = {
+			3066 20 
+		}
+		owner = UKA
+		add_core_of = UKA
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 2
+			3074 = {
+				naval_base = 8
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		505 558 910 1118 1257 2013 3044 3066 3074 3079 
+	}
+	manpower=1600000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

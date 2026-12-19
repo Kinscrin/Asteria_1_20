@@ -1,0 +1,192 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_portrait_nok_aludark_large"
+		texturefile = "gfx/leaders/NOK/portrait_large_aludark.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_nok_aludark_small"
+		texturefile = "gfx/leaders/NOK/portrait_small_aludark.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_uss_yume_large"
+		texturefile = "gfx/leaders/USS/portrait_large_yume.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_uss_yume_small"
+		texturefile = "gfx/leaders/USS/portrait_small_yume.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yag_adiler_large"
+		texturefile = "gfx/leaders/YAG/portrait_large_adiler.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yag_adiler_small"
+		texturefile = "gfx/leaders/YAG/portrait_small_adiler.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ark_sofiysky_large"
+		texturefile = "gfx/leaders/ARK/portrait_large_sofiysky.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ark_sofiysky_small"
+		texturefile = "gfx/leaders/ARK/portrait_small_sofiysky.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_wer_kalita_large"
+		texturefile = "gfx/leaders/WER/portrait_large_kalita.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_wer_kalita_small"
+		texturefile = "gfx/leaders/WER/portrait_small_kalita.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_fie_shaaaad_large"
+		texturefile = "gfx/leaders/FIE/portrait_large_shaaaad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_fie_shaaaad_small"
+		texturefile = "gfx/leaders/FIE/portrait_small_shaaaad.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_eru_dutka_large"
+		texturefile = "gfx/leaders/ERU/portrait_large_dutka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_eru_dutka_small"
+		texturefile = "gfx/leaders/ERU/portrait_small_dutka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_kot_niggers_large"
+		texturefile = "gfx/leaders/KOT/portrait_large_niggers.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_kot_niggers_small"
+		texturefile = "gfx/leaders/KOT/portrait_small_niggers.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_fie_lothalcat_large"
+		texturefile = "gfx/leaders/FIE/portrait_large_lothalcat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_fie_lothalcat_small"
+		texturefile = "gfx/leaders/FIE/portrait_small_lothalcat.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yag_venside_large"
+		texturefile = "gfx/leaders/YAG/portrait_large_venside.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_yag_venside_small"
+		texturefile = "gfx/leaders/YAG/portrait_small_venside.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_bro_shmelpops_large"
+		texturefile = "gfx/leaders/BRO/portrait_large_shmelpops.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_bro_shmelpops_small"
+		texturefile = "gfx/leaders/BRO/portrait_small_shmelpops.dds"
+	}
+	
+	#Саня Варвар
+	spriteType = {
+		name = "GFX_portrait_pir_sanyavarvarian"
+		texturefile = "gfx/leaders/PIR/portrait_sanyavarvarian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_pir_smalldick_sanyavarvarian"
+		texturefile = "gfx/leaders/PIR/portrait_small_sanyavarvarian.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_large_pasha"
+		texturefile = "gfx/leaders/USR/portrait_large_pasha.dds"	
+	}
+	spriteType = {
+		name = "GFX_portrait_large_ratahook"
+		texturefile = "gfx/leaders/USR/portrait_large_ratahook.dds"		
+	}
+	
+	# Турин
+	spriteType = {
+		name = "GFX_Portrait_TUI_Veldan"
+		texturefile = "gfx/leaders/TUI/3543.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_TUI_Gorbachev"
+		texturefile = "gfx/leaders/TUI/3540.png"
+	}
+	
+	# Vito
+	spriteType = {
+		name = "GFX_Portrait_ERU_Vito"
+		texturefile = "gfx/leaders/ERU/portrait_large_vito.dds"
+	}
+	
+	# Vito small
+	spriteType = {
+		name = "GFX_Portrait_ERU_Vito_small"
+		texturefile = "gfx/leaders/ERU/portrait_small_vito.dds"
+	}
+	
+	# Вертланд
+	spriteType = {
+		name = "GFX_Portrait_WER_glauser_large"
+		texturefile = "gfx/leaders/WER/portrait_large_glauser.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_WER_BornToKillGen_large"
+		texturefile = "gfx/leaders/WER/portrait_large_BornToKillGen.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_WER_Commandor_large"
+		texturefile = "gfx/leaders/WER/portrait_south_america_generic_leader_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_portrait_WER_Commandor_small"
+		texturefile = "gfx/leaders/WER/idea_GER_adolf_hitler.dds"
+	}
+	
+	#ХРОДГАР
+	spriteType = {
+		name = "GFX_portrait_large_ratahook"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_large_ratahook.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_small_donutcal"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_small_donutcal.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_small_nome"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_small_nome.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_small_Rokss"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_small_Rokss.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_small_santa"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_small_santa.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_small_spider"
+		texturefile = "gfx/leaders/HRO/GFX_portrait_small_spider.dds"
+	}
+
+# Франций
+	spriteType = {
+		name = "GFX_Portrait_France_QuietNeit"
+		texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietNeit.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_France_QuietFasi"
+		texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietFasi.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_France_QuietComm"
+		texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietComm.dds"
+	}
+}

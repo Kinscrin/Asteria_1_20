@@ -1,0 +1,215 @@
+# Что-то неладно в Курске
+
+KUS_bebra_effect = {
+			if = {
+				limit = { NOT = { country_exists = KUS } }
+				WER = { release = KUS }
+			}
+			
+			SEA = {
+				set_autonomy = {
+					target = KUS
+					autonomy_state = Sealand_autonomy_town
+					end_wars = no
+					end_civil_wars = no
+				}
+			}
+			
+			
+			KUS = {
+			
+			set_country_flag = bebra_pobedila
+			
+			multiply_variable = {
+				var = sila_silendskoi_administrachii_var
+				value = 5
+			}
+			multiply_variable = {
+				var = sila_soprotivlenia_var
+				value = 5
+			}
+			
+			start_civil_war = {
+				ruling_party = communism
+				ideology = neutrality
+				size = 0.0
+				army_ratio = 0.1
+				navy_ratio = 0.3
+				air_ratio = 0.5
+				capital = 171
+				
+				states = {
+					171
+				}
+				
+				keep_political_party_members = yes
+				keep_political_leader = yes
+				
+				set_cosmetic_tag = KUS_staraia_administrachia
+				
+				add_manpower = 1500
+				add_command_power = 80
+				load_oob = "KUS_vostanie"                
+				add_ideas = { KUS_NeregylarnayaArmia }
+				add_popularity = {					
+					ideology = neutrality
+					popularity = 0.12
+				}
+				add_popularity = {
+					ideology = fascism
+					popularity = 0.08
+				}
+				add_named_threat = {
+					threat = 4
+					name = KUS_chto_to_ne_ladno
+				}
+				
+				load_focus_tree = Kursk_Shenanigans
+				
+				if = {
+					limit = { PREV = { has_character = KUS_Stalker381 } }
+					PREV = { KUS_Stalker381 = { set_nationality = PREV.PREV } }
+					promote_character = {
+						character = KUS_Stalker381
+						ideology = centrism
+					}
+				}
+				
+				if = {
+					limit = { SEA = { has_character = SEA_Junglik } }
+					SEA = { SEA_Junglik = {	set_nationality = PREV.PREV } }
+				}
+				
+				if = {
+					limit = { PREV.PREV = { has_character = SEA_Junglik } }
+					add_corps_commander_role = {
+						character = SEA_Junglik
+						traits = { shiz }
+						skill = 1
+						attack_skill = 1
+						defense_skill = 1
+						planning_skill = 2
+						logistics_skill = 2
+					}
+				}
+				
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 300
+					producer = KUS
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = var:sila_soprotivlenia_var 
+					producer = WER
+				}
+				
+				add_equipment_to_stockpile = {
+					type = convoy
+					amount = 5
+					producer = KUS
+				}
+				
+				PREV = {
+					set_cosmetic_tag = KUS_Sealand
+					add_command_power = 80
+					#SEA = { puppet = KUS }
+					
+
+					load_oob = "KUS_1936"                 
+					
+					add_ideas = { KUS_NeregylarnayaArmia }
+					add_timed_idea = {
+						idea = KUS_SealandskieDobrovolchi
+						days = 99
+					}
+					
+					recruit_character = KUS_Shiza
+					
+					if = {
+						limit = { SEA = { has_government = communism } }
+						add_popularity = {
+							ideology = communism
+							popularity = 0.02
+						}
+						
+						add_country_leader_role = {
+							character = KUS_Shiza
+							country_leader = {
+								ideology = stalinism 
+								expire = "1965.1.1.1"
+								desc = "POLITICS_THORVALD_SHIZA_DESC"
+								traits = { mer_goroda prince_of_terror }
+							}
+							promote_leader = yes
+						}
+					
+						add_corps_commander_role = {
+							character = KUS_Shiza
+							traits = { shiz }
+							skill = 2
+							attack_skill = 3
+							defense_skill = 2
+							planning_skill = 2
+							logistics_skill = 1
+						}
+					}
+					
+					if = {
+						limit = { SEA = { has_government = fascism } }
+						add_popularity = {
+							ideology = fascism
+							popularity = 0.02
+						}
+						set_politics = {
+							ruling_party = fascism
+							elections_allowed = no
+						}
+						
+						add_country_leader_role = {
+							character = KUS_Shiza
+							country_leader = {
+								ideology = falangism  
+								expire = "1965.1.1.1"
+								desc = "POLITICS_THORVALD_SHIZA_DESC"
+								traits = { mer_goroda mf prince_of_terror }
+							}
+							promote_leader = yes
+						}
+					
+						add_corps_commander_role = {
+							character = KUS_Shiza
+							traits = { shiz }
+							skill = 2
+							attack_skill = 3
+							defense_skill = 2
+							planning_skill = 2
+							logistics_skill = 1
+						}
+					}
+				
+					load_focus_tree = generic_focus
+					
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 300
+						producer = KUS
+					}
+				
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = var:sila_silendskoi_administrachii_var
+						producer = SEA
+					}
+					
+					add_ideas = partial_economic_mobilisation
+				}
+				
+			}
+			}
+			
+			WER = { 
+				add_state_core = 171
+				add_state_core = 105
+			}
+}

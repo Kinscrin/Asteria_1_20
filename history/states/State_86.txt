@@ -1,0 +1,43 @@
+
+state={
+	id=86
+	name="STATE_86"
+	history={
+		owner = WER
+		add_core_of = WER
+		victory_points = { 1234 12 }
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			3306 = {
+                naval_base = 2
+            }
+			
+			2613 = {
+                naval_base = 1
+            }
+			2414 = {
+                naval_base = 2
+            }
+			
+			1500 = {
+                naval_base = 3
+            }
+			1227 = {
+                naval_base = 1
+            }
+			
+        }
+	}
+	provinces={
+		10 14 51 55 91 114 211 225 336 415 427 448 508 524 525 583 603 620 625 823 948 953 979 1065 1089 1096 1135 1164 1226 1227 1234 1319 1328 1381 1391 1449 1482 1495 1500 1758 1795 1933 1957 1977 1992 2012 2014 2073 2091 2160 2163 2227 2285 2295 2338 2344 2414 2501 2608 2613 2674 3306 3345 3356 3360 3369 3380 3386 3399 3400 3401 3411 3419 3421 3439 3450 3451 3461 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1780000
+    state_category = town
+	resources = {
+        tungsten = 25
+    }
+}

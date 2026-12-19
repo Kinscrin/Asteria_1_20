@@ -1,0 +1,497 @@
+add_namespace = piraty
+
+#Покинутые Посейдоном
+country_event = {
+	id = piraty.1
+	title = piraty.1.t
+	desc = piraty.1.d
+
+	picture = Yo_yo_b_a_p_b_a_p-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Пон."
+	}
+}
+
+#Но найденные песком
+country_event = {
+	id = piraty.2
+	title = piraty.2.t
+	desc = piraty.2.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Хахахахахахаха"
+		add_political_power = 1
+	}
+	option = {
+		name = "Не смешно..."
+		add_political_power = -1
+	}
+}
+
+#Yo, B A P B A P!
+country_event = {
+	id = piraty.3
+	title = piraty.3.t
+	desc = piraty.3.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Пон."
+	}
+}
+
+# Пути назад нет...
+country_event = {
+	id = piraty.4
+	title = piraty.4.t
+	desc = piraty.4.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Это ебанный пиздец, блять."
+	}
+}
+
+# Разговор с Силендом
+country_event = {
+	id = piraty.5
+	title = piraty.5.t
+	desc = piraty.5.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Пришел - отпиздил - победил (с) Салат(цезарь)"
+	}
+}
+
+# СКЛАД ГОВНА ВЗОРВАН
+country_event = {
+	id = piraty.6
+	title = piraty.6.t
+	desc = piraty.6.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "..."
+	}
+}
+
+# Путь до форта стали
+country_event = {
+	id = piraty.7
+	title = piraty.7.t
+	desc = piraty.7.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "..."
+	}
+}
+
+country_event = {
+	id = piraty.8
+	title = piraty.8.t
+	desc = piraty.8.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Это победа, братья!"
+	}
+}
+
+country_event = {
+	id = piraty.9
+	title = piraty.9.t
+	desc = piraty.9.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Show must go on!"
+		set_country_flag = dobivat_wer
+	}
+	option = {
+		name = "Хватит с них..."
+		set_country_flag = ne_dobivat_wer
+	}
+}
+
+country_event = {
+	id = piraty.10
+	title = piraty.10.t
+	desc = piraty.10.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "..."
+	}
+}
+
+# Раздробленность Ягодании
+country_event = {
+	id = piraty.11
+	title = piraty.11.t
+	desc = piraty.11.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Захватим бристоль..."
+		set_country_flag = PIR_BRISTOL
+	}
+	option = {
+		name = "Надо вступить на чью-нибудь сторону!"
+		set_country_flag = PIR_INTERVENTION
+	}
+	option = {
+		name = "Не будем лезть в это дерьмо..."
+		set_country_flag = PIR_PEACE
+	}
+}
+
+# ХНР и ее морские владения (для ХНР)
+country_event = {
+	id = piraty.12
+	title = piraty.12.t
+	desc = piraty.12.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Мы пас."
+		add_opinion_modifier = {
+			target = PIR
+			modifier = large_decrease
+		}
+		hidden_effect = {
+			PIR = {
+				add_state_claim = 45
+				add_state_claim = 57
+				add_state_claim = 58
+				add_state_claim = 59
+			}
+		}
+	}
+	option = {
+		name = "Думаю, нам не стоит им перечить..."
+		add_opinion_modifier = {
+			target = PIR
+			modifier = horoshie_dip_otnoshenia
+		}
+	}
+}
+
+# ХНР и ее морские владения (для пиратов)
+country_event = {
+	id = piraty.13
+	title = piraty.13.t
+	desc = piraty.13.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Сашатрик, уменьшай морские границы в десять раз - говорю последний раз!"
+		hidden_effect = {
+			KNR = { country_event = { id = piraty.12 days = 2 } }
+		}
+	}
+}
+
+# Коммандору никто не пишет
+country_event = {
+	id = piraty.14
+	title = piraty.14.t
+	desc = piraty.14.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Это был Dimon4ik_TV"
+	}
+}
+
+############################
+### Ветка на строительство (ивенты)
+############################
+
+country_event = {
+	id = piraty.1000
+	title = piraty.1000.t
+	desc = piraty.1000.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "...Вохилмента!"
+		custom_effect_tooltip = PIR_vibor_vohilment
+		hidden_effect = {
+			unlock_national_focus = PIR_vohilment
+		}
+	}
+	
+	option = {
+		name = "...Арчу!"
+		custom_effect_tooltip = PIR_vibor_archa
+		hidden_effect = {
+			unlock_national_focus = PIR_archa
+		}
+	}
+}
+
+country_event = {
+	id = piraty.1001
+	title = piraty.1001.t
+	desc = piraty.1001.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Будет сделано!"
+	}
+}
+
+country_event = {
+	id = piraty.1002
+	title = piraty.1002.t
+	desc = piraty.1002.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Рейтер."
+		custom_effect_tooltip = PIR_vibor_reyter
+		add_ideas = reyter
+		hidden_effect = {
+			unlock_national_focus = PIR_reyter
+		}
+	}
+	
+	option = {
+		if = {
+			limit = { has_completed_focus = PIR_archa }
+			name = "Бля ну…. похуй, го рокировОчку"
+			custom_effect_tooltip = PIR_vibor_archa_1
+			add_ideas = archa_1
+		}
+		else_if = {
+			limit = { has_completed_focus = PIR_vohilment }
+			name = "Так мы же решили не брать Арчу в качестве мыра Крыма, ты чего..."
+			custom_effect_tooltip = PIR_vibor_archa_2
+			add_ideas = archa_2
+		}
+		hidden_effect = {
+			unlock_national_focus = PIR_rokirovka
+		}
+	}
+}
+
+country_event = {
+	id = piraty.1003
+	title = piraty.1003.t
+	desc = piraty.1003.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "нажми на меня сучара и этот ивент закроется"
+	}
+}
+
+############################
+### Ветка на аракинн и фог, USA и авианосец (ивенты)
+############################
+
+country_event = {
+	id = piraty.2000
+	title = piraty.2000.t
+	desc = piraty.2000.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "ЮСБ здесь испарик картридж жижка а я гарик так пошел нахуй отсюда"
+	}
+}
+
+country_event = {
+	id = piraty.2001
+	title = piraty.2001.t
+	desc = piraty.2001.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Что-же, болтать языком - полезный навык..."
+		custom_effect_tooltip = PIR_dapoebatmne
+		hidden_effect = {
+			complete_national_focus = PIR_etobylomnedomomidomomprekrasnym
+		}
+	}
+
+	option = {
+		name = "А мне жизнь без труда, дороже рыбки из пруда!"
+		custom_effect_tooltip = PIR_danepoebatmne
+		hidden_effect = {
+			complete_national_focus = PIR_nettebeproshcheniyasginvotme
+		}
+	}
+}
+
+### USA и авианосец
+country_event = {
+	id = piraty.2002
+	title = piraty.2002.t
+	desc = piraty.2002.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "без четких действий мы не сможем ничего сделать."
+		complete_national_focus = PIR_sobratkomandu
+	}
+	option = {
+		name = "да кому не похуй, а? Кто этого еблана сверху послушает???"
+		complete_national_focus = PIR_mozhetekspromtom
+		random_list = {
+			80 = {
+				complete_national_focus = PIR_nuitakoemozhetbyt
+			}
+			20 = {
+				complete_national_focus = PIR_loliziavianosec
+			}
+		}
+	}
+}
+
+### Собрать команду
+country_event = {
+	id = piraty.2003
+	title = piraty.2003.t
+	desc = piraty.2003.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "может сейчас?"
+		unlock_national_focus = PIR_podgotovitplan
+		random_list = {
+			65 = {
+				complete_national_focus = PIR_nuitakoemozhetbyt
+			}
+			35 = {
+				complete_national_focus = PIR_loliziavianosec
+			}
+		}
+	}
+	option = {
+		name = "нет, надо подготовить план!И да, за еблана ответишь мразота"
+		set_country_flag = PIR_komandasobrana
+	}
+}
+
+### Подготовить план
+country_event = {
+	id = piraty.2004
+	title = piraty.2004.t
+	desc = piraty.2004.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "ну теперь точно погнали!"
+		random_list = {
+			50 = {
+				complete_national_focus = PIR_nuitakoemozhetbyt
+			}
+			50 = {
+				complete_national_focus = PIR_loliziavianosec
+			}
+		}
+	}
+}
+
+### LOL IZI AVIANOSETS
+country_event = {
+	id = piraty.2005
+	title = piraty.2005.t
+	desc = piraty.2005.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Лол, изи авианосец!"
+	}
+}
+
+### ну и такое может быть
+country_event = {
+	id = piraty.2006
+	title = piraty.2006.t
+	desc = piraty.2006.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "В следующий раз повезет? блять а он бу.."
+	}
+}

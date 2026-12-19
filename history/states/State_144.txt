@@ -1,0 +1,36 @@
+
+state={
+	id=144
+	name="STATE_144"
+	resources={
+		steel=11.000
+	}
+
+	history={
+		victory_points = {
+			407 10 
+		}
+		victory_points = {
+			435 4 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		buildings = {
+			infrastructure = 0
+			1233 = {
+				naval_base = 1
+			}
+
+		}
+
+	}
+
+	provinces={
+		407 664 809 1192 1233 1378 1526 1565 1774 1868 2138 2851 2862 2894 2931 2943 
+	}
+	manpower=288200
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

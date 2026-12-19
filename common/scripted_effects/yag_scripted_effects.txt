@@ -1,0 +1,355 @@
+# ===== Вспомогательные эффекты мода «Ягодания» =====
+yag_civ_2 = { capital_scope = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }
+yag_civ_3 = { capital_scope = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } } }
+yag_mil_1 = { capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+yag_mil_2 = { capital_scope = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } }
+yag_mil_3 = { capital_scope = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } } }
+yag_dock_2 = { capital_scope = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } }
+# 8 элитных ветеранов «ОЗОН», шаблон «7 на 2» (7 пехотных + 2 артиллерийских батальона), спавн в столице
+yag_spawn_ozon = {
+	if = {
+		limit = { NOT = { has_template = "Отряд ОЗОН (7х2)" } }
+		division_template = {
+			name = "Отряд ОЗОН (7х2)"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				artillery_brigade = { x = 2 y = 1 }
+				artillery_brigade = { x = 2 y = 2 }
+			}
+		}
+	}
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+		capital_scope = { create_unit = { division = "name = \"ОЗОН\" division_template = \"Отряд ОЗОН (7х2)\" start_experience_factor = 1.0 start_equipment_factor = 1.0" owner = ROOT } }
+}
+
+# Adiler -> ScorRy (меняет правителя в партии монархии), лидер «Харизматичный вояка»
+yag_replace_leader = {
+	retire_country_leader = yes
+	create_country_leader = {
+		name = "ScorRy"
+		desc = "yag_scorry_desc"
+		picture = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds"
+		expire = "1965.1.1"
+		ideology = moderatism
+		traits = { yag_kharizmatichnyy_voyaka }
+	}
+}
+
+# Приглашаемые в альянс «Дружба» (ТЗ: Аракинн, Котоцизм, Украина, СК, Эрудия, СССР, ХНР). Теги — из Астерии.
+yag_set_friend_candidates = {
+	if = { limit = { country_exists = UKA } UKA = { set_country_flag = yag_friend_candidate } }   # Украина
+	if = { limit = { country_exists = ARK } ARK = { set_country_flag = yag_friend_candidate } }   # Аракинн
+	if = { limit = { country_exists = KOT } KOT = { set_country_flag = yag_friend_candidate } }   # Котоцизм
+	if = { limit = { country_exists = NOK } NOK = { set_country_flag = yag_friend_candidate } }   # Соединённое Королевство
+	if = { limit = { country_exists = ERU } ERU = { set_country_flag = yag_friend_candidate } }   # Эрудия
+	if = { limit = { country_exists = USR } USR = { set_country_flag = yag_friend_candidate } }   # СССР
+	if = { limit = { country_exists = KNR } KNR = { set_country_flag = yag_friend_candidate } }   # ХНР
+}
+# ===== ПРИВЯЗКА К КАРТЕ (id штатов / теги Asteria неизвестны — подставьте свои) =====
+# Запорожье (в карте Астерии такого штата нет): по решению автора бонусы идут в столицу.
+yag_zaporozhye_develop_1 = {   # +3 гражданских, +2 военных фабрики
+	capital_scope = {
+		add_extra_state_shared_building_slots = 5
+		add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+	}
+}
+yag_zaporozhye_develop_2 = {   # +5 фабрик, +2 инфры, +10% к строительству
+	capital_scope = {
+		add_extra_state_shared_building_slots = 5
+		add_building_construction = { type = industrial_complex level = 5 instant_build = yes }
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+		add_dynamic_modifier = { modifier = yag_zaporozhye_boom }
+	}
+}
+# Краснодар (state 29): инфраструктура разрушена полностью.
+yag_krasnodar_destroy_infra = {
+	29 = { set_building_level = { type = infrastructure level = 0 } }
+	set_country_flag = yag_krasnodar_infra_destroyed
+}
+# Северный и Южный Бристоль -> Такихара (северная и южная); у протектората не меняется. Тегов нет — заглушка.
+yag_rename_bristol = {
+	if = {
+		limit = { NOT = { has_country_flag = yag_bristol_protectorate } }
+		set_country_flag = yag_bristol_renamed_takihara
+		# BRN = { set_cosmetic_tag = YAG_TAKIHARA_N }
+		# BRS = { set_cosmetic_tag = YAG_TAKIHARA_S }
+	}
+}
+yag_bristol_north_effect = {
+	# ТЗ: «Воссоединим остров через договор с СК, северная часть отходит нам». Северный Бристоль = state 12 (у NOK).
+	if = { limit = { 12 = { is_owned_by = NOK } } transfer_state = 12 }
+	set_country_flag = yag_bristol_reunited
+}
+# Распад Ягодании (фокус или таймер «Тени революции»)
+yag_raspad = {
+	set_country_flag = yag_raspad_done
+	news_event = { id = yag_ev.17 }
+	add_stability = -1
+	add_war_support = -1
+	# Здесь можно раздать штаты: ID_ШТАТА = { set_state_owner = TAG } / release = TAG
+}
+# Национализация (Астерийская Империя): аннексия всех подчинённых
+yag_nationalize = {
+	every_subject_country = { ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
+}
+
+# ===== ТЗ №2: восстания, ДЗ, Комиссариат, партии =====
+yag_dmz_bristol_on = { 13 = { set_demilitarized_zone = yes } 207 = { set_demilitarized_zone = yes } 1 = { set_demilitarized_zone = yes } 2 = { set_demilitarized_zone = yes } }
+yag_dmz_bristol_off = { 13 = { set_demilitarized_zone = no } 207 = { set_demilitarized_zone = no } 1 = { set_demilitarized_zone = no } 2 = { set_demilitarized_zone = no } }
+yag_dmz_underground_on = { 30 = { set_demilitarized_zone = yes } 31 = { set_demilitarized_zone = yes } }
+yag_dmz_underground_off = { 30 = { set_demilitarized_zone = no } 31 = { set_demilitarized_zone = no } }
+yag_dmz_pavuk_on = { 22 = { set_demilitarized_zone = yes } 23 = { set_demilitarized_zone = yes } }
+yag_dmz_pavuk_off = { 22 = { set_demilitarized_zone = no } 23 = { set_demilitarized_zone = no } }
+yag_rebel_BRO = {
+	BRO = {
+		transfer_state = 13
+		transfer_state = 207
+		transfer_state = 1
+		transfer_state = 2
+		set_capital = { state = 13 }
+		division_template = {
+			name = "Повстанческая пехота"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	BRO = {
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
+	}
+	BRO = { declare_war_on = { target = YAG type = annex_everything } }
+}
+yag_rebel_SIR = {
+	SIR = {
+		transfer_state = 30
+		transfer_state = 31
+		set_capital = { state = 30 }
+		division_template = {
+			name = "Повстанческая пехота"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	SIR = {
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Североком\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = SIR } }
+	}
+	SIR = { declare_war_on = { target = YAG type = annex_everything } }
+}
+yag_rebel_RUS = {
+	RUS = {
+		transfer_state = 22
+		transfer_state = 23
+		set_capital = { state = 22 }
+		division_template = {
+			name = "Повстанческая пехота"
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+		}
+	}
+	RUS = {
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+		capital_scope = { create_unit = { division = "name = \"Бойцы Русиньской Федерации\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = RUS } }
+	}
+	RUS = { declare_war_on = { target = YAG type = annex_everything } }
+}
+yag_bristol_revolt = {
+	yag_dmz_bristol_off = yes
+	remove_ideas = yag_vopros_bristolem
+	yag_rebel_BRO = yes
+	set_country_flag = yag_bristol_revolted
+	news_event = { id = yag_ev.22 }
+}
+yag_underground_revolt = {
+	yag_dmz_underground_off = yes
+	yag_rebel_SIR = yes
+	set_country_flag = yag_underground_revolted
+	news_event = { id = yag_ev.11 }
+}
+yag_pavuk_revolt = {
+	yag_dmz_pavuk_off = yes
+	yag_rebel_RUS = yes
+	set_country_flag = yag_pavuk_war_started
+	news_event = { id = yag_ev.2 }   # мировой ивент «Гражданская война в Ягодании!»
+}
+# после «Переговоров с Андеграундом»: дебаффы отдельными модификаторами, снимаются решениями
+yag_underground_after = {
+	add_ideas = yag_ug_7
+	set_country_flag = yag_underground_talks_open
+}
+# ядра на территории острова (фокус «Воссоединение острова»)
+yag_bristol_cores = {
+	13 = { add_core_of = YAG }
+	207 = { add_core_of = YAG }
+	1 = { add_core_of = YAG }
+	2 = { add_core_of = YAG }
+	12 = { add_core_of = YAG }
+	if = { limit = { 208 = { is_owned_by = YAG } } 208 = { add_core_of = YAG } }
+}
+# Комиссариат: Бристоль (штаты 13, 207) + Украина
+yag_ukraine_commissariat = {
+	if = {
+		limit = { country_exists = UKA }
+		set_autonomy = { target = UKA autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 }
+		UKA = { set_cosmetic_tag = UKA_KOM }
+	}
+}
+yag_bristol_commissariat = {
+	yag_dmz_bristol_off = yes
+	remove_ideas = yag_vopros_bristolem
+	remove_mission = yag_mission_bristol
+	BRO = {
+		transfer_state = 13
+		transfer_state = 207
+		set_capital = { state = 13 }
+	}
+	set_autonomy = { target = BRO autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 }
+	BRO = { set_cosmetic_tag = BRO_KOM }
+	set_country_flag = yag_bristol_protectorate
+	yag_ukraine_commissariat = yes
+}
+yag_belfast_commissariat = {
+	BEF = {
+		transfer_state = 1
+		transfer_state = 2
+		set_capital = { state = 2 }
+	}
+	set_autonomy = { target = BEF autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 }
+	BEF = { set_cosmetic_tag = BEF_KOM }
+	set_country_flag = yag_belfast_question
+}
+
+# партии: левая колонка — лидер, центр — партия, правая — название страны (косметический тег + флаг)
+yag_setup_parties = {
+	promote_character = YAG_L_Skori
+	promote_character = YAG_L_LilSapi
+	promote_character = YAG_L_Kinscrin
+	promote_character = YAG_Adiler
+	set_popularities = {
+		democratic = 12
+		communism = 12
+		fascism = 16
+		neutrality = 60
+	}
+	set_politics = {
+		ruling_party = neutrality
+		last_election = "1934.2.11"
+		election_frequency = 48
+		elections_allowed = no
+	}
+	set_party_name = { ideology = communism long_name = YAG_party_skori name = YAG_party_skori }
+	set_party_name = { ideology = fascism long_name = YAG_party_nsdpa name = YAG_party_nsdpa }
+	set_party_name = { ideology = democratic long_name = YAG_party_demo name = YAG_party_demo }
+	yag_update_look = yes
+}
+# имя страны и флаг по правящей партии (вызывается каждый день, пока тег YAG)
+yag_update_look = {
+	if = { limit = { has_government = communism } set_cosmetic_tag = YAG_COMMUNE }
+	else_if = { limit = { has_government = fascism } set_cosmetic_tag = YAG_REICH }
+	else_if = { limit = { has_government = democratic } set_cosmetic_tag = YAG_FED }
+	else_if = {
+		limit = { has_government = neutrality has_country_leader = { character = YAG_L_Pivo ruling_only = yes } }
+		set_cosmetic_tag = YAG_JUNTA
+		set_party_name = { ideology = neutrality long_name = YAG_party_pivo name = YAG_party_pivo }
+	}
+	else_if = {
+		limit = { has_government = neutrality has_country_leader = { character = YAG_L_Vasya ruling_only = yes } }
+		set_cosmetic_tag = YAG_SIRAKAWA
+		set_party_name = { ideology = neutrality long_name = YAG_party_monarchy name = YAG_party_monarchy }
+	}
+	else = {
+		set_cosmetic_tag = YAG_HOLY_EMPIRE
+		set_party_name = { ideology = neutrality long_name = YAG_party_monarchy name = YAG_party_monarchy }
+	}
+}
+
+# ===== смена правящей партии через фокусы (старт игры не меняется) =====
+yag_gov_fed = {
+	set_politics = { ruling_party = democratic elections_allowed = no }
+	promote_character = YAG_L_LilSapi
+	add_stability = -0.05
+	yag_update_look = yes
+}
+yag_gov_commune = {
+	set_politics = { ruling_party = communism elections_allowed = no }
+	promote_character = YAG_L_Skori
+	add_stability = -0.05
+	yag_update_look = yes
+}
+yag_gov_reich = {
+	set_politics = { ruling_party = fascism elections_allowed = no }
+	promote_character = YAG_L_Kinscrin
+	add_stability = -0.05
+	yag_update_look = yes
+}
+yag_gov_junta = {
+	set_politics = { ruling_party = neutrality elections_allowed = no }
+	promote_character = YAG_L_Pivo
+	add_stability = -0.05
+	yag_update_look = yes
+}
+yag_gov_holy = {
+	set_politics = { ruling_party = neutrality elections_allowed = no }
+	promote_character = YAG_Adiler
+	add_stability = -0.05
+	yag_update_look = yes
+}
+yag_gov_sirakawa = {
+	set_politics = { ruling_party = neutrality elections_allowed = no }
+	promote_character = YAG_L_Vasya
+	add_stability = -0.05
+	yag_update_look = yes
+}

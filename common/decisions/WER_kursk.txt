@@ -1,0 +1,97 @@
+political_actions = {
+	
+	Kursk_deistvie = {
+	
+		icon = SWI_support_humanitarian_efforts
+		
+		allowed = {
+			original_tag = WER
+		}
+		
+		visible = {
+			KUS = { has_country_flag = bebra_pobedila }
+			NOT = { has_country_flag = Vertland_razvalilsia } # Потом мб переделать
+		}
+		
+		available = {
+			KUS = { has_country_flag = bebra_pobedila }
+			NOT = { has_country_flag = Vertland_razvalilsia } # Потом мб переделать
+			OR = {
+				WER = {
+					controls_state = 171
+				}
+				KUS = {
+					controls_state = 171
+				}
+				hidden_trigger = {
+					SEA = {
+						controls_state = 105
+					}
+				}
+			}
+			OR = {
+				WER = {
+					controls_state = 105
+				}
+				KUS = {
+					controls_state = 105
+				}
+				hidden_trigger = {
+					SEA = {
+						controls_state = 105
+					}
+				}
+			}
+		}
+	
+		days_remove = 10
+		fire_only_once = yes
+		cost = 15
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		remove_effect = {
+			KUS = { clr_country_flag = bebra_pobedila }
+			171 = { 
+				remove_dynamic_modifier = {
+					modifier = KUS_soprotivlenie
+				}
+			}
+			
+			105 = { 
+				remove_dynamic_modifier = {
+					modifier = KUS_soprotivlenie    
+				}
+			}
+			
+			transfer_state = 171
+			transfer_state = 105
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 120
+				producer = KUS
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = WER
+			}
+			army_experience = 5
+		}
+		
+		complete_effect = {
+			SEA = { 
+				country_event = {
+					id = kursk.11
+					days = 0
+					random_hours = 7
+					random_days = 0
+				}
+			}
+		}
+
+	}
+
+}

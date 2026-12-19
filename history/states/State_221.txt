@@ -1,0 +1,32 @@
+
+state={
+	id=221
+	name="STATE_221"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		victory_points = {
+			896 3 
+		}
+		victory_points = {
+			1330 3
+		}
+		victory_points = {
+			2401 3
+		}
+		buildings = {
+			infrastructure = 0
+		}
+
+	}
+
+	provinces={
+		168 250 430 513 788 896 942 985 1130 1152 1330 2225 2401 2424 2900 2924 
+	}
+	manpower=40680
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

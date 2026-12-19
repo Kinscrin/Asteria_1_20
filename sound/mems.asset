@@ -1,0 +1,15 @@
+######################## #########################
+sound =
+{
+	name = "dydka_1"
+	file = "mems/dydka1.wav"	# Оригинал: Arma 3 - "This is War" but something's off...
+	always_load = no
+	volume = 0.12
+}
+sound = 
+{
+	name = "dydka_2"
+	file = "mems/dydka2.wav"   # Оригинал: Arma 3 - "This is War" but something's off...
+	always_load = no
+	volume = 0.12
+}

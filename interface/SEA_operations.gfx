@@ -1,0 +1,15 @@
+spriteTypes = {
+	
+	spriteType = { 
+		name = "GFX_operation_dvyhmetrovaia_shayrma_infiltration_small"
+		texturefile = "gfx/interface/operations/operation_dvyhmetrovaia_shayrma_infiltration_small.png"
+	}
+	
+	spriteType = { 
+		name = "GFX_operation_dvyhmetrovaia_shayrma_infiltration"
+		texturefile = "gfx/interface/operations/operation_dvyhmetrovaia_shayrma_infiltration.png"
+	}
+	
+
+
+}

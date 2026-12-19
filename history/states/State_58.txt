@@ -1,0 +1,26 @@
+
+state={
+	id=58
+	name="STATE_58"
+	history={
+		owner = KNR
+		add_core_of = KNR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			2126 = {
+                naval_base = 5
+            }
+			2398 = {
+                naval_base = 5
+            }
+        }
+	}
+	provinces={
+		257 289 410 1166 1315 1352 1765 2005 2018 2126 2143 2210 2216 2291 2364 2373 2398 2579 2605 3593 3594 3595 3596 3598 3599 3600 3601 3602 3620 3627 3628 3629 3630 3632 3635 3636 3641 3655 
+	}
+	buildings_max_level_factor=1.000
+    manpower=500000
+    state_category = town
+}

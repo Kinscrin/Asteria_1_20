@@ -1,0 +1,90 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_idea_censored_1"
+		texturefile = "gfx/interface/ideas/SEA/1.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_censored_2"
+		texturefile = "gfx/interface/ideas/SEA/2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Kominform_SEV"
+		texturefile = "gfx/interface/ideas/SEA/6e9d8f9e077efaa7.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_SEA_and_WER"
+		texturefile = "gfx/interface/ideas/SEA/9e0ea24ec67189d7.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_pirati_razrusili_3"
+		texturefile = "gfx/interface/ideas/SEA/33306b75f19f5c85.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_pirati_razrusili_2"
+		texturefile = "gfx/interface/ideas/SEA/3ee2b33efcff217c.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_pirati_razrusili_1"
+		texturefile = "gfx/interface/ideas/SEA/a8655c5c243de26e.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_metro_2"
+		texturefile = "gfx/interface/ideas/SEA/213124.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_metro_1"
+		texturefile = "gfx/interface/ideas/SEA/32523523.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_attache_Sealand"
+		texturefile = "gfx/interface/ideas/SEA/be72e35e5dbc43c2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_bur"
+		texturefile = "gfx/interface/ideas/SEA/bur.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Anime"
+		texturefile = "gfx/interface/ideas/SEA/c654a8f104782ea4.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_finka_NKVD_vs_pirates"
+		texturefile = "gfx/interface/ideas/SEA/fd8bc3633b647812.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_partizan"
+		texturefile = "gfx/interface/ideas/SEA/partizan.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_sovetniki_SK"
+		texturefile = "gfx/interface/ideas/KUS/advisors_BAT.png"     # Взято из мода Кайзерредукс
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Red_Navy"
+		texturefile = "gfx/interface/ideas/SEA/Red_Navy.png"
+	}
+	
+	# Rum
+	
+	spriteType = {															
+		name = "GFX_idea_RUM_restavrachia_charstva"
+		textureFile = "gfx/interface/ideas/RUM/idea_RUM_restavrachia_charstva.png"
+	}
+
+}

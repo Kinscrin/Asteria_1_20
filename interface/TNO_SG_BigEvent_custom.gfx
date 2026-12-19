@@ -1,0 +1,54 @@
+#####
+## все суперивенты были позаимствованы (спизжены) из сабмода на Kaiserreich про суперивенты
+#####
+
+spriteTypes = { ##### THIS FILE DEFINES THE PICTURE FOR EACH SUPER EVENT
+	corneredTileSpriteType = {
+		name = "GFX_tiled_window_bigevent_border"
+		size= { x=192 y=243 }
+		textureFile = "gfx//interface//superevent_tiles//tiles//tiled_window_bigevent_border.dds"
+		borderSize = { x=64 y=71 }
+		tilingCenter = yes
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_button_super_event"
+		textureFile = "gfx//interface//superevent_tiles//button_359x34.dds"
+	}
+	spriteType = {
+		name = "GFX_superevent_text_underlay"
+		textureFile = "gfx//interface//superevent_tiles//superevent_text_underlay.dds"
+	}
+	spriteType = {
+		name = "GFX_superevent_text_underlay_twolines"
+		textureFile = "gfx//interface//superevent_tiles//superevent_text_underlay_twolines.dds"
+	}
+	spriteType = {
+		name = "GFX_superevent_text_underlay_threelines"
+		textureFile = "gfx//interface//superevent_tiles//superevent_text_underlay_threelines.dds"
+	}
+	spriteType = {
+		name = "GFX_superevent_text_underlay_fourlines"
+		textureFile = "gfx//interface//superevent_tiles//superevent_text_underlay_fourlines.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_tiled_window_1b_no_border"
+		size= { x=192 y=192 }
+		textureFile = "gfx/interface/superevent_tiles/tiles/tiled_window_thin_border_kr2.dds"
+		borderSize = { x=64 y=64 }
+		tilingCenter = yes
+		effectFile = "gfx/FX/buttonstate_nodowneffect.lua"
+	}
+	spriteType = {
+		name = "GFX_superevent_generic"
+		textureFile = "gfx//superevent_pictures//superevent_generic.tga"
+	}
+	spriteType = {
+		name = "GFX_superevent_wwii"
+		textureFile = "gfx//superevent_pictures//superevent_wwii.tga"
+	}
+	spriteType = {
+		name = "GFX_superevent_ww3"
+		textureFile = "gfx//superevent_pictures//superevent_ww3.tga"
+	}
+}

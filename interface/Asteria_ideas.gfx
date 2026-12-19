@@ -1,0 +1,32 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_idea_HRO_Zamochek"
+		texturefile = "gfx/interface/ideas/HRO_Zamochek.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_NOK_Kachanov"
+		texturefile = "gfx/interface/ideas/Kachanov.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_Raketnichi_Rori"
+		texturefile = "gfx/interface/ideas/racetnichi_rory.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_NOK_Kachanov"
+		texturefile = "gfx/interface/ideas/Kachanov.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_WER_army"
+		texturefile = "gfx/interface/ideas/Vertlandskii_militarism.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_church_judgement"
+		texturefile = "gfx/interface/ideas/church_judgement.png"
+	}
+}

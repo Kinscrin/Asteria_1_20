@@ -1,0 +1,24 @@
+
+state={
+	id=207
+	name="STATE_207"
+
+	history={
+		owner = YAG
+		add_core_of = BRO
+		buildings = {
+			infrastructure = 1
+			10039 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10039
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

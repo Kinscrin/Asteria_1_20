@@ -1,0 +1,21 @@
+add_namespace = vertland
+
+# Вмешательство юсы
+country_event = {
+	id = vertland.1
+	title = vertland.1.t
+	desc = vertland.1.d
+	#picture = GFX_aaa
+	
+	is_triggered_only = yes
+	
+	option = { # ДА
+		name = vertland.1.a
+		
+	}
+	
+	option = { # НЕТ
+		name = vertland.1.b
+		
+	}
+}

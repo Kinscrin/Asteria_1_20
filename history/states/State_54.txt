@@ -1,0 +1,35 @@
+
+state={
+	id=54
+	name="STATE_54"
+	resources={
+		aluminium=8.000
+	}
+
+	history={
+		victory_points = {
+			3170 10 
+		}
+		victory_points = {
+			2345 7 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SWH
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 2
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		30 93 308 804 1271 1496 1576 1644 1732 1899 2155 2345 2351 2577 3154 3170 3192 3232 10182 10184 10185 10188 10191 10195 10197 10200 10201 10207 10210 10211 10216 10217 10220 10225 10226 
+	}
+	manpower=540000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

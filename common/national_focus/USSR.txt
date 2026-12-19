@@ -1,0 +1,297 @@
+focus_tree = {
+	id = USR
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USR
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1200}
+
+	focus = {
+		id = USR_pasha_miner
+		icon = GFX_USS_pasha
+		cost = 1.00
+        #mutually_exclusive = { focus = USR_drugoi_admin }
+		x = 3
+		y = 0
+		completion_reward = {
+			#add_country_leader_trait = dictator
+			add_country_leader_trait = underage_monarch
+		}
+	}
+
+    focus = {
+		id = USR_svoya_odezda
+		icon = GFX_USS_odeshda
+		cost = 10.00
+        prerequisite = { focus = USR_pasha_miner }
+		x = 1
+		y = 1
+		completion_reward = {
+			add_stability = 0.05
+			# ???
+		}
+	}
+
+    focus = {
+		id = USR_3_pyatidnevka
+		icon = GFX_USS_3dnevka
+		cost = 12.00
+        prerequisite = { focus = USR_svoya_odezda }
+		x = 1
+		y = 2
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+
+    focus = {
+		id = USR_zastroite_vsyu_stranu
+		icon = GFX_USS_zastroika
+		cost = 13.50
+        prerequisite = { focus = USR_3_pyatidnevka }
+		x = 1
+		y = 3
+		completion_reward = {
+			every_controlled_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = USR_scholi_sssr
+		icon = GFX_USS_school
+		cost = 10.00
+        prerequisite = { focus = USR_pasha_miner }
+		x = 3
+		y = 1
+		completion_reward = {
+			add_command_power = 50
+			add_stability = 0.25
+		}
+	}
+
+    focus = {
+		id = USR_nuclear_program
+		icon = GFX_USS_atom
+		cost = 9.00
+        prerequisite = { focus = USR_scholi_sssr }
+		x = 3
+		y = 2
+		completion_reward = {
+			add_stability = -0.05
+			add_tech_bonus = {
+				bonus = 1.25
+				uses = 2
+				category = nuclear
+			}
+		}
+	}
+
+    focus = {
+		id = USR_bombeshka_moskvi_everyday
+		icon = GFX_USS_bomb
+		cost = 5.00
+        prerequisite = { focus = USR_nuclear_program }
+		x = 3
+		y = 3
+		completion_reward = {
+			add_stability = -0.30
+			18 = {
+				damage_building = {
+					type = infrastructure
+					damage = 10
+				}
+			}
+			18 = { set_demilitarized_zone = yes }
+			launch_nuke = {
+				state = 18
+				controller = ROOT
+				use_nuke = no
+			}
+		}
+	}
+
+    focus = {
+		id = USR_4_pyatidnevka
+		icon = GFX_USS_4dnevka
+		cost = 11.00
+        prerequisite = { focus = USR_zastroite_vsyu_stranu }
+        prerequisite = { focus = USR_bombeshka_moskvi_everyday }
+		x = 2
+		y = 4
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+			random_owned_state = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+
+    focus = {
+		id = USR_5_pyatidnevka
+		icon = GFX_USS_5dnevka
+		cost = 11.00
+        prerequisite = { focus = USR_4_pyatidnevka }
+		x = 3
+		y = 5
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+
+    focus = {
+		id = USR_bolshe_vodki
+		icon = GFX_USS_vodka
+		cost = 10.00
+        prerequisite = { focus = USR_4_pyatidnevka }
+		x = 1
+		y = 5
+		completion_reward = {
+			random_owned_state = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			add_stability = 0.1
+			add_ideas = USR_Vodka
+		}
+	}
+
+    focus = {
+		id = USR_nelegalnie_immigranti
+		icon = GFX_USS_migrant
+		cost = 10.00
+        prerequisite = { focus = USR_pasha_miner }
+		x = 5
+		y = 1
+		completion_reward = {
+            add_manpower = 10000
+            add_stability = -0.05
+		}
+	}
+
+    focus = {
+		id = USR_osnovanie_nkvd
+		icon = GFX_USS_NKVD
+		cost = 10.00
+        prerequisite = { focus = USR_nelegalnie_immigranti }
+		x = 5
+		y = 2
+		completion_reward = {
+			add_political_power = 10
+			add_command_power = 15
+			add_ideas = USR_NKVD
+		}
+    }
+
+    focus = {
+		id = USR_sturm_night_club
+		icon = GFX_USS_club
+		cost = 10.00
+        prerequisite = { focus = USR_osnovanie_nkvd }
+		x = 5
+		y = 3
+		completion_reward = {
+			add_stability = -0.2
+			# Тут ивент ??
+		}
+	}
+
+    focus = {
+		id = USR_mobilization
+		icon = GFX_USS_mobilization
+		cost = 10.00
+        prerequisite = { focus = USR_sturm_night_club }
+		x = 5
+		y = 4
+		completion_reward = {
+			add_ideas = militarism_focus
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 550
+				producer = ROOT
+			}
+		}
+	}
+
+    focus = {
+		id = USR_voennie_ucheniya
+		icon = GFX_USS_ychenia
+		cost = 10.00
+        prerequisite = { focus = USR_mobilization }
+		x = 5
+		y = 5
+		completion_reward = {
+			add_war_support = 0.15
+			army_experience = 35
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.15
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+    
+    focus = {
+		id = USR_nachalo_project_ook
+		icon = GFX_USS_ook
+		cost = 10.00
+        prerequisite = { focus = USR_bolshe_vodki }
+        prerequisite = { focus = USR_5_pyatidnevka }
+        prerequisite = { focus = USR_voennie_ucheniya }
+		x = 3
+		y = 6
+		available = { has_global_flag = wwii_fired }
+		completion_reward = {
+			add_political_power = 50
+			add_command_power = 30
+			set_rule = { can_send_volunteers = yes }
+		}
+	}
+}

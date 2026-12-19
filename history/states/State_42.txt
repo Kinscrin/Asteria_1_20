@@ -1,0 +1,31 @@
+
+state={
+	id=42
+	name="STATE_42"
+	history={
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		add_core_of = UKA
+		victory_points = {
+			3113 10 
+		}
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            dockyard = 1
+			3113 = {
+                naval_base = 6
+            }
+        }
+	}
+	provinces={
+		49 194 220 925 2208 2451 2496 3113 10232 10233 10235 10236 10237 
+	}
+	buildings_max_level_factor=1.000
+    manpower=560000
+    state_category = town
+	resources = {
+        steel = 22
+    }
+}

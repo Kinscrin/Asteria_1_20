@@ -1,0 +1,23 @@
+state={
+	id=201
+	name="STATE_201"
+
+	history={
+		owner = USS
+		add_core_of = YAG
+		buildings = {
+			infrastructure = 1
+			10033 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10033
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

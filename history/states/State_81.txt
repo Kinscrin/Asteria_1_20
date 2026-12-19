@@ -1,0 +1,32 @@
+
+state={
+	id=81
+	name="STATE_81"
+
+	history={
+		owner = WER
+		add_core_of = WER
+		victory_points = {
+			402 7 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			3365 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		38 170 368 395 520 604 619 641 663 975 1053 1160 1238 1551 1729 2093 2094 2115 2495 2612 2676 3259 3277 3365 
+	}
+	manpower=1320002
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

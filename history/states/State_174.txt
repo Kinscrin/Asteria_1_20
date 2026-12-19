@@ -1,0 +1,29 @@
+state={
+	id=174
+	name="STATE_174"
+	provinces={
+		711 830 2035 2639 2839 
+	}
+	history={
+		victory_points = {
+			2639 7
+		}
+		victory_points = {
+			2035 4
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = SWZ
+		buildings = {
+				infrastructure = 2
+				industrial_complex = 1
+				2639 = {
+					naval_base = 4
+				}
+			}
+		}
+	manpower=207938
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

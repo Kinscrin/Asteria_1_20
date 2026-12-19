@@ -1,0 +1,17 @@
+yag_politics_category = {
+	priority = 500
+	icon = generic_political_actions
+	allowed = { original_tag = YAG }
+}
+yag_cities_category = {
+	icon = generic_industry
+	allowed = { original_tag = YAG }
+}
+yag_sk_category = {
+	icon = generic_independence
+	allowed = { original_tag = YAG }
+}
+yag_alliance_category = {
+	icon = generic_democracy
+	allowed = { original_tag = YAG }
+}

@@ -1,0 +1,1416 @@
+add_namespace = sealand
+
+# Hato rasstrel
+country_event = {
+	id = sealand.1
+	title = sealand.1.t
+	desc = sealand.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1.a
+	}
+}
+
+# Big Kozyavki
+country_event = {
+	id = sealand.2
+	title = sealand.2.t
+	desc = sealand.2.d
+	picture = GFX_report_event_bunker_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2.a
+	}
+}
+
+# Smert Konya
+country_event = {
+	id = sealand.3
+	title = sealand.3.t
+	desc = sealand.3.d
+	picture = GFX_news_event_054
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3.a
+	}
+}
+
+# Подготовка к мести
+country_event = {
+	id = sealand.4
+	title = sealand.4.t
+	desc = sealand.4.d
+	picture = GFX_news_event_054
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.4.a
+	}
+}
+
+
+
+##########################################################################################
+
+
+
+country_event = {
+	id = sealand.111
+	title = sealand.alpha_test.t
+	desc = sealand.alpha_test.d
+	picture = GFX_neko_ark_baza
+	
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			original_tag = SEA
+			has_global_flag = alpha_beta_version
+		}
+		name = sealand.alpha_test.a
+		hidden_effect = { clr_global_flag = alpha_beta_version }
+	}
+	
+	option = {
+		trigger = { 
+			OR = {
+				NOT = { has_global_flag = alpha_beta_version }
+				NOT = { original_tag = SEA }
+			}
+		}
+		name = sealand.alpha_beta_test.dopolnitelno.a
+	}
+}
+
+country_event = {
+	id = sealand.222
+	title = sealand.beta_test.t
+	desc = sealand.beta_test.d
+	picture = GFX_neko_ark_baza
+	
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			original_tag = SEA
+			has_global_flag = alpha_beta_version
+		}
+		name = sealand.beta_test.a
+		hidden_effect = { clr_global_flag = alpha_beta_version }
+	}
+	
+	option = {
+		trigger = { 
+			OR = {
+				NOT = { has_global_flag = alpha_beta_version }
+				NOT = { original_tag = SEA }
+			}
+		}
+		name = sealand.alpha_beta_test.dopolnitelno.a
+	}
+}
+
+
+
+##########################################################################################
+
+
+
+# Посол в Вертланд (старый ивент)
+country_event = {
+	id = sealand.7
+	title = sealand.7.t
+	desc = sealand.7.d
+	picture = GFX_report_event_usa_election_generic
+	
+	is_triggered_only = yes
+	
+	option = {
+		trigger = {
+			tag = SEA
+		}
+		name = sealand.7.a
+		WER = {
+				add_to_variable = {
+					var = recognition_var
+					value = 90
+				}
+		}
+	}
+	
+	option = {
+		trigger = {
+			tag = WER
+		}
+		name = sealand.7.dopolnitelnoe_vertland.a
+	}
+}
+
+# Суд над Дошиком
+country_event = {
+	id = sealand.8
+	title = sealand.8.t
+	desc = sealand.8.d
+	picture = GFX_zvezda_na_bashne
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		hidden_effect = { recruit_character = SEA_Tazik } # Исторично
+	}
+	
+	option = {
+		name = sealand.8.a
+		#retire_character = SEA_Doshuk
+		#KNR = {
+		#	recruit_character = KNR_Doshuk
+		#}
+		set_nationality = {
+			target_country = KNR
+			character = SEA_Doshuk
+		}
+		
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = yes
+				factor = 1000
+			}
+		}
+	}
+	option = {
+		name = sealand.8.b
+		add_popularity = {
+			ideology = communism
+			popularity = -0.02
+		}
+		
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = no
+				factor = 2
+			}
+		}
+	}
+}
+
+# Ивент про создание СБО 
+country_event = {
+	id = sealand.1001
+	title = sealand.1001.t
+	desc = sealand.1001.d
+	picture = GFX_neko_ark_v_shapke
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1001.a
+		set_party_name = {
+			ideology = fascism
+			long_name = SEA_fascism_party_russian_long
+			name = SEA_fascism_party_russian
+		}
+		#KUS = {
+		#	set_party_name = {
+		#		ideology = fascism
+		#		long_name = KUS_fascism_party_russian_long
+		#		name = KUS_fascism_party_russian
+		#	}
+		#}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.035
+		}
+		add_country_leader_role = {
+			character = SEA_Shiza
+			promote_leader = yes
+			country_leader = {
+				ideology = falangism
+				expire = "1965.1.1.1"
+				desc = "POLITICS_THORVALD_SHIZA_DESC"
+				traits = { mf empire_builder }
+			}
+		}
+	}
+}
+
+# Ивент про переворот СБО 
+country_event = {
+	id = sealand.1002
+	title = sealand.1002.t
+	desc = sealand.1002.d
+	picture = GFX_aaa
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1002.a
+		add_manpower = -360
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -150
+		}
+		custom_effect_tooltip = personazi_nedostypni
+		set_country_flag = sbo_podeda
+	}
+}
+
+# Покушение на Брикса провалилось!
+country_event = {
+	id = sealand.1005
+	title = sealand.1005.t
+	desc = sealand.1005.d
+	picture = GFX_vistuplenie_1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1005.a
+		add_manpower = -150
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -100
+		}
+		add_political_power = -25
+		custom_effect_tooltip = personazi_nedostypni               # Надо проверять наличие марионетки Курска или ветки фокусов Курска ??
+		hidden_effect = {
+			SEA_Shiza = { remove_unit_leader_role = yes }			 # Если Курск существует, Шиза Акшон туда сбегает !!
+			set_country_flag = sbo_porazenie
+			if = {
+				limit = { has_country_flag = hynta_active }                  # Изменить партии
+				set_country_flag = hynta_porazenie
+				SEA_TimVol = { remove_unit_leader_role = yes }
+			}
+		}
+	}
+}
+
+# Покушение на Брикса, проигрыш СБО, победа хунты
+country_event = {
+	id = sealand.1006
+	title = sealand.1006.t
+	desc = sealand.1006.d
+	picture = GFX_soldati_v_protivogazah
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1006.a
+		add_manpower = -100
+		add_equipment_to_stockpile = {                # Надо проверять наличие марионетки Курска или ветки фокусов Курска ??
+			type = infantry_equipment
+			amount = -100
+		}
+		custom_effect_tooltip = personazi_nedostypni
+		set_country_flag = hynta_pobeda
+	}
+}
+
+# Покушение на Брикса, проигрыш СБО
+country_event = {
+	id = sealand.1007
+	title = sealand.1007.t
+	desc = sealand.1007.d
+	picture = GFX_ledorub
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1007.a
+		add_manpower = -100
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -60
+		}
+		add_political_power = -50
+		custom_effect_tooltip = personazi_nedostypni                    # Если Курск существует, Шиза Акшон туда сбегает !!
+		custom_effect_tooltip = provedeni_vibory
+		hidden_effect = {
+			SEA_Shiza = { remove_unit_leader_role = yes }                # Изменить партии
+			set_country_flag = sbo_porazenie
+			if = {
+				limit = { has_country_flag = hynta_active }
+				set_country_flag = hynta_porazenie
+				SEA_TimVol = { remove_unit_leader_role = yes }
+			}
+			country_event = {
+				id = sealand.1008
+				days = 20
+				random_hours = 12
+				random_days = 5
+			}
+		}
+	}
+}
+
+# Выборы
+country_event = {
+	id = sealand.1008
+	title = sealand.1008.t
+	desc = sealand.1008.d
+	picture = GFX_vistuplenie_1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1008.a
+
+	}
+	
+	option = {
+		name = sealand.1008.b
+
+	}
+	
+	option = {
+		name = sealand.1008.c
+
+	}
+}
+
+# Ивенты про чистки СБО
+country_event = {
+	id = sealand.1003
+	title = sealand.1003.t
+	desc = sealand.1003.d
+	picture = GFX_aaa
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1003.a
+		3 = { add_manpower = -1000 }
+		add_manpower = -300
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -150
+		}
+	}
+}
+
+country_event = {
+	id = sealand.1004
+	title = sealand.1004.t
+	desc = sealand.1004.d
+	picture = GFX_aaa
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.1004.a
+		3 = { add_manpower = -100 }
+		171 = { add_manpower = 100 }
+	}
+}
+
+# Начальный ивент
+country_event = {
+	id = sealand.2000
+	title = sealand.2000.t
+	desc = sealand.2000.d
+	picture = GFX_podlodka_i_sealand
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2000.a
+	}
+}
+
+# Референдум
+country_event = {
+	id = sealand.2001
+	title = sealand.2001.t
+	desc = sealand.2001.d
+	picture = GFX_partia
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2001.a
+		SEA = { set_country_flag = SEA_referendum }
+		set_cosmetic_tag = SEA_2
+	}
+}
+
+# Переименование Курска
+country_event = {
+	id = sealand.2002
+	title = sealand.2002.t
+	desc = sealand.2002.d
+	picture = GFX_vozd_sealand
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	tag = SEA
+	#	NOT = {
+	#		has_war_with = WER
+	#	}
+	#	has_country_flag = SEA_referendum
+	#	OR = {
+	#		has_country_flag = SEA_kontrol_Kyrska
+	#		controls_province = 2219
+	#	}
+	#	NOT = {
+	#		has_country_flag = SEA_Kyrsk_vce
+	#	}
+	#}
+	
+	option = {
+		name = sealand.2002.a
+		custom_trigger_tooltip = {
+			tooltip = referendym_sealand_flag_tt
+			has_country_flag = SEA_referendum
+		}
+		set_province_name = {
+			id = 2219
+			name = SEA_Kursk_dvoinoe_nazvanie
+		}
+		add_stability = -0.01
+		#set_country_flag = SEA_Kyrsk_vce
+		hidden_effect = { goto_province = 2219 }
+		
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = yes
+				factor = 10
+			}
+		}
+	}
+	option = {
+		name = sealand.2002.b
+		#custom_trigger_tooltip = {
+		#	tooltip = referendym_sealand_flag_tt
+		#	has_country_flag = SEA_referendum
+		#}
+		set_province_name = {
+			id = 2219
+			name = "Тель-Авив"
+		}
+		add_stability = -0.02
+		#set_country_flag = SEA_Kyrsk_vce
+		hidden_effect = { goto_province = 2219 }
+	}
+	option = {
+		name = sealand.2002.c
+		#set_country_flag = SEA_Kyrsk_vce
+		hidden_effect = { goto_province = 2219 }
+	}
+}
+
+
+# БЛОК ПЕРВОГО БОЯ С ПИРАТАМИ
+
+
+country_event = {
+	id = sealand.3001
+	title = sealand.3001.t
+	desc = sealand.3001.d
+	picture = GFX_rodina_plakat
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3001.a
+		add_war_support = 0.35
+		add_ideas = tot_economic_mobilisation
+		add_ideas = extensive_conscription
+	}
+}
+
+country_event = {
+	id = sealand.3002
+	title = sealand.3002.t
+	desc = sealand.3002.d
+	picture = GFX_report_event_german_advisors_remain
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3002.a
+	}
+}
+
+country_event = {
+	id = sealand.3003
+	title = sealand.3003.t
+	desc = sealand.3003.d
+	picture = GFX_bereg_crima
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3003.a
+		hidden_effect = { goto_province = 10015 }
+		PIR = { add_manpower = -1 }
+	}
+}
+
+country_event = {
+	id = sealand.3004
+	title = sealand.3004.t
+	desc = sealand.3004.d
+	picture = GFX_neko_ark_sovet
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	original_tag = SEA
+	#	has_country_flag = SEA_v_spiske_stran 
+	#	has_completed_focus = SEA_SealandVOpasnosti
+	#	NOT = { has_country_flag = SEA_ivent_3004_3005_vse }
+	#}
+	
+	option = {
+		name = sealand.3004.a
+		add_war_support = 0.15
+		add_ideas = limited_conscription
+		#SEA = { set_country_flag = SEA_ivent_3004_3005_vse }
+	}
+}
+
+country_event = {
+	id = sealand.3005
+	title = sealand.3005.t
+	desc = sealand.3005.d
+	picture = GFX_neko_ark_sovet
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	original_tag = SEA
+	#	NOT = { has_country_flag = SEA_v_spiske_stran }
+	#	has_completed_focus = SEA_SealandVOpasnosti
+	#	NOT = { has_country_flag = SEA_ivent_3004_3005_vse }
+	#}
+	
+	option = {
+		name = sealand.3005.a
+		add_war_support = 0.15
+		add_ideas = limited_conscription
+		#SEA = { set_country_flag = SEA_ivent_3004_3005_vse }
+	}
+}
+
+country_event = {
+	id = sealand.3006
+	title = sealand.3006.t
+	desc = sealand.3006.d
+	picture = GFX_bitva_podlodki
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3006.a
+		PIR = {
+		add_named_threat = {
+				threat = 4
+				name = PIR_napadenie1
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sealand.3007
+	title = sealand.3007.t
+	desc = sealand.3007.d
+	picture = GFX_soldati_v_protivogazah
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3007.a
+	}
+}
+
+country_event = {
+	id = sealand.3008
+	title = sealand.3008.t
+	desc = sealand.3008.d
+	picture = GFX_gigachad
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3008.a
+		164 = {
+			set_building_level = {
+				type = infrastructure
+				level = 0
+				instant_build = yes
+			}
+		}
+		164 = {
+			set_building_level = {
+				type = arms_factory
+				level = 0
+				instant_build = yes 
+			}
+		}
+		164 = {
+			set_building_level = {
+				type = industrial_complex
+				level = 0
+				instant_build = yes 
+			}
+		}
+		164 = {
+			damage_building = {
+				type = naval_base 
+				damage = 10
+		}
+		}
+		164 = { set_state_category = tiny_island }
+		164 = { set_demilitarized_zone = yes }
+		hidden_effect = { goto_state = 164 }
+	}
+}
+
+country_event = {
+	id = sealand.2003
+	title = sealand.2003.t
+	desc = sealand.2003.d
+	picture = GFX_vo_vse_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2003.a
+		add_opinion_modifier = {
+			target = USR
+			modifier = plohie_dip_otnoshenia
+		}
+		send_embargo = USR
+		USR = {
+			add_opinion_modifier = {
+				target = SEA
+				modifier = plohie_dip_otnoshenia
+			}
+			send_embargo = SEA
+			set_country_flag = SEA_USR_Plohie_otnoshenia
+		}
+	}
+}
+
+country_event = {
+	id = sealand.2004
+	title = sealand.2004.t
+	desc = sealand.2004.d
+	picture = GFX_kylt
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2004.a
+		SEA = {
+			add_timed_idea = {
+				idea = SEA_refugees 
+				days = 55
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sealand.2005
+	title = sealand.2005.t
+	desc = sealand.2005.d
+	picture = GFX_vareniki_v_vagone
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2005.a
+		add_political_power = 35
+		NOK = { add_political_power = -35 }
+		load_oob = "SEA_koni"
+	}
+}
+
+country_event = {
+	id = sealand.3009
+	title = sealand.3009.t
+	desc = sealand.3009.d
+	picture = GFX_bitva_podlodki
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3009.a
+		
+		hidden_effect = { goto_state = 3 }
+		
+		all_state = {                          # Не работает
+			teleport_armies = {
+				limit = {
+					always = yes
+				}
+				to_state = 3
+			}
+		}
+			
+		
+		SEA = {
+			transfer_ship = {
+				prefer_name = "Подводная Жена"
+				type = submarine
+				target = PIR
+				exclude_refitting = no
+			}
+		}
+		
+		#transfer_navy = {
+		#	target = PIR
+		#}
+		
+        SEA = {
+			damage_units = {                               
+				#province = 42
+				state = 3
+				#region = 5
+				#limit = { has_country_flag = TAG_test }
+				damage = 0.5                               # Если дивизия исчезает, то фиксить значения здесь
+				org_damage = 0.82
+				str_damage = 0.5
+				ratio = yes
+				#template = "template_name"
+				army = yes
+				navy = no
+			}
+		}
+		add_equipment_to_stockpile = {        	
+					type = infantry_equipment 	
+					amount = -150
+					producer = ROOT
+			}
+		add_equipment_to_stockpile = {
+					type = support_equipment_1
+					amount = -15
+					producer = ROOT
+			}
+		army_experience = 35
+		navy_experience  = 5
+		add_manpower = -155
+		add_political_power = -30
+		add_command_power = -85
+		add_war_support = -0.05
+		add_ideas = war_economy
+		3 = {
+			damage_building = {
+				type = naval_base
+				damage = 8 
+		}
+		3 = {
+			damage_building = {
+				type = infrastructure
+				damage = 8 
+		}
+		}
+		
+		#PIR = {                                   # + ивент пиратам, и нацдух на скорость строительства от захваченных ресов
+		#		add_equipment_to_stockpile = {
+		#			type = infantry_equipment
+		#			amount = -50
+		#			producer = PIR
+		#		}
+		#		add_equipment_to_stockpile = {
+		#			type = infantry_equipment
+		#			amount = 10
+		#			producer = SEA
+		#		}
+		#	add_manpower = -60
+		#	army_experience = 25
+		#	air_experience = 5
+		#	navy_experience  = 5
+		#	add_political_power = -35
+		#	add_command_power = -85
+		#	add_stability = -0.12
+		#}
+	}
+	}
+}
+
+country_event = {
+	id = sealand.3011
+	title = sealand.3010.1.t
+	desc = sealand.3010.1.d
+	picture = GFX_bitva_na_more
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	original_tag = SEA
+	#	check_variable = { degree_of_preparatio_var < 12 }
+	#	has_country_flag = neodnoznachoe_polozeni
+	#	NOT = { has_country_flag = SEA_3010_vse}
+	#}
+	
+	option = {
+		name = sealand.3010.1.a
+		#set_country_flag = SEA_3010_vse
+		SEA = {
+			add_ideas = {
+				SEA_destruction_from_pirates1
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sealand.3012
+	title = sealand.3010.2.t
+	desc = sealand.3010.2.d
+	picture = GFX_bitva_na_more
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	original_tag = SEA
+	#	check_variable = { degree_of_preparatio_var > 12 }
+	#	check_variable = { degree_of_preparatio_var < 18 }
+	#	has_country_flag = neodnoznachoe_polozeni
+	#	NOT = { has_country_flag = SEA_3010_vse}
+	#}
+	
+	option = {
+		name = sealand.3010.2.a
+		#set_country_flag = SEA_3010_vse
+		SEA = {
+			add_ideas = {
+				SEA_destruction_from_pirates2
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sealand.3013
+	title = sealand.3010.3.t
+	desc = sealand.3010.3.d
+	picture = GFX_bitva_na_more
+	
+	is_triggered_only = yes
+	
+	#trigger = {
+	#	original_tag = SEA
+	#	check_variable = { degree_of_preparatio_var > 18 }
+	#	has_country_flag = neodnoznachoe_polozeni
+	#	NOT = { has_country_flag = SEA_3010_vse}
+	#}
+	
+	option = {
+		name = sealand.3010.3.a
+		#set_country_flag = SEA_3010_vse
+		SEA = {
+			add_ideas = { SEA_destruction_from_pirates3 }
+		}
+	}
+}
+
+# Рассказ после битвы с пиратами
+country_event = {
+	id = sealand.3000
+	title = sealand.3000.t
+	desc = sealand.3000.d
+	picture = GFX_neko_ark_sovet
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.3000.a
+	}
+}
+
+country_event = {
+	id = sealand.9
+	title = sealand.9.t
+	desc = sealand.9.d
+	picture = GFX_zvezda_na_bashne
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.9.a
+		add_command_power = 5
+		SEA = {
+			add_ideas = { SEA_NKVD_1 }
+		}
+	}
+}
+
+country_event = {
+	id = sealand.2006
+	title = sealand.2006.t
+	desc = sealand.2006.d
+	picture = GFX_podlodka_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2006.a
+		navy_experience = 1
+	}
+}
+
+country_event = {
+	id = sealand.2007
+	title = sealand.2007.t
+	desc = sealand.2007.d
+	picture = GFX_podlodka_3
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2007.a
+		navy_experience = 10
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = sealand.2008
+	title = sealand.2008.t
+	desc = sealand.2008.d
+	picture = GFX_mem_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2008.a
+		add_opinion_modifier = {
+			target = WER
+			modifier = horoshie_dip_otnoshenia_10 
+		}
+		WER = { 
+			add_opinion_modifier = {
+				target = SEA
+				modifier = horoshie_dip_otnoshenia_10
+			}
+		}
+	}
+}
+
+country_event = {
+	id = sealand.2009
+	title = sealand.2009.t
+	desc = sealand.2009.d
+	picture = GFX_medal_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2009.a
+		army_experience = 5
+	}
+}
+
+country_event = {
+	id = sealand.2010
+	title = sealand.2010.t
+	desc = sealand.2010.d
+	picture = GFX_medal_2       # ??
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2010.a
+		army_experience = 5
+		WER = {
+			army_experience = 5
+		}
+		give_military_access = WER
+		WER = {
+			give_military_access = SEA   
+		}
+	}
+}
+
+# Беженцы (если ww2)
+country_event = {
+	id = sealand.2011
+	title = sealand.2011.t
+	desc = sealand.2011.d
+	picture = GFX_vo_vse_2
+	
+	fire_only_once = yes
+	
+	trigger = {
+		#NOT = { has_country_flag = bezenchi_pribivali_v_Sealand_1 }
+		original_tag = SEA
+		has_global_flag = wwii_fired
+	}
+	
+	mean_time_to_happen = {
+        days = 7            
+    }
+	
+	option = {
+		name = sealand.2011.a
+		#set_country_flag = bezenchi_pribivali_v_Sealand_1
+		SEA = {
+			add_timed_idea = {
+				idea = SEA_refugees 
+				days = 200
+			}
+		}
+	}
+}
+
+# Беженцы (если ww3)
+country_event = {
+	id = sealand.20111
+	title = sealand.2011.t
+	desc = sealand.2011.d
+	picture = GFX_vo_vse_2
+	
+	fire_only_once = yes
+	
+	trigger = {
+		original_tag = SEA
+		has_global_flag = ww3_fired
+	}
+	
+	mean_time_to_happen = {
+        days = 7            
+    }
+	
+	option = {
+		name = sealand.2011.a
+		SEA = {
+			add_timed_idea = {
+				idea = SEA_refugees 
+				days = 200
+			}
+		}
+	}
+}
+
+# Тазик заговорил
+country_event = {
+	id = sealand.1984
+	title = sealand.1984.t
+	desc = sealand.1984.d
+	picture = GFX_neko_ark_v_shapke
+	
+	trigger = {
+		date > 1949.01.01
+	}
+	
+	mean_time_to_happen = {
+        days = 1            
+    }
+	
+	fire_only_once = yes
+	
+	option = {
+		name = sealand.1984.a
+		remove_trait = {
+			character = SEA_Tazik
+			slot = political_advisor
+			trait = molcit
+		}
+		add_trait = {
+			character = SEA_Tazik
+			slot = political_advisor
+			trait = molcit_2
+		}
+	}
+}
+
+# Ивент про инвентаризацию снаряжения РККА Силенда
+country_event = {
+	id = sealand.12
+	title = sealand.12.t
+	desc = sealand.12.d
+	picture = GFX_neko_ark_sovet
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.12.a	
+	}
+}
+
+# Коминформ
+country_event = {
+	id = sealand.13
+	title = sealand.13.t
+	desc = sealand.13.d
+	picture = GFX_neko_ark_lenin
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.13.a	
+	}
+}
+
+# Шпионская сеть
+country_event = {
+	id = sealand.14
+	title = sealand.14.t
+	desc = sealand.14.d
+	picture = GFX_2_cheloveka_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.14.a	
+	}
+}
+
+# Про Шаурмку Моба Леги
+country_event = {
+	id = sealand.15
+	title = sealand.15.t
+	desc = sealand.15.d
+	picture = GFX_2_metra_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.15.a	
+	}
+}
+
+# Игры в демократию
+country_event = {
+	id = sealand.2012
+	title = sealand.2012.t
+	desc = sealand.2012.d
+	picture = GFX_vo_vse_1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2012.a
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.03
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.03
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.03
+		}
+	}
+}
+
+# Чистка наших рядов
+country_event = {
+	id = sealand.2013
+	title = sealand.2013.t
+	desc = sealand.2013.d
+	picture = GFX_zvezda_na_bashne
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2013.a
+		add_manpower = -15
+		add_command_power = -20
+		deactivate_advisor = SEA_Junglik
+		hidden_effect = {
+			set_country_flag = Junglik_retirovalsa
+		}
+	}
+}
+
+# Бур
+country_event = {
+	id = sealand.2014
+	title = sealand.2014.t
+	desc = sealand.2014.d
+	picture = GFX_my_reaction_to_that_information
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2014.a	
+	}
+}
+
+# Захват шаурмы
+country_event = {
+	id = sealand.16
+	title = sealand.16.t
+	desc = sealand.16.d
+	picture = GFX_2_metra
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.16.a
+		add_political_power = 50
+		add_command_power = 25
+		hidden_effect = {
+			SEA = {
+				country_event = {
+					id = sealand.17
+					days = 10
+					random_hours = 12
+				}
+			}
+			NOK = {
+				country_event = {
+					id = sealand.17
+					days = 10
+					random_hours = 12
+				}
+			}
+			WER = {
+				country_event = {
+					id = sealand.17
+					days = 10
+					random_hours = 12
+				}
+			}
+			USS = {
+				country_event = {
+					id = sealand.17
+					days = 10
+					random_hours = 12
+				}
+			}
+		}
+	}
+}
+
+# Заявление Силенда про шаурму
+country_event = {
+	id = sealand.17
+	title = sealand.17.t
+	desc = sealand.17.d
+	picture = GFX_2_metra_2
+	
+	is_triggered_only = yes
+	
+	immediate = { hidden_effect = { SEA = { send_embargo = NOK } } }
+	
+	option = {
+		name = sealand.17.a
+		trigger = { 
+			NOT = { original_tag = NOK }
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = {
+		name = sealand.17.b
+		trigger = {
+			NOT = { original_tag = SEA }
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = {
+		name = sealand.17.c
+		ROOT = { send_embargo = NOK	}
+		trigger = { 
+			NOT = { original_tag = NOK }
+			NOT = { original_tag = SEA }
+		}
+		ai_chance = {
+			base = 0
+			modifier = { 
+				is_historical_focus_on = yes
+				factor = 0
+			}
+			modifier = { 
+				is_historical_focus_on = no
+				original_tag = WER
+				add = 2
+			}
+			modifier = { 
+				is_historical_focus_on = no
+				original_tag = RUM
+				add = 2
+			}
+			modifier = { 
+				is_historical_focus_on = no
+				original_tag = USS
+				add = 2
+			}
+		}
+	}
+}
+
+# Про Bloodydog
+country_event = {
+	id = sealand.2015
+	title = sealand.2015.t
+	desc = sealand.2015.d
+	picture = GFX_my_reaction_to_that_information
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.2015.a
+		USS_Bloodydog = { set_nationality = ITL }
+		hidden_effect = {
+			ITL = {
+				remove_trait = {
+					character = USS_Bloodydog
+					slot = political_advisor
+					trait = stroitel_korablei
+				}
+				add_trait = {
+					character = USS_Bloodydog
+					slot = political_advisor
+					trait = smooth_talking_charmer
+				}
+				set_character_name = {
+					character = USS_Bloodydog
+					name = USS_Bloodydog_2
+				}
+			}
+		}
+	}
+}
+
+# Новый красный флот
+country_event = {
+	id = sealand.18
+	title = sealand.18.t
+	desc = sealand.18.d
+	picture = GFX_podlodka_2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.18.a
+	}
+}
+
+# Форт Люкс
+country_event = {
+	id = sealand.19
+	title = sealand.19.t
+	desc = sealand.19.d
+	picture = GFX_fort_lux
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = sealand.19.a
+		add_political_power = 15
+	}
+}

@@ -1,0 +1,38 @@
+
+state={
+	id=13
+	name="STATE_13"
+	history={
+		victory_points = { 3132 20 }
+		owner = YAG
+		add_core_of = BRO
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            arms_factory = 1
+			dockyard = 1
+			air_base = 2
+			3176 = {
+                naval_base = 7
+            }
+			3130 = {
+                naval_base = 4
+            }
+			3150 = {
+                naval_base = 5
+            }
+			1838 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		230 433 825 900 1139 1345 1838 2107 2149 2209 2256 2648 3123 3130 3132 3136 3139 3141 3145 3150 3153 3159 3161 3165 3176 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1606002
+    state_category=town
+	resources = {
+        tungsten = 16
+    }
+}

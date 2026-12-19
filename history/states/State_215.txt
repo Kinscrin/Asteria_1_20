@@ -1,0 +1,23 @@
+
+state={
+	id=215
+	name="STATE_215"
+
+	history={
+		owner = WER
+		buildings = {
+			infrastructure = 1
+			10047 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10047
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

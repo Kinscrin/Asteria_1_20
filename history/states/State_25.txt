@@ -1,0 +1,36 @@
+
+state={
+	id=25
+	name="STATE_25"
+	resources={
+		aluminium=19
+	}
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		buildings = {
+			infrastructure = 1
+			#industrial_complex = 1
+			#arms_factory = 1
+			2033 = {
+				naval_base = 3
+
+			}
+			1369 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		72 221 1004 1369 1769 1782 1788 2033 2230 2232 3550 3557 3561 3565 3568 3570 3573 3575 3579 3585 
+	}
+	manpower=640000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

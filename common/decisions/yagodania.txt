@@ -1,0 +1,143 @@
+YAG_revol = {
+	YAG_peasants_strike = {
+
+		allowed = { tag = YAG }
+		icon = POL_organize_strike_two
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+		days_mission_timeout = 180
+		is_good = no
+		fire_only_once = yes
+		cancel_trigger = {
+			#has_completed_focus = POL_agrarian_reform
+		}
+		activation = {
+			#has_idea = POL_great_peasants_strike
+			#NOT = { has_country_flag = peasants_war_happened_flag }
+			always = no
+		}
+		visible = {
+			always = no
+			#has_idea = POL_great_peasants_strike
+		}
+		cancel_effect = {}
+		ai_will_do = { factor = 200 }
+		
+		timeout_effect = {
+			if = {
+				limit = {
+					has_government = neutrality
+					capital_scope = { state = 168 }
+				}
+				start_civil_war = {
+					ideology = democratic
+					size = 0.6
+					capital = 168
+					states = { 
+						37 168
+					}
+				}
+			}
+			else = {
+				#news_event = { id = AsteriaYag.4 days = 2 }
+				country_event = YAG_CW.1
+			}
+		}
+	}
+}
+
+YAG_change_country_cw_categroy = {
+    change_to_BRO = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = BRO }
+        complete_effect = { BRO = { change_tag_from = YAG } }
+    }
+    change_to_NOY = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = NOY }
+        complete_effect = { NOY = { change_tag_from = YAG } }
+    }
+    change_to_SIR = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = SIR }
+        complete_effect = { SIR = { change_tag_from = YAG } }
+    }
+    change_to_SAN = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = SAN }
+        complete_effect = { SAN = { change_tag_from = YAG } }
+    }
+    change_to_SAR = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = SAR }
+        complete_effect = { SAR = { change_tag_from = YAG } }
+    }
+    change_to_CAL = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = CAL }
+        complete_effect = { CAL = { change_tag_from = YAG } }
+    }
+    change_to_RUS = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = RUS }
+        complete_effect = { RUS = { change_tag_from = YAG } }
+    }
+    change_to_ANR = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = ANR }
+        complete_effect = { ANR = { change_tag_from = YAG } }
+    }
+    change_to_TUI = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = TUI }
+        complete_effect = { TUI = { change_tag_from = YAG } }
+    }
+    change_to_WHI = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = WHI }
+        complete_effect = { WHI = { change_tag_from = YAG } }
+    }
+    change_to_REP = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = REP }
+        complete_effect = { REP = { change_tag_from = YAG } }
+    }
+    change_to_ADI = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = ADI }
+        complete_effect = { ADI = { change_tag_from = YAG } }
+    }
+    change_to_ANA = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = ANA }
+        complete_effect = { ANA = { change_tag_from = YAG } }
+    }
+    change_to_BOB = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = BOB }
+        complete_effect = { BOB = { change_tag_from = YAG } }
+    }
+    change_to_DZA = {
+		icon = infiltrate_state
+        priority = 1
+        available = { country_exists = DZA }
+        complete_effect = { DZA = { change_tag_from = YAG } }
+    }
+	
+}

@@ -1,0 +1,23 @@
+state = {
+	id = 88
+	name = "STATE_88"
+	provinces = {
+		296 893 906 1617 1636 3191 3221 
+	}	
+	history = {
+		owner = WER
+		add_core_of = WER
+		victory_points = { 1617 40 }
+		victory_points = { 1636 5 }
+		buildings = {
+			infrastructure = 4
+            industrial_complex = 1
+            arms_factory = 1
+			air_base = 5
+			1617 = { bunker = 3 }
+        }
+	}
+	buildings_max_level_factor = 1.000
+   	manpower = 1432000
+   	state_category = large_town
+}

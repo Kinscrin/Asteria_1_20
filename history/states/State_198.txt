@@ -1,0 +1,21 @@
+
+state={
+	id=198
+	name="STATE_198"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		399 961 1502 2305 
+	}
+	manpower=100000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

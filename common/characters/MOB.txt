@@ -1,0 +1,16 @@
+characters = {
+	MOB_MobaLega = {
+		name = "MOB_MobaLega" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_HeadquartersMobaLega_MobaLega
+				small = GFX_Portrait_HeadquartersMobaLega_MobaLega_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_MOB_MobaLega_DESC"
+		}
+	}
+}

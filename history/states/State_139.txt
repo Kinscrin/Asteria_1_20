@@ -1,0 +1,40 @@
+
+state={
+	id=139
+	name="STATE_139"
+	resources={
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = IVA
+		victory_points = {
+			1828 5 
+		}
+		victory_points = {
+			1128 20 
+		}
+		victory_points = {
+			3027 5 
+		}
+		victory_points = {
+			62 5 
+		}
+		buildings = {
+			infrastructure = 1
+			1828 = {
+                naval_base = 2
+            }
+		}
+
+	}
+
+	provinces={
+		53 62 108 115 141 361 391 469 481 564 588 866 875 936 1128 1383 1456 1529 1610 1679 1828 2032 2080 2213 2270 2529 2637 2982 2984 2992 2993 3005 3006 3017 3025 3027 
+	}
+	manpower=462000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

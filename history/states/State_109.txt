@@ -1,0 +1,24 @@
+
+state={
+	id=109
+	name="STATE_109"
+	history={
+		victory_points = { 3364 5 }
+		owner = ARK
+		add_core_of = ARK
+		buildings = {
+            infrastructure = 1
+            #industrial_complex = 1
+            arms_factory = 1
+        }
+	}
+	provinces={
+		11 185 263 387 473 771 872 880 968 988 1120 1229 1556 1822 1964 2265 3319 3364 3366 3372 3397 3414 3415 3432 
+	}
+	buildings_max_level_factor=1.000
+    manpower=104600
+    state_category = town
+	resources = {
+        oil = 30
+    }
+}

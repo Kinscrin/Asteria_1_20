@@ -1,0 +1,1425 @@
+focus_tree = {
+	id = WER
+	continuous_focus_position = { x = 1020 y = 7950  } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = WER
+		}
+	}
+	#Паника в Рейхстаге
+	focus = {
+		id = WER_panikavreyhstage
+		icon = GFX_WER_panic_reich
+		x = 26
+		y = 44
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_dvuhnedelnyyplan }
+		prerequisite = { focus = WER_reformagosudarstvennogoapparata }
+		prerequisite = { focus = WER_dobitkult }
+		completion_reward = {
+			add_stability = -0.10
+		}
+	}
+
+	#Священная Южная Империя
+	focus = {
+		id = WER_svyashchennayayuzhnayaimperiya
+		icon = GFX_WER-hse
+		x = 26
+		y = 46
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_koronaciyakality }
+		
+		completion_reward = {
+			puppet = { target = ARK }
+			puppet = { target = UNR }
+			#set_state_name = WER_2				# ???
+			WER = { set_country_flag = WER_2 }
+			set_cosmetic_tag = WER_2
+		
+			release = RUM
+			if = {
+				limit = { has_dlc = "No Step Back" }
+					set_autonomy = {
+						target = RUM
+						autonomous_state = autonomy_personal_union
+					}
+				else = {
+					puppet = RUM
+				}
+			}
+			hidden_effect = {
+				news_event = {
+					id = asteria.3
+					days = 2
+				}
+			}
+		}
+	}
+
+	#Расширение ферм нароста
+	focus = {
+		id = WER_rasshireniefermnarosta
+		icon = GFX_WER_ferm_narost
+		x = 29
+		y = 48
+		cost = 5
+		completion_reward = {
+		add_ideas = {WER_narost}
+		}
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = WER_chetyryohnedelnyyplan }
+	}
+
+	#"Бета"
+	focus = {
+		id = WER_beta
+		icon = GFX_WER_B
+		x = 24
+		y = 49
+		cost = 5
+		completion_reward = {
+			division_template = {
+					name = "Beta_division"
+					division_names_group = WER_ALTINF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						#artillery = { x = 0 y = 0 }
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya Beta division.\" division_template = \"Beta_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"2ya Beta division\" division_template = \"Beta_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = Root
+				}
+				
+			}
+		}
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = WER_ucheniyakomandoraeveryone  }
+	}
+
+	#ССО
+	focus = {
+		id = WER_sso
+		icon = GFX_WER_SSO
+		x = 25
+		y = 48
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = WER_ucheniyakomandoraeveryone }
+		completion_reward = {
+			division_template = {
+					name = "SSO_division"
+					division_names_group = WER_ALTINF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya SSO division.\" division_template = \"SSO_division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"2ya SSO division\" division_template = \"SSO_division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"3ya SSO division\" division_template = \"SSO_division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = Root
+				}
+				#create_unit = { 
+				#	division = "name = \"4ya SSO division\" division_template = \"SSO_division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = Root
+				#}
+				#create_unit = { 
+				#	division = "name = \"5ya SSO division\" division_template = \"SSO_division\" start_experience_factor = 0.5 start_equipment_factor = 1.0" owner = Root
+				#}
+			}
+		}
+	}
+
+	#Три столицы
+	focus = {
+		id = WER_tristolicy
+		icon = GFX_WER_three_capital
+		x = 27
+		y = 48
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = WER_chetyryohnedelnyyplan }
+		completion_reward = {
+			88 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 1617
+				}
+			}
+			102 = {	
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 3273
+				}
+			}
+			106 = {
+				add_building_construction = {
+					type = bunker
+					level = 5
+					instant_build = yes
+					province = 1555
+				}
+			}
+		}
+	}
+
+	#"Альфа"
+	focus = {
+		id = WER_alfa
+		icon = GFX_WER_A
+		x = 23
+		y = 48
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_ucheniyakomandoraeveryone }
+		completion_reward = {
+			division_template = {
+					name = "alfa_division"
+					division_names_group = WER_ALTINF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya alfa division.\" division_template = \"alfa_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"2ya alfa division\" division_template = \"alfa_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = Root
+				}
+				
+			}
+		}
+	}
+
+	#Урбанизация
+	focus = {
+		id = WER_urbanizaciya
+		icon = GFX_WER_urbanisation
+		x = 28
+		y = 49
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_chetyryohnedelnyyplan }
+		completion_reward = {
+			87 = {add_extra_state_shared_building_slots = 1}
+			88 = {add_extra_state_shared_building_slots = 1}
+			89 = {add_extra_state_shared_building_slots = 1}
+			81 = {add_extra_state_shared_building_slots = 1}
+			86 = {add_extra_state_shared_building_slots = 1}
+			106 = {add_extra_state_shared_building_slots = 1}
+			107 = {add_extra_state_shared_building_slots = 1}
+			103 = {add_extra_state_shared_building_slots = 1}
+			105 = {add_extra_state_shared_building_slots = 1}
+		}
+	}
+
+	#Коронация Калиты
+	focus = {
+		id = WER_koronaciyakality
+		icon = GFX_WER_korona_kalita
+		x = 26
+		y = 45
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_panikavreyhstage }
+		completion_reward = {
+			add_war_support = 0.10
+			add_stability = 0.20
+			create_faction = WER_2
+			add_to_faction = ARK
+			add_to_faction = UNR
+			set_party_name = {
+				ideology = fascism
+				long_name = WER_fascism_2_party_russian_long
+				name = WER_fascism_2_party_russian
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = WER_neutrality_2_party_russian_long
+				name = WER_neutrality_2_party_russian
+			}
+			set_country_leader_ideology = despotism
+		}
+	}
+
+	#УЧЕНИЯ КОМАНДОРА @everyone
+	focus = {
+		id = WER_ucheniyakomandoraeveryone
+		icon = GFX_WER_uchenia_commandor
+		x = 24
+		y = 47
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_svyashchennayayuzhnayaimperiya  }
+		completion_reward = {
+			add_stability = -0.1
+			add_war_support = 0.1
+			add_command_power = 55
+			add_timed_idea = {
+				idea =  WER_uchenia
+				days = 365
+			}
+		}
+	}
+
+
+	#Двухнедельный план
+	focus = {
+		id = WER_dvuhnedelnyyplan
+		icon = GFX_WER_two_week_plan
+		x = 24
+		y = 43
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_mandalorskiybrosok }
+		completion_reward = { 
+			add_timed_idea = {
+				idea =  WER_two_week_plan
+				days = 90
+			}
+		}
+	}
+
+	#Добить культ
+	focus = {
+		id = WER_dobitkult
+		icon = GFX_WER_razgrom
+		x = 26
+		y = 43
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_mandalorskiybrosok }
+		completion_reward = { 
+			add_timed_idea = {
+				idea = WER_dobit_kult
+				days = 15
+			}
+		}
+	}
+
+	#Реформа государственного аппарата
+	focus = {
+		id = WER_reformagosudarstvennogoapparata
+		icon = GFX_WER_gos_apparat
+		x = 28
+		y = 43
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_mandalorskiybrosok }
+		completion_reward = {
+			add_political_power = 60
+			add_stability = 0.01
+			add_war_support = -0.05
+		}
+	}
+
+	#Мандалорский бросок
+	focus = {
+		id = WER_mandalorskiybrosok
+		icon = GFX_WER_nastuplenie_mandalor
+		x = 26
+		y = 42
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			63 = { add_claim_by = WER }
+			97 = { add_claim_by = WER }
+			99 = { add_claim_by = WER }
+			98 = { add_claim_by = WER }
+		}
+	}
+
+	#Четырёхнедельный план
+	focus = {
+		id = WER_chetyryohnedelnyyplan
+		icon = GFX_WER__four_week_plane
+		x = 28
+		y = 47
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = WER_svyashchennayayuzhnayaimperiya  }
+		completion_reward = {
+			add_timed_idea = {
+				idea = WER_four_week_plan
+				days = 300
+			}
+		}
+	}
+
+	#В предверии войны
+	focus = {
+		id = WER_vpredveriivoyny
+		icon = GFX_WER_eve_war
+		x = 26
+		y = 50
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_rasshireniefermnarosta }
+		prerequisite = { focus = WER_beta }
+		prerequisite = { focus = WER_sso }
+		prerequisite = { focus = WER_tristolicy }
+		prerequisite = { focus = WER_alfa }
+		prerequisite = { focus = WER_urbanizaciya }
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.05
+		}
+	}
+
+	#Подготовка ВВС
+	focus = {
+		id = WER_podgotovkavvs
+		icon = GFX_WER_VVS
+		x = 24
+		y = 51
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_vpredveriivoyny }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				category = light_air 
+			}
+		}
+	}
+
+	#Основать бронетанковые силы
+	focus = {
+		id = WER_osnovatbronetankovyesily
+		icon = GFX_WER_tank
+		x = 26
+		y = 51
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_vpredveriivoyny }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				category = armor 
+			}
+		}
+	}
+
+	#Одним фронтом! Одной линией!
+	focus = {
+		id = WER_odnimfrontomodnoyliniey
+		icon = GFX_WER_one_front_one_line
+		x = 26
+		y = 53
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_krizisvitalii }
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.15
+			add_timed_idea = {
+				idea = WER_one_front_one_line
+				days = 150
+			}
+		}
+	}
+
+	#Заложить ВМФ
+	focus = {
+		id = WER_zalozhitvmf
+		icon = GFX_WER_MWF
+		x = 28
+		y = 51
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_vpredveriivoyny }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				category = dd_tech
+			}
+		}
+	}
+
+	#Кризис в Италии
+	focus = {
+		id = WER_krizisvitalii
+		icon = GFX_WER_crisis
+		x = 26
+		y = 52
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		bypass = { has_global_flag = wwii_ne_bydet }
+		available = {
+			country_exists = ITL
+			has_global_flag = wwii_fired
+		}
+		prerequisite = { focus = WER_podgotovkavvs }
+		prerequisite = { focus = WER_osnovatbronetankovyesily }
+		prerequisite = { focus = WER_zalozhitvmf }
+		completion_reward = {
+												# + ивент !!!
+			give_military_access = USS
+			USS = {
+				give_military_access = WER   
+			}
+			set_rule = { can_send_volunteers = yes }
+			WER = {
+				add_opinion_modifier = {
+					target = USS
+					modifier = horoshie_dip_otnoshenia
+				}
+			}	
+			USS = {
+				add_opinion_modifier = {
+					target = WER
+					modifier = horoshie_dip_otnoshenia
+				}
+			}
+		}
+	}
+
+	#Кабинет начальников штабов
+	focus = {
+		id = WER_kabinetnachalnikovshtabov
+		icon = GFX_WER_kabinet
+		x = 26
+		y = 54
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_odnimfrontomodnoyliniey }
+		completion_reward = {
+			add_ideas = WER_kabinet_shtabov
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	#Сокрушить Котоцизм
+	focus = {
+		id = WER_sokrushitkotocizm
+		icon = GFX_WER_kot
+		x = 21
+		y = 59
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_podnyatyuzhnyegarnizony }
+		completion_reward = { create_wargoal = { target = KOT type = annex_everything } }
+	}
+
+	#Статус Кво
+	focus = {
+		id = WER_statuskvo
+		icon = GFX_WER_status_kvo
+		x = 26
+		y = 55
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_kabinetnachalnikovshtabov }
+		available = {
+			has_war = no
+		}
+		completion_reward = {
+			add_stability = -0.20
+			add_popularity = { 
+				ideology = communism
+				popularity = 0.20
+			}
+			add_popularity = { 
+				ideology = fascism
+				popularity = 0.20
+			}
+		}
+	}
+
+	#Напомнить о себе
+	focus = {
+		id = WER_napomnitosebe
+		icon = GFX_WER_napomnit
+		x = 23
+		y = 57
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		mutually_exclusive = { focus = WER_smiritsyasostatusomkvo }
+		#mutually_exclusive = { focus = WER_mayskayarevolyuciya }
+		prerequisite = { focus = WER_statuskvo }
+		completion_reward = {
+			add_stability = 0.3
+			add_war_support = 0.2
+		}
+	}
+
+	#День "Я"
+	focus = {
+		id = WER_denya
+		icon = GFX_WER_day_i
+		x = 21
+		y = 60
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = WER_sokrushitkotocizm }
+		completion_reward = { create_wargoal = { target = YAG type = annex_everything } }
+	}
+
+	#Операция "Расказачивание"
+	focus = {
+		id = WER_operaciyaraskazachivanie
+		icon = GFX_WER_reskazach
+		x = 24
+		y = 59
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_vyytinasvyazsfridrihom focus = WER_francuzskoesoprotivlenie }
+		completion_reward = { create_wargoal = { target = NOK type = annex_everything } }
+	}
+
+	#Наступление на Кристианию
+	focus = {
+		id = WER_nastuplenienakristianiyu
+		icon = GFX_WER_nastuplenie
+		x = 24
+		y = 60
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_operaciyaraskazachivanie }
+		completion_reward = {
+			add_timed_idea = {
+				idea = WER_nastuplrnie
+				days = 150
+			}
+			add_tech_bonus = {
+				bonus = 0.20
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	#Смириться со статусом-кво
+	focus = {
+		id = WER_smiritsyasostatusomkvo
+		icon = GFX_WER_smiritsia
+		x = 29
+		y = 57
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_statuskvo }
+		mutually_exclusive = { focus = WER_napomnitosebe }
+		#mutually_exclusive = { focus = WER_mayskayarevolyuciya }
+		completion_reward = {
+			add_political_power = -100
+			add_stability = -0.20
+		}
+	}
+
+	#Подрыв доврца народов
+	focus = {
+		id = WER_podryvdovrcanarodov
+		icon = GFX_WER_podriv
+		x = 32
+		y = 66
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_restavraciyarespubliki }
+		completion_reward = {
+									# + ИВЕНТ ???
+			add_popularity = { 
+				ideology = communism
+				popularity = -0.15
+			}
+			add_popularity = { 
+				ideology = fascism
+				popularity = -0.10
+			}
+			damage_building = {
+				type = infrastructure
+				damage = 9
+				province = 88
+			}
+		}
+	}
+
+	#Поднять южные гарнизоны
+	focus = {
+		id = WER_podnyatyuzhnyegarnizony
+		icon = GFX_WER_garnizon
+		x = 21
+		y = 58
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_napomnitosebe }
+		completion_reward = {
+			division_template = {
+					name = "garnison_division"
+					division_names_group = WER_INF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+					}
+					support = {
+						
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"2ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.53 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"3ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"4ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"5ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"6ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"7ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"8ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"9ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"10ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"11ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"12ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"13ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+				create_unit = { 
+					division = "name = \"14ya garnison division\" division_template = \"garnison_division\" start_experience_factor = 0.35 start_equipment_factor = 1.0" owner = Root
+				}
+			}
+		}
+	}
+
+	#Выйти на связь с Фридрихом
+	focus = {
+		id = WER_vyytinasvyazsfridrihom
+		icon = GFX_WER_fridrich
+		x = 23
+		y = 58
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_napomnitosebe }
+		completion_reward = {}
+	}
+
+	#Французское сопротивление
+	focus = {
+		id = WER_francuzskoesoprotivlenie
+		icon = GFX_WER_rebels
+		x = 25
+		y = 58
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_napomnitosebe }
+		completion_reward = {}
+	}
+
+	#Священный союз
+	focus = {
+		id = WER_svyashchennyysoyuz
+		icon = GFX_WER_holy_alliance
+		x = 23
+		y = 61
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_denya  focus = WER_nastuplenienakristianiyu }
+		completion_reward = {
+			create_faction = WER_3
+		}
+	}
+
+	#Стабилизировать страну
+	focus = {
+		id = WER_stabilizirovatstranu
+		icon = GFX_WER_stabilnost
+		x = 29
+		y = 58
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_smiritsyasostatusomkvo }
+		prerequisite = {  focus = WER_restavraciyarespubliki }
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = { 
+				ideology = neutrality
+				popularity = 0.05
+			}
+		}
+	}
+
+	#Парламентские выборы
+	focus = {
+		id = WER_parlamentskievybory
+		icon = GFX_WER_vibori
+		x = 31
+		y = 59
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_stabilizirovatstranu }
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = { 
+				ideology = communism
+				popularity = 0.05
+			}
+		}
+	}
+
+	#Государственная реформа
+	focus = {
+		id = WER_gosudarstvennayareforma
+		icon = GFX_WER_gos_reform
+		x = 27
+		y = 59
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_stabilizirovatstranu }
+		completion_reward = {
+			country_event = {
+				id = vertland.1
+				days = 3
+				random_days = 0
+			}
+			add_stability = 0.10
+		}
+	}
+
+	#Военный совет
+	focus = {
+		id = WER_voennyysovet
+		icon = GFX_WER_war_soviet
+		x = 29
+		y = 59
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_stabilizirovatstranu }
+		completion_reward = { add_ideas = WER_war_soviet }
+	}
+
+	#Второй бросок на Мандалор
+	focus = {
+		id = WER_vtoroybrosoknamandalor
+		icon = GFX_WER_nastuplenie_mandalor
+		x = 40
+		y = 62
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_votonislevanapravo focus = WER_podavitnedovolnyh }
+		available = {
+			country_exists = ARK
+			bypass_if_unavailable = yes
+		}
+		completion_reward = { 
+			create_wargoal = { target = ARK type = annex_everything } 
+		}
+	}
+
+	#Чистки госаппарата
+	focus = {
+		id = WER_chistkigosapparata
+		icon = GFX_WER_chistki
+		x = 28
+		y = 60
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_parlamentskievybory focus = WER_gosudarstvennayareforma focus = WER_voennyysovet }
+		completion_reward = {
+			add_stability = -0.15
+			add_manpower = -300
+			add_popularity = { 
+				ideology = communism
+				popularity = -0.05
+			}
+			add_popularity = { 
+				ideology = fascism
+				popularity = -0.05
+			}
+		}
+	}
+
+	#Пакет "стабильность"
+	focus = {
+		id = WER_paketstabilnost
+		icon =GFX_WER_paket
+		x = 28
+		y = 62
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_chistkigosapparata }
+		completion_reward = { add_stability = 0.10 }
+	}
+
+	#Майская революция
+	focus = {
+		id = WER_mayskayarevolyuciya
+		icon = GFX_WER_may_rev
+		x = 40
+		y = 57
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		#prerequisite = { focus =  WER_statuskvo }
+		#mutually_exclusive = { focus = WER_napomnitosebe }
+		#mutually_exclusive = { focus = WER_smiritsyasostatusomkvo }
+		available = { always = no }
+		completion_reward = {
+			add_ideas = WER_revolution      # ИВЕНТЫ ИЛИ ИВЕНТ + нацдух на Южный легион
+			leave_faction = yes
+			release = ARK                   # ТАКЖЕ СДЕЛАТЬ ФАЛОНДО ЛИДЕРОМ АРАКИНА + засунуть это в ивент или механику
+			if = {
+				limit = { ARK = { is_in_faction_with = ROOT } }
+				ARK = { leave_faction = yes }
+			}
+			if = {
+				limit = { UNR = { is_in_faction_with = ROOT } }
+				UNR = { leave_faction = yes }
+			}
+			release = UNR
+			add_stability = -0.40
+			add_war_support = -0.40
+		
+			set_politics = {
+				ruling_party = communism
+			}
+			set_party_name = {
+				ideology = communism
+				long_name = WER_communism_2_party_russian_long
+				name = WER_communism_2_party_russian
+			}
+		}
+}
+
+	#Вот они слева на право
+	focus = {
+		id = WER_votonislevanapravo
+		icon = GFX_WER_sleva_napravo
+		x = 39
+		y = 61
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_mayskayarevolyuciya }
+		completion_reward = {
+			add_popularity = { 
+				ideology = communism
+				popularity = 0.10
+			}
+			add_stability = 0.15
+		}
+	}
+
+	#Вторая Аракиннская операция
+	focus = {
+		id = WER_vtorayaarakinnskayaoperaciya
+		icon = GFX_WER_arakin_operacia
+		x = 30
+		y = 62
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_chistkigosapparata }
+		available = {
+			country_exists = ARK
+			bypass_if_unavailable = yes
+		}
+		completion_reward = {
+			add_war_support = 0.05
+			create_wargoal = { target = ARK type = annex_everything }
+		}
+	}
+
+	#Подавить недовольных
+	focus = {
+		id = WER_podavitnedovolnyh
+		icon = GFX_WER_podavit
+		x = 41
+		y = 61
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_mayskayarevolyuciya }
+		completion_reward = {
+			add_ideas = WER_podavlenie
+			add_stability = 0.05
+		}
+	}
+
+	#Китай-городская РЕЗНЯ
+	focus = {
+		id = WER_kitaygorodskayareznya
+		icon = GFX_WER_china_gorod
+		x = 40
+		y = 63
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_vtoroybrosoknamandalor }
+		completion_reward = {
+			add_stability = -0.15
+			add_war_support = -0.15
+			add_manpower = -500
+			add_popularity = { 
+				ideology = fascism
+				popularity = -0.05
+			}
+			add_popularity = { 
+				ideology = neutrality
+				popularity = -0.05
+			}
+			add_popularity = { 
+				ideology = democratic
+				popularity = -0.05
+			}
+		}
+	}
+
+	#Сложить полномочия
+	focus = {
+		id = WER_slozhitpolnomochiya
+		icon = GFX_WER_slozhit
+		x = 38
+		y = 64
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_kitaygorodskayareznya }
+		mutually_exclusive = { focus = WER_mobilizaciyavragovnaroda }
+		completion_reward = {
+			add_stability = 0.10
+			add_popularity = { 
+				ideology = neutrality
+				popularity = 0.15
+			}
+			set_politics = {
+				ruling_party = neutrality
+			}
+		}
+	}
+
+	#Мобилизация врагов народа
+	focus = {
+		id = WER_mobilizaciyavragovnaroda
+		icon = GFX_WER_mobilization_vragov
+		x = 42
+		y = 64
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_kitaygorodskayareznya }
+		mutually_exclusive = { focus = WER_slozhitpolnomochiya }
+		completion_reward = {
+			add_stability = -0.05
+			add_war_support = 0.10
+			add_ideas = WER_mobilization 
+		}
+	}
+
+	#Реставрация Республики
+	focus = {
+		id = WER_restavraciyarespubliki
+		icon = GFX_WER_vosstanovlenie
+		x = 33
+		y = 65
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_slozhitpolnomochiya }
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.05
+			set_cosmetic_tag = WER_4
+		}
+	}
+
+	#Объедениться с Ромейской Империей
+	focus = {
+		id = WER_obedenitsyasromeyskoyimperiey
+		icon = GFX_WER_romea
+		x = 29
+		y = 64
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_paketstabilnost focus = WER_vtorayaarakinnskayaoperaciya }
+		completion_reward = {}
+	}
+
+	#Натиск на Краснодар
+	focus = {
+		id = WER_natisknakrasnodar
+		icon = GFX_WER_natisk_krasnodar
+		x = 29
+		y = 66
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_obedenitsyasromeyskoyimperiey }
+		completion_reward = { add_ideas = WER_nastuplrnie_krasnodar }
+	}
+
+	#Подготовка к последнему бою
+	focus = {
+		id = WER_podgotovkakposlednemuboyu
+		icon = GFX_WER_podgotovka
+		x = 31
+		y = 67
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_restavraciyarespubliki  focus = WER_natisknakrasnodar }
+		completion_reward = {
+			add_ideas = WER_podgotovka
+			add_tech_bonus = {
+				uses = 2
+				bonus = 1.0
+			category = nuclear 
+			}
+		}
+	}
+
+	#DEFCON 1
+	focus = {
+		id = WER_defcon1
+		icon = GFX_WER_defcon1
+		x = 31
+		y = 68
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_podgotovkakposlednemuboyu }
+		completion_reward = {}
+	}
+
+	#Последний день Астерии
+	focus = {
+		id = WER_posledniydenasterii
+		icon = GFX_WER_last_day
+		x = 31
+		y = 69
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_defcon1 }
+		completion_reward = {}
+	}
+
+	#Флот Командора
+	focus = {
+		id = WER_flotkomandora
+		icon = GFX_WER_flot_kommandor
+		x = 30
+		y = 60
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = WER_voennyysovet }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.65
+				category = dd_tech 
+			}
+		}
+	}
+
+	#Продать южный Вертланд
+	focus = {
+		id = WER_prodatyuzhnyyvertland
+		icon = GFX_WER_prodat
+		x = 34
+		y = 66
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = WER_restavraciyarespubliki }
+		available = { country_exists = ITL }
+		bypass = {
+			ITL = {
+				OR = {
+					is_subject = yes
+					exists = no 
+					AND = {
+						is_in_faction = yes
+						NOT = { is_in_faction_with = WER }
+					}
+				}
+			}
+		}
+		cancel = {
+			has_war_with = ITL
+			ITL = { exists = no }
+			ITL = {
+				AND = {
+					is_in_faction = yes
+					NOT = { is_in_faction_with = WER }
+				}
+			}
+		}
+		completion_reward = {
+			add_political_power = 250
+			add_stability = -0.05
+			ITL = { transfer_state = 74 }
+		}
+	}
+	#Царь и Совету
+	focus = {
+		id = WER_carisovetu
+		icon = GFX_WER_tsar_soviet
+		x = 35
+		y = 61
+		cost = 5
+		prerequisite = { focus = WER_demokraticheskayaliga }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#победа ПГ
+	focus = {
+		id = WER_pobedapg
+		icon = GFX_WER_pravie
+		x = 33
+		y = 60
+		cost = 5
+		prerequisite = { focus = WER_parlamentskievybory }
+		mutually_exclusive = { focus = WER_demokraticheskayaliga }
+		mutually_exclusive = { focus = WER_pobedalevoykoalicii }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Демократическая Лига
+	focus = {
+		id = WER_demokraticheskayaliga
+		icon = GFX_WER_democrat
+		x = 35
+		y = 60
+		cost = 5
+		prerequisite = { focus = WER_parlamentskievybory }
+		mutually_exclusive = { focus = WER_pobedapg }
+		mutually_exclusive = { focus = WER_pobedalevoykoalicii }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#победа левой коалиции
+	focus = {
+		id = WER_pobedalevoykoalicii
+		icon = GFX_WER_levie
+		x = 37
+		y = 60
+		cost = 5
+		prerequisite = { focus = WER_parlamentskievybory }
+		mutually_exclusive = { focus = WER_pobedapg }
+		mutually_exclusive = { focus = WER_demokraticheskayaliga }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Компромисс с Фолькстагом
+	focus = {
+		id = WER_kompromisssfolkstagom
+		icon = GFX_WER_kompromiss
+		x = 37
+		y = 61
+		cost = 5
+		prerequisite = { focus = WER_pobedalevoykoalicii }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#4 ножки одного трона
+	focus = {
+		id = WER_4nozhkiodnogotrona
+		icon = GFX_WER_4_nogi
+		x = 35
+		y = 62
+		cost = 5
+		prerequisite = { focus = WER_carisovetu }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+}
+
+
+
+#	Славен красный наш род,
+#	Жив свободный народ,-
+#	Все идут под знамена Коммуны.
+#	Гей, враги у ворот!
+#	Коммунары — вперед!
+#	Не страшны нам лихие буруны.

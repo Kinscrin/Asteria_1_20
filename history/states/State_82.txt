@@ -1,0 +1,26 @@
+
+state={
+	id=82
+	name="STATE_82"
+	history={
+		owner = ARK
+		add_core_of = ARK
+		buildings = {
+            infrastructure = 2
+            #industrial_complex = 1
+            #arms_factory = 1
+			628 = {
+                naval_base = 1
+            }
+        }
+	}
+	provinces={
+		628 643 1009 1320 1690 2494 3275 
+	}
+	buildings_max_level_factor=1.000
+    manpower=50200
+    state_category = town
+	resources = {
+        tungsten = 15
+    }
+}

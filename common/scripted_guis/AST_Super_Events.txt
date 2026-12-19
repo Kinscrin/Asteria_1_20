@@ -1,0 +1,84 @@
+#####
+## все суперивенты были позаимствованы (спизжены) из сабмода на Kaiserreich про суперивенты
+#####
+
+scripted_gui = {	#### WORLD WAR 2 ON ASTERIA ####
+
+	TNO_SG_big_event_latin_wars_custom = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME NAME AS #IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_wwii_custom_window"
+
+		visible = {
+			has_country_flag = super_event_wwii ### this country flag triggers the #superevent
+		}
+	}
+
+	AST_superevent_wwii_frame_custom = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME #NAME AS IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_wwii_frame_custom"
+
+		visible = {
+			has_country_flag = super_event_wwii
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = super_event_wwii ### this disables the country flag #that fires the superevent (so the superevent actually goes away)
+			}
+		}
+	}
+}
+
+scripted_gui = {	#### Generic unification ####
+
+	TNO_SG_big_event_latin_wars_custom = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME NAME AS #IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_generic_custom_window"
+
+		visible = {
+			has_country_flag = super_event_generic ### this country flag triggers the #superevent
+		}
+	}
+
+	AST_superevent_generic_custom_window = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME #NAME AS IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_generic_custom_window"
+
+		visible = {
+			has_country_flag = super_event_generic
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = super_event_generic ### this disables the country flag #that fires the superevent (so the superevent actually goes away)
+			}
+		}
+	}
+}
+
+scripted_gui = {	#### WORLD WAR 3 ON ASTERIA ####
+
+	TNO_SG_big_event_latin_wars_custom = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME NAME AS #IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_ww3_custom_window"
+
+		visible = {
+			has_country_flag = super_event_ww3 ### this country flag triggers the #superevent
+		}
+	}
+
+	AST_superevent_ww3_frame_custom = { ### VERY IMPORTANT MAKE SURE THIS USES THE SAME #NAME AS IN THE TNO_SG_BigEvent_custom.gui FILE OR YOU'RE GONNA GET A CRASH
+		context_type = player_context
+		window_name = "AST_superevent_ww3_frame_custom"
+
+		visible = {
+			has_country_flag = super_event_ww3
+		}
+
+		effects = {
+			Option_click = {
+				clr_country_flag = super_event_ww3 ### this disables the country flag #that fires the superevent (so the superevent actually goes away)
+			}
+		}
+	}
+}

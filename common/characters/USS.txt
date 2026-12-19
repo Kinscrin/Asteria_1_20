@@ -1,0 +1,535 @@
+characters = { #Экономист
+	USS_Yume = {
+		name = "USS_Yume" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Yume_large
+				small = GFX_Portrait_USS_Yume_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_Yume_large
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1999.1.1.1"
+			traits = {  }
+			desc = "POLITICS_YUME_DESC"
+		}
+		field_marshal = {
+			desc = "ARMY_THORVALD_YUME_DESC"
+			traits = { media_personality } 
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	USS_Vand = {
+		name = "USS_Vand" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Vand_large
+				small = GFX_Portrait_USS_Vand_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			traits = {  }
+			desc = "POLITICS_Vand_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Vand_pa
+			available = {
+				If = {
+					limit = { is_ai = yes is_historical_focus_on = yes }
+					NOT = {	has_government = democratic }
+				}
+				Else = {  }
+			}
+			traits = { war_industrialist snuggler }
+			desc = "POLITICS_Vand_DESC"
+		}
+	}
+	USS_Peter1 = {
+		name = "USS_Peter1" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Peter1_large
+				small = GFX_Portrait_USS_Peter1_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1999.1.1.1"
+			traits = {  }
+			desc = "POLITICS_Peter1_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Peter1_pa
+			available = {
+				If = {
+					limit = { is_ai = yes is_historical_focus_on = yes }
+					NOT = {	has_government = democratic }
+				}
+				Else = {  }
+			}
+			traits = {
+				nazi_sympathizer
+			}
+			desc = "POLITICS_Peter1_DESC"
+		}
+	}
+	
+	
+	
+	USS_VodkaKun = { # ФБР - Водка Кун
+		name = "USS_VodkaKun" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_VodkaKun_large
+				small = GFX_Portrait_USS_VodkaKun_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_VodkaKun_pa
+			traits = { GER_intelligence_coordinator }
+			desc = "POLITICS_VodkaKun_DESC"
+		}
+	}
+	USS_Nermikst = { # ГлавДип - Нермикст
+		name = "USS_Nermikst" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Nermikst_large
+				small = GFX_Portrait_USS_Nermikst_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Nermikst_pa
+			traits = { y_p }
+			desc = "POLITICS_Nermikst_DESC"
+		}
+	}
+	USS_Goose = { # Гусь - Чеченский спецназ
+		name = "USS_Goose" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Goose_large
+				small = GFX_Portrait_USS_Goose_small
+			}
+		}
+		country_leader = {
+			ideology = Moderatism
+			expire = "1999.1.1.1"
+			traits = {  }
+			desc = "POLITICS_Goose_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Goose_pa
+			traits = { trusty }
+			desc = "POLITICS_Goose_DESC"
+		}
+	}
+	USS_Rori = { # Рори - Министр экономики и прошлый президент
+		name = "USS_Rori"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Rori_large
+				small = GFX_Portrait_USS_Rori_small
+			}
+		}
+		country_leader = {
+			ideology = liberalism
+			expire = "1999.1.1.1"
+			traits = { blatnoi_admin1 }
+			desc = "POLITICS_Rori_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Rori_pa
+			traits = { finance_graduate }
+			desc = "POLITICS_Rori_DESC"
+		}
+	}
+	USS_Mentalist = { # Менталист - Капиталист, Мэр Вашингтона
+		name = "USS_Mentalist"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Mentalist_large
+				small = GFX_Portrait_USS_Mentalist_small
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1999.1.1.1"
+			traits = {  }
+			desc = "POLITICS_Mentalist_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Mentalist_pa
+			traits = { agricultural_capitalist }
+			desc = "POLITICS_Mentalist_DESC"
+		}
+	}
+	USS_Dracul = { # Дракул - Губернатор Сибири, был начальником сибирского авиакрыла
+		name = "USS_Dracul"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_Dracul_large
+				small = GFX_Portrait_USS_Dracul_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Dracul_pa
+			traits = { prime_minister_demirag }
+			desc = "POLITICS_Dracul_DESC"
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = USS_Dracul_ac
+			traits = { air_close_air_support_2 }
+			desc = "POLITICS_Dracul2_DESC"
+		}
+	}
+	
+	
+	
+	USS_Klaus = { #Мин Обр
+		name = "USS_Klaus"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_Klaus_large
+				small = GFX_Portrait_USS_army_Klaus_small
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "1965.1.1.1"
+			desc = "POLITICS_Klaus_DESC"
+			traits = {  }
+		}
+		field_marshal = {
+			desc = "POLITICS_Klaus_DESC"
+			traits = { trickster, commando }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = army_chief
+			idea_token = USS_Klaus_ac
+			traits = { army_chief_offensive_1 }
+			desc = "POLITICS_Klaus_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Klaus_pa
+			traits = { BEL_minister_of_national_defence_nuyten }
+			desc = "POLITICS_Klaus_DESC"
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_Klaus_hc
+			desc = "POLITICS_Klaus_DESC"
+			traits = {
+				army_infantry_1
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = USS_Klaus_t
+			desc = "POLITICS_Klaus_DESC"
+			traits = {
+				mobile_warfare_expert
+			}
+		}
+	}
+	USS_Hernandezovich = {
+		name = "USS_Hernandezovich"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_Hernandezovich_large
+				small = GFX_Portrait_USS_army_Hernandezovich_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			desc = "POLITICS_USS_Klaus_DESC"
+			traits = {  }
+		}
+		field_marshal = {
+			traits = { trickster }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Hernandezovich_pa
+			available = {
+				If = {
+					limit = { is_ai = yes is_historical_focus_on = yes }
+					NOT = {	has_government = democratic }
+				}
+				Else = {  }
+			}
+			traits = {
+				militant_minister
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_Hernandezovich_hc
+			traits = { army_artillery_1 }
+		}
+	}
+	USS_ProfessorMcbery = {
+		name = "USS_ProfessorMcbery"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_ProfessorMcbery_large
+				small = GFX_Portrait_USS_army_Hernandezovich_small
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 4
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_ProfessorMcbery_hc
+			traits = { army_logistics_2 }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = USS_ProfessorMcbery_t
+			traits = { army_chief_reform_1 }
+		}
+	}
+	USS_LeoVodrian = {
+		name = "USS_LeoVodrian"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_LeoVodrian_large
+				small = GFX_Portrait_USS_army_Hernandezovich_small
+			}
+		}
+		corps_commander = {
+			traits = { commando }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_LeoVodrian_hc
+			traits = { army_logistics_1 }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = USS_LeoVodrian_t
+			traits = { military_theorist }
+			ledger = army
+		}
+	}
+	USS_MaxwellBrown = {
+		name = "USS_MaxwellBrown"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_MaxwellBrown_large
+				small = GFX_Portrait_USS_army_MaxwellBrown_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_MaxwellBrown_hc
+			traits = { air_air_combat_training_2 }
+		}
+	}
+	USS_ReynoldsSmith = {
+		name = "USS_ReynoldsSmith"
+		portraits = {
+			army = {
+				large = GFX_Portrait_USS_army_ReynoldsSmith_large
+				small = GFX_Portrait_USS_army_ReynoldsSmith_small
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_ReynoldsSmith_hc
+			traits = { army_logistics_1 }
+		}
+	}
+	USS_JustinWright = {
+		name = "USS_JustinWright"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_army_JustinWright_large
+				small = GFX_Portrait_USS_army_JustinWright_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_JustinWright_large
+			}
+		}
+		corps_commander = {
+			traits = {  }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 3
+		}
+		advisor = {
+			slot = air_chief
+			idea_token = USS_JustinWright_ac
+			traits = { air_close_air_support_2 }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = USS_JustinWright_t
+			traits = { air_chief_reform_1 }
+		}
+	}
+	
+	
+	
+	USS_AllanMaldonado = {
+		name = "USS_AllanMaldonado"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_army_AllanMaldonado_large
+				small = GFX_Portrait_USS_army_AllanMaldonado_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_AllanMaldonado_large
+			}
+		}
+		navy_leader = {
+			traits = { navy_career_officer seawolf }
+			skill = 5
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = USS_AllanMaldonado_nc
+			traits = { navy_chief_commerce_raiding_3 }
+		}
+	}
+	USS_JamesRuiz = {
+		name = "USS_JamesRuiz"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_army_JamesRuiz_large
+				small = GFX_Portrait_USS_army_JamesRuiz_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_JamesRuiz_large
+			}
+		}
+		navy_leader = {
+			traits = { battleship_adherent }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 3
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = USS_JamesRuiz_nc
+			traits = { navy_chief_decisive_battle_2 }
+		}
+	}
+	USS_JohnKeller = {
+		name = "USS_JohnKeller"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_army_JohnKeller_large
+				small = GFX_Portrait_USS_army_JohnKeller_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_JohnKeller_large
+			}
+		}
+		navy_leader = {
+			traits = { naval_lineage }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2
+			maneuvering_skill = 1
+			coordination_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = USS_JohnKeller_hc
+			traits = { submarine_specialist }
+		}
+		advisor = {
+			slot = theorist
+			idea_token = USS_JohnKeller_t
+			traits = { navy_chief_reform_1 }
+		}
+	}
+	
+	USS_LeslieWoods = {
+		name = "USS_LeslieWoods"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_USS_army_LeslieWoods_large
+				small = GFX_Portrait_USS_army_LeslieWoods_small
+			}
+			army = {
+				large = GFX_Portrait_USS_army_LeslieWoods_large
+			}
+		}
+		navy_leader = {
+			traits = {  }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+		}
+	}
+}
+	

@@ -1,0 +1,121 @@
+political_actions = {
+	
+	Kursk_matezniki_ytverdit_pobedy = {
+	
+		icon = generic_civil_support
+		
+		allowed = {
+			original_tag = KUS
+		}
+		
+		visible = {
+			has_cosmetic_tag = KUS_staraia_administrachia
+			KUS = { has_country_flag = bebra_pobedila }
+			is_puppet = no
+			#NOT = { is_neighbor_of = KUS }
+		}
+		
+		available = {
+			KUS = { has_country_flag = bebra_pobedila }
+			controls_state = 171
+			controls_state = 105
+		}
+	
+		days_remove = 10
+		fire_only_once = yes
+		cost = 15
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		remove_effect = {
+			KUS = { clr_country_flag = bebra_pobedila }
+			add_stability = 0.15
+			complete_national_focus = KUS_NasheBudushee
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.10
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = 0.25
+			}
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.10
+			}
+			if = {
+				limit = { has_war_with = WER }
+				white_peace = WER
+			}
+			if = {
+				limit = { has_war_with = SEA }
+				white_peace = SEA
+			}
+			hidden_effect = {
+				every_enemy_country = {
+					white_peace = PREV
+				}
+			}
+		}
+		
+		complete_effect = {
+			171 = { 
+				remove_dynamic_modifier = {
+					modifier = KUS_soprotivlenie
+				}
+			}
+			
+			105 = { 
+				remove_dynamic_modifier = {
+					modifier = KUS_soprotivlenie    
+				}
+			}
+			
+			SEA = { 
+				country_event = {
+					id = kursk.10
+					days = 0
+					random_hours = 7
+					random_days = 0
+				}
+			}
+		}
+
+	}
+
+}
+
+economy_decisions = {
+
+	KUS_polychit_iacheiky_isledovanii = {
+		
+		icon = generic_research
+		
+		days_remove = 25
+		fire_only_once = yes
+		cost = 50
+		
+		allowed = {
+			original_tag = KUS
+		}
+		
+		visible = {
+			amount_research_slots < 3
+		}
+		
+		available = {
+			num_of_civilian_factories > 5
+		}
+		
+		ai_will_do = {
+			base = 100
+		}
+		
+		remove_effect = {
+			add_research_slot = 1
+		}
+	}
+
+}

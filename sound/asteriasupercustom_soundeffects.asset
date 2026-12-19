@@ -1,0 +1,39 @@
+#####
+## все суперивенты были позаимствованы (спизжены) из сабмода на Kaiserreich про суперивенты
+#####
+
+soundeffect = {
+	name = generic_superevent
+	loop = no
+	sounds = {
+		sound = generic_superevent_sound
+	}
+	is3d = no # do not use this shit, it caused me to only hear on the left ear
+	max_audible = 1 #no idea what this is, but keep it as is so you dont have problems
+	max_audible_behaviour = fail #same as above
+	volume = 3.5
+}
+
+soundeffect = {
+	name = wwii_superevent
+	loop = no
+	sounds = {
+		sound = wwii_superevent_sound
+	}
+	is3d = no # do not use this shit, it caused me to only hear on the left ear
+	max_audible = 1 # no idea what this is, but keep it as is so you dont have problems
+	max_audible_behaviour = fail # same as above
+	volume = 3.5
+}
+
+soundeffect = {
+	name = ww3_superevent
+	loop = no
+	sounds = {
+		sound = ww3_superevent_sound
+	}
+	is3d = no # do not use this shit, it caused me to only hear on the left ear
+	max_audible = 1 # no idea what this is, but keep it as is so you dont have problems
+	max_audible_behaviour = fail # same as above
+	volume = 3.5
+}

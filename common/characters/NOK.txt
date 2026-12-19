@@ -1,0 +1,17 @@
+characters = {
+	NOK_AluDark = {
+		name = "AluDark" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_nok_aludark_large
+				small = GFX_portrait_nok_aludark_small
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1999.1.1.1"
+			traits = {  }
+		}
+	}
+}
+	

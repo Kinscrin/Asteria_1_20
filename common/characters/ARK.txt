@@ -1,0 +1,17 @@
+characters = {
+	ARK_Sofiysky = {
+		name = "Sofiysky" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_ark_sofiysky_large
+				small = GFX_portrait_ark_sofiysky_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1999.1.1.1" 
+			traits = { likes_Vertland }
+		}
+	}
+}
+	

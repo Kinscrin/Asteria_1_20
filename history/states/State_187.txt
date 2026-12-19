@@ -1,0 +1,24 @@
+
+state={
+	id=187
+	name="STATE_187"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = DOO
+		buildings = {
+			infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		61 65 160 253 458 651 675 695 1354 1505 1590 1728 2646 2971 2975 2980 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,44 @@
+
+state={
+	id=120
+	name="STATE_120"
+	resources={
+	}
+
+	history={
+		victory_points = {
+			63 20 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		victory_points = {
+			1067 5 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			air_base = 4
+			63 = {
+				naval_base = 4
+
+			}
+			1067 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		63 99 359 724 1067 1270 1356 2220 2387 2954 
+	}
+	manpower=1735242
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

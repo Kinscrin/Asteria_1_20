@@ -1,0 +1,425 @@
+﻿division_template = {
+	name = "Мудрецы"
+	division_names_group = USS_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Базированные"
+	division_names_group = USS_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		artillery_brigade = { x = 2 y = 0 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+division_template = {
+	name = "Бомжи получше"
+	division_names_group = USS_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+	support = {
+		recon = { x = 0 y = 0 }
+	}
+}
+units = {	
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 687
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 2
+		}
+		location = 687
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 3
+		}
+		location = 687
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 4
+		}
+		location = 687
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 5
+		}
+		location = 269
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 6
+		}
+		location = 2141
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 7
+		}
+		location = 2141
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 8
+		}
+		location = 3000
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 9
+		}
+		location = 3000
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Гвардейцы"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 10
+		}
+		location = 965
+		division_template = "Мудрецы"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 11
+		}
+		location = 965
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 12
+		}
+		location = 933
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 13
+		}
+		location = 1051
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 14
+		}
+		location = 922
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 15
+		}
+		location = 650
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 16
+		}
+		location = 746
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 17
+		}
+		location = 3045
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 18
+		}
+		location = 194
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 19
+		}
+		location = 3113
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 20
+		}
+		location = 1919
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 21
+		}
+		location = 1930
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 22
+		}
+		location = 2155
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 23
+		}
+		location = 1493
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 24
+		}
+		location = 950
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 25
+		}
+		location = 502
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 26
+		}
+		location = 1325
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 27
+		}
+		location = 1084
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 28
+		}
+		location = 691
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 29
+		}
+		location = 650
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 30
+		}
+		location = 838
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 31
+		}
+		location = 341
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 32
+		}
+		location = 1088
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 33
+		}
+		location = 93
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 34
+		}
+		location = 1644
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 35
+		}
+		location = 539
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 36
+		}
+		location = 3091
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 37
+		}
+		location = 650
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 38
+		}
+		location = 17
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 39
+		}
+		location = 1083
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 40
+		}
+		location = 1170
+		division_template = "Бомжи получше"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 41
+		}
+		location = 1051
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Кибервойска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 42
+		}
+		location = 1051
+		division_template = "Базированные"
+		start_experience_factor = 0.1
+	}
+}

@@ -1,0 +1,28 @@
+
+state={
+	id=190
+	name="STATE_190"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = LIV
+		victory_points = {
+			548 10 
+		}
+		buildings = {
+			infrastructure = 1
+			548 = {
+				naval_base = 3
+			}
+		}
+	}
+
+	provinces={
+		346 548 582 647 714 867 916 1087 1436 1753 2846 2865 2870 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

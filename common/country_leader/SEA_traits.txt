@@ -1,0 +1,167 @@
+@tier1 = 30
+@tier2 = 20
+@tier3 = 10
+
+@experience_gain_low = 0.03
+@experience_gain_medium = 0.06
+@experience_gain_high = 0.08
+
+@chief_experience_gain_low = 0.20
+@chief_experience_gain_medium = 0.30
+@chief_experience_gain_high = 0.40
+
+
+leader_traits = {
+	
+	stroitel_korablei = {
+		random = no
+		industrial_capacity_dockyard = 0.15
+		consumer_goods_factor = 0.055
+		
+		ai_will_do = {
+			factor = 0.65
+		}
+	
+	}
+	
+	mer_goroda = {
+		random = no
+		stability_factor = 0.025
+		political_power_factor = 0.01
+		trade_opinion_factor = 0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	
+	}
+	
+	storonik_cheto_tam = {
+		random = no
+		stability_factor = 0.015
+		political_power_factor = 0.01
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	neaktivniy_mid = { # Неактивный МИД
+		random = no
+		#party_popularity_stability_factor = 0.15
+		#political_power_factor = 0.15
+		#opinion_gain_monthly_factor = 0.10
+		trade_opinion_factor = 0.05
+		opinion_gain_monthly_same_ideology_factor = 0.1
+		opinion_gain_monthly_factor = 0.05
+		
+		ai_will_do = {
+			factor = 0.45
+		}
+	}
+	
+	segodnya_ia_sobral_8_igrokov = {
+		random = no
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	styl = {
+		random = no
+		stability_factor = -0.45
+		political_power_factor = -0.45
+		research_speed_factor = -0.45
+		army_morale_factor = -0.45
+		war_support_factor = -0.35
+	
+		ai_will_do = {
+				factor = 1
+		}
+	}
+		
+	molcit_2 = { # Говорил
+		random = no
+		stability_factor = 0.015
+		political_advisor_cost_factor = -0.05
+		trade_laws_cost_factor = -0.15
+		mobilization_laws_cost_factor = -0.15
+		economy_cost_factor = -0.2
+		high_command_cost_factor = -0.2
+		air_chief_cost_factor = -0.2
+		army_chief_cost_factor = -0.2
+		navy_chief_cost_factor = -0.2
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	molcit = { # Всегда молчит
+		random = no
+		stability_factor = -0.05
+		#political_advisor_cost_factor = -0.05
+		#trade_laws_cost_factor = -0.05
+		#mobilization_laws_cost_factor = -0.05
+		economy_cost_factor = -0.05
+		high_command_cost_factor = -0.05
+		air_chief_cost_factor = -0.05
+		army_chief_cost_factor = -0.05
+		navy_chief_cost_factor = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	celovek_iz_naroda = { # Человек из народа
+		random = no
+		stability_factor = 0.15
+		consumer_goods_factor = 0.01
+
+		ai_will_do = {
+			factor = 0.35
+		}
+	}
+	
+	y_p = { # Умелый переговорщик
+		random = no
+		#party_popularity_stability_factor = 0.15
+		political_power_factor = 0.10
+		#opinion_gain_monthly_factor = 0.10
+		trade_opinion_factor = 0.12
+		opinion_gain_monthly_same_ideology_factor = 0.20
+		opinion_gain_monthly_factor = 0.15
+		#request_lease_tension = -0.25 # ? короче это максимум, надо как то это по другому сделать
+		#lend_lease_tension = -0.15    # ?
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mapmaker = { # Картограф
+		random = no
+		political_power_factor = 0.15
+		army_morale_factor = 0.02
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+	mf = { # Морской Фуюрер
+		random = no
+		stability_factor = -0.05
+		war_support_factor = 0.10
+		justify_war_goal_time = -0.05
+		justify_war_goal_when_in_major_war_time = -0.02
+		political_power_factor = 0.05
+	
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

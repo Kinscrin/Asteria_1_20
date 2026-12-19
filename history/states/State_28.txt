@@ -1,0 +1,35 @@
+
+state={
+	id=28
+	name="STATE_28"
+	history={
+		victory_points = {
+			1045 20 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = ADI
+		buildings = {
+			infrastructure = 5
+			industrial_complex = 1
+			arms_factory = 1
+			1045 = {
+				naval_base = 8
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		1045 1280 1504 3459 3470 3476 
+	}
+	manpower=1860000
+	buildings_max_level_factor=1.000
+	state_category=town
+	resources={
+		rubber=48
+	}
+	local_supplies=0.000
+}

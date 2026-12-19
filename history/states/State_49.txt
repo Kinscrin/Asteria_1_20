@@ -1,0 +1,39 @@
+
+state={
+	id=49
+	name="STATE_49"
+	resources={
+		tungsten=10.000
+	}
+
+	history={
+		victory_points = {
+			2141 20 
+		}
+		victory_points = {
+			1642 7 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SCH
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 3
+			1642 = {
+				naval_base = 2
+			}
+
+		}
+
+	}
+
+	provinces={
+		39 54 741 1084 1150 1642 1691 1848 2141 3055 3086 10126 10127 10129 10128 10130 10131 10132 10133 10134 10136 10135 10144 10142 10141 10140 10154 10150 10149 10139 10138 10137 10170 10171 10172 10173
+	}
+	manpower=4500000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

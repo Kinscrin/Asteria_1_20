@@ -1,0 +1,37 @@
+# Vertland AI
+
+WER_pomosh_USE_v_wwii = {
+	
+	allowed = {
+		original_tag = WER
+	}
+	
+	enable = {
+		WER = {
+			has_country_leader = {
+				character = Wer_Kalita
+				ruling_only = yes
+			}
+		}
+		has_global_flag = wwii_fired
+	}
+	
+	abort = {
+		OR = {
+			USS = { has_war = no }
+			has_global_flag = ww3_fired
+		}
+	}
+
+	ai_strategy = {
+		type = befriend
+		id = USS
+		value = 1
+	}
+	
+	ai_strategy = {
+		type = send_volunteers_desire
+		id = USS
+		value = 100
+	}
+}

@@ -1,0 +1,354 @@
+focus_tree = {
+	id = rum
+	continuous_focus_position = { x = -40 y = 1050 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = RUM
+		}
+	}
+	#Реставрация Царства
+	focus = {
+		id = RUM_restavraciyacarstva
+		icon = GFX_goal_unknown
+		x = 7
+		y = 0
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+
+	#Царь-Основатель
+	focus = {
+		id = RUM_carosnovatel
+		icon = GFX_goal_unknown
+		x = 7
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_restavraciyacarstva }
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+	}
+
+	#Прибрежные рейды
+	focus = {
+		id = RUM_pribrezhnyereydy
+		icon = GFX_focus_generic_concessions
+		x = 7
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_carosnovatel }
+		
+		completion_reward = {
+			army_experience = 5
+			random = {
+				chance = 50
+				110 = {
+					damage_building = {
+						type = infrastructure
+						damage = 1
+					}
+				}
+			}
+			random = {
+				chance = 50
+				123 = {
+					damage_building = {
+						type = infrastructure
+						damage = 1
+					}
+				}
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -250
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = NOK
+			}
+		}
+	}
+
+	#Построить Кремль
+	focus = {
+		id = RUM_postroitkreml
+		icon = GFX_goal_unknown
+		x = 5
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_pribrezhnyereydy }
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+	}
+
+	#Подготовка Бродников-Налётчиков
+	focus = {
+		id = RUM_podgotovkabrodnikovnalyotchikov
+		icon = GFX_goal_unknown
+		x = 7
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_pribrezhnyereydy }
+		
+		completion_reward = {
+			add_manpower = 1000
+			army_experience = 10
+			navy_experience = 10
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 100
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 20
+			}
+			add_equipment_to_stockpile = {
+				type = convoy
+				amount = 10
+			}
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	#Инвестиции Калиты
+	focus = {
+		id = RUM_investiciikality
+		icon = GFX_focus_generic_industry_1
+		x = 9
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = RUM_pribrezhnyereydy }
+		
+		completion_reward = {
+			add_political_power = 55
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = industry
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 300
+				producer = WER
+			}
+		}
+		
+	}
+
+	#Неорумский стиль
+	focus = {
+		id = RUM_neorumskiystil
+		icon = GFX_focus_spa_save_the_alcazar
+		x = 5
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = RUM_postroitkreml }
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+			165 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			165 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	#Расширение глубинных шахт
+	focus = {
+		id = RUM_rasshirenieglubinnyhshaht
+		icon = GFX_focus_generic_industry_2
+		x = 9
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = RUM_investiciikality }
+		
+		completion_reward = {
+			165 = {
+				add_extra_state_shared_building_slots = 2
+			}
+		}
+	}
+
+	#Храм Христа-Мессии
+	focus = {
+		id = RUM_hramhristamessii
+		icon = GFX_goal_unknown
+		x = 5
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = RUM_neorumskiystil }
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+	}
+
+	#Стрельцы-Десантники
+	focus = {
+		id = RUM_strelcydesantniki
+		icon = GFX_goal_unknown
+		x = 7
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = RUM_podgotovkabrodnikovnalyotchikov }
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.80
+				uses = 1
+				category = para_tech
+			}
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 1
+				category = infantry_weapons 
+			}
+		}
+	}
+
+	#Реформация Мануфактурного приказа
+	focus = {
+		id = RUM_reformaciyamanufakturnogoprikaza
+		icon = GFX_goal_unknown
+		x = 9
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = RUM_rasshirenieglubinnyhshaht }
+		
+		completion_reward = {
+			165 = {
+				add_extra_state_shared_building_slots = 2
+			}
+			165 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	#Самостоятельная внешняя политика
+	focus = {
+		id = RUM_samostoyatelnayavneshnyayapolitika
+		icon = GFX_focus_spr_war_of_independence
+		x = 7
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_hramhristamessii } prerequisite = { focus = RUM_strelcydesantniki } prerequisite = { focus = RUM_reformaciyamanufakturnogoprikaza }
+		
+		completion_reward = {
+			add_political_power = 15
+			add_ideas = volunteer_corps_focus
+			set_rule = { can_send_volunteers = yes }
+		}
+	}
+
+	#4й участник НАТО
+	focus = {
+		id = RUM_4yuchastniknato
+		icon = GFX_goal_generic_national_unity
+		x = 7
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_samostoyatelnayavneshnyayapolitika }
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+	}
+
+	#Новый Восход
+	focus = {
+		id = RUM_novyyvoshod
+		icon = GFX_goal_unknown
+		x = 7
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = RUM_4yuchastniknato }
+		
+		completion_reward = {
+			add_political_power = 99
+			add_command_power = 99
+			add_war_support = 0.15
+			add_stability = 0.15
+			add_manpower = 2000
+		}
+	}
+
+}

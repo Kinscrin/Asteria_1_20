@@ -1,0 +1,34 @@
+
+state={
+	id=47
+	name="STATE_47"
+	resources={
+		chromium=7.000
+	}
+
+	history={
+		victory_points = {
+			3000 10 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SCH
+		buildings = {
+			infrastructure = 2
+			arms_factory = 3
+			3000 = {
+				bunker = 1
+			}
+
+		}
+
+	}
+
+	provinces={
+		349 360 810 895 922 1092 1143 1726 1960 3000 10174 10175 10176 10177 10178 10179 10180 10249 10248
+	}
+	manpower=680000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

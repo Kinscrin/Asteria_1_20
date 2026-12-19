@@ -1,0 +1,168 @@
+add_namespace = asteria
+
+# Победа над Культом
+news_event = {
+	id = asteria.1
+	title = {
+		text = asteria.1.t.a
+	}
+	title = {
+		text = asteria.1.t.b
+		trigger = {
+			tag = ERU
+		}
+	}
+	desc = asteria.1.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.1.a
+		add_political_power = 30
+		add_stability = 0.05
+		add_war_support = 0.05
+		
+		trigger = {
+			NOT = { tag = ERU }
+		}
+	}
+	option = {
+		name = asteria.1.b
+		add_political_power = -50
+		add_stability = -0.15
+		add_war_support = -0.15
+		
+		trigger = {
+			tag = ERU
+		}
+	}
+}
+
+# Рейхстаг взят!
+news_event = {
+	id = asteria.2
+	title = asteria.2.t
+	desc = asteria.2.d
+	picture = GFX_cult_loss # Нужно в будущем поменять ??
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.2.a
+	#	trigger = { NOT = { TAG = PIR } }
+	}
+	#option = {
+	#	name = "Уф, ебать."
+	#	trigger = { TAG = PIR }
+	#}
+}
+
+# СЮИ
+news_event = {
+	id = asteria.3
+	title = {
+		text = asteria.3.t.a
+	}
+	desc = asteria.3.d
+	picture = GFX_cult_loss # Поменяйте
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.3.a
+	}
+}
+
+# Выборы США 1
+news_event = {
+	id = asteria.5
+	title = asteria.5.t
+	desc = asteria.5.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.5.a
+	}
+}
+
+# Дипломатическая нота США против терроризма
+news_event = {
+	id = asteria.6
+	title = asteria.6.t
+	desc = asteria.6.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.6.a
+	}
+}
+
+# Битва за Тарков
+news_event = {
+	id = asteria.7
+	title = asteria.7.t
+	desc = asteria.7.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.7.a
+	}
+}
+
+# Восстание в Форте Люкс
+news_event = {
+	id = asteria.8
+	title = asteria.8.t
+	desc = asteria.8.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.8.a
+	}
+}
+
+# Переигровка Таркова
+news_event = {
+	id = asteria.9
+	title = asteria.9.t
+	desc = asteria.9.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.9.a
+	}
+}
+
+# Последняя переигровка Таркова
+news_event = {
+	id = asteria.10
+	title = asteria.10.t
+	desc = asteria.10.d
+	picture = GFX_cult_loss
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = asteria.10.a
+	}
+}

@@ -1,0 +1,30 @@
+state={
+	id=194
+	name="STATE_194"
+
+	history={
+		victory_points = {
+			1017 2 
+		}
+		victory_points = {
+			1754 2 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = SEV
+		buildings = {
+			infrastructure = 0
+			1017 = {
+				naval_base = 1
+			}
+		}
+	}
+
+	provinces={
+		464 517 669 1017 1048 1129 1200 1427 1740 1754 2395 2761 2764 2785 3735 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,34 @@
+
+state={
+	id=157
+	name="STATE_157"
+	history={
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+            infrastructure = 1
+            industrial_complex = 1
+			171 = {
+                naval_base = 1
+            }
+			1629 = {
+                naval_base = 3
+            }
+			1517 = {
+                naval_base = 1
+            }
+			1357 = {
+                naval_base = 2
+            }
+        }
+	}
+	provinces={
+		83 105 171 208 290 295 332 351 474 551 760 874 992 1010 1123 1133 1177 1255 1288 1292 1317 1357 1362 1371 1433 1454 1464 1517 1523 1629 1763 1766 1846 1898 1965 1989 2041 2044 2049 2056 2085 2218 2388 2393 2615 2675 2689 3488 3495 3497 3504 3513 3514 3524 3532 3535 3541 3547 3552 3559 3562 3566 3574 3577 
+	}
+	buildings_max_level_factor=1.000
+    manpower=614046
+    state_category = town
+	resources = {
+        steel = 6
+    }
+}

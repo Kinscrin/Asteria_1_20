@@ -1,0 +1,75 @@
+characters = {
+	SEV_VI2TE = {
+		name = "VI2TE" 
+		portraits = {
+			civilian={
+				large = GFX_Portrait_Europe_Generic_land_1
+				#small = GFX_portrait_nok_aludark_small
+			}
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				#small = GFX_portrait_nok_aludark_small
+			}
+		}
+		
+		country_leader = {
+			name = "VI2TE"
+            ideology = despotism
+            expire = "1999.1.1.1"
+			traits = { }
+			#desc =
+        }
+		
+        corps_commander = {
+			traits = { winter_specialist }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+	
+	SEV_ZhekaXtra = {
+		name = "ZhekaXtra"
+		portraits = {
+			civilian={
+                large = GFX_Portrait_Europe_Generic_land_1
+                #small = GFX_portrait_nok_aludark_small
+            }
+			army = {
+				large = GFX_Portrait_Europe_Generic_land_1
+				#small = GFX_portrait_nok_aludark_small
+			}
+		}
+
+		corps_commander = {
+			traits = { winter_specialist }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+	
+
+	SEV_Filin320 = {
+		name = "Filin320"
+		portraits = {
+			civilian={
+                large = GFX_Portrait_Europe_Generic_land_1
+                small = GFX_idea_ENG_generic_land_3
+            }
+		}
+		
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_Filin320
+            traits = {
+                silent_workhorse
+			}
+		}
+	}
+	
+}

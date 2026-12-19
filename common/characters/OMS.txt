@@ -1,0 +1,16 @@
+characters = {
+	OMS_Test = {
+		name = "OMS_Test" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_OMS_Test
+				small = GFX_Portrait_OMS_Test_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_OMS_Test_DESC"
+		}
+	}
+}

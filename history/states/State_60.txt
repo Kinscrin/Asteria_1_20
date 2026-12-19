@@ -1,0 +1,52 @@
+
+state={
+	id=60
+	name="STATE_60"
+	resources={
+		steel=6.000
+	}
+
+	history={
+		victory_points = {
+			450 10 
+		}
+		victory_points = {
+			705 5 
+		}
+		victory_points = {
+			1048 5 
+		}
+		victory_points = {
+			2792 7 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = SEV
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			705 = {
+				naval_base = 1
+
+			}
+			450 = {
+				naval_base = 2
+
+			}
+			2792 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		20 300 443 450 553 626 705 828 1527 1799 1805 2289 2762 2787 2792 
+	}
+	manpower=200000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

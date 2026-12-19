@@ -1,0 +1,261 @@
+spriteTypes = {
+
+	# leaders we need to override in DLC go in this file
+	
+	# Силенд
+	
+	frameAnimatedSpriteType = {
+		name = "GFX_portrait_sealand_Briks"
+		texturefile = "gfx/leaders/SEA/001.png"
+		noOfFrames = 7
+		animation_rate_fps = 9
+		looping = yes
+		play_on_show = yes
+	}
+	
+	#spriteType = {
+	#	name = "GFX_portrait_sealand_Briks"
+	#	texturefile = "gfx/leaders/SEA/GFX_portrait_sealand_Briks.dds"
+	#}
+	
+	spriteType = {
+		name = "GFX_Portrait_sealand_Hatocat"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Hatocat.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_Shiza"
+		texturefile = "gfx/leaders/SEA/GFX_portrait_sealand_Shiza.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_Voroshilov"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Voroshilov.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_TimVol"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_TimVol.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_Doshuk"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Doshuk.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Hatocat"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Hatocat.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Doshuk"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Doshuk.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Briks"
+		texturefile = "gfx/leaders/SEA/GFX_portrait_sealand_small_Briks.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_Vavetrov"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Vavetrov.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Vavetrov"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Vavetrov.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Voroshilov"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Voroshilov.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_TimVol"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_TimVol.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Tazik"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Tazik.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_ATMO"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_ATMO.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Vskuzi"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Vskuzi.dds"
+	}
+		spriteType = {
+		name = "GFX_portrait_sealand_Shiza_black"
+		texturefile = "gfx/leaders/SEA/GFX_portrait_sealand_Shiza_black.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_Tazik"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Tazik.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_Junglik"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_Junglik.dds"
+	}
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Junglik"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Junglik.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_small_Sandokka"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Sandokka.dds"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_styl_osnovnoi"
+		texturefile = "gfx/leaders/SEA/styl_osnovnoi.png"
+	}
+	
+		spriteType = {
+		name = "GFX_Portrait_sealand_styl_imperia"
+		texturefile = "gfx/leaders/SEA/styl_imperia.png" 
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_sealand_TimVol_2"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_TimVol_2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_sealand_small_Shiza"
+		texturefile = "gfx/leaders/SEA/GFX_Portrait_sealand_small_Shiza.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_sealand_Batov"
+		texturefile = "gfx/leaders/SEA/Batov.png"
+	}
+	spriteType = {
+		name = "GFX_Portrait_sealand_small_Batov"
+		texturefile = "gfx/leaders/SEA/Batov_small.png"
+	}
+	
+	# Белфаст
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_Lusse"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_Lusse.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_belfast_small_Lusse"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_small_Lusse.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_Dabi"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_Dabi.dds"
+	}
+	spriteType = {
+		name = "GFX_Portrait_belfast_small_Dabi"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_small_Dabi.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_NA"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_NA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_DA"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_DA.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_styl"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_styl.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_belfast_SA"
+		texturefile = "gfx/leaders/BEF/GFX_Portrait_belfast_SA.dds"
+	}
+	
+	
+	# ХНР
+	
+	spriteType = {
+		name = "GFX_Portrait_hnr_small_sashatrik"
+		texturefile = "gfx/leaders/KNR/f.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_hnr_sashatrik"
+		texturefile = "gfx/leaders/KNR/1.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_hnr_small_shadow"
+		texturefile = "gfx/leaders/KNR/shdow2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_hnr_shadow"
+		texturefile = "gfx/leaders/KNR/shadow.png"
+	}
+	
+	
+	# Курск
+	
+	spriteType = {
+		name = "GFX_Portrait_kursk_Stalker381"
+		texturefile = "gfx/leaders/KUS/mer.png"
+	}
+	
+	# Юса
+	
+	spriteType = {
+		name = "GFX_Portrait_sealand_small_Bloodydog"
+		texturefile = "gfx/leaders/USS/a7c97dab6d1d38f0.png"
+	}
+	
+	# Рандомные портреты
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Ryan_Gosling"                              # Взято из мода Докрейх
+		texturefile = "gfx/leaders/Random/Portrait_Europe_Generic_land_1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Ny_tot_chelik"							    # Взято из мода Докрейх
+		texturefile = "gfx/leaders/Random/Portrait_Europe_Generic_land_3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Mr_Biiist"									# Взято из мода Докрейх
+		texturefile = "gfx/leaders/Random/portrait_europe_generic_land_13.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_pingvin_1"									# Взято из мода Кайзерредукс
+		texturefile = "gfx/leaders/Random/Portrait_ANT_generic_leader_5.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_pingvin_2"									# Взято из мода Кайзерредукс
+		texturefile = "gfx/leaders/Random/Portrait_ANT_generic_leader_8.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Ryan_Gosling_2"									# Взято из интернета
+		texturefile = "gfx/leaders/Random/drive.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_yralskie"									# Взято из интернета
+		texturefile = "gfx/leaders/Random/yralskie.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Walter_White"									# Взято из интернета
+		texturefile = "gfx/leaders/Random/Walter_White.png"
+	}
+	
+	spriteType = {
+		name = "GFX_Portrait_Generic_Better_Call_Saul"									# Взято из интернета
+		texturefile = "gfx/leaders/Random/Better_Call_Saul.png"
+	}
+}

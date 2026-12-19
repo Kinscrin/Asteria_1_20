@@ -1,0 +1,16 @@
+characters = {
+	DOO_Doomer = {
+		name = "DOO_Doomer" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Doomers_Doomer
+				small = GFX_Portrait_Doomers_Doomer_small
+			}
+		}
+		country_leader = {
+			ideology = anarchism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_DOO_Doomers_DESC"
+		}
+	}
+}

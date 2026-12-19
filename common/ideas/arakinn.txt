@@ -1,0 +1,269 @@
+ideas = {
+    country = {
+        ARK_protecting_our_skies = {
+            picture = generic_air_bonus
+            modifier = {
+                air_superiority_efficiency = 0.05
+            }
+        }
+
+        ARK_protect_our_sand = {
+            picture = generic_air_bonus
+            modifier = {
+                air_cas_present_factor = 0.05
+            }
+        }
+
+        ARK_foreign_shipbuilders = {
+            picture = generic_the_london_naval_treaty
+            modifier = {
+                consumer_goods_factor = 0.05
+            }
+
+            equipment_bonus = {
+                ship_hull_submarine = {
+                    build_cost_ic = -0.1 instant = yes
+                }
+                ship_hull_carrier = {
+                    build_cost_ic = -0.1 instant = yes
+                }
+                ship_hull_cruiser = {
+                    build_cost_ic = -0.1 instant = yes
+                }
+            }
+        }
+
+        ARK_building_grand_fleet = {
+            picture = generic_navy_bonus
+            equipment_bonus = {
+                ship_hull_submarine = {
+                    build_cost_ic = -0.3 instant = yes
+                }
+                ship_hull_carrier = {
+                    build_cost_ic = -0.3 instant = yes
+                }
+                ship_hull_cruiser = {
+                    build_cost_ic = -0.3 instant = yes
+                }
+            }
+        }
+
+        ARK_modern_fleet = {
+            picture = generic_coastal_defense_ships
+            modifier = {
+                navy_submarine_attack_factor = 0.05
+                navy_submarine_defence_factor = 0.05
+            }
+        }
+
+        ARK_grand_fleet = {
+            picture = generic_coastal_defense_ships2
+            modifier = {
+                navy_screen_attack_factor = 0.05
+                navy_capital_ship_attack_factor = 0.05
+            }
+        }
+
+        ARK_glorious_airforce = {
+            picture = generic_air_bonus
+            modifier = {
+                air_cas_present_factor = 0.1
+                air_superiority_efficiency = 0.1
+            }
+
+            equipment_bonus = {
+                small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+				cv_small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+        }
+
+        ARK_elite_forces = {
+            picture = generic_war_preparation
+            modifier = {
+                stability_factor = -0.2
+                special_forces_attack_factor = 0.2
+                special_forces_defence_factor = 0.2
+                special_forces_out_of_supply_factor = -1
+            }
+        }
+
+        ARK_cultists_blending_1 = {
+            picture = generic_spy_coup
+            modifier = {
+                consumer_goods_factor = 1
+                political_power_cost = 2.5
+                stability_weekly = -0.01
+                stability_factor = -0.2
+                temporary_state_resource_oil = 25
+            }   
+        }
+
+        ARK_cultists_blending_2 = {
+            picture = generic_oppression
+            modifier = {
+                consumer_goods_factor = 0.8
+                political_power_cost = 2
+                stability_factor = -0.2
+            }
+        }
+
+        ARK_low_population_1 = {
+            picture = prc_low_popular_support2
+            modifier = {
+                monthly_population = -0.5
+                stability_factor = -0.05
+                recruitable_population = -0.05
+            }
+        }
+
+        ARK_low_population_2 = {
+            picture = prc_low_popular_support3
+            modifier = {
+                recruitable_population = -0.025
+            }
+        }
+
+        ARK_low_industry_1 = {
+            picture = POL_disjointed_industry
+            modifier = {
+                consumer_goods_factor = 0.2
+                production_speed_buildings_factor = -0.2
+            }
+        }
+
+        ARK_mandalor_laboratory = {
+            picture = jap_supremacy_of_technology
+            modifier = {
+                research_speed_factor = 0.06
+            }
+        }
+
+        ARK_building_company = {
+            picture = generic_exploit_mines
+            modifier = {
+                production_speed_buildings_factor = 0.1
+            }
+        }
+
+        ARK_rare_fishes = {
+            picture = generic_goods_red_bonus
+            modifier = {
+                consumer_goods_factor = -0.05
+            }
+        }
+
+        ARK_netherwart_farms = {
+            picture = generic_production_bonus
+            modifier = {
+                stability_factor = -0.05
+                consumer_goods_factor = -0.05
+            }
+        }
+
+        ARK_each_villager_has_sheep = {
+            modifier = {
+                stability_factor = 0.01
+            }
+        }
+
+        ARK_low_industry_2 = {
+            picture = POL_disjointed_industry
+            modifier = {
+                consumer_goods_factor = 0.1
+                production_speed_buildings_factor = -0.1
+            }
+        }
+
+        ARK_disfragmented_governement_1 = {
+            picture = gre_venerate_the_ancient_hellenes
+            modifier = {
+                stability_factor = -0.6
+            }
+        }
+
+        ARK_disfragmented_governement_2 = {
+            picture = gre_venerate_the_ancient_hellenes
+            modifier = {
+                stability_factor = -0.45
+            }
+        }
+
+        ARK_disfragmented_governement_3 = {
+            picture = gre_venerate_the_ancient_hellenes
+            modifier = {
+                stability_factor = -0.3
+            }
+        }
+
+        ARK_disfragmented_governement_4 = {
+            picture = gre_venerate_the_ancient_hellenes
+            modifier = {
+                stability_factor = -0.15
+            }
+        }
+
+        ARK_robbers_in_jakoo = {
+            picture = generic_spy_political
+            modifier = {
+                consumer_goods_factor = 0.1
+                stability_factor = -0.05
+            }
+        }
+
+        ARK_messy_army_1 = {
+            picture = chi_army_corruption
+            modifier = {
+                training_time_army_factor = 1
+                army_attack_factor = -0.5
+                army_defence_factor = -0.5
+            }
+        }
+
+        ARK_messy_army_2 = {
+            picture = chi_army_corruption2
+            modifier = {
+                training_time_army_factor = 0.8
+                army_attack_factor = -0.4
+                army_defence_factor = -0.4
+            }
+        }
+
+        ARK_messy_army_3 = {
+            picture = chi_army_corruption3
+            modifier = {
+                training_time_army_factor = 0.6
+                army_attack_factor = -0.3
+                army_defence_factor = -0.3
+            }
+        }
+
+        ARK_messy_army_4 = {
+            picture = chi_incompetent_officers
+            modifier = {
+                training_time_army_factor = 0.4
+                army_attack_factor = -0.2
+                army_defence_factor = -0.2
+            }
+        }
+
+        ARK_beacon_of_north = {
+            picture = generic_democratic_drift_bonus
+            modifier = {
+                stability_factor = 0.1
+                war_support_factor = 0.05
+                production_speed_buildings_factor = 0.1
+            }
+        }
+
+        ARK_desert_tactics = {
+            picture = CZE_planning_bonus
+            modifier = {
+                acclimatization_hot_climate_gain_factor = 0.5
+            }
+        }
+    }
+}

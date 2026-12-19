@@ -1,0 +1,30 @@
+
+state={
+	id=165
+	name="STATE_165"
+	history={
+		owner = WER
+		add_core_of = WER
+		add_core_of = RUM
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            #arms_factory = 1
+			10028 = {
+				naval_base = 5
+			}
+			10021 = {
+				naval_base = 5
+			}
+        }
+	}
+	provinces={
+		10017 10018 10019 10020 10021 10022 10023 10024 10025 10026 10027 10028 
+	}
+	buildings_max_level_factor=1.000
+    manpower=240000
+    state_category = town
+	resources = {
+        steel = 15
+    }
+}

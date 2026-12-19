@@ -1,0 +1,42 @@
+
+state={
+	id=29
+	name="STATE_29"
+
+	history={
+		victory_points = {
+			1376 17 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = NOY
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 2
+			air_base = 3
+			1718 = {
+				naval_base = 5
+
+			}
+			679 = {
+				naval_base = 7
+
+			}
+			1173 = {
+				naval_base = 3
+
+			}
+		}
+
+	}
+
+	provinces={
+		667 679 993 1173 1376 1428 1455 1491 1680 1718 1833 2110 3203 3212 3245 3253 
+	}
+	manpower=1580000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

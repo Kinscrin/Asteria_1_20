@@ -1,0 +1,55 @@
+#########################################################################
+# OPINION MODIFIERS
+#########################################################################
+# value
+# min_trust
+# max_trust
+# decay
+# months/years/days = timer
+# trade = yes/no
+
+
+opinion_modifiers = {
+	
+	net_informacii = {
+		value = -10
+		#trade = yes
+	}
+	
+	plohie_dip_otnoshenia = {
+		value = -20
+	}
+	
+	horoshie_dip_otnoshenia = {
+		value = 20
+	}
+	
+	horoshie_dip_otnoshenia_10 = {
+		value = 10
+	}
+	
+	plohoe_otnoshenie = {
+		value = -5
+	}
+	
+	nenevidit = {
+		value = -99
+	}
+	
+	blatit_piratov = {
+		value = -15
+	}
+	
+	ne_priznali = {
+		value = -20
+	}
+	
+	otkazalis_pomoch = {
+		value = -10
+	}
+	
+	torgovla_norm = {
+		value = 20
+		trade = yes
+	}
+}

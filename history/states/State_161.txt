@@ -1,0 +1,25 @@
+
+state={
+	id=161
+	name="STATE_161"
+	resources={
+		steel=15
+	}
+
+	history={
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+		}
+	}
+
+	provinces={
+		226 511 697 728 1023 1321 1333 1723 2059 2328 2431 2679 3359 3393 3406 
+	}
+	manpower=104000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

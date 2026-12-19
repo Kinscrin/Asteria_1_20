@@ -1,0 +1,26 @@
+
+state={
+	id=168
+	name="STATE_168"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = ANR
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		197 1019 1127 1563 1657 1852 1916 1984 2129 3353 3355 3375 3388 3389 
+	}
+	manpower=1440000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

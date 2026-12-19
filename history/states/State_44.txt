@@ -1,0 +1,36 @@
+
+state={
+	id=44
+	name="STATE_44"
+	resources={
+		tungsten=2.000
+		steel=10.000
+	}
+
+	history={
+		owner = UKA
+		add_core_of = UKA
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			268 = {
+				naval_base = 5
+
+			}
+			2686 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		268 512 673 897 1308 1673 1928 2076 2686 3039 
+	}
+	manpower=1178000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

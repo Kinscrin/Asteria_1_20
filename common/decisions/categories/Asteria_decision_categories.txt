@@ -1,0 +1,14 @@
+turin_category = {
+	icon = generic_propaganda
+
+	visible = {
+        tag = TUI
+	}
+}
+ussr_category = {
+	icon = generic_propaganda
+
+	visible = {
+        #tag = USR
+	}
+}

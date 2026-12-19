@@ -1,0 +1,24 @@
+
+state={
+	id=133
+	name="STATE_133"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = RMY
+		buildings = {
+			infrastructure = 1
+
+		}
+
+	}
+
+	provinces={
+		157 189 311 670 753 764 779 1070 1167 1195 1484 1514 1603 1632 1640 2061 2137 2223 2353 2463 2504 3160 3164 3193 3215 3236 
+	}
+	manpower=270000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

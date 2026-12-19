@@ -1,0 +1,45 @@
+leader_traits = {
+	yag_kharizmatichnyy_voyaka = {
+		random = no
+		army_attack_factor = 0.05
+		army_defence_factor = 0.05
+		consumer_goods_factor = 0.05
+		industrial_capacity_factory = 0.05
+		conscription_factor = 0.03
+	}
+	yag_adv_kinscrin = {
+		random = no
+		consumer_goods_factor = -0.15
+		industrial_capacity_factory = 0.05
+	}
+	yag_adv_sinister = {
+		random = no
+		political_power_gain = 0.75
+		stability_factor = 0.05
+		war_support_factor = -0.05
+		research_speed_factor = 0.05
+	}
+	yag_adv_maxplaginov = {
+		random = no
+		industrial_capacity_factory = 0.10
+		war_support_factor = 0.15
+	}
+	yag_adv_famos = {
+		random = no
+		war_support_factor = 0.25
+		stability_factor = -0.10
+	}
+	yag_adv_veldan = {
+		random = no
+		stability_factor = 0.05
+		political_power_gain = 0.75
+		war_support_factor = -0.05
+		research_speed_factor = 0.02
+	}
+	yag_adv_remez06 = {
+		random = no
+		production_speed_buildings_factor = 0.10
+		production_speed_infrastructure_factor = 0.10
+		consumer_goods_factor = -0.05
+	}
+}

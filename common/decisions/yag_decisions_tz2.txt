@@ -1,0 +1,95 @@
+yag_politics_category = {
+	yag_mission_bristol = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { has_idea = yag_vopros_bristolem }
+		days_mission_timeout = 100
+		is_good = no
+		selectable_mission = no
+		available = { always = no }
+		fire_only_once = yes
+		cancel_trigger = { NOT = { has_idea = yag_vopros_bristolem } }
+		cancel_effect = { }
+		timeout_effect = {
+			if = { limit = { has_idea = yag_vopros_bristolem NOT = { has_country_flag = yag_bristol_revolted } } yag_bristol_revolt = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	yag_mission_underground = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { NOT = { has_completed_focus = yag_peregovorysandegraundom } NOT = { has_country_flag = yag_underground_revolted } }
+		days_mission_timeout = 200
+		is_good = no
+		selectable_mission = no
+		available = { always = no }
+		fire_only_once = yes
+		cancel_trigger = { OR = { has_completed_focus = yag_peregovorysandegraundom has_country_flag = yag_underground_revolted } }
+		cancel_effect = { }
+		timeout_effect = {
+			if = { limit = { NOT = { has_completed_focus = yag_peregovorysandegraundom } NOT = { has_country_flag = yag_underground_revolted } } yag_underground_revolt = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	yag_mission_pavuk = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { NOT = { has_country_flag = yag_pavuk_war_started } }
+		days_mission_timeout = 200
+		is_good = no
+		selectable_mission = no
+		available = { always = no }
+		fire_only_once = yes
+		cancel_trigger = { has_country_flag = yag_pavuk_war_started }
+		cancel_effect = { }
+		timeout_effect = {
+			if = { limit = { NOT = { has_country_flag = yag_pavuk_war_started } } yag_pavuk_revolt = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+yag_politics_category = {
+	yag_remove_ug_stab = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { OR = { has_idea = yag_ug_1 has_idea = yag_ug_3 has_idea = yag_ug_5 has_idea = yag_ug_7 } }
+		cost = 30
+		days_remove = 60
+		remove_effect = {
+			if = { limit = { has_idea = yag_ug_1 } remove_ideas = yag_ug_1 }
+			if = { limit = { has_idea = yag_ug_3 } swap_ideas = { remove_idea = yag_ug_3 add_idea = yag_ug_2 } }
+			if = { limit = { has_idea = yag_ug_5 } swap_ideas = { remove_idea = yag_ug_5 add_idea = yag_ug_4 } }
+			if = { limit = { has_idea = yag_ug_7 } swap_ideas = { remove_idea = yag_ug_7 add_idea = yag_ug_6 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	yag_remove_ug_war = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { OR = { has_idea = yag_ug_2 has_idea = yag_ug_3 has_idea = yag_ug_6 has_idea = yag_ug_7 } }
+		cost = 30
+		days_remove = 60
+		remove_effect = {
+			if = { limit = { has_idea = yag_ug_2 } remove_ideas = yag_ug_2 }
+			if = { limit = { has_idea = yag_ug_3 } swap_ideas = { remove_idea = yag_ug_3 add_idea = yag_ug_1 } }
+			if = { limit = { has_idea = yag_ug_6 } swap_ideas = { remove_idea = yag_ug_6 add_idea = yag_ug_4 } }
+			if = { limit = { has_idea = yag_ug_7 } swap_ideas = { remove_idea = yag_ug_7 add_idea = yag_ug_5 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	yag_remove_ug_prod = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { OR = { has_idea = yag_ug_4 has_idea = yag_ug_5 has_idea = yag_ug_6 has_idea = yag_ug_7 } }
+		cost = 30
+		days_remove = 60
+		remove_effect = {
+			if = { limit = { has_idea = yag_ug_4 } remove_ideas = yag_ug_4 }
+			if = { limit = { has_idea = yag_ug_5 } swap_ideas = { remove_idea = yag_ug_5 add_idea = yag_ug_1 } }
+			if = { limit = { has_idea = yag_ug_6 } swap_ideas = { remove_idea = yag_ug_6 add_idea = yag_ug_2 } }
+			if = { limit = { has_idea = yag_ug_7 } swap_ideas = { remove_idea = yag_ug_7 add_idea = yag_ug_3 } }
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

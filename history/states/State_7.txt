@@ -1,0 +1,38 @@
+state={
+	id=7
+	name="STATE_7"
+	provinces={
+		352 367 666 765 837 1022 1247 1511 1530 1554 1572 1580 1635 1687 1689 1707 1829 2036 2132 2165 2292 2391 2499 2517 2520 2574 2693 2694 2695 2697 2698 2700 2701 2704 2706 2707 2708 2710 2711 2713 2714 2715 2716 2718 2719 2722 2723 2724 2725 2727 2728 2729 2730 2732 2733 2735 2738 2742 2744 2747 
+	}
+	history={
+		victory_points = { 2292 20 }
+		victory_points = { 666 25 }
+		owner = FIE
+		add_core_of = FIE
+		buildings = {
+            infrastructure = 4
+            #industrial_complex = 1
+            arms_factory = 1
+			air_base = 3
+			2747 = {
+                naval_base = 5
+            }
+			837 = {
+                naval_base = 5
+            }
+			2719 = {
+                naval_base = 10
+            }
+			2391 = {
+                naval_base = 5
+            }
+        }
+	}
+	buildings_max_level_factor=1.000
+    manpower=1402000
+    state_category = town
+	state_category = town
+	resources = {
+        tungsten = 58
+    }
+}

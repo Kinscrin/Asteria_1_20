@@ -1,0 +1,114 @@
+leader_traits = {
+	UNR_t_zucchini_fort = {
+		random = no
+		production_speed_bunker_factor = 0.20
+		production_speed_coastal_bunker_factor = 0.20
+		production_speed_anti_air_building_factor = 0.20
+	}
+	UNR_t_zucchini_fav = {
+		random = no
+		stability_factor = 0.10
+	}
+	UNR_t_maxim_industry = {
+		random = no
+		production_speed_infrastructure_factor = 0.10
+		production_speed_industrial_complex_factor = 0.10
+		production_speed_rail_way_factor = 0.10
+		production_speed_synthetic_refinery_factor = 0.10
+	}
+	UNR_t_maxim_executioner = {
+		random = no
+		non_core_manpower = 0.02
+	}
+	UNR_t_maxim_econ = {
+		random = no
+		production_factory_max_efficiency_factor = 0.05
+	}
+	UNR_t_maxim_fin = {
+		random = no
+		consumer_goods_factor = -0.05
+	}
+	UNR_t_dankor = {
+		random = no
+		production_speed_arms_factory_factor = 0.10
+		production_speed_dockyard_factor = 0.10
+		production_speed_fuel_silo_factor = 0.10
+	}
+	UNR_t_gaben = {
+		random = no
+		communism_drift = 0.10
+	}
+	UNR_t_arthas = {
+		random = no
+		democratic_drift = 0.10
+	}
+	UNR_t_degold = {
+		random = no
+		war_support_factor = 0.10
+		fascism_drift = 0.10
+	}
+	UNR_t_fireg = {
+		random = no
+		neutrality_drift = 0.10
+	}
+	UNR_t_gavari = {
+		random = no
+		political_power_factor = 0.15
+	}
+	UNR_t_ota = {
+		random = no
+		trade_opinion_factor = 0.20
+	}
+	UNR_t_histwar = {
+		random = no
+		research_speed_factor = 0.05
+		production_factory_max_efficiency_factor = 0.15
+		stability_factor = -0.05
+		political_power_factor = -0.10
+	}
+	UNR_t_praman = {
+		random = no
+		production_speed_buildings_factor = 0.10
+		industry_repair_factor = 0.10
+	}
+	UNR_t_senko_chief = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		army_org_factor = 0.05
+	}
+	UNR_t_fireg_hc = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		army_infantry_attack_factor = 0.05
+		army_infantry_defence_factor = 0.05
+	}
+	UNR_t_maxim_hc = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		supply_consumption_factor = -0.05
+	}
+	UNR_t_zucchini_hc = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		dig_in_speed_factor = 0.10
+	}
+	UNR_t_zucchini_navy = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		navy_org_factor = 0.05
+		naval_speed_factor = 0.05
+	}
+	UNR_t_gavari_air = {
+		random = no
+		sprite = 5
+		command_cap_increase = 10
+		experience_gain_air = 0.30
+		air_superiority_efficiency = 0.10
+		air_weather_penalty = -0.10
+	}
+}

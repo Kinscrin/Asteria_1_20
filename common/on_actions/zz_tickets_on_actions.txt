@@ -1,0 +1,11 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = NOV }
+				NOV = { add_ideas = { TK_NOV_first_prince TK_NOV_decline } }
+			}
+			if = { limit = { country_exists = TUI } TUI = { country_event = { id = asteria_tk.10 days = 60 random_days = 60 } } }
+		}
+	}
+}

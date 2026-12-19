@@ -1,0 +1,50 @@
+
+state={
+	id=134
+	name="STATE_134"
+	resources={
+		tungsten=4
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		victory_points = {
+			1924 20 
+		}
+		victory_points = {
+			2891 5 
+		}
+		victory_points = {
+			2867 2 
+		}
+		victory_points = {
+			2876 2 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 2
+			dockyard = 1
+			air_base = 3
+			2891 = {
+				naval_base = 5
+
+			}
+			1924 = {
+				naval_base = 5
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		218 962 1392 1858 1924 1988 1993 1995 2108 2276 2441 2478 2653 2867 2868 2876 2878 2882 2886 2887 2891 
+	}
+	manpower=3280000
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

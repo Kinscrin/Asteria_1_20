@@ -1,0 +1,227 @@
+add_namespace = hrodgar
+
+# Хродгарский замок
+country_event = {
+	id = hrodgar.1
+	title = hrodgar.1.t
+	desc = hrodgar.1.d
+	picture = usa_election_generic
+	
+	trigger = {
+		controls_province = 708
+		NOT = { has_idea = HRO_zamok_Hrodgar }
+	}
+
+	mean_time_to_happen = {
+        days = 5            
+    }
+
+	option = {
+		name = hrodgar.1.a
+		add_ideas = HRO_zamok_Hrodgar
+	}
+}
+
+# Деревня Простоквашино
+country_event = {
+	id = hrodgar.2
+	title = hrodgar.2.t
+	desc = hrodgar.2.d
+	picture = GFX_dom_prostocvashino
+	
+	fire_only_once = yes
+	
+	trigger = {
+		has_global_flag = NOK_cw_end
+		ROOT = { original_tag = NOK }
+		NOT = { country_exists = HRO }
+		ROOT = { controls_province = 3160 }
+	}
+
+	mean_time_to_happen = {
+        days = 15            
+    }
+	
+	immediate = {
+		hidden_effect = {
+			add_victory_points = {
+				province = 3160
+				value = 1
+			}
+		}
+	}
+	
+	option = {
+		name = hrodgar.2.a
+		111 = { add_manpower = -1500 }
+		133 = { add_manpower = 1500 }
+		add_victory_points = {
+			province = 3160
+			value = 4
+		}
+		set_province_name = {
+			id = 3160
+			name = "Простоквашино"
+		}
+		hidden_effect = { goto_province = 3160 }
+	}
+}
+
+# Хродгар просит помощи
+country_event = {
+	id = hrodgar.3
+	title = hrodgar.3.t
+	desc = hrodgar.3.d
+	picture = usa_election_generic
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hrodgar.3.a
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -350
+			producer = ROOT
+		}
+		add_manpower = -500
+		HRO = {	
+			set_country_flag = mnogo_pomoshi 
+			country_event = {
+				id = hrodgar.4
+				days = 10
+			} 
+		}
+		
+		ai_chance = {
+			base = 0
+			modifier = {
+				tag = YAG
+				add = 1
+			}
+			modifier = {
+				tag = ARK
+				is_historical_focus_on = yes
+				add = 2
+			}
+			modifier = { 
+				tag = HNR
+				is_historical_focus_on = yes
+				add = 2
+			}
+			modifier = { 
+				tag = KOT
+				is_historical_focus_on = no
+				add = 3
+			}
+		}
+	}
+	
+	option = {
+		name = hrodgar.3.b
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = -300
+			producer = ROOT
+		}
+		HRO = {
+			set_country_flag = malo_pomoshi 
+			country_event = {
+				id = hrodgar.4
+				days = 10
+			} 
+		}
+		
+		ai_chance = {
+			base = 0.2
+			modifier = {
+				tag = YAG
+				add = 1
+			}
+			modifier = { 
+				tag = KOT
+				add = 2
+			}
+			modifier = { 
+				tag = PIR
+				is_historical_focus_on = no
+				add = 2
+			}
+			modifier = { 
+				tag = UNR
+				is_historical_focus_on = no
+				add = 2
+			}
+			modifier = { 
+				tag = HNR
+				is_historical_focus_on = no
+				add = 3
+			}
+		}
+	}
+	
+	option = {
+		name = hrodgar.3.c
+		
+		ai_chance = {
+			base = 1
+			modifier = {
+				OR = {
+					tag = USS
+					tag = WER
+					tag = SEA
+					tag = ARK
+					tag = USR
+					tag = ERU
+					tag = UKA
+				}
+				add = 1
+			}
+			modifier = { 
+				tag = UNR
+				is_historical_focus_on = yes
+				add = 1
+			}
+			modifier = { 
+				tag = PIR
+				is_historical_focus_on = yes
+				add = 1
+			}
+		}
+	}
+}
+
+# Помощь оказали
+country_event = {
+	id = hrodgar.4
+	title = hrodgar.4.t
+	desc = hrodgar.4.d
+	picture = usa_election_generic
+	
+	is_triggered_only = yes
+
+	option = {
+		name = hrodgar.4.a
+		#log = "ALERT [PREV.PREV.GetName]: [FROM.GetTag]"
+		add_opinion_modifier = {
+			target = FROM
+			modifier = pomogli
+		}
+		if = {
+			limit = { has_country_flag = mnogo_pomoshi }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 350
+				producer = FROM
+			}
+			add_manpower = 500
+		}
+		if = {
+			limit = { has_country_flag = malo_pomoshi }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 300
+				producer = FROM
+			}
+		}
+	}
+}

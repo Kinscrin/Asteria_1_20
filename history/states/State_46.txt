@@ -1,0 +1,34 @@
+state={
+	id=46
+	name="STATE_46"
+	history={
+		owner = USS
+		add_core_of = USS
+		add_core_of = SWH
+		victory_points = { 687 40 }
+		victory_points = { 3118 10 }
+		buildings = {
+            infrastructure = 4
+            industrial_complex = 3
+            arms_factory = 2
+            dockyard = 1
+			air_base = 5
+			3118 = {
+                naval_base = 3
+            }
+			687 = {
+                naval_base = 6
+            }
+        }
+	}
+	resources={
+		tungsten=40.000
+	}
+	provinces={
+		132 341 562 687 701 715 978 1331 1884 1942 2079 3109 3118 10083 10084 10085 10086 10087 10088 10089 10090 10091 10092 10110 10111 10112 10113 10114 10115 10116 10117 10118 10119 10121 10122 10123 10145 10168 10243 
+	}
+	manpower=6400000
+	buildings_max_level_factor=1.000
+	state_category= large_city
+	local_supplies=0.000
+}

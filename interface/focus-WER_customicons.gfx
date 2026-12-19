@@ -1,0 +1,280 @@
+spriteTypes = {	
+
+	# WER
+	
+	SpriteType = {
+		name = "GFX_WER__four_week_plane"
+		texturefile = "gfx/interface/goals/GFX_WER__four_week_plane.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_A"
+		texturefile = "gfx/interface/goals/GFX_WER_A.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_B"
+		texturefile = "gfx/interface/goals/GFX_WER_B.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_eve_war"
+		texturefile = "gfx/interface/goals/GFX_WER_eve_war.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_ferm_narost"
+		texturefile = "gfx/interface/goals/GFX_WER_ferm_narost.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_korona_kalita"
+		texturefile = "gfx/interface/goals/GFX_WER_korona_kalita.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_MWF"
+		texturefile = "gfx/interface/goals/GFX_WER_MWF.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_one_front_one_line"
+		texturefile = "gfx/interface/goals/GFX_WER_one_front_one_line.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_panic_reich"
+		texturefile = "gfx/interface/goals/GFX_WER_panic_reich.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_sso"
+		texturefile = "gfx/interface/goals/GFX_WER_sso.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_tank"
+		texturefile = "gfx/interface/goals/GFX_WER_tank.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_three_capital"
+		texturefile = "gfx/interface/goals/GFX_WER_three_capital.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_uchenia_commandor"
+		texturefile = "gfx/interface/goals/GFX_WER_uchenia_commandor.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_urbanisation"
+		texturefile = "gfx/interface/goals/GFX_WER_urbanisation.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_VVS"
+		texturefile = "gfx/interface/goals/GFX_WER_VVS.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER-hse"
+		texturefile = "gfx/interface/goals/GFX_WER-hse.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_parlament"
+		texturefile = "gfx/interface/goals/GFX_WER_parlament.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_kabinet"
+		texturefile = "gfx/interface/goals/GFX_WER_kabinet.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_flot_comandor"
+		texturefile = "gfx/interface/goals/GFX_WER_flot_comandor.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_empire_reform"
+		texturefile = "gfx/interface/goals/GFX_WER_empire_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_chistki"
+		texturefile = "gfx/interface/goals/GFX_WER_chistki.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_china_gorod"
+		texturefile = "gfx/interface/goals/GFX_WER_china_gorod.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_mobilization_vragov"
+		texturefile = "gfx/interface/goals/GFX_WER_mobilization_vragov.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_may_rev"
+		texturefile = "gfx/interface/goals/GFX_WER_may_rev.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_sleva_napravo"
+		texturefile = "gfx/interface/goals/GFX_WER_sleva_napravo.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_chistki"
+		texturefile = "gfx/interface/goals/GFX_WER_chistki.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_vibori"
+		texturefile = "gfx/interface/goals/GFX_WER_vibori.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_gos_reform"
+		texturefile = "gfx/interface/goals/GFX_WER_gos_reform.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_flot_kommandor"
+		texturefile = "gfx/interface/goals/GFX_WER_flot_kommandor.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_stabilnost"
+		texturefile = "gfx/interface/goals/GFX_WER_stabilnost.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_garnizon"
+		texturefile = "gfx/interface/goals/GFX_WER_garnizon.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_fridrich"
+		texturefile = "gfx/interface/goals/GFX_WER_fridrich.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_rebels"
+		texturefile = "gfx/interface/goals/GFX_WER_rebels.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_smiritsia"
+		texturefile = "gfx/interface/goals/GFX_WER_smiritsia.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_napomnit"
+		texturefile = "gfx/interface/goals/GFX_WER_napomnit.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_status_kvo"
+		texturefile = "gfx/interface/goals/GFX_WER_status_kvo.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_kabinet"
+		texturefile = "gfx/interface/goals/GFX_WER_kabinet.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_crisis"
+		texturefile = "gfx/interface/goals/GFX_WER_crisis.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_war_soviet"
+		texturefile = "gfx/interface/goals/GFX_WER_war_soviet.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_kot"
+		texturefile = "gfx/interface/goals/GFX_WER_kot.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_day_i"
+		texturefile = "gfx/interface/goals/GFX_WER_day_i.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_nastuplenie"
+		texturefile = "gfx/interface/goals/GFX_WER_nastuplenie.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_reskazach"
+		texturefile = "gfx/interface/goals/GFX_WER_reskazach.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_holy_alliance"
+		texturefile = "gfx/interface/goals/GFX_WER_holy_alliance.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_podavit"
+		texturefile = "gfx/interface/goals/GFX_WER_podavit.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_nastuplenie_mandalor"
+		texturefile = "gfx/interface/goals/GFX_WER_nastuplenie_mandalor.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_arakin_operacia"
+		texturefile = "gfx/interface/goals/GFX_WER_arakin_operacia.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_paket"
+		texturefile = "gfx/interface/goals/GFX_WER_paket.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_tsar_soviet"
+		texturefile = "gfx/interface/goals/GFX_WER_tsar_soviet.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_levie"
+		texturefile = "gfx/interface/goals/GFX_WER_levie.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_kompromiss"
+		texturefile = "gfx/interface/goals/GFX_WER_kompromiss.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_democrat"
+		texturefile = "gfx/interface/goals/GFX_WER_democrat.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_4_nogi"
+		texturefile = "gfx/interface/goals/GFX_WER_4_nogi.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_pravie"
+		texturefile = "gfx/interface/goals/GFX_WER_pravie.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_defcon1"
+		texturefile = "gfx/interface/goals/GFX_WER_defcon1.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_natisk_krasnodar"
+		texturefile = "gfx/interface/goals/GFX_WER_natisk_krasnodar.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_romea"
+		texturefile = "gfx/interface/goals/GFX_WER_romea.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_vosstanovlenie"
+		texturefile = "gfx/interface/goals/GFX_WER_vosstanovlenie.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_prodat"
+		texturefile = "gfx/interface/goals/GFX_WER_prodat.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_podgotovka"
+		texturefile = "gfx/interface/goals/GFX_WER_podgotovka.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_last_day"
+		texturefile = "gfx/interface/goals/GFX_WER_last_day.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_slozhit"
+		texturefile = "gfx/interface/goals/GFX_WER_slozhit.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_podriv"
+		texturefile = "gfx/interface/goals/GFX_WER_podriv.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_gos_apparat"
+		texturefile = "gfx/interface/goals/GFX_WER_gos_apparat.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_razgrom"
+		texturefile = "gfx/interface/goals/GFX_WER_razgrom.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_first_brosok"
+		texturefile = "gfx/interface/goals/GFX_WER_first_brosok.dds"
+	}
+	SpriteType = {
+		name = "GFX_WER_two_week_plan"
+		texturefile = "gfx/interface/goals/GFX_WER_two_week_plan.dds"
+	}
+}
+
+	# Нас не сломит нужда,
+	# Не согнет нас беда,
+	# Рок капризный не властен над нами,-
+	# Никогда, никогда,
+	# Никогда! никогда!
+	# коммунары не будут рабами!!!

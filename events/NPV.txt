@@ -1,0 +1,24 @@
+add_namespace = NPV
+
+### Строберрийский Инцидент
+country_event = {
+	id = NPV.1
+	title = NPV.1.t
+	desc = NPV.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = NPV.1.a
+        add_political_power = -100
+		every_country = {
+			limit = {
+				is_in_faction_with = LIV
+				has_war_with = NOK
+			}
+			add_stability = -0.05
+			add_war_support = -0.1
+		}
+	}
+}

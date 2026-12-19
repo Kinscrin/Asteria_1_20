@@ -1,0 +1,4620 @@
+focus_tree = {
+	id = USS
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = USS
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 840 y = 780 } 
+	
+	#Возвращение Рори
+	focus = {
+		id = USS_vozvrashchenierori
+		icon = GFX_USS_vozvrashchenierori-675326
+		x = 25
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			country_event = USS.1
+		}
+	}
+	
+	#Боже, благослави Америку!
+	focus = {
+		id = USS_bozheblagoslaviameriku
+		icon = GFX_goal_unknown
+		x = 25
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = USS_provokaciyanagranice  } prerequisite = { focus = USS_zayavitoyuzhnyhterritoriyah  }
+	}
+
+	#Операция "Восход"
+	focus = {
+		id = USS_operaciyavoshod
+		icon = GFX_USS_operaciyavoshod-673515
+		x = 24
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = USS_vozvrashchenierori  }
+	}
+
+	#Козырь в рукаве
+	focus = {
+		id = USS_kozyrvrukave
+		icon = GFX_USS_kozyrvrukave-673505
+		x = 26
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = USS_vozvrashchenierori  }
+	}
+
+	#Make America Great again!
+	focus = {
+		id = USS_makeamericagreatagain
+		icon = GFX_USS_makeamericagreatagain-648687
+		x = 25
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = USS_vozvrashchenierori  }
+	}
+
+	#Эскалация конфликта
+	focus = {
+		id = USS_eskalaciyakonflikta
+		icon = GFX_goal_unknown
+		x = 25
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = USS_makeamericagreatagain  } prerequisite = { focus = USS_operaciyavoshod  } prerequisite = { focus = USS_kozyrvrukave  }
+	}
+
+	#Провокация на границе
+	focus = {
+		id = USS_provokaciyanagranice
+		icon = GFX_goal_unknown
+		x = 24
+		y = 4
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = USS_eskalaciyakonflikta  }
+	}
+
+	#Заявить о южных территориях
+	focus = {
+		id = USS_zayavitoyuzhnyhterritoriyah
+		icon = GFX_goal_unknown
+		x = 26
+		y = 4
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = USS_eskalaciyakonflikta  }
+	}
+
+
+	# ===== фокусы старого дерева США (USS_old), перенесены, чтобы были видны =====
+	focus = {
+		id = USS_Introduction1
+		icon = GFX_focus_ARG_defense_and_democracy
+		x = 31
+		y = 10
+		cost = 1
+		available = { date < 1937.6.1 }
+		#allow_branch = { date < 1937.8.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 360 }
+		completion_reward = {
+			country_event = { id = USS.2 days = 2 }
+		}
+	}
+	focus = {
+		id = USS_KritYume1
+		icon = GFX_focus_BRA_tribunal
+		x = 30
+		y = 12
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.3 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction1 }
+	}
+	focus = {
+		id = USS_KritVand1
+		icon = GFX_focus_BRA_tribunal
+		x = 31
+		y = 11
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.4 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction1  }
+	}
+	focus = {
+		id = USS_KritPetr1
+		icon = GFX_focus_BRA_tribunal
+		x = 32
+		y = 12
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.5 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction1  }
+	}
+	focus = {
+		id = USS_PreparationsForTheElections1
+		icon = GFX_focus_NOR_restore_public_trust_in_the_storting
+		x = 31
+		y = 13
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			country_event = { id = USS.6 days = 2 }
+		}
+		prerequisite = { focus = USS_KritYume1 } prerequisite = { focus = USS_KritVand1 } prerequisite = { focus = USS_KritPetr1 }
+	}
+	focus = {
+		id = USS_YumisElectionCampaign1
+		icon = GFX_focus_ARG_balancing_act
+		x = 30
+		y = 14
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.7 days = 2 }
+		}
+		prerequisite = { focus = USS_PreparationsForTheElections1 }
+	}
+	focus = {
+		id = USS_WandsElectionCampaign1
+		icon = GFX_focus_ARG_balancing_act
+		x = 32
+		y = 14
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.8 days = 2 }
+		}
+		prerequisite = { focus = USS_PreparationsForTheElections1 }
+	}
+	focus = {
+		id = USS_bozheblagoslaviameriku1
+		icon = GFX_focus_NOR_restore_public_trust_in_the_storting
+		x = 31
+		y = 15
+		cost = 1
+		available = { date < 1937.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			country_event = { id = USS.9 days = 2 }
+			#Юми 50, Ванд 30, Пётр1 20
+		}
+		prerequisite = { focus = USS_YumisElectionCampaign1 } prerequisite = { focus = USS_WandsElectionCampaign1 }
+	}
+	focus = {
+		id = USS_Introduction2
+		icon = GFX_focus_ARG_defense_and_democracy
+		x = 36
+		y = 10
+		cost = 1
+		available = {
+			date > 1937.8.1
+ date > 1937.8.1 date < 1940.6.1 }
+
+		search_filters = {  }
+		ai_will_do = { factor = 360 }
+		completion_reward = {
+			country_event = { id = USS.2 days = 2 }
+		}
+	}
+	focus = {
+		id = USS_KritYume2
+		icon = GFX_focus_BRA_tribunal
+		x = 35
+		y = 12
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.3 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction2 }
+	}
+	focus = {
+		id = USS_KritVand2
+		icon = GFX_focus_BRA_tribunal
+		x = 36
+		y = 11
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.4 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction2  }
+	}
+	focus = {
+		id = USS_KritPetr2
+		icon = GFX_focus_BRA_tribunal
+		x = 37
+		y = 12
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			country_event = { id = USS.5 days = 2 }
+		}
+		prerequisite = { focus = USS_Introduction2  }
+	}
+	focus = {
+		id = USS_PreparationsForTheElections2
+		icon = GFX_focus_NOR_restore_public_trust_in_the_storting
+		x = 36
+		y = 13
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			country_event = { id = USS.6 days = 2 }
+		}
+		prerequisite = { focus = USS_KritYume2 } prerequisite = { focus = USS_KritVand2 } prerequisite = { focus = USS_KritPetr2 }
+	}
+	focus = {
+		id = USS_YumisElectionCampaign2
+		icon = GFX_focus_ARG_balancing_act
+		x = 35
+		y = 14
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			country_event = { id = USS.7 days = 2 }
+		}
+		prerequisite = { focus = USS_PreparationsForTheElections2 }
+	}
+	focus = {
+		id = USS_WandsElectionCampaign2
+		icon = GFX_focus_ARG_balancing_act
+		x = 37
+		y = 14
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			country_event = { id = USS.8 days = 2 }
+		}
+		prerequisite = { focus = USS_PreparationsForTheElections2 }
+	}
+	focus = {
+		id = USS_bozheblagoslaviameriku2
+		icon = GFX_focus_NOR_restore_public_trust_in_the_storting
+		x = 36
+		y = 15
+		cost = 1
+		available = { date < 1940.6.1 }
+		search_filters = {  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			country_event = { id = USS.9 days = 2 }
+			#Юми 50, Ванд 30, Пётр1 20
+		}
+		prerequisite = { focus = USS_YumisElectionCampaign2 } prerequisite = { focus = USS_WandsElectionCampaign2 }
+	}
+	focus = {
+		id = USS_diplomatiyainauchnyerazrabotki
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 20
+		y = 10
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = USS_NortKind
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 19	
+		y = 11
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_ukrepitgranicussk
+		icon = GFX_goal_generic_construct_military
+		x = 19
+		y = 12
+		cost = 15
+		search_filters = {  }
+		ai_will_do = { factor = 1 }
+		prerequisite = { focus = USS_NortKind  }
+		ai_will_do = {
+			factor = 5
+		}
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 50
+			52 = {
+				add_building_construction = {
+					type = bunker
+					level = 2
+					province = 192
+				}
+				add_building_construction = {
+					type = bunker
+					level = 2
+			        province = 1083
+				}
+				add_building_construction = {
+					type = bunker
+			       	province = 1300
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			       	province = 17
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        province = 1608
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        province = 650
+					level = 2
+				}
+			}
+			47 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 349
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1143
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1092
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 360
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 922
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1726
+					level = 2
+				}
+			}
+			49 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 39
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1642
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1084
+					level = 2
+				}
+			}
+			46 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 701
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 132
+					level = 2
+				}
+			}
+			#targeted_modifier = {
+			#	tag = NOK
+			#		attack_bonus_against = 0.5
+			#		defense_bonus_against = 0.3
+			#}
+		}
+	}
+	focus = {
+		id = USS_Kototci
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 23
+		y = 11
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_ukrepitgranicuskotocizmom
+		icon = GFX_goal_generic_construct_military
+		x = 23
+		y = 12
+		cost = 10
+		search_filters = {  }
+		ai_will_do = { factor = 1 }
+		prerequisite = { focus = USS_Kototci  }
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 50
+			51 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 454
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 383
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 502
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1597
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 950
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3227
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1493
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1188
+					level = 2
+				}
+			}
+			#targeted_modifier = {
+			#	tag = KOT
+			#		attack_bonus_against = 0.5
+			#		defense_bonus_against = 0.3
+			#}
+		}
+	}
+	focus = {
+		id = USS_Yagodania
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 21
+		y = 11
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_ukrepitgranicusukrainoy
+		icon = GFX_goal_generic_construct_military
+		x = 21
+		y = 12
+		cost = 10
+		search_filters = {  }
+		prerequisite = { focus = USS_Yagodania  }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 50
+			52 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 192
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1170
+					level = 2
+				}
+			}
+			195 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 3045
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 483
+					level = 2
+				}
+			}
+			194 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 194
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2451
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 925
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2496
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 220
+					level = 2
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_USSR
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 25
+		y = 11
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_TheyKidnapPeople
+		icon = GFX_focus_usa_honor_the_confederacy
+		x = 25
+		y = 12
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			#Нота протеста
+		}
+		prerequisite = { focus = USS_USSR }
+	}
+	focus = {
+		id = USS_druzyavsilende
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		x = 20
+		y = 13
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_NuclearDevelopment
+		icon = GFX_focus_generic_nuclear_development
+		x = 20
+		y = 14
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			#Совместное ускорение ядерных иследований
+		}
+		prerequisite = { focus = USS_druzyavsilende }
+	}
+	focus = {
+		id = USS_Finl
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		x = 22
+		y = 13
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_Vertland
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		x = 24
+		y = 13
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_Arakin
+		icon = GFX_focus_BRA_reach_out_to_military_dem
+		x = 26
+		y = 13
+		cost = 5
+		search_filters = {  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 100
+		}
+		prerequisite = { focus = USS_diplomatiyainauchnyerazrabotki }
+	}
+	focus = {
+		id = USS_drakulprihoditnapomoshch
+		icon = GFX_focus_ARG_keep_it_in_the_party
+		x = 20
+		y = 16
+		cost = 1
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		ai_will_do = { factor = 400 }
+		completion_reward = {
+			add_stability = 0.01
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_razmyshleniyayumi
+		icon = GFX_focus_eng_decolonization
+		x = 20
+		y = 17
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = {  }
+		ai_will_do = { factor = 400 }
+		prerequisite = { focus = USS_drakulprihoditnapomoshch }
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.02
+			}
+			add_ideas = USS_YumisPatriotism
+		}
+	}
+	focus = {
+		id = USS_podnyatieekonomiki
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		x = 14
+		y = 18
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = {  }
+		ai_will_do = { factor = 320 }
+		prerequisite = { focus = USS_razmyshleniyayumi }
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 25
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_polyanarostavkazhdoyderevne
+		icon = GFX_focus_CHL_focus_on_cattle_and_wool
+		x = 13
+		y = 19
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } } }
+		search_filters = {  }
+		prerequisite = { focus = USS_podnyatieekonomiki  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = USS_traktorydlyapoleynarostakazhdoyderevne
+		icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
+		x = 13
+		y = 20
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } } }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_polyanarostavkazhdoyderevne  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 100
+			add_manpower = 1000
+		}
+	}
+	focus = {
+		id = USS_naloginaprodazhunarosta
+		icon = GFX_focus_fra_devalue_the_franc
+		x = 13
+		y = 21
+		cost = 2
+		available = { has_government = democratic  NOT = { has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } } }
+		search_filters = {  }
+		prerequisite = { focus = USS_traktorydlyapoleynarostakazhdoyderevne }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 150
+			add_ideas = USS_SelfSufficiencyOfThePopulation
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_Ek1
+		icon = GFX_focus_ITA_devaluate_the_lire
+		x = 15
+		y = 19
+		cost = 2
+		available = { has_government = democratic has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } }
+		search_filters = {  }
+		prerequisite = { focus = USS_podnyatieekonomiki }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = -0.01
+			add_political_power = 50
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_Ek2
+		icon = GFX_focus_generic_reorient_production
+		x = 15
+		y = 20
+		cost = 5
+		available = { has_government = democratic has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_Ek1 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = -0.01
+			add_political_power = -100
+
+			50 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			56 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory 
+					level = 1
+					instant_build = yes
+				}
+
+			}
+			46 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory 
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = USS_Ek3
+		icon = GFX_focus_BRA_ethical_internationalism
+		x = 15
+		y = 21
+		cost = 2
+		available = { has_government = democratic has_country_leader = { ruling_only = yes name = "Клаус Дрезднер" } }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_Ek2 }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			add_stability = 0.01
+			add_manpower = 13000
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_povsemestnoedobrovolnoprinuditelnoerazvitieregionov
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 7
+		y = 18
+		cost = 10
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razmyshleniyayumi  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			47 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			49 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			48 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			46 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			52 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			53 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			56 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			42 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			55 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			50 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			54 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			51 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			195 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			222 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			223 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = USS_sibir
+		icon = GFX_goal_tfv_can_compromise_with_quebec
+		x = 3
+		y = 19
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_povsemestnoedobrovolnoprinuditelnoerazvitieregionov }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 50
+			add_manpower = 1000
+		}
+	}
+	focus = {
+		id = USS_neapolkulturnayastolicassha
+		icon = GFX_focus_spa_save_the_alcazar
+		x = 3
+		y = 20
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_sibir  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = USS_podderzhatinvesticiivarhitekturuirealizaciyuplanirovkigoroda
+		icon = GFX_goal_generic_position_armies
+		x = 3
+		y = 21
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_neapolkulturnayastolicassha  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvograzhdanskoypromyshlennostineapolyai
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 3
+		y = 22
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_podderzhatinvesticiivarhitekturuirealizaciyuplanirovkigoroda  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvograzhdanskoypromyshlennostineapolyaii
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 3
+		y = 23
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvograzhdanskoypromyshlennostineapolyai  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvovoennoypromyshlennostineapolyai
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 5
+		y = 22
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_podderzhatinvesticiivarhitekturuirealizaciyuplanirovkigoroda  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvovoennoypromyshlennostineapolyaii
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 5
+		y = 23
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvovoennoypromyshlennostineapolyai  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+					set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_vashington
+		icon = GFX_focus_spa_the_spanish_miracle
+		x = 7
+		y = 19
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_povsemestnoedobrovolnoprinuditelnoerazvitieregionov  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = USS_sponsirovatsozdanienovogonii
+		icon = GFX_focus_research
+		x = 5
+		y = 20
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_vashington  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			add_political_power = 25
+			add_research_slot = 1
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = radar_tech
+			}
+			add_tech_bonus = {
+			    bonus = 0.7
+			    uses = 2
+			    category = industry
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 2
+			    category = electronics
+			}
+		}
+	}
+	focus = {
+		id = USS_vashingtongorodvozmozhnostey
+		icon = GFX_focus_mex_privatisation
+		x = 7
+		y = 20
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_vashington  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			add_ideas = USS_TheUSAIsACountryOfOpportunity
+		}
+	}
+	focus = {
+		id = USS_proektpravitelstvennogobunkera
+		icon = GFX_goal_generic_fortify_city
+		x = 7
+		y = 21
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_vashingtongorodvozmozhnostey  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			46 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 687
+					level = 3
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_proektpravitelstvennogobunkeraii
+		icon = GFX_goal_generic_construct_military
+		x = 7
+		y = 22
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_proektpravitelstvennogobunkera  }
+		ai_will_do = { factor = 7 }
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 100
+			46 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 341
+					level = 2
+			
+			        	type = bunker
+			        	province = 3118
+					level = 2
+			
+			        	type = bunker
+			        	province = 2079
+					level = 2
+			
+			        	type = bunker
+			        	province = 562
+					level = 2
+			
+			        	type = bunker
+			        	province = 1325
+					level = 2
+			
+			        	type = bunker
+			        	province = 132
+					level = 2
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvooboronitelnoyliniii
+		icon = GFX_goal_generic_construct_military
+		x = 7
+		y = 23
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_proektpravitelstvennogobunkeraii  }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = 0.02
+			46 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 1884
+					level = 2
+			
+					type = bunker
+			        	province = 1942
+					level = 2
+				}
+			}
+			48 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 404
+					level = 2
+			
+					type = bunker
+			        	province = 269
+					level = 2
+			
+					type = bunker
+			        	province = 2280
+					level = 2
+				}
+			} 
+		}
+	}
+	focus = {
+		id = USS_stroitelstvooboronitelnoyliniiii
+		icon = GFX_goal_generic_construct_military
+		x = 7
+		y = 24
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvooboronitelnoyliniii  }
+		ai_will_do = { factor = 2 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 150
+			46 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 1884
+					level = 3
+			
+					type = bunker
+			        	province = 1942
+					level = 3
+				}
+			}
+			48 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 404
+					level = 2
+			
+					type = bunker
+			        	province = 269
+					level = 3
+			
+					type = bunker
+			        	province = 2280
+					level = 3
+				}
+			} 
+		}
+	}
+	focus = {
+		id = USS_stroitelstvograzhdanskoypromyshlennostivashingtonai
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 9
+		y = 21
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_vashingtongorodvozmozhnostey  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			46 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvograzhdanskoypromyshlennostivashingtonaii
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 9
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvograzhdanskoypromyshlennostivashingtonai  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			46 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvovoennoypromyshlennostivashingtonai
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9
+		y = 23
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvograzhdanskoypromyshlennostivashingtonaii  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			46 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvovoennoypromyshlennostivashingtonaii
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 9
+		y = 24
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelstvovoennoypromyshlennostivashingtonai  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			46 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_chechnya
+		icon = GFX_focus_spa_the_war_of_vengeance
+		x = 11
+		y = 19
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_povsemestnoedobrovolnoprinuditelnoerazvitieregionov  }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.01
+		}
+	}
+	focus = {
+		id = USS_razvitiegrazhdanskoypromyshlennostichechnii
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 11
+		y = 21
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_chechnya }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_razvitiegrazhdanskoypromyshlennostichechniii
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 11
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razvitiegrazhdanskoypromyshlennostichechnii }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_razvitievoennoypromyshlennostichechnii
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 11
+		y = 23
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razvitiegrazhdanskoypromyshlennostichechniii }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_razvitievoennoypromyshlennostichechniii
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 11
+		y = 24
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razvitievoennoypromyshlennostichechnii }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_vkolonnadiversantovpredateleyrazvedchikovidemonovipublichnyerasstrelykonservatorov
+		icon = GFX_focus_AST_never_gallipoli
+		x = 20
+		y = 18
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_razmyshleniyayumi }
+		available = { congress_high_support_trigger = yes }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_stability = -0.03
+			add_popularity = {
+			    ideology = neutrality
+			    popularity = 0.04
+			}
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_manevrydrakula
+		icon = GFX_focus_generic_secret_service_agency
+		x = 20
+		y = 20
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_nachalovelikogodela focus = USS_DemocraticTransformations }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = USS_sponsirovaniezhd
+		icon = GFX_focus_generic_railroad
+		x = 20
+		y = 21
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_manevrydrakula }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			53 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			52 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			195 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			222 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_podderzhkasibirioruzhiem
+		icon = GFX_focus_generic_military_industry
+		x = 20
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_sponsirovaniezhd  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			195 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			53 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+				producer = USS
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 250
+				producer = USS
+			}
+		}
+	}
+	focus = {
+		id = USS_nachalovelikogodela
+		icon = GFX_focus_generic_join_comintern
+		x = 18
+		y = 19
+		cost = 5
+		available = { has_government = democratic FLX_Lusse = { is_hired_as_advisor = yes } }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_vkolonnadiversantovpredateleyrazvedchikovidemonovipublichnyerasstrelykonservatorov  }
+		mutually_exclusive = { focus = USS_DemocraticTransformations }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_ideas = USS_DEMONS_LED_BY_FOREIGN_INTELLIGENCE 		#назови идею 'ДЕМОНЫ ВЕДОМЫЕ ИНОСТРАННОЙ РАЗВЕДКОЙ'
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = USS_fortlyuss
+		icon = GFX_USS_fortlyuss-422
+		x = 18
+		y = 20
+		cost = 7
+		available = { has_government = democratic FLX_Lusse = { is_hired_as_advisor = yes } }
+		#allow_branch = { has_government = democratic FLX_Lusse = { is_hired_as_advisor = yes } }
+		search_filters = {  }
+		prerequisite = { focus = USS_nachalovelikogodela  }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = USS_otmenavsehzakonovsshanaterritoriifortalyuks
+		icon = GFX_USS_otmenavsehzakonovsshanaterritoriifortalyuks-270
+		x = 18
+		y = 22
+		cost = 10
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_fortlyuss  }
+		completion_reward = {
+			remove_ideas = USS_DEMONS_LED_BY_FOREIGN_INTELLIGENCE
+			add_political_power = 100
+			add_manpower = -55
+		}
+	}
+	focus = {
+		id = USS_ezotericheskiylyuksizm
+		icon = GFX_goal_generic_war_with_comintern
+		x = 15
+		y = 23
+		cost = 5
+		search_filters = {  }
+		prerequisite = { focus = USS_otmenavsehzakonovsshanaterritoriifortalyuks  }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 300
+			#party_popularity_stability_factor = 0.1
+		}
+	}
+	focus = {
+		id = USS_pokloneniegoramfortalyuks
+		icon = GFX_focus_GRE_a_land_of_mountains
+		x = 15
+		y = 24
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_ezotericheskiylyuksizm  }
+		ai_will_do = { factor = 50 }
+		completion_reward = {
+			add_political_power = -50
+			#weekly_manpower = -100
+			add_manpower = -2345
+		}
+	}
+	focus = {
+		id = USS_malyepublichnyezhertvoprinosheniyavoimya55usopshih
+		icon = GFX_focus_AUS_osterreichische_gebirgsjager
+		x = 15
+		y = 25
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_pokloneniegoramfortalyuks  }
+		completion_reward = {
+			#weekly_manpower = -150
+			add_political_power = 50
+			add_stability = 0.02
+			add_manpower = -3678
+			#political_power_gain = 0.02
+		}
+	}
+	focus = {
+		id = USS_stroitelnyyplanb1
+		icon = GFX_focus_generic_military_industry
+		x = 17
+		y = 23
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_otmenavsehzakonovsshanaterritoriifortalyuks  }
+		completion_reward = {
+			52 = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = arms_factory
+					level = 7
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_nacionalizaciyavsegoimushchestvanaseleniyafortalyuks
+		icon = GFX_focus_SWE_rations
+		x = 17
+		y = 24
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_stroitelnyyplanb1  }
+		completion_reward = {
+			add_political_power = -300
+			add_manpower = -1000
+			52 = {
+				add_extra_state_shared_building_slots = 2
+			}
+			#party_popularity_stability_factor = 0.05
+		}
+	}
+	focus = {
+		id = USS_stroitelnyyplanb2
+		icon = GFX_focus_GER_ascension_of_speer
+		x = 17
+		y = 25	
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_nacionalizaciyavsegoimushchestvanaseleniyafortalyuks  }
+		completion_reward = {
+			52 = {
+				add_extra_state_shared_building_slots = 7
+				add_building_construction = {
+					type = industrial_complex
+					level = 7
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_zaklyuchyonnyemigranty
+		icon = GFX_focus_generic_workers
+		x = 19
+		y = 23
+		cost = 5
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_otmenavsehzakonovsshanaterritoriifortalyuks  }
+		completion_reward = {
+			add_stability = -0.20	
+			add_manpower = 11234
+			52 = {
+				add_manpower = 150546
+			}
+			add_ideas = USS_PossibleInAgents    #назови идею 'Возможные Ин Агенты'
+		}
+	}
+	focus = {
+		id = USS_stroitelnyyplana1
+		icon = GFX_focus_generic_mountain_fortification
+		x = 19
+		y = 24
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_zaklyuchyonnyemigranty  }
+		completion_reward = {
+			52 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 746
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2403
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1170
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 572
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 192
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1083
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2008
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1300
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3030
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3040
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1608
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 691
+					level = 1
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 650
+					level = 1
+				}
+			} 
+		}
+	}
+	focus = {
+		id = USS_stroitelnyyplana2
+		icon = GFX_focus_generic_mountain_fortification
+		x = 19
+		y = 25
+		cost = 15
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelnyyplana1  }
+		completion_reward = {
+			52 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 746
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2403
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1170
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 572
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 192
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1083
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2008
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1300
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3030
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3040
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1608
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 691
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 650
+					level = 2
+				}
+			} 
+		}
+	}
+	focus = {
+		id = USS_stroitelnyyplanv1
+		icon = GFX_goal_generic_construct_military
+		x = 18
+		y = 26
+		cost = 15
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_stroitelnyyplana2  } prerequisite = { focus = USS_stroitelnyyplanb2  }
+		completion_reward = {
+			52 = {
+				add_building_construction = {
+					type = bunker
+			        	province = 746
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2403
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1170
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 572
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 192
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1083
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 2008
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1300
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3030
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 3040
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 1608
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 691
+					level = 2
+				}
+				add_building_construction = {
+					type = bunker
+			        	province = 650
+					level = 2
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformations
+		icon = GFX_focus_SWE_refuge_from_war
+		x = 22
+		y = 19
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		available = { congress_high_support_trigger = yes }
+		prerequisite = { focus = USS_vkolonnadiversantovpredateleyrazvedchikovidemonovipublichnyerasstrelykonservatorov }
+		mutually_exclusive = { focus = USS_nachalovelikogodela }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_stability = 0.01
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+			add_popularity = {
+			    ideology = communism
+			    popularity = -0.05
+			}
+		}
+	}
+	focus = {
+		id = USS_DemCongress
+		icon = GFX_focus_usa_recruit_the_free_corps
+		x = 22
+		y = 20
+		cost = 5
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		available = { congress_high_support_trigger = yes }
+		prerequisite = { focus = USS_DemocraticTransformations }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = USS_DemCongress2
+		icon = GFX_focus_ARG_strengthening_the_concordancia
+		x = 22
+		y = 22
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		available = { congress_low_support_trigger = yes }
+		prerequisite = { focus = USS_DemCongress }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress3
+		icon = GFX_goal_continuous_boost_freedom
+		x = 21
+		y = 23
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.03
+			USS_senate_medium_opposition = yes
+			USS_house_medium_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress4
+		icon = GFX_goal_continuous_increase_nu
+		x = 21
+		y = 24
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.01
+			retire_character = USS_Peter1
+			add_popularity = {
+			    ideology = fascism
+			    popularity = -0.05
+			}
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress5
+		icon = GFX_goal_continuous_def_against_influence
+		x = 21
+		y = 25
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress4 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			USS_senate_small_support = yes
+			USS_house_medium_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress6
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 23
+		y = 23
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_popularity = {
+			    ideology = democratic
+			    popularity = 0.05
+			}
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress7
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 23
+		y = 24
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress6 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_popularity = {
+			    ideology = democratic
+			    popularity = 0.05
+			}
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress8
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 23
+		y = 25
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemCongress7 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_popularity = {
+			    ideology = democratic
+			    popularity = 0.05
+			}
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemCongress12
+		icon = GFX_focus_usa_voter_registration_act
+		x = 22
+		y = 26
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		available = { congress_high_support_trigger = yes }
+		prerequisite = { focus = USS_DemCongress5 focus = USS_DemCongress8 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+				long_name = USS_democratic_partyEA_long
+				name = USS_democratic_partyEA
+			}
+			add_popularity = {
+			    ideology = democratic
+			    popularity = 0.1
+			}
+		}
+	}
+	focus = {
+		id = USS_DemCongress13
+		icon = GFX_focus_wonderweapons
+		x = 25
+		y = 27
+		cost = 5
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		available = { congress_high_support_trigger = yes }
+		prerequisite = { focus = USS_DemCongress12 }
+		prerequisite = { focus = USS_razgormpovstancev }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USS_sozdaniearsenalasderzhivaniyaotvneshneyagressii
+		icon = GFX_focus_wonderweapons
+		x = 17
+		y = 27
+		cost = 33
+		search_filters = {  }
+
+		#available = {
+		#	has_focus_complete = USS_druzyavsilende
+		#	создай как условие просто, что технология ядерной бомбы изучена
+		#}
+		#completion_reward = {
+		#	add_nuclear_bombs = 300
+		#	посмотри через один фокус куда они пойдут, если есть вопросы серьезные
+		#}
+		#prerequisite = { focus =  }
+		available = {
+			has_government = communism
+		}
+	}
+	focus = {
+		id = USS_nacionalizaciyavsegoimushchestvauvsegonaseleniyastrany
+		icon = GFX_focus_spr_crush_the_revolution
+		x = 17
+		y = 28
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		prerequisite = { focus = USS_sozdaniearsenalasderzhivaniyaotvneshneyagressii  }
+		completion_reward = {
+			52 = {
+				add_manpower = -25000
+				add_extra_state_shared_building_slots = 3
+			}
+			47 = {
+				add_manpower = -50000
+				add_extra_state_shared_building_slots = 3
+			}
+			49 = {
+				add_manpower = -200000
+				add_extra_state_shared_building_slots = 6
+			}
+			48 = {
+				add_manpower = -100000
+				add_extra_state_shared_building_slots = 4
+			}
+			46 = {
+				add_manpower = -200000
+				add_extra_state_shared_building_slots = 6
+			}
+			51 = {
+				add_manpower = -25000
+				add_extra_state_shared_building_slots = 3
+			}
+			54 = {
+				add_manpower = -40000
+				add_extra_state_shared_building_slots = 3
+			}
+			55 = {
+				add_manpower = -50000
+				add_extra_state_shared_building_slots = 4
+			}
+			50 = {
+				add_manpower = -35000
+				add_extra_state_shared_building_slots = 3
+			}
+			56 = {
+				add_manpower = -100000
+				add_extra_state_shared_building_slots = 4
+			}
+			42 = {
+				add_manpower = -50000
+				add_extra_state_shared_building_slots = 4
+			}
+			53 = {
+				add_manpower = -120000
+				add_extra_state_shared_building_slots = 4
+			}
+			add_political_power = -1000
+			add_stability = -0.80
+			add_ideas = USS_FightingMassRiots		#назови идею 'Борьба с массовыми беспорядками'
+		}
+		available = {
+			has_government = communism
+		}
+	}
+	focus = {
+		id = USS_okonchatelnoeistinnomirnoeipozitivnoepodavlenienedovolstvakapitalistov
+		icon = GFX_goal_generic_improve_relations
+		x = 17
+		y = 29
+		cost = 22
+		search_filters = { FOCUS_FILTER_MANPOWER }
+
+		prerequisite = { focus = USS_nacionalizaciyavsegoimushchestvauvsegonaseleniyastrany  }
+		available = {
+			has_government = communism
+
+			#создай переменную-условие "Мирные намерения", которая будет check ядерный арсенал, если  его значение < 275 ,то тогда значение этой переменной false и фокус не может выполнится, а если > 275, то тогда true и фокус может выполнится только пж не показывай что это ядерные бомбы чекает пжппж, ну ты кодер, надеюсь меня понял...
+		}
+		completion_reward = {
+			#пжпж если можешь не указывай конкретно здесь КАКИЕ ПОСЛЕДСТВИЯ БУДУТ при выполнении этого фокуса (я про часть связанную с ядеркой и небольшим уменьшением населения, остальное можешь указывать)
+			
+			#вот это на видном месте, пусть будет
+			#add_political_power = 500
+			#add_manpower = 50000
+			#add_stability = 0.1
+			
+			#А ЭТО скрой от глаз обязательно! (ну если не сложно)
+			#launch_nuke = {
+			#	Пиздец их дохуя было
+			#}
+		}
+	}
+	focus = {
+		id = USS_schastlivayazhizn
+		icon = GFX_USS_schastlivayazhizn-426
+		x = 17
+		y = 30
+		cost = 22
+		search_filters = {  }
+
+		prerequisite = { focus = USS_okonchatelnoeistinnomirnoeipozitivnoepodavlenienedovolstvakapitalistov  }
+		completion_reward = {
+			#add_stability = 0.20
+			#add_popularity = {
+			#    ideology = communism
+			#    popularity = 1.0
+			#}
+			#add_ideas = USS_MassRepressions     #назови идею 'Массовые репрессии'  
+			#add_ideas = USS_TheTriumphOfEsotericLuxism        #назови идею 'Торжество Эзотерического Люксизма'
+			
+			#назови идею 'Борьба с массовыми беспорядками'
+			#remove_ideas = USS_FightingMassRiots	#убери эту национальную идею, которую я писал выше
+			#remove_ideas = USS_PossibleInAgents		#и убери 'СОВЕРШЕННО НЕ ВЫЗЫВАЮЩИЕ ПОДОЗРЕНИЯ БРЕВНА?' на Заключенных-мигрантах
+			
+			#нужно поменять название страны на 'Эзотериколюксистское покаяние пред Великим Вождем Юми'
+			#нужно поменять флаг...(сделать флаг позже) обязательно сделать иконку....(позже...) сменить идеологию (позже расписать и все связанное прикрепить...)
+		}
+		available = {
+			has_government = communism
+		}
+	}
+	focus = {
+		id = USS_ukrepleniepoziciy
+		icon = GFX_USS_ukrepleniepoziciy-262024
+		x = 31
+		y = 18
+		cost = 1
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		available = {
+			congress_medium_support_trigger = yes
+		}
+		ai_will_do = { factor = 320 }
+		prerequisite = { focus = USS_razmyshleniyayumi }
+		completion_reward = {
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = USS_fbr
+		icon = GFX_goal_generic_defence
+		x = 28
+		y = 19
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_ukrepleniepoziciy  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_ideas = USS_TheFBIisOnGuard       #назови идею 'ФБР на страже'
+			custom_effect_tooltip = UsPropusk
+			add_stability = 0.03
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+		available = {
+			congress_high_support_trigger = yes
+		}
+	}
+	focus = {
+		id = USS_oblavynakongressmenov
+		icon = GFX_focus_FIN_parmis_devils
+		x = 28
+		y = 20
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformations focus = USS_nachalovelikogodela}
+		prerequisite = { focus = USS_fbr }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = USS_TheFBIisOnGuard
+				add_idea = USS_TheFBIisOnGuard2
+			}
+			add_political_power = -75
+			add_stability = -0.02
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_oblavynasenatorov
+		icon = GFX_focus_generic_national_security
+		x = 28
+		y = 21
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_oblavynakongressmenov  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = USS_TheFBIisOnGuard2
+				add_idea = USS_TheFBIisOnGuard3
+			}
+			add_political_power = -150
+			add_stability = -0.03
+			USS_senate_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_rasstrelyatvandaiegostoronnikov
+		icon = GFX_focus_generic_strike_at_democracy2
+		x = 27
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_oblavynasenatorov  }
+		available = {
+			#поставь условие, что должен быть изучен фокус из ветки Чечни 'Развитие военной промышленности Чечни II'
+		}
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.02
+			USS_senate_medium_support = yes
+			USS_house_medium_support = yes
+		}
+	}
+	focus = {
+		id = USS_ustanovitslezhkuzaelitoychechni
+		icon = GFX_focus_hol_war_on_pacifism
+		x = 27
+		y = 23
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_rasstrelyatvandaiegostoronnikov }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = 15
+		}
+	}
+	focus = {
+		id = USS_repressiiosobobuynoyelitychechnivovsehsferahzhizniiprochihseparatistov
+		icon = GFX_USS_repressiiosobobuynoyelitychechnivovsehsferahzhizniiprochihseparatistov-262098
+		x = 27
+		y = 24
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_ustanovitslezhkuzaelitoychechni }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_stability = -0.10
+			add_political_power = -150
+			add_ideas = USS_LiquidationOfTheSeparatists
+		}
+	}
+	focus = {
+		id = USS_nacionalizaciyavsegoimushchestvaizadnicburzhuevchechniloyalnokneynastroennyh
+		icon = GFX_focus_rom_parties_end
+		x = 27
+		y = 25
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_repressiiosobobuynoyelitychechnivovsehsferahzhizniiprochihseparatistov }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			add_political_power = -100
+			49 = {
+				add_extra_state_shared_building_slots = 3
+			}
+			add_manpower = 15000
+		}
+	}
+	focus = {
+		id = USS_rasstrelyatandervudaiegostoronnikov
+		icon = GFX_focus_BEL_government_resigns
+		x = 29
+		y = 22
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Рори Андервуд" } } }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_oblavynasenatorov  }
+		ai_will_do = { factor = 5 }
+		available = {
+			#поставь условие, что должен быть изучен фокус из ветки Вашингтона 'Строительство военной промышленности Вашингтона II'
+		}
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.02
+			USS_senate_medium_support = yes
+			USS_house_medium_support = yes
+
+		}
+	}
+	focus = {
+		id = USS_razborkisadmapparatom
+		icon = GFX_focus_AUS_lawmaking_leniency
+		x = 29
+		y = 23
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Рори Андервуд" } } }
+		search_filters = {  }
+		prerequisite = { focus = USS_rasstrelyatandervudaiegostoronnikov  }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = USS_TheFBIisOnGuard3
+				add_idea = USS_TheFBIisOnGuard4
+			}
+		}
+	}
+	focus = {
+		id = USS_rasstrelyatotryadno741povtorno
+		icon = GFX_focus_GER_rally_the_industrialists
+		x = 29
+		y = 24
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Рори Андервуд" } } }
+		search_filters = {  }
+		prerequisite = { focus = USS_razborkisadmapparatom  }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = USS_TheFBIisOnGuard4
+				add_idea = USS_TheFBIisOnGuard5
+			}
+		}
+	}
+	focus = {
+		id = USS_nakazatagentovsssrirachka
+		icon = GFX_focus_SWI_embrace_rote_drei
+		x = 29
+		y = 25
+		cost = 5
+		available = { has_government = democratic NOT = { has_country_leader = { ruling_only = yes name = "Рори Андервуд" } } }
+		search_filters = {  }
+		prerequisite = { focus = USS_rasstrelyatotryadno741povtorno }
+		ai_will_do = { factor = 5 }
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = USS_TheFBIisOnGuard5
+				add_idea = USS_TheFBIisOnGuard6
+			}
+		}
+	}
+	focus = {
+		id = USS_razgormpovstancev
+		icon = GFX_focus_BRA_tribunal
+		x = 28
+		y = 26
+		cost = 1
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_nakazatagentovsssrirachka focus = USS_nacionalizaciyavsegoimushchestvaizadnicburzhuevchechniloyalnokneynastroennyh }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			remove_ideas = USS_LiquidationOfTheSeparatists
+		}
+	}
+	focus = {
+		id = USS_armiya
+		icon = GFX_goal_generic_axis_build_infantry
+		x = 34
+		y = 19
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_RESEARCH FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_ukrepleniepoziciy  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			add_ideas = USS_YumisSoldiers
+			army_experience = 25
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 2.00
+				uses = 3
+				category = mio_cat_tech_all_armor_and_modules
+			}
+			add_manpower = -244
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_sistemaotryadovssovremennymisredstvamisvyazi
+		icon = GFX_focus_prc_infiltration
+		x = 31
+		y = 20
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_armiya  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			army_experience = 15
+			recruit_character = USS_ProfessorMcbery
+			recruit_character = USS_LeoVodrian
+			recruit_character = USS_ReynoldsSmith
+		}
+	}
+	focus = {
+		id = USS_publichnyyrasstrelneloyalnyhoficerovivoennosluzhashchih
+		icon = GFX_focus_generic_total_war
+		x = 31
+		y = 21
+		cost = 1
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_sistemaotryadovssovremennymisredstvamisvyazi  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_manpower = -374
+		}
+	}
+	focus = {
+		id = USS_opredelitosnovopolagayushchuyuvoynydlyassha
+		icon = GFX_focus_focus_fra_fascist_threat
+		x = 31
+		y = 22
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_publichnyyrasstrelneloyalnyhoficerovivoennosluzhashchih  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			army_experience = 100
+			add_political_power = 200
+			add_tech_bonus = {
+			    bonus = 0.9
+			    uses = 1
+			    category = land_doctrine
+			}
+			add_tech_bonus = {
+			    bonus = 0.6
+			    uses = 1
+			    category = air_doctrine
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = naval_doctrine
+			}
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 1
+			    category = artillery
+			}
+		}
+	}
+	focus = {
+		id = USS_razrabotkaustavasuhoputnyhsil
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 33
+		y = 20
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_armiya  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			swap_ideas = { #назови идею 'солдаты Юми'
+				remove_idea = USS_YumisSoldiers
+				add_idea = USS_YumisSoldiers2 	
+			}
+			army_experience = 15
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = land_doctrine
+			}
+			#set_technology = {
+			#	basic_light_tank = 1
+			#}
+		}
+	}
+	focus = {
+		id = USS_razrabotkastrategiyitaktikvedeniyaboevyhdeystviy
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		x = 33
+		y = 21
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_razrabotkaustavasuhoputnyhsil  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			swap_ideas = { #назови идею 'солдаты Юми'
+				remove_idea = USS_YumisSoldiers2
+				add_idea = USS_YumisSoldiers3 	
+			}
+			army_experience = 15
+			add_political_power = 25
+			add_tech_bonus = {
+				bonus = 1.50
+				uses = 3
+				category = mio_cat_tech_all_armor_and_modules
+			}
+		}
+	}
+	focus = {
+		id = USS_razrabotkataktikistrategiyvedeniyaboevyhdeystviysovmestnosveteranamiioficerami
+		icon = GFX_goal_generic_air_doctrine
+		x = 33
+		y = 22
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_razrabotkastrategiyitaktikvedeniyaboevyhdeystviy }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			swap_ideas = { #назови идею 'солдаты Юми'
+				remove_idea = USS_YumisSoldiers3
+				add_idea = USS_YumisSoldiers4 	
+			}
+			army_experience = 15
+			add_political_power = 100
+			
+			add_tech_bonus = {
+				bonus = 0.8
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_stroitelstvotrenirovochnyhpoligonov
+		icon = GFX_goal_generic_small_arms
+		x = 35
+		y = 20
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_armiya }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 50
+			47 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			52 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_organizaciyaregulyarnyhucheniy
+		icon = GFX_focus_SWE_let_fly_all_guns
+		x = 35
+		y = 21
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_stroitelstvotrenirovochnyhpoligonov }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_ideas = USS_RegularExercises
+			add_political_power = 50
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = USS_lichnyyprimeryumi
+		icon = GFX_focus_ITA_comandante_diavolo
+		x = 33
+		y = 24
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_opredelitosnovopolagayushchuyuvoynydlyassha  } prerequisite = { focus = USS_razrabotkataktikistrategiyvedeniyaboevyhdeystviysovmestnosveteranamiioficerami  } prerequisite = { focus = USS_organizaciyaregulyarnyhucheniy  }
+		ai_will_do = { factor = 320 }
+		completion_reward = {
+			swap_ideas = { #назови идею 'солдаты Юми'
+				remove_idea = USS_YumisSoldiers4
+				add_idea = USS_YumisSoldiers5 	
+			}
+			army_experience = 25
+			add_political_power = 150
+		}
+	}
+	focus = {
+		id = USS_vvs
+		icon = GFX_goal_generic_air_fighter2
+		x = 37
+		y = 19
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_ukrepleniepoziciy  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			recruit_character = USS_MaxwellBrown
+			air_experience = 10
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 3
+			    category = air_doctrine
+			}
+			add_tech_bonus = {
+				bonus = 2.00
+				uses = 2
+				category = mio_cat_all_light_aircraft_and_modules
+			}
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_razrabotkaustavavoennovozdushnyhsil
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 37
+		y = 20
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_vvs }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			recruit_character = USS_JustinWright
+			add_tech_bonus = {
+				bonus = 1.50
+				uses = 2
+				category = mio_cat_all_medium_aircraft_and_modules
+			}
+			add_tech_bonus = {
+				bonus = 1.50
+				uses = 2
+				category = mio_cat_all_heavy_aircraft_and_modules
+			}
+			air_experience = 20
+		}
+	}
+	focus = {
+		id = USS_stroitelstvovoennyhiuchebnyhaerodromov
+		icon = GFX_goal_generic_build_airforce
+		x = 37
+		y = 21
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razrabotkaustavavoennovozdushnyhsil }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			46 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+				}
+			}
+			53 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+				}
+			}
+			49 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+				}
+			}
+			56 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+				}
+			}
+			52 = {
+				add_building_construction = {
+					type = air_base
+					level = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_regulyarnyeucheniya
+		icon = GFX_goal_continuous_air_production
+		x = 37
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_stroitelstvovoennyhiuchebnyhaerodromov }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			air_experience = 10
+			#experience_gain_air = 0.2
+		}
+	}
+	focus = {
+		id = USS_samoletyizgovnaifanery
+		icon = GFX_USS_samoletyizgovnaifanery-262134
+		x = 37
+		y = 23
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_regulyarnyeucheniya }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			#+добавить 2 эскадрильи в общем 200 самолетов довоенного образца
+			add_political_power = 100
+			air_experience = 20
+		}
+	}
+	focus = {
+		id = USS_vsevyshevysheivyshe
+		icon = GFX_goal_generic_air_fighter
+		x = 37
+		y = 24
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_samoletyizgovnaifanery }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_tech_bonus = {
+			    bonus = 0.7
+			    uses = 6
+			    category = air_doctrine
+			}
+			add_ideas = USS_BraveAirForceOfYumi         #назови идею добавь идею "Великие ВВС Юми"
+			add_stability = 0.03
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = USS_vmf
+		icon = GFX_USS_vmf-404
+		x = 40
+		y = 19
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_ukrepleniepoziciy  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			recruit_character = USS_JamesRuiz
+			navy_experience = 25
+			add_tech_bonus = {
+			    bonus = 0.5
+			    uses = 3
+			    category = naval_doctrine
+			}
+			add_tech_bonus = {
+			    bonus = 2.0
+			    uses = 3
+			    category = mio_cat_tech_all_submarine_and_modules
+			}
+			add_tech_bonus = {
+			    bonus = 2.0
+			    uses = 3
+			    category = mio_cat_tech_all_cruiser_and_modules
+			}
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_razrabotkaustavavoennomorskihsil
+		icon = GFX_focus_hol_the_foundations_of_defense
+		x = 40
+		y = 20
+		cost = 3
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_vmf  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			recruit_character = USS_JohnKeller
+			recruit_character = USS_LeslieWoods
+			add_tech_bonus = {
+			    bonus = 1.5
+			    uses = 3
+			    category = mio_cat_tech_all_capital_ship_and_modules
+			}
+			add_tech_bonus = {
+			    bonus = 1.5
+			    uses = 3
+			    category = mio_cat_tech_all_screen_ship_and_modules
+			}
+			add_tech_bonus = {
+			    bonus = 1.5
+			    uses = 3
+			    category = mio_cat_tech_all_carrier_and_modules
+			}
+			navy_experience = 20
+		}
+	}
+	focus = {
+		id = USS_rasshirenieglavnoyvoennomorskoybazy
+		icon = GFX_USS_rasshirenieglavnoyvoennomorskoybazy-377
+		x = 39
+		y = 21
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razrabotkaustavavoennomorskihsil  }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			42 = {
+				add_building_construction = {
+					type = naval_base
+			        	province = 1313
+					level = 2
+				}
+				add_building_construction = {
+					type = coastal_bunker
+			        	province = 1313
+					level = 2
+				}
+				add_building_construction = {
+					type = coastal_bunker
+			        	province = 220
+					level = 1
+				}
+			}
+			#развить морскую базу в Геленджике на три уровня выше
+		}
+	}
+	focus = {
+		id = USS_stroitelstvoverfey
+		icon = GFX_focus_generic_refit_civilian_ships
+		x = 41
+		y = 21
+		cost = 7
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_razrabotkaustavavoennomorskihsil  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			42 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_razvitiekorablestroeniya
+		icon = GFX_focus_generic_navy_battleship2
+		x = 40
+		y = 22
+		cost = 5
+		available = { has_government = democratic }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_rasshirenieglavnoyvoennomorskoybazy  } prerequisite = { focus = USS_stroitelstvoverfey  }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			#добавить 3-4 исследования в направлении исследований в области военно-морского флота
+		}
+	}
+	focus = {
+		id = USS_ekipazhodnasemya
+		icon = GFX_focus_generic_naval_discipline
+		x = 40
+		y = 24
+		cost = 2
+		available = { has_government = democratic }
+		search_filters = {  }
+		prerequisite = { focus = USS_razvitiekorablestroeniya  }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_ideas = USS_TheGreatYumiNavy				#создай идею 'Великий Военно-Морской флот Юми'
+		}
+	}
+	focus = {
+		id = USS_VandNaStart
+		icon = GFX_focus_CONGO_chefs_coutumiers
+		x = 51
+		y = 12
+		cost = 1	
+		available = { has_government = neutrality }
+		search_filters = {  }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USS_VandIdeas
+		icon = GFX_focus_ETH_ecole_militaire_haile_selassie_1er
+		x = 51
+		y = 13
+		cost = 2
+		available = { has_government = neutrality }
+		search_filters = {  }
+		prerequisite = { focus = USS_VandNaStart }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USS_ArsenalDemocracy
+		icon = GFX_focus_ARG_the_american_push
+		x = 46
+		y = 14
+		cost = 2
+		available = { has_government = neutrality }	
+		search_filters = {  }
+		prerequisite = { focus = USS_VandIdeas }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = USS_VandSupportMIC1
+		icon = GFX_focus_generic_military_industry
+		x = 48
+		y = 15
+		cost = 2
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_ArsenalDemocracy }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMIC2
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 48
+		y = 16
+		cost = 3
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMIC1 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMIC3
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 48
+		y = 17
+		cost = 3
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMIC2 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMIC4
+		icon = GFX_focus_generic_mass_production
+		x = 48
+		y = 18
+		cost = 4
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMIC3 }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMI1
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 46
+		y = 15
+		cost = 5
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_ArsenalDemocracy }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.04
+			46 = {
+				add_building_construction = {
+					type = rail_way
+			        	province = 687
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10092
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10090
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10116
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10087
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10115
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10118
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10084
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 715
+					level = 1
+				}
+			}
+			49 = {
+				add_building_construction = {
+					type = rail_way
+			        	province = 10135
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10136
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10137
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10130
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 10129
+					level = 1
+				}
+				add_building_construction = {
+					type = rail_way
+			        	province = 2141
+					level = 1
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMI2
+		icon = GFX_focus_BEL_engine_of_the_economy
+		x = 46
+		y = 16
+		cost = 7
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMI1 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.03
+
+			46 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+			56 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMI3
+		icon = GFX_focus_generic_energy
+		x = 46
+		y = 17
+		cost = 10
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMI2 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_stability = 0.02
+			50 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			48 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			52 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			54 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			55 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMI4
+		icon = GFX_focus_generic_land_reclamation
+		x = 46
+		y = 18
+		cost = 12
+		available = { has_government = neutrality }	
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMI3 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = 125
+			add_stability = 0.01
+			47 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			49 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			48 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			46 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			52 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			53 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			56 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			42 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			55 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			50 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			54 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			51 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			195 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			222 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			223 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMP1
+		icon = GFX_focus_CHL_enlarge_the_textile_industries
+		x = 44
+		y = 15
+		cost = 2
+		available = { has_government = neutrality has_country_leader = { ruling_only = yes name = "Менталист" } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_ArsenalDemocracy }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandSupportMP2
+		icon = GFX_focus_DEN_limited_regulations
+		x = 44
+		y = 16
+		cost = 3
+		available = { has_government = neutrality has_country_leader = { ruling_only = yes name = "Менталист" } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandSupportMP1 }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			49 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = REPLACE_ME_WITH_UNIQUE_IDENTIFIER
+			}
+		}
+	}
+	focus = {
+		id = USS_VandEkonomyReforms
+		icon = GFX_focus_generic_currency_reforms
+		x = 51
+		y = 14
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandIdeas }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_stability = -0.02
+			add_political_power = -50
+			49 = {
+				add_extra_state_shared_building_slots = 2
+			}
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = USS_AgrarReforms1 # Аграрные реформы
+		icon = GFX_focus_CHL_expand_the_forestry
+		x = 54
+		y = 15
+		cost = 10
+		available = { has_government = neutrality has_country_leader = { ruling_only = yes name = "Менталист" } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_VandEkonomyReforms }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 50
+			50 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			51 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			54 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			55 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_AgrarReforms2 # Аграрные реформы
+		icon = GFX_focus_research2
+		x = 52
+		y = 15
+		cost = 10
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandEkonomyReforms }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_research_slot = 1
+			add_political_power = 50
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 3
+				category = nuclear
+			}
+			49 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = nuclear_reactor
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_AgrarReforms3 # Аграрные реформы
+		icon = GFX_focus_rocketry
+		x = 52
+		y = 17
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_AgrarReforms2 focus = USS_AgrarReforms1 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 15
+			49 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_AgrarReforms4 # Аграрные реформы
+		icon = GFX_focus_generic_university_1
+		x = 52
+		y = 18
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_AgrarReforms3 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 25
+			49 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = { 
+		id = USS_MIOReforms1 # Реформы ВПК
+		icon = GFX_focus_FIN_strengthen_military_administration
+		x = 50
+		y = 15
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
+		prerequisite = { focus = USS_VandEkonomyReforms }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_war_support = 0.1
+			add_manpower = 30000
+			army_experience = 25
+
+			set_technology = {
+				suicide_craft = 1
+			}
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+			49 = {
+				add_building_construction = {
+					type = arms_factory 
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = { 
+		id = USS_MIOReforms2 # Реформы ВПК
+		icon = GFX_focus_FIN_weapon_caches
+		x = 50
+		y = 16
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = {  }
+		prerequisite = { focus = USS_MIOReforms1 }
+		ai_will_do = { factor = 160 }
+		completion_reward = {
+			add_stability = 0.01
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+				producer = USS
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 500
+				producer = USS
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 500
+				producer = USS
+			}
+		}
+	}
+	focus = { 
+		id = USS_MIOReforms3 # Реформы ВПК
+		icon = GFX_focus_AUS_raid_military_storages
+		x = 50
+		y = 17
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_MIOReforms2 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 3
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = computing_tech
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = nuclear
+			}
+		}
+	}
+	focus = { 
+		id = USS_MIOReforms4 # Реформы ВПК
+		icon = GFX_focus_CONGO_copper_cartridges
+		x = 50
+		y = 18
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_MIOReforms3 }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_nuclear_bombs = 1
+			add_stability = -0.05
+			add_war_support = 0.1
+			set_technology = {
+				advanced_infantry_weapons2 = 1
+			}
+			set_technology = {
+				mountaineers_combat_2 = 1
+			}
+			set_technology = {
+				tech_military_police4 = 1
+			}
+			49 = {
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = USS_QuestionCapital # Вопрос о столице
+		icon = GFX_focus_POL_complete_april_constitution
+		x = 51
+		y = 19
+		cost = 7
+		available = { has_government = neutrality has_country_leader = { ruling_only = yes name = "Ванд Хамиданович" } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		prerequisite = { focus = USS_MIOReforms4 focus = USS_AgrarReforms4 }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.01
+			add_political_power = 50
+			49 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event =  { id = USS.14 }
+		}
+	}
+	focus = {
+		id = USS_vkolonnaVand
+		icon = GFX_focus_ARG_strengthening_the_concordancia
+		x = 59
+		y = 14
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_VandIdeas }
+		mutually_exclusive = { focus = USS_DemCongress }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = USS_GooseVand
+		icon = GFX_focus_HABSBURG_bring_back_royal_and_imperial_hussars
+		x = 57
+		y = 15
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes has_country_leader = { ruling_only = yes name = "Гусь" } }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_vkolonnaVand  }
+		mutually_exclusive = { focus = USS_DemocraticTransformationsVands }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = USS_GooseVand2
+		icon = GFX_focus_SWE_varnplikt
+		x = 57
+		y = 16
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = USS_GooseVand3
+		icon = GFX_focus_HABSBURG_the_modern_hussar
+		x = 57
+		y = 18
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -50
+		}
+	}
+	focus = {
+		id = USS_GooseVand4
+		icon = GFX_focus_GER_loyalty_to_the_fuhrer
+		x = 54
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_GooseVand3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {	
+			add_political_power = -75
+			set_technology = {
+				tech_mountaineers = 1
+			}
+			set_technology = {
+				tech_mountaineers2 = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_GooseVand5
+		icon = GFX_focus_GER_loyalty_to_the_fuhrer
+		x = 54
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_GooseVand4 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			set_technology = {
+				tech_mountaineers3 = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_GooseVand6
+		icon = GFX_focus_GER_loyalty_to_the_fuhrer
+		x = 56
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_GooseVand3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			set_technology = {
+				marines = 1
+			}
+			set_technology = {
+				marines2 = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_GooseVand7
+		icon = GFX_focus_GER_loyalty_to_the_fuhrer
+		x = 56
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_GooseVand6 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			set_technology = {
+				marines3 = 1
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_GooseVand10
+		icon = GFX_focus_SWE_italian_destroyers
+		x = 55
+		y = 21
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand5 }
+		prerequisite = { focus = USS_GooseVand7 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			add_timed_idea = {
+				idea = USS_EliteSpecnazChechnya
+				days = 666
+			}
+		}
+	}
+	focus = {
+		id = USS_GooseVand8
+		icon = GFX_focus_LAT_suspend_constitution_of_latvia
+		x = 58
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			USS_house_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_GooseVand9
+		icon = GFX_focus_LAT_suspend_constitution_of_latvia
+		x = 58
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand8 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			USS_senate_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_GooseVand11
+		icon = GFX_focus_usa_build_the_pentagon
+		x = 58
+		y = 21
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_GooseVand9 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = -75
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands
+		icon = GFX_focus_hol_united_netherlands
+		x = 61
+		y = 15
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes has_country_leader = { ruling_only = yes name = "Ванд Хамиданович" } }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_vkolonnaVand }
+		mutually_exclusive = { focus = USS_GooseVand }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.01
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands2
+		icon = GFX_focus_ARG_crackdown_on_corruption
+		x = 61
+		y = 16
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			#country_event =  { id = USS.2000 }
+			USS_senate_large_opposition = yes
+			USS_house_large_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands3
+		icon = GFX_focus_hol_war_on_pacifism
+		x = 61
+		y = 18
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands2 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands4
+		icon = GFX_focus_GER_total_control_over_domestic_affairs
+		x = 60
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.01
+			USS_house_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands5
+		icon = GFX_focus_GER_total_control_over_domestic_affairs
+		x = 60
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands4 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.01
+			USS_senate_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands11
+		icon = GFX_focus_usa_voter_registration_act
+		x = 60
+		y = 21
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands5 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.02
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands6
+		icon = GFX_focus_mex_privatisation
+		x = 62
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.03
+			USS_senate_small_support = yes
+			USS_house_small_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands7
+		icon = GFX_focus_NOR_continue_nygaardsvold_government
+		x = 62
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands6 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 500
+			add_stability = -0.07
+			retire_character = USS_Yume
+			retire_character = USS_Peter1
+			retire_character = USS_Rori
+			retire_character = USS_Klaus
+			retire_character = USS_Dracul
+			USS_senate_medium_support = yes
+			USS_house_medium_support = yes
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands8
+		icon = GFX_focus_SWE_defense_act
+		x = 64
+		y = 19
+		cost = 5
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands3 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.02
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+			custom_effect_tooltip = PodnyatieEkonomiki_tt
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands9
+		icon = GFX_focus_SWE_lynx_armored_car
+		x = 64
+		y = 20
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands8 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			
+		}
+	}
+	focus = {
+		id = USS_DemocraticTransformationsVands10
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 63
+		y = 21
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_DemocraticTransformationsVands7 }
+		prerequisite = { focus = USS_DemocraticTransformationsVands9 }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = neutrality
+			    popularity = 0.10
+			}
+			USS_senate_large_support = yes
+			USS_house_large_support = yes
+		}
+	}
+	focus = {
+		id = USS_VandArmyReform
+		icon = GFX_focus_GER_demonstration_of_military_achievements
+		x = 69
+		y = 14
+		cost = 3
+		available = { has_government = neutrality congress_high_support_trigger = yes }
+		search_filters = { FOCUS_FILTER_USA_CONGRESS }
+		prerequisite = { focus = USS_VandIdeas }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			army_experience = 15
+			navy_experience = 15
+			air_experience = 15
+			
+			add_political_power = -100
+			retire_character = USS_Yume
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	focus = {
+		id = USS_VandSpecialForces
+		icon = GFX_focus_eng_special_air_service
+		x = 67
+		y = 15
+		cost = 2
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandArmyReform }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = -35
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_LessonsStormingCapitol
+		icon = GFX_focus_generic_advanced_military_studies
+		x = 64
+		y = 16
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandSpecialForces }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = -25
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_DevelopmentSpecialEquipment
+		icon = GFX_focus_generic_naval_invasion_tank
+		x = 64
+		y = 17
+		cost = 7
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_LessonsStormingCapitol }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = -100
+
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = motorized_equipment
+			}
+
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = cat_mechanized_equipment
+			}
+
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 1
+				category = cat_armored_cars
+			}
+
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = artillery
+			}
+
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = cat_anti_tank
+			}
+
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = cat_anti_air
+			}
+		}
+	}
+	focus = {
+		id = USS_ChechenSpecialForces
+		icon = GFX_focus_ETH_peacekeeping_forces
+		x = 66
+		y = 16
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandSpecialForces }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = -25
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_NewGenerationFighters
+		icon = GFX_focus_AUS_frontmiliz_focus
+		x = 66
+		y = 17
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_ChechenSpecialForces }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = -50
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	focus = {
+		id = USS_DevelopmentAmphibiousForces
+		icon = GFX_focus_generic_paratrooper
+		x = 68
+		y = 16
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandSpecialForces }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = -25
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 1
+				category = para_tech
+			}
+		}
+	}
+	focus = {
+		id = USS_MarineAndMountainFestinations
+		icon = GFX_focus_generic_military_academy
+		x = 68
+		y = 17
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_DevelopmentAmphibiousForces }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			add_political_power = -50
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = marine_tech
+			}
+
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 1
+				category = mountaineers_tech
+			}
+		}
+	}
+	focus = {
+		id = USS_ShowNewSwordChechnya
+		icon = GFX_focus_ETH_keep_the_chitet
+		x = 67
+		y = 18
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = {  }
+		prerequisite = { focus = USS_MarineAndMountainFestinations focus = USS_NewGenerationFighters focus = USS_DevelopmentSpecialEquipment }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			add_political_power = -100
+			army_experience = 100
+			add_nuclear_bombs = 1
+		}
+	}
+	focus = {
+		id = USS_FormidableWeaponFromGrozny
+		icon = GFX_focus_generic_tank_assembly
+		x = 70	
+		y = 15
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandArmyReform }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			army_experience = 5
+			add_tech_bonus = {
+				bonus = 0.25
+				uses = 2
+				category = infantry_tech
+			}
+		}
+	}
+	focus = {
+		id = USS_SwitchingMotorization
+		icon = GFX_focus_BRA_rubber_war
+		x = 70	
+		y = 16
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_FormidableWeaponFromGrozny }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_tech_all_armor_and_modules
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_tech_medium_armor_and_modules
+			}
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_tech_light_armor_and_modules
+			}
+		}
+	}
+	focus = {
+		id = USS_DoctrineNewManeuverWar
+		icon = GFX_focus_generic_mechanized
+		x = 70	
+		y = 17
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = {  }
+		prerequisite = { focus = USS_SwitchingMotorization }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			army_experience = 15
+			add_ideas = USS_DoctrineNewManeuverWar
+
+			#add_doctrine_cost_reduction = {
+			#	cost_reduction = 0.5
+			#	uses = 2
+			#	category = land_doctrine
+			#}
+		}
+	}
+	focus = {
+		id = USS_FormidableForceMotorizedInfantry
+		icon = GFX_focus_generic_motor_cycle
+		x = 70	
+		y = 18
+		cost = 7
+		available = { has_government = neutrality }
+		search_filters = {  }
+		prerequisite = { focus = USS_DoctrineNewManeuverWar }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			army_experience = 50
+			swap_ideas = {
+				remove_idea = USS_DoctrineNewManeuverWar
+				add_idea = USS_FormidableForceMotorizedInfantry
+			}
+		}
+	}
+	focus = {
+		id = USS_StrikeAircraft
+		icon = GFX_focus_generic_armored_air_support
+		x = 72
+		y = 15
+		cost = 3
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_VandArmyReform }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			air_experience = 5
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_all_light_aircraft_and_modules
+			}
+		}
+	}
+	focus = {
+		id = USS_OffensiveDevelopments
+		icon = GFX_focus_generic_cas_aircraft
+		x = 72
+		y = 16
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_StrikeAircraft }
+		ai_will_do = { factor = 40 }
+		completion_reward = {
+			air_experience = 10
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_all_medium_aircraft_and_modules
+			}
+		}
+	}
+	focus = {
+		id = USS_DevelopmentBombers
+		icon = GFX_focus_generic_long_range_aircraft
+		x = 72
+		y = 17
+		cost = 5
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_OffensiveDevelopments }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			air_experience = 15
+			
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_all_heavy_aircraft_and_modules
+			}
+		}
+	}
+	focus = {
+		id = USS_UpdatedAirCorps
+		icon = GFX_focus_generic_copy_plane_designs
+		x = 72
+		y = 18
+		cost = 7
+		available = { has_government = neutrality }
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = USS_DevelopmentBombers }
+		ai_will_do = { factor = 80 }
+		completion_reward = {
+			air_experience = 50
+
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 2
+				category = air_doctrine
+			}
+		}
+	}
+}
+

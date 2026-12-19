@@ -1,0 +1,26 @@
+
+Sealand_local_council_control = {
+	icon = 2
+	sound_effect = "Martial_Law_Interface_Autonomous_Occupation_Unique_DEM"
+
+	visible = {
+		has_government = communism
+		original_tag = SEA
+	}
+
+	state_modifier = {
+		required_garrison_factor 		= -0.30
+		local_factories 				= 0.75
+		local_resources 				= 0.85
+		resistance_target 				= 0.00
+		compliance_gain 				= 0.035
+		resistance_damage_to_garrison 	= 0.15
+		repair_speed_arms_factory_factor = 0.05
+		repair_speed_industrial_complex_factor = 0.05
+		local_manpower 				= 0.45
+	}
+
+	ai_will_do = {
+		base = 5000
+	}
+}

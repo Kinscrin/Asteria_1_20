@@ -1,0 +1,34 @@
+
+state={
+	id=26
+	name="STATE_26"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = ANA
+		buildings = {
+			infrastructure = 3
+			#industrial_complex = 1
+			arms_factory = 1
+			1224 = {
+				naval_base = 5
+
+			}
+			2250 = {
+				naval_base = 5
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		259 338 661 750 1221 1224 1662 2250 3474 3492 3494 3498 
+	}
+	manpower=802000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

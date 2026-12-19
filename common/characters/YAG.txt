@@ -1,0 +1,35 @@
+characters = {
+	YAG_Adiler = {
+		name = "Adiler" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_yag_adiler_large
+				small = GFX_portrait_yag_adiler_small
+			}
+		}
+		country_leader = {
+			ideology = moderatism
+			expire = "1999.1.1.1"
+			traits = { blatnoi_admin1 }
+		}
+	}
+	YAG_Venside = {
+		name = "vvvVensidevvv" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_yag_venside_large
+				small = GFX_portrait_yag_venside_small
+			}
+		}
+		corps_commander={
+			traits={ infantry_officer }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+			legacy_id=-1
+		}
+	}
+}
+	

@@ -1,0 +1,19 @@
+guiTypes = {
+	containerWindowType =  {
+		name = "open_guides_container"
+		position = { x = 82 y = 425 }
+		orientation = upper_left
+
+		buttonType = {
+			name = "button_open"
+			position = { x = 325 y = -174 }
+			quadTextureSprite = "GFX_button_reset_123x34"
+			buttonFont = "hoi_16mbs"
+			buttonText = "guidesbuttonText"
+			clicksound = click_chat
+			pdx_tooltip = "guidesbuttontooltip"
+		}
+	}
+}
+
+

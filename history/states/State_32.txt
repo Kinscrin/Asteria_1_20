@@ -1,0 +1,35 @@
+
+state={
+	id=32
+	name="STATE_32"
+	resources={
+		rubber=37
+	}
+	history={
+		victory_points = {
+			2528 10 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = DZA
+		buildings = {
+			infrastructure = 2
+			#industrial_complex = 1
+			arms_factory = 1
+			2528 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		166 726 1220 1692 1847 2042 2439 2528 2692 3467 3471 
+	}
+	manpower=580000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

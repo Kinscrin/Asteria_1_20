@@ -1,0 +1,47 @@
+ideas = {
+	country = {
+	
+		FRN_NewAbsolut1 = {
+			picture = generic_volunteer_expedition_bonus
+			#picture = generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			cancel = {
+				NOT = {	has_government = neutrality }
+			}
+			modifier = {
+				political_power_factor = 0.05
+				conscription = 0.02
+				conscription_factor = 0.3
+				stability_factor = 0.05
+				
+				#monthly_population = 0.35
+				#weekly_manpower = 10
+			}
+		}
+		
+		FRN_NewAbsolut2 = {
+			picture = generic_volunteer_expedition_bonus
+			#picture = generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			cancel = {
+				NOT = {	has_government = neutrality }
+			}
+			modifier = {
+				political_power_factor = 0.05
+				conscription = 0.02
+				conscription_factor = 0.3
+				stability_factor = 0.05
+				
+				enemy_justify_war_goal_time = 0.5
+				generate_wargoal_tension = 0.3
+				justify_war_goal_time = -1.0
+				generate_wargoal_tension_against = -1.0
+			}
+		}
+		
+	}
+}

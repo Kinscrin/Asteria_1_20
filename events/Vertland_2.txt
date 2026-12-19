@@ -1,0 +1,69 @@
+add_namespace = vertland
+
+# Помощь Силенду в борьбе против пиратов
+country_event = {
+	id = vertland.1000
+	title = vertland.1000.t
+	desc = vertland.1000.d
+	picture = GFX_slepa_pechataet
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = vertland.1000.a
+		
+		hidden_effect = {
+			SEA = {
+				set_country_flag = pomosh_bydet
+				add_to_variable = {
+					var = degree_of_preparatio_var
+					value = 5
+				}
+				WER = {
+					add_trait = {
+						character = Wer_Kalita
+						ideology = moderatism                # Возможно придётся в будущем править
+						trait = segodnya_ia_sobral_8_igrokov
+					}
+				}
+				RUM = {
+					add_trait = {
+						character = RUM_Kalita
+						ideology = moderatism                 # Возможно придётся в будущем править
+						trait = segodnya_ia_sobral_8_igrokov
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = yes
+				add = 1 
+			}
+		}
+	}
+	
+	option = {
+		name = vertland.1000.b
+		custom_effect_tooltip = WER_somnenie_v_pomoshi_Sealendy
+		
+		hidden_effect = {
+			SEA = { 
+				add_opinion_modifier = {
+					target = WER
+					modifier = otkazalis_pomoch
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 0
+			modifier = { 
+				is_historical_focus_on = no
+				add = 0.05 
+			}
+		}
+	}
+}

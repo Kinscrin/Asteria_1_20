@@ -1,0 +1,22 @@
+state={
+	id=131
+	name="STATE_131"
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = CEN
+		victory_points = { 1849 5 }
+		victory_points = { 1046 5 }
+		buildings = {
+            infrastructure = 2
+            arms_factory = 1
+        }
+	}
+	provinces={
+		22 374 386 406 585 749 902 921 1046 1097 1259 1342 1488 1849 1869 2038 2039 2077 2587 3120 3131 3149 3156 3157 
+	}
+	manpower=560000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

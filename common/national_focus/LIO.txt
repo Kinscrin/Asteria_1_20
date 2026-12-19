@@ -1,0 +1,16 @@
+focus_tree = {
+	id = LIO
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = LIO
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1500}
+	shared_focus = NPV_Politika
+	shared_focus = NPV_Aviaciya
+	shared_focus = NPV_Armiya
+	shared_focus = NPV_Industrializaciya
+}

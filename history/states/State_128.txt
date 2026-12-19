@@ -1,0 +1,33 @@
+
+state={
+	id=128
+	name="STATE_128"
+	resources={
+		aluminium=15.000
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = RMY
+		victory_points = {
+			1211 15 
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			air_base = 3
+			1211 = {
+                naval_base = 2
+            }
+		}
+	}
+
+	provinces={
+		281 569 571 591 739 836 945 1187 1211 1243 1399 1421 1506 1512 1685 1688 1932 1941 2133 2189 2302 2433 2533 2550 2636 3057 3096 
+	}
+	manpower=900000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

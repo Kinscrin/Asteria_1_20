@@ -1,0 +1,16 @@
+focus_tree = {
+	id = STR
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = STR
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1500}
+	shared_focus = NPV_Politika
+	shared_focus = NPV_Aviaciya
+	shared_focus = NPV_Armiya
+	shared_focus = NPV_Industrializaciya
+}

@@ -1,0 +1,28 @@
+﻿division_template = {
+	name = "Пираты"
+	division_names_group = ENG_INF_01
+
+	regiments = {
+		marine = { x = 0 y = 0 }
+		marine = { x = 0 y = 1 }
+        marine = { x = 1 y = 0 }
+		marine = { x = 1 y = 1 }
+		marine = { x = 1 y = 2 }
+        marine = { x = 2 y = 0 }
+	}
+	support = {
+		artillery = { x = 0 y = 0 }
+       	engineer = { x = 0 y = 1 }
+	}
+}
+units = {	
+	division= {	# "Жители Норильска"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 10006
+		division_template = "Пираты"
+		start_experience_factor = 0.1
+	}
+}

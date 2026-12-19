@@ -1,0 +1,13 @@
+YAG_revol = {
+	icon = GFX_decision_category_generic_crisis
+	visible = { NOT =  { has_government = communism } }
+	allowed = { original_tag = YAG }
+	priority = 10
+}
+YAG_change_country_cw_categroy = {
+	icon = GFX_decision_category_border_conflicts
+    allowed = { original_tag = YAG }
+    visible = { has_global_flag = YAG_raspad_fired }
+    available = {}
+	priority = 9
+}

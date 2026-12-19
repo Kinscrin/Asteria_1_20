@@ -1,0 +1,24 @@
+
+state={
+	id=191
+	name="STATE_191"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = TAL
+		buildings = {
+			infrastructure = 2
+			air_base = 3
+		}
+
+	}
+
+	provinces={
+		162 356 421 543 613 1222 1451 1498 1717 1826 2246 2898 2927 
+	}
+	manpower=800000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

@@ -1,0 +1,23 @@
+ideas = {
+	country = {
+		VARLORD_Varvorld = {		
+			picture = chi_wargaming_division
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				stability_factor = -0.10
+				conscription_factor = 0.05
+				mobilization_speed = -0.10
+				research_speed_factor = -0.05
+			}
+
+			rule = {
+				can_join_factions = no
+				can_create_factions = no
+			}
+		}
+		
+	}
+}

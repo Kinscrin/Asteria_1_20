@@ -1,0 +1,132 @@
+characters = {
+	TK_NOK_Gorchik = {
+		name = "Горчик"
+		portraits = { army = { } }
+		corps_commander = { traits = {  } skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+	}
+	TK_BRO_Shmelpops = {
+		name = "Шмельпопс"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_BRO_Shmelpops_adv
+			allowed = { original_tag = BRO }
+			cost = 100
+			traits = { TK_t_TK_BRO_Shmelpops_adv }
+		}
+	}
+	TK_YAG_Wenside = {
+		name = "Венсайд"
+		portraits = { army = { } }
+		corps_commander = { traits = {  } skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 3 legacy_id = -1 }
+	}
+	TK_FIE_Localcat = {
+		name = "Локалкет"
+		portraits = { army = { } }
+		corps_commander = { traits = {  } skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+	}
+	TK_ITL_Marko = {
+		name = "Марко Римский"
+		portraits = { civilian = { } army = { } }
+		country_leader = { ideology = despotism expire = "1965.1.1.1" id = -1 traits = { } }
+		corps_commander = { traits = { } skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+	}
+	TK_ITL_Lipa = {
+		name = "L1pa_"
+		portraits = { civilian = { } army = { } }
+		country_leader = { ideology = nazism expire = "1965.1.1.1" id = -1 traits = { } }
+		corps_commander = { traits = { commando } skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+		advisor = { slot = political_advisor idea_token = TK_ITL_Lipa_adv allowed = { original_tag = ITL } cost = 100 traits = { TK_t_TK_ITL_Lipa_adv } }
+	}
+	TK_ITL_Admiral = {
+		name = "Адмирал Кузнецов"
+		portraits = { civilian = { } army = { } }
+		country_leader = { ideology = marxism expire = "1965.1.1.1" id = -1 traits = { } }
+		navy_leader = { traits = { } skill = 3 attack_skill = 3 defense_skill = 3 maneuvering_skill = 3 coordination_skill = 2 legacy_id = -1 }
+	}
+	TK_ITL_Chumba = {
+		name = "Чумба"
+		portraits = { civilian = { } army = { } }
+		corps_commander = { traits = { } skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 2 logistics_skill = 2 legacy_id = -1 }
+		advisor = { slot = political_advisor idea_token = TK_ITL_Chumba_adv allowed = { original_tag = ITL } cost = 100 traits = { TK_t_TK_ITL_Chumba_adv } }
+	}
+	TK_ITL_MasterEMP = {
+		name = "Master_EMP"
+		portraits = { army = { } }
+		corps_commander = { traits = {  } skill = 3 attack_skill = 2 defense_skill = 2 planning_skill = 4 logistics_skill = 4 legacy_id = -1 }
+	}
+	TK_ITL_Baron = {
+		name = "Барон Блуди Дог"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_ITL_Baron_adv
+			allowed = { original_tag = ITL }
+			cost = 100
+			traits = { TK_t_TK_ITL_Baron_adv }
+		}
+	}
+	TK_ITL_Pelyarchik = {
+		name = "Пелярчик"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_ITL_Pelyarchik_adv
+			allowed = { original_tag = ITL }
+			cost = 100
+			traits = { TK_t_TK_ITL_Pelyarchik_adv }
+		}
+	}
+	TK_ITL_Lemur = {
+		name = "Lemur"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_ITL_Lemur_adv
+			allowed = { original_tag = ITL }
+			cost = 100
+			traits = { TK_t_TK_ITL_Lemur_adv }
+		}
+	}
+	TK_NOV_Damn = {
+		name = "Дмитрий Деймн (Damn)"
+		portraits = { civilian = { } }
+		country_leader = { ideology = despotism expire = "1965.1.1.1" id = -1 traits = { } }
+	}
+	TK_KOT_Jir = {
+		name = "jir303 «Бог Император»"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_KOT_Jir_adv
+			allowed = { original_tag = KOT }
+			visible = { has_country_flag = TK_imperians_arrived }
+			cost = 100
+			traits = { TK_t_TK_KOT_Jir_adv }
+		}
+	}
+	TK_YAG_Reidzio = {
+		name = "Reidzio Vadez"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_YAG_Reidzio_adv
+			allowed = { original_tag = YAG }
+			cost = 100
+			on_add = { ROOT = { add_stability = -0.05 set_country_flag = TK_reidzio_hired } }
+			traits = { TK_t_reidzio }
+		}
+	}
+	TK_NOK_Reidzio = {
+		name = "Reidzio Vadez"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = TK_NOK_Reidzio_adv
+			allowed = { original_tag = NOK }
+			cost = 100
+			on_add = { ROOT = { add_stability = -0.05 set_country_flag = TK_reidzio_hired } }
+			traits = { TK_t_reidzio }
+		}
+	}
+}

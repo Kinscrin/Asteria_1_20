@@ -1,0 +1,32 @@
+
+state={
+	id=138
+	name="STATE_138"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		victory_points = {
+			552 5 
+		}
+		victory_points = {
+			677 5 
+		}
+		victory_points = {
+			78 5 
+		}
+		buildings = {
+			infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		78 267 282 401 552 677 935 1121 1466 1494 1619 1750 1759 1881 1998 2131 2350 2935 2944 2946 2963 
+	}
+	manpower=180000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

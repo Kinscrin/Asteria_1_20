@@ -1,0 +1,24 @@
+
+state={
+	id=98
+	name="STATE_98"
+	history={
+		owner = ARK
+		add_core_of = ARK
+		victory_points = { 815 5 }
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            #arms_factory = 1
+			3088 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		120 353 592 712 815 1034 1116 1387 1481 1548 1612 1920 1926 1935 2006 2023 2024 2340 2564 3072 3080 3088 3093 3102 3107 3108 3111 3117 3133 3140 3151 
+	}
+	buildings_max_level_factor=1.000
+    manpower=420000
+    state_category = town
+}

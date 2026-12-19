@@ -1,0 +1,627 @@
+ideas = {
+	country = {
+
+		UNR_Anarhia = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = FRA_scw_intervention_republicans_focus
+
+			modifier = {
+				stability_weekly_factor = -0.05
+				political_power_gain = -0.5
+				send_volunteer_divisions_required = -1
+				lend_lease_tension = -0.25
+				}
+			}
+		UNR_StabilitiEcon = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_goods_red_bonus
+
+			modifier = {
+					stability_weekly_factor = -0.1
+					production_speed_industrial_complex_factor = 0.1
+				}
+			}
+		UNR_CumWer = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_communist_army
+
+			modifier = {
+					communism_drift = 0.05
+				}
+			}
+		UNR_NewRada = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			picture = generic_communist_army
+
+			modifier = {
+					political_power_gain = 0.2
+					fascism_drift = 0.1
+				}
+			}
+		UNR_KVRIOP = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			#picture = generic_volunteer_expedition_bonus
+			picture = generic_communist_army
+
+			modifier = {
+				political_power_gain = 0.5
+
+				}
+			}
+		UNR_NacionalInteresi = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			#picture = generic_volunteer_expedition_bonus
+			picture = generic_communist_army
+
+			modifier = {
+				political_power_gain = -0.25
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				}
+			}
+		UNR_FakelSvobodi = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = no
+			}
+
+			removal_cost = -1
+
+			#picture = generic_volunteer_expedition_bonus
+			picture = generic_communist_army
+
+			modifier = {
+				neutrality_drift = 0.05
+				political_power_gain = 0.01
+				}
+			}
+		UNR_volunteer = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			rule = {
+				can_send_volunteers = yes
+			}
+			modifier = {
+				send_volunteer_size = 2
+				send_volunteers_tension = -0.80
+				send_volunteer_divisions_required = -1
+				lend_lease_tension = -0.25
+				}
+			}
+		UNR_Grivna = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				} 
+			}
+		UNR_VneshinieRinki = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				trade_cost_for_target_factor = 0.1
+				} 
+			}
+		UNR_BlackKardinal = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				fascism_drift = 0.05
+				stability_factor = -0.05
+				political_power_gain = -0.5
+				} 
+			}
+		UNR_NasilVlast = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.05
+				} 
+			}
+		UNR_SubsidiyShaxtorom = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				local_resources_factor = 0.1
+				industrial_capacity_factory = -0.05
+				}
+			}
+		UNR_MobikiEkonomika = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				production_speed_rail_way_factor = 0.1
+				production_speed_supply_node_factor = 0.1
+				}
+			}
+		UNR_NarodnieZavodi = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				production_speed_arms_factory_factor = 0.05
+				production_factory_start_efficiency_factor = -0.05
+				}
+			}
+		UNR_NewInfrastruktura = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				political_power_gain = 0.01
+				}
+			}
+		UNR_NewInfrastruktura2 = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				political_power_gain = 0.01
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				}
+			}
+		UNR_NewInfrastruktura3 = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				political_power_gain = 0.01
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				industrial_capacity_dockyard = 0.1
+				}
+			}
+		UNR_EconomicheskiRasvet = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				#political_power_gain = 0.01
+				production_speed_arms_factory_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				industrial_capacity_dockyard = 0.1
+				political_power_gain = 0.5
+				}
+			}
+		UNR_StabEconomika = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				stability_weekly_factor = -0.1
+				production_speed_industrial_complex_factor 0.1
+				}
+			}
+		UNR_MotivirovanieOficeri = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+				experience_gain_army = 0.05
+				}
+			}
+		UNR_VolchiyStai = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+						production_cost_max_ship_hull_submarine = -40
+						navy_max_range = 0.15
+				}
+			}
+		UNR_Bunkera = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+						production_speed_bunker_factor = 0.05
+				}
+			}
+		UNR_SNN = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+						special_forces_min = 8
+						special_forces_attack_factor = 0.05
+						special_forces_defence_factor = 0.05
+				}
+			}
+		UNR_NewArmia = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+						army_attack_factor = 0.1
+						army_defence_factor = 0.1
+						army_org_factor = 0.05
+				}
+			}
+		UNR_CumTur = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+						communism_drift = 0.05
+				}
+			}
+		UNR_WerCum = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					communism_drift = 0.05
+				}
+			}
+		UNR_NacionalPredpriatie = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					production_speed_arms_factory_factor = 0.05
+					production_factory_start_efficiency_factor = 0.1
+				}
+			}
+			UNR_Cockscki3 = { 
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					recruitable_population = 0.05
+					training_time_army_factor = 0.05
+				}
+			}
+			UNR_UkrainaDlyaUkraincev1488 = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					stability_weekly_factor = 0.1
+					war_support_weekly_factor = 0.05
+				}
+			}
+			UNR_ArmiyaUNR = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					conscription = 0.03
+					training_time_factor = -0.1
+					#training_time_factor = -0.1
+				}
+			}
+			UNR_Edinstvo = {
+
+			allowed = {
+				always = no
+			}
+
+				allowed_civil_war = {
+				always = no
+			}
+	
+			removal_cost = -1
+
+			picture = generic_communist_army
+	
+			modifier = {
+					stability_weekly_factor = -0.1
+					war_support_weekly_factor = 0.1
+					political_power_gain = 0.05
+				}
+			}
+		}
+}

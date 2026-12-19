@@ -1,0 +1,893 @@
+add_namespace = NOK_CW
+
+### Гражданская война
+country_event = {
+	id = NOK_CW.1
+	title = NOK_CW.1.t
+	desc = NOK_CW.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	fire_only_once = yes
+	is_triggered_only = no
+	trigger = {
+		focus_progress = {
+			focus = NOK_otkazatsyaotetoyzatei
+			progress > 0.5
+		}
+		NOT = {	has_completed_focus = NOK_otkazatsyaotetoyzatei }
+	}
+
+	immediate = {
+		hidden_effect = {
+			add_named_threat = {
+				threat = 15
+				name = "Гражданская Война в СК"
+			}
+			
+			news_event = {
+				id = asteria.4
+				days = 2
+			}
+			LIV = {
+                transfer_state = 117
+				transfer_state = 118
+				transfer_state = 119
+				transfer_state = 173
+				transfer_state = 144
+
+				transfer_state = 61
+				transfer_state = 110
+				transfer_state = 113
+				transfer_state = 178
+				transfer_state = 179
+				transfer_state = 192
+				transfer_state = 193
+				transfer_state = 115
+
+				transfer_state = 172
+				transfer_state = 174
+				transfer_state = 120
+
+				transfer_state = 218
+				transfer_state = 219
+				transfer_state = 220
+				transfer_state = 221
+				
+				create_faction = NPV_POVSTANTSI_FACTION
+				
+				declare_war_on = {
+					target = NOK
+					type = civil_war
+				}
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				set_major = yes
+				
+				division_template = {
+					name = "Повстанцы"
+					division_names_group = ENG_INF_01
+
+					regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					}
+					is_locked = yes
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = LIV count = 5 allow_spawning_on_enemy_provs = yes
+					}
+				}
+				
+				activate_mission = NOK_CW_decision_rebels
+            }
+			
+			HRO = {
+				transfer_state = 60
+				transfer_state = 194
+				transfer_state = 111
+				transfer_state = 112
+				
+				LIV = {
+					add_to_faction = HRO
+				}
+				add_to_war = {
+					targeted_alliance = LIV
+					enemy = NOK
+					hostility_reason = asked_to_join
+				}
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				set_major = yes
+				
+				division_template = {
+					name = "Повстанцы"
+					division_names_group = ENG_INF_01
+
+					regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					}
+				}
+				random_owned_controlled_state = {
+					create_unit = {
+						division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = HRO count = 3 allow_spawning_on_enemy_provs = yes
+					}
+				}
+			}
+			
+			STR = {
+				transfer_state = 126
+				
+				add_ideas = {
+					war_economy
+					limited_conscription
+				}
+				LIV = {
+					add_to_faction = STR
+				}
+			}
+			
+			LIO = {
+				transfer_state = 122
+				
+				add_ideas = {
+					war_economy
+					limited_conscription
+				}
+			}
+			
+			IVA = {
+				transfer_state = 127
+				transfer_state = 139
+				
+				add_ideas = {
+					war_economy
+					limited_conscription
+				}
+			}
+			
+			#NOV = {
+				#transfer_state = 124
+				# Пизда
+				#add_ideas = {
+				#	war_economy
+				#	limited_conscription
+			#	}
+			#}
+			
+			NOK = {
+				create_faction = NOK_GOVERNMENT_FACTION 
+				
+				transfer_units_fraction= {
+					target = HRO
+					size = 0.06
+				}
+				transfer_units_fraction= {
+					target = LIV
+					size = 0.18
+				}
+				transfer_units_fraction= {
+					target = STR
+					size = 0.01
+				}
+				transfer_units_fraction= {
+					target = LIO
+					size = 0.01
+				}
+				transfer_units_fraction= {
+					target = IVA
+					size = 0.01
+				}
+				#transfer_units_fraction= {
+				#	target = NOV
+				#	size = 0.01
+				#}
+				
+				division_template = {
+					name = "Лоялисты"
+					division_names_group = ENG_INF_01
+
+					regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					}
+				}
+				134 = {
+					create_unit = {
+						division = "name = \"Loyalists\" division_template = \"Лоялисты\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = ROOT count = 10 allow_spawning_on_enemy_provs = yes
+					}
+				}
+				116 = {
+					create_unit = {
+						division = "name = \"Loyalists\" division_template = \"Лоялисты\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = ROOT count = 10 allow_spawning_on_enemy_provs = yes
+					}
+				}
+				125 = {
+					create_unit = {
+						division = "name = \"Loyalists\" division_template = \"Лоялисты\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = ROOT count = 10 allow_spawning_on_enemy_provs = yes
+					}
+				}
+				activate_mission = NOK_CW_decision_NOK
+			}
+			
+			YAG = {
+				if = {
+					limit = { 12 = { is_owned_and_controlled_by = NOK } }
+						if = {
+							limit = { country_exists = BRO }
+							BRO = {
+								transfer_state = 12
+								transfer_state = 208
+							}
+						}
+						else = {
+							transfer_state = 12
+							transfer_state = 208
+						}
+				}
+			}
+			
+			set_global_flag = NOK_cw_start
+			
+			# Также должен выделятся Новосибирск и мб др. + ДОЛЖНЫ ВЫДАВАТЬСЯ КОРКИ НА СТЕЙТЫ
+		}
+	}
+	
+	option = {
+		name = NOK_CW.1.a
+		hidden_effect = {
+			mark_focus_tree_layout_dirty = yes
+			unlock_national_focus = NOK_otkazatsyaotetoyzatei
+
+			HRO = {
+				country_event = {
+					id = NOK_CW.2
+					days = 2
+					random_hours = 12
+				}
+			}
+			LIV = {
+				country_event = {
+					id = NOK_CW.7
+					days = 1
+				}
+			}
+        }
+        
+	}
+	option = {
+		name = NOK_CW.1.b
+        NOK = {
+			LIV = { change_tag_from = ROOT }
+		}
+		hidden_effect = {
+			mark_focus_tree_layout_dirty = yes
+			unlock_national_focus = NOK_otkazatsyaotetoyzatei
+		
+			HRO = {
+				country_event = {
+					id = NOK_CW.2
+					days = 2
+					random_hours = 12
+				}
+			}
+			LIV = {
+				country_event = {
+					id = NOK_CW.7
+					days = 1
+				}
+			}
+		}
+	}
+}
+
+### Отделение Североморска
+country_event = {
+	id = NOK_CW.2
+	title = NOK_CW.2.t
+	desc = NOK_CW.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			SEV = {
+                transfer_state = 60
+				
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 200
+					producer = NOK
+				}
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = HRO }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+	
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = SEV count = 1 allow_spawning_on_enemy_provs = yes
+						}
+					}
+					
+					HRO = { 
+						release_autonomy = {
+							target = SEV
+							autonomy_state = autonomy_puppet
+							freedom_level = 0.155
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.2.a
+		SEV = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		
+	}
+	option = {
+		name = NOK_CW.2.b
+		HRO = {
+			SEV = { change_tag_from = ROOT }
+		}
+		SEV = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		
+	}
+}
+
+### Отделение Таллинна
+country_event = {
+	id = NOK_CW.3
+	title = NOK_CW.3.t
+	desc = NOK_CW.3.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			TAL = {
+                transfer_state = 115
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = LIV }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+						
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = TAL count = 2 allow_spawning_on_enemy_provs = yes
+						}
+					}
+				
+					LIV = {
+						add_to_faction = TAL
+						transfer_units_fraction= {
+							target = TAL
+							size = 0.1
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.3.a
+		TAL = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.5
+				days = 2
+				random_hours = 12
+			}
+		}
+	}
+	option = {
+		name = NOK_CW.3.b
+		LIV = {
+			TAL = { change_tag_from = ROOT }
+		}
+		TAL = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.5
+				days = 2
+				random_hours = 12
+			}
+		}
+	}
+}
+
+### Отделение Керкинесса
+country_event = {
+	id = NOK_CW.4
+	title = NOK_CW.4.t
+	desc = NOK_CW.4.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			KER = {
+                transfer_state = 119
+				transfer_state = 173
+				transfer_state = 174
+				transfer_state = 218
+				transfer_state = 220
+				transfer_state = 117
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = LIV }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+						
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = KER count = 2 allow_spawning_on_enemy_provs = yes
+						}
+					}
+					
+					LIV = {
+						add_to_faction = KER
+						transfer_units_fraction= {
+							target = KER
+							size = 0.2
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.4.a
+		KER = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.6
+				days = 2
+				random_hours = 12
+			}
+			KER = {
+				country_event = {
+					id = NOK_CW.8
+					days = 2
+					random_hours = 12
+				}
+			}
+		}
+	}
+	option = {
+		name = NOK_CW.4.b
+		LIV = {
+			KER = { change_tag_from = ROOT }
+		}
+		KER = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.6
+				days = 2
+				random_hours = 12
+			}
+			KER = {
+				country_event = {
+					id = NOK_CW.8
+					days = 2
+					random_hours = 12
+				}
+			}
+		}
+	}
+}
+
+### Отделение Норильска
+country_event = {
+	id = NOK_CW.5
+	title = NOK_CW.5.t
+	desc = NOK_CW.5.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			NRL = {
+				transfer_state = 120
+				transfer_state = 144
+                transfer_state = 172
+				transfer_state = 219
+				transfer_state = 221
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = LIV }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+						
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = NRL count = 2 allow_spawning_on_enemy_provs = yes
+						}
+					}
+					
+					LIV = {
+						add_to_faction = NRL
+						transfer_units_fraction= {
+							target = NRL
+							size = 0.15
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.5.a
+		NRL = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.4
+				days = 2
+				random_hours = 12
+			}
+		}
+	}
+	option = {
+		name = NOK_CW.5.b
+		LIV = {
+			NRL = { change_tag_from = ROOT }
+		}
+		NRL = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			country_event = {
+				id = NOK_CW.4
+				days = 2
+				random_hours = 12
+			}
+		}
+	}
+}
+
+### Отделение Франции
+country_event = {
+	id = NOK_CW.6
+	title = NOK_CW.6.t
+	desc = NOK_CW.6.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			FRN = {
+				transfer_state = 61
+				transfer_state = 110
+				transfer_state = 113
+				transfer_state = 178
+				transfer_state = 179
+				transfer_state = 192
+				transfer_state = 193
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = LIV }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+						
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = FRN count = 1 allow_spawning_on_enemy_provs = yes
+						}
+					}
+					
+					LIV = {
+						add_to_faction = FRN
+						transfer_units_fraction= {
+							target = FRN
+							size = 0.05
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.6.a
+		FRN = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+	}
+	option = {
+		name = NOK_CW.6.b
+		LIV = {
+			FRN = { change_tag_from = ROOT }
+		}
+		FRN = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+	}
+}
+
+### Стать Хродгаром
+country_event = {
+	id = NOK_CW.7
+	title = NOK_CW.7.t
+	desc = NOK_CW.7.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	option = {
+		name = NOK_CW.7.a
+		HRO = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			LIV = {
+				country_event = {
+					id = NOK_CW.3
+					days = 2
+					random_hours = 12
+				}
+			}
+		}
+	}
+	option = {
+		name = NOK_CW.7.b
+		LIV = {
+			HRO = { change_tag_from = ROOT }
+		}
+		HRO = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+		hidden_effect = {
+			LIV = {
+				country_event = {
+					id = NOK_CW.3
+					days = 2
+					random_hours = 12
+				}
+			}
+		}
+	}
+}
+
+### Отделение Швейцарии
+country_event = {
+	id = NOK_CW.8
+	title = NOK_CW.8.t
+	desc = NOK_CW.8.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			SWZ = {
+				transfer_state = 173
+				transfer_state = 174
+				
+				add_ideas = {
+					REBELS_srachi
+					war_economy
+					limited_conscription
+				}
+				
+				if = {
+					limit = { country_exists = LIV }
+					
+					add_to_war = {
+						targeted_alliance = LIV
+						enemy = NOK
+						hostility_reason = asked_to_join
+					}
+					
+					division_template = {
+						name = "Повстанцы"
+						division_names_group = ENG_INF_01
+						
+						regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						}
+					}
+					random_owned_controlled_state = {
+						create_unit = {
+							division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_manpower_factor = 1.0" owner = SWZ count = 1 allow_spawning_on_enemy_provs = yes
+						}
+					}
+					
+					LIV = {
+						add_to_faction = SWZ
+					}
+					
+					KER = {
+						transfer_units_fraction= {
+							target = SWZ
+							size = 0.1
+						}
+					}
+				}
+            }
+		}
+	}
+	option = {
+		name = NOK_CW.8.a
+		SWZ = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+	}
+	option = {
+		name = NOK_CW.8.b
+		KER = {
+			SWZ = { change_tag_from = ROOT }
+		}
+		SWZ = {	
+			add_war_support = 0.1
+			add_manpower = 130
+		}
+	}
+}

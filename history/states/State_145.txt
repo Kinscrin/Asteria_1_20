@@ -1,0 +1,30 @@
+
+state={
+	id=145
+	name="STATE_145"
+
+	history={
+		victory_points = {
+			497 10 
+		}
+		victory_points = {
+			243 1 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = MOB
+		buildings = {
+			infrastructure = 1
+			air_base = 2
+		}
+
+	}
+
+	provinces={
+		243 325 377 441 497 929 974 1002 1033 1059 1733 1818 2146 2331 2597 2892 2893 2929 
+	}
+	manpower=298090
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

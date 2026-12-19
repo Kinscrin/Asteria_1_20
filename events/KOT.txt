@@ -1,0 +1,15 @@
+add_namespace = KOT
+
+### 
+country_event = {
+	id = KOT.1
+	title = KOT.1.t
+	desc = KOT.1.d
+	picture = GFX_report_event_french_resistance_01
+	is_triggered_only = yes
+	
+	option = {
+		name = KOT.1.a 
+		
+	}
+}

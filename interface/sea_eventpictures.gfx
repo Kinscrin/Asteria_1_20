@@ -1,0 +1,319 @@
+spriteTypes = {
+
+	#spriteType = {
+	#	name = "GFX_podlodka_i_sealand"
+	#	texturefile = "gfx/event_pictures/sealand_event_pictures/podlodka_i_sealand.dds"
+	#}
+	
+	spriteType = {
+		name = "GFX_podlodka_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/38_2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ploshad_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/10_2.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_crim"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/1.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_belfast"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/2.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_metro"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/3.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_lodki_v_belfaste"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_inventar"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vozd_vertland"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/6.dds"
+		legacy_lazy_load = yes
+	}
+	
+	spriteType = {
+		name = "GFX_vozd_sealand"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/7.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_soldati_v_protivogazah"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/8.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vistuplenie_1"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/9.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vistuplenie_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/10.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_ploshad"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/11.dds"
+	}
+		
+	spriteType = {
+		name = "GFX_ledorub"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/12.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_yra"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/13.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_2_cheloveka_1"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/14.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_2_cheloveka_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/15.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vecher"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/16.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_nichego_ne_proishodit"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/17.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_aaa"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/18.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_v_shapke"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/19.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_kylt"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/20.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_rodina_plakat"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/21.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_slepa_pechataet"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/22.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_rain_gosling"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/23.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vareniki_v_vagone"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/24.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_partia"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/25.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_lenin"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/26.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_gigachad"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/27.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_my_reaction_to_that_information"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/28.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_podlodka_i_sealand"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/29.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bereg_crima"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/30.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_zhena"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/31.dds"
+		legacy_lazy_load = yes
+	}
+	
+	spriteType = {
+		name = "GFX_mavzolei_vnutri"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/32.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_2_metra"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/33.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vo_vse_1"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/34.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_2_metra_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/35.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bitva_podlodki"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/36.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_bitva_na_more"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/37.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_podlodka"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/38.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_zvezda_na_bashne"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/39.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_podlodka_3"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/40.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_moraki"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/41.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_sovet"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/42.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_baza"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/43.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_medal"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/44.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_rain_gosling_kysaet"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/45.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_vo_vse_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/46.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_fort_lux"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/47.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_mem_1"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/48.png"
+	}
+	
+	spriteType = {
+		name = "GFX_mem_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/49.png"
+	}
+	
+	spriteType = {
+		name = "GFX_mem_pro_Kursk"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/50.png"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_1984"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/51.png"
+	}
+	
+	spriteType = {
+		name = "GFX_medal_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/52.png"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_1984_2"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/53.png"
+	}
+	
+	spriteType = {
+		name = "GFX_neko_ark_pobeda"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/54.png"
+	}
+	
+	# Новостные ивенты
+	
+	spriteType = {
+		name = "GFX_Sealand_v_Kyrske_news"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/news/1.png"
+	}
+	
+	spriteType = {
+		name = "GFX_posol_v_Vertland_news"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/news/2.png"
+	}
+	
+	spriteType = {
+		name = "GFX_bitva_za_Sealand_news"
+		texturefile = "gfx/event_pictures/sealand_event_pictures/news/3.png"
+	}
+	
+	#spritetype = {                                                           # Иконки для нерабочих динамических новостных заголовков 
+	#	name = "GFX_custom_header_SEA"
+	#	texturefile = "gfx/interface/custom_news_headers/custom_header_SEA.dds"
+	#	legacy_lazy_load = no
+	#}
+	
+	#spritetype = {
+	#	name = "GFX_generic_news_header"
+	#	texturefile = "gfx/interface/custom_news_headers/generic_news_header.dds"
+	#	legacy_lazy_load = no
+	#}
+		
+}

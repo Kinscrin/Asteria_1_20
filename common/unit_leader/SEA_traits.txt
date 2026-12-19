@@ -1,0 +1,25 @@
+
+leader_traits = {
+	shiz = {
+        type = corps_commander
+        trait_type = personality_trait
+        attack_skill = 1
+        cost = 5000
+		
+		random = no
+		
+		new_commander_weight = {
+			factor = 0
+		}
+		
+        modifier = {
+            army_armor_speed_factor = 0.02
+            army_armor_attack_factor = 0.02
+            wounded_chance_factor = 0.5
+        }
+		
+        ai_will_do = {
+            factor = 1.5
+        }
+    }
+}

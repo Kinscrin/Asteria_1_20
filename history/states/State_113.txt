@@ -1,0 +1,51 @@
+
+state={
+	id=113
+	name="STATE_113"
+	resources={
+		steel=2.000
+	}
+
+	history={
+		victory_points = {
+			1414 14 
+		}
+		victory_points = {
+			140 5 
+		}
+		victory_points = {
+			422 5 
+		}
+		victory_points = {
+			1050 10 
+		}
+		victory_points = {
+			318 7 
+		}
+		victory_points = {
+			327 5 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = FRN
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 2
+			arms_factory = 1
+			1414 = {
+				naval_base = 4
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		41 140 202 213 223 318 818 832 1050 1115 1414 1700 1963 2135 2853 2875 2885 
+	}
+	manpower=840000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

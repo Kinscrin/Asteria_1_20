@@ -1,0 +1,478 @@
+turin_category = {
+    turin_1 = {
+        allowed = {
+            tag = TUI
+        }
+        visible = {
+            country_exists = DZA
+			DZA = {
+			is_subject_of = TUI
+			}
+        }
+        available = {
+            TUI = {
+				OR = {
+					has_completed_focus = TUI_staryedruzyanovyebratya
+				    has_completed_focus = TUI_vremyavershitpravosudie
+				}
+				DZA = {
+			        is_subject_of = TUI
+			    }
+            }
+        }
+        cost = 100
+        complete_effect = {
+        annex_country = { target = DZA transfer_troops = yes }
+        }		
+    }
+	turin_2 = {
+	fire_only_once = yes
+        allowed = {
+            tag = TUI
+        }
+        visible = {
+            TUI = {
+                has_completed_focus = TUI_turinnovayaimperiya
+			}
+        }
+        available = {
+		custom_trigger_tooltip = {
+            tooltip = turin_center_empire_trigger
+            170 = {
+			    is_controlled_by = TUI
+			}
+			169 = {
+			    is_controlled_by = TUI
+			}
+			168 = {
+			    is_controlled_by = TUI
+			}
+			167 = {
+			    is_controlled_by = TUI
+			}
+			166 = {
+			    is_controlled_by = TUI
+			}
+			37 = {
+			    is_controlled_by = TUI
+			}
+			36 = {
+			    is_controlled_by = TUI
+			}
+			35 = {
+			    is_controlled_by = TUI
+			}
+			34 = {
+			    is_controlled_by = TUI
+			}
+			33 = {
+			    is_controlled_by = TUI
+			}
+			32 = {
+			    is_controlled_by = TUI
+			}
+			31 = {
+			    is_controlled_by = TUI
+			}
+			30 = {
+			    is_controlled_by = TUI
+			}
+			29 = {
+			    is_controlled_by = TUI
+			}
+			28 = {
+			    is_controlled_by = TUI
+			}
+			27 = {
+			    is_controlled_by = TUI
+			}
+			26 = {
+			    is_controlled_by = TUI
+			}
+		}
+        }
+        cost = 150
+        complete_effect = {
+		    add_stability = 0.1
+			add_war_support = 0.15
+			add_popularity = {
+                ideology = fascism
+                popularity = 0.1
+            }
+		    set_cosmetic_tag = TUI_central_empire
+			custom_effect_tooltip = turin_center_empire_effect
+			hidden_effect = {
+            170 = { add_core_of = TUI}
+			169 = { add_core_of = TUI}
+			168 = { add_core_of = TUI}
+			167 = { add_core_of = TUI}
+			166 = { add_core_of = TUI}
+			37 = { add_core_of = TUI}
+			36 = { add_core_of = TUI}
+			35 = { add_core_of = TUI}
+			34 = { add_core_of = TUI}
+			33 = { add_core_of = TUI}
+			32 = { add_core_of = TUI}
+			31 = { add_core_of = TUI}
+			30 = { add_core_of = TUI}
+			29 = { add_core_of = TUI}
+			28 = { add_core_of = TUI}
+			27 = { add_core_of = TUI}
+			26 = { add_core_of = TUI}
+			add_state_claim = 40
+			add_state_claim = 39
+			add_state_claim = 38
+			add_state_claim = 25
+			add_state_claim = 24
+			add_state_claim = 23
+			add_state_claim = 22
+			add_state_claim = 21
+			add_state_claim = 20
+			add_state_claim = 13
+			add_state_claim = 12
+			add_state_claim = 4
+			add_state_claim = 2
+			add_state_claim = 1
+			every_country = {
+	            limit = {
+				    OR = {
+	                    owns_state = 40
+						owns_state = 39
+						owns_state = 38
+						owns_state = 25
+						owns_state = 24
+						owns_state = 23
+						owns_state = 22
+						owns_state = 21
+						owns_state = 20
+						owns_state = 13
+						owns_state = 12
+						owns_state = 4
+						owns_state = 2
+						owns_state = 1
+					}
+					NOT = {
+					    original_tag = TUI
+						is_subject_of = TUI
+					}
+	            }
+	            TUI = {
+		            create_wargoal = {
+		            type = annex_everything
+		            target = PREV
+	                }
+                }
+            }
+        }
+        }		
+    }
+	turin_3 = {
+	fire_only_once = yes
+        allowed = {
+            tag = TUI
+        }
+        visible = {
+            TUI = {
+				has_cosmetic_tag = TUI_central_empire
+			}
+        }
+        available = {
+		custom_trigger_tooltip = {
+            tooltip = turin_empire_trigger
+            40 = {
+			    is_controlled_by = TUI
+			}
+			39 = {
+			    is_controlled_by = TUI
+			}
+			38 = {
+			    is_controlled_by = TUI
+			}
+			25 = {
+			    is_controlled_by = TUI
+			}
+			24 = {
+			    is_controlled_by = TUI
+			}
+			23 = {
+			    is_controlled_by = TUI
+			}
+			22 = {
+			    is_controlled_by = TUI
+			}
+			21 = {
+			    is_controlled_by = TUI
+			}
+			20 = {
+			    is_controlled_by = TUI
+			}
+			13 = {
+			    is_controlled_by = TUI
+			}
+			12 = {
+			    is_controlled_by = TUI
+			}
+			4 = {
+			    is_controlled_by = TUI
+			}
+			2 = {
+			    is_controlled_by = TUI
+			}
+			1 = {
+			    is_controlled_by = TUI
+			}
+        }
+	}
+        cost = 150
+        complete_effect = {
+		    add_stability = 0.1
+			add_war_support = 0.15
+			add_popularity = {
+                ideology = fascism
+                popularity = 0.1
+            }
+		    set_cosmetic_tag = TUI_empire
+			custom_effect_tooltip = turin_empire_effect
+			hidden_effect = {
+            40 = { add_core_of = TUI}
+			39 = { add_core_of = TUI}
+			38 = { add_core_of = TUI}
+			25 = { add_core_of = TUI}
+			24 = { add_core_of = TUI}
+			23 = { add_core_of = TUI}
+			22 = { add_core_of = TUI}
+			21 = { add_core_of = TUI}
+			20 = { add_core_of = TUI}
+			13 = { add_core_of = TUI}
+			12 = { add_core_of = TUI}
+			4 = { add_core_of = TUI}
+			2 = { add_core_of = TUI}
+			1 = { add_core_of = TUI}
+            }
+        }		
+    }
+	turin_4 = {
+	fire_only_once = yes
+        allowed = {
+            tag = TUI
+        }
+        visible = {
+            TUI = {
+                has_completed_focus = TUI_yagodaniyasnovaedina
+			}
+        }
+        available = {
+		custom_trigger_tooltip = {
+            tooltip = turin_center_federation_trigger
+            170 = {
+			    is_controlled_by = TUI
+			}
+			169 = {
+			    is_controlled_by = TUI
+			}
+			168 = {
+			    is_controlled_by = TUI
+			}
+			167 = {
+			    is_controlled_by = TUI
+			}
+			166 = {
+			    is_controlled_by = TUI
+			}
+			37 = {
+			    is_controlled_by = TUI
+			}
+			36 = {
+			    is_controlled_by = TUI
+			}
+			35 = {
+			    is_controlled_by = TUI
+			}
+			34 = {
+			    is_controlled_by = TUI
+			}
+			33 = {
+			    is_controlled_by = TUI
+			}
+			32 = {
+			    is_controlled_by = TUI
+			}
+			31 = {
+			    is_controlled_by = TUI
+			}
+			30 = {
+			    is_controlled_by = TUI
+			}
+			29 = {
+			    is_controlled_by = TUI
+			}
+			28 = {
+			    is_controlled_by = TUI
+			}
+			27 = {
+			    is_controlled_by = TUI
+			}
+			26 = {
+			    is_controlled_by = TUI
+			}
+		}
+        }
+        cost = 150
+        complete_effect = {
+		    add_stability = 0.1
+			add_war_support = 0.05
+			add_popularity = {
+                ideology = communism
+                popularity = 0.1
+            }
+		    set_cosmetic_tag = TUI_central_federation
+			custom_effect_tooltip = turin_center_federation_effect
+			hidden_effect = {
+            170 = { add_core_of = TUI}
+			169 = { add_core_of = TUI}
+			168 = { add_core_of = TUI}
+			167 = { add_core_of = TUI}
+			166 = { add_core_of = TUI}
+			37 = { add_core_of = TUI}
+			36 = { add_core_of = TUI}
+			35 = { add_core_of = TUI}
+			34 = { add_core_of = TUI}
+			33 = { add_core_of = TUI}
+			32 = { add_core_of = TUI}
+			31 = { add_core_of = TUI}
+			30 = { add_core_of = TUI}
+			29 = { add_core_of = TUI}
+			28 = { add_core_of = TUI}
+			27 = { add_core_of = TUI}
+			26 = { add_core_of = TUI}
+			add_state_claim = 40
+			add_state_claim = 39
+			add_state_claim = 38
+			add_state_claim = 25
+			add_state_claim = 24
+			add_state_claim = 23
+			add_state_claim = 22
+			add_state_claim = 21
+			add_state_claim = 20
+			add_state_claim = 13
+			add_state_claim = 12
+			add_state_claim = 4
+			add_state_claim = 2
+			add_state_claim = 1
+			every_country = {
+	            limit = {
+				    OR = {
+	                    owns_state = 40
+						owns_state = 39
+						owns_state = 38
+						owns_state = 25
+						owns_state = 24
+						owns_state = 23
+						owns_state = 22
+						owns_state = 21
+						owns_state = 20
+						owns_state = 13
+						owns_state = 12
+						owns_state = 4
+						owns_state = 2
+						owns_state = 1
+					}
+					NOT = {
+					    original_tag = TUI
+						is_subject_of = TUI
+					}
+	            }
+	            country_event = {
+                    days = 7
+                    id = turin.9
+                }
+            }
+        }
+        }		
+    }
+	turin_5 = {
+	fire_only_once = yes
+        allowed = {
+            tag = TUI
+        }
+        visible = {
+            TUI = {
+				has_cosmetic_tag = TUI_central_federation
+			}
+        }
+        available = {
+		custom_trigger_tooltip = {
+            tooltip = turin_federation_trigger
+            40 = {
+			    is_controlled_by = TUI
+			}
+			39 = {
+			    is_controlled_by = TUI
+			}
+			38 = {
+			    is_controlled_by = TUI
+			}
+			25 = {
+			    is_controlled_by = TUI
+			}
+			24 = {
+			    is_controlled_by = TUI
+			}
+			23 = {
+			    is_controlled_by = TUI
+			}
+			22 = {
+			    is_controlled_by = TUI
+			}
+			21 = {
+			    is_controlled_by = TUI
+			}
+			20 = {
+			    is_controlled_by = TUI
+			}
+			13 = {
+			    is_controlled_by = TUI
+			}
+			12 = {
+			    is_controlled_by = TUI
+			}
+			4 = {
+			    is_controlled_by = TUI
+			}
+			2 = {
+			    is_controlled_by = TUI
+			}
+			1 = {
+			    is_controlled_by = TUI
+			}
+        }
+	}
+        cost = 150
+        complete_effect = {
+		    add_stability = 0.1
+			add_war_support = 0.05
+			add_popularity = {
+                ideology = communism
+                popularity = 0.1
+            }
+		    set_cosmetic_tag = TUI_federation
+			custom_effect_tooltip = turin_federation_effect
+			hidden_effect = {
+            40 = { add_core_of = TUI}
+			39 = { add_core_of = TUI}
+			38 = { add_core_of = TUI}
+			25 = { add_core_of = TUI}
+			24 = { add_core_of = TUI}
+			23 = { add_core_of = TUI}
+			22 = { add_core_of = TUI}
+			21 = { add_core_of = TUI}
+			20 = { add_core_of = TUI}
+			13 = { add_core_of = TUI}
+			12 = { add_core_of = TUI}
+			4 = { add_core_of = TUI}
+			2 = { add_core_of = TUI}
+			1 = { add_core_of = TUI}
+            }
+        }		
+    }
+}

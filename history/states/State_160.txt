@@ -1,0 +1,29 @@
+
+state={
+	id=160
+	name="STATE_160"
+	resources={
+		tungsten=15
+	}
+
+	history={
+		owner = KOT
+		add_core_of = ITL
+		victory_points = {
+			605 25 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 5
+		}
+	}
+	provinces={
+		71 266 451 487 521 544 605 674 681 767 805 986 1105 1261 1339 1363 1366 1394 1544 1570 1855 1880 2034 2575 2641 2662 3321 3341 3346 3376 3382 3384 3395 
+	}
+	manpower=1524000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

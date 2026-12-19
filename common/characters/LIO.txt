@@ -1,0 +1,16 @@
+characters = {
+	LIO_Falando = {
+		name = "LIO_Falando" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Falondo
+				small = GFX_Portrait_sealand_Falondo_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_LIO_Falando_DESC"
+		}
+	}
+}

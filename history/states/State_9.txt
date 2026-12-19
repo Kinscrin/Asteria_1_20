@@ -1,0 +1,36 @@
+state={
+	id=9
+	name="STATE_9"
+	provinces={
+		106 129 398 500 959 1101 1148 1307 1889 2234 2475 2534 2659 2682 2751 2752 2753 2754 2755 2756 2757 2769 2771 2772 2773 2774 2776 2782 2783 
+	}
+	history={
+		owner = FIE
+		add_core_of = FIE
+		victory_points = { 1148 15 }
+		buildings = {
+            infrastructure = 2
+            #industrial_complex = 1
+            arms_factory = 1
+			2751 = {
+                naval_base = 2
+            }
+			2769 = {
+                naval_base = 1
+            }
+			2783 = {
+                naval_base = 1
+            }
+			2771 = {
+                naval_base = 1
+            }
+        }
+	}
+	buildings_max_level_factor=1.000
+    manpower=78000
+    state_category = town
+	state_category = town
+	resources = {
+        chromium = 25
+    }
+}

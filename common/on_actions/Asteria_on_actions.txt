@@ -1,0 +1,32 @@
+on_actions = {
+
+	on_startup = {
+		effect = {
+			every_country = {
+                limit = {
+                    is_ai = no
+                }
+                country_event = { id = asteria.1 }
+            }
+		}
+	}
+	
+	on_peace = {
+		effect = {
+			IF = {
+				limit = {
+					has_idea = REBELS_Zatyanutaya_voina
+				}
+				remove_ideas = REBELS_Zatyanutaya_voina
+			}
+			IF = {
+				limit = {
+					tag = NOK
+					has_global_flag = NOK_cw_start
+				}
+				clr_global_flag = NOK_cw_start
+				set_global_flag = NOK_cw_end
+			}
+		}
+	}
+}

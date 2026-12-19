@@ -1,0 +1,869 @@
+focus_tree = {
+	id = LIV_focus_tree
+	continuous_focus_position = { x = 3000 y = 1050 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = LIV
+		}
+	}
+	
+	
+	
+    #Пламя разгорается!
+	focus = {
+		id = LIV_plamyarazgoraetsya
+		icon = GFX_goal_generic_attack_allies
+		x = 5
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+        completion_reward = {
+            country_event = {
+                id = LIV.1
+            }
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_equipment_factor = 1.0 start_manpower_factor = 1.0" owner = ROOT count = 5 allow_spawning_on_enemy_provs = yes
+				}
+			}
+        }
+	}
+
+	#Вовлечь народ
+	focus = {
+		id = LIV_vovlechnarod
+		icon = GFX_LIV_vovlechnarod-585686
+		x = 2
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_plamyarazgoraetsya  }
+        completion_reward = {
+            add_stability = 0.05
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_equipment_factor = 1.0 start_manpower_factor = 1.0" owner = ROOT count = 3 allow_spawning_on_enemy_provs = yes
+				}
+			}
+        }
+	}
+
+	#Обеспечить армию
+	focus = {
+		id = LIV_obespechitarmiyu
+		icon = GFX_goal_unknown
+		x = 8
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_plamyarazgoraetsya  }
+        completion_reward = {
+            add_doctrine_cost_reduction = {
+                cost_reduction = 0.5
+                uses = 2
+                category = land_doctrine
+            }
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_equipment_factor = 1.0 start_manpower_factor = 1.0" owner = ROOT count = 3 allow_spawning_on_enemy_provs = yes
+				}
+			}
+        }
+	}
+
+	#Битва за Ливерпуль
+	focus = {
+		id = LIV_bitvazaliverpul
+		icon = GFX_goal_unknown
+		x = 34
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			# TK-REW LIV_bitvazaliverpul
+			country_event = { id = asteria_tk.1 days = 3 }
+		}
+	}
+
+	#Грамотная защита
+	focus = {
+		id = LIV_gramotnayazashchita
+		icon = GFX_goal_unknown
+		x = 33
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_bitvazaliverpul  }
+	}
+
+	#Успешная подготовка
+	focus = {
+		id = LIV_uspeshnayapodgotovka
+		icon = GFX_goal_unknown
+		x = 35
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_bitvazaliverpul  }
+	}
+
+	#Первое крупное сражение
+	focus = {
+		id = LIV_pervoekrupnoesrazhenie
+		icon = GFX_goal_unknown
+		x = 34
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_gramotnayazashchita  } prerequisite = { focus = LIV_uspeshnayapodgotovka  }
+	}
+
+	#В следующий раз повезет...
+	focus = {
+		id = LIV_vsleduyushchiyrazpovezet
+		icon = GFX_goal_unknown
+		x = 35
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_pervoekrupnoesrazhenie  }
+	}
+
+	#Успех!
+	focus = {
+		id = LIV_uspeh
+		icon = GFX_goal_unknown
+		x = 33
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = LIV_pervoekrupnoesrazhenie  }
+		mutually_exclusive = { focus = LIV_vsleduyushchiyrazpovezet  }
+	}
+
+	#Краденное оружие
+	focus = {
+		id = LIV_kradennoeoruzhie
+		icon = GFX_focus_secret_rearmament
+		x = 5
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_plamyarazgoraetsya  }
+        completion_reward = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 1000
+            }
+            add_equipment_to_stockpile = {
+                type = support_equipment
+                amount = 250
+            }
+        }
+	}
+
+	#Усилить армию
+	focus = {
+		id = LIV_usilitarmiyu
+		icon = GFX_goal_unknown
+		x = 7
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_obespechitarmiyu  } prerequisite = { focus = LIV_kradennoeoruzhie  }
+        completion_reward = {
+            add_stability = 0.05
+            add_ideas = LIV_usilit_armiyu_idea
+        }
+	}
+
+	#Обеспечить развед отряды
+	focus = {
+		id = LIV_obespechitrazvedotryady
+		icon = GFX_goal_unknown
+		x = 3
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = LIV_kradennoeoruzhie  } prerequisite = { focus = LIV_usilitarmiyu  } prerequisite = { focus = LIV_vovlechnarod  }
+        completion_reward = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -250
+            }
+        }
+	}
+
+	#Хитрость
+	focus = {
+		id = LIV_hitrost
+		icon = GFX_goal_unknown
+		x = 3
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = LIV_upornaskorost  } prerequisite = { focus = LIV_organizaciyaagenstva  focus = LIV_obespechitrazvedotryady  }
+		completion_reward = {
+			add_to_variable = {
+				var = var_LIV_skorost
+				value = 1
+				tooltip = hitrost_tt
+			}
+		}
+	}
+
+	#Развернуть агитацию
+	focus = {
+		id = LIV_razvernutagitaciyu
+		icon = GFX_goal_generic_propaganda
+		x = 2
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_vovlechnarod  }
+	}
+
+	#Организация агенства
+	focus = {
+		id = LIV_organizaciyaagenstva
+		icon = GFX_goal_unknown
+		x = 2
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		        completion_reward = {
+					create_intelligence_agency = {
+						name = "LivMi"
+						icon = GFX_intelligence_agency_logo_agency
+					}
+            }
+		prerequisite = { focus = LIV_obespechitrazvedotryady  } prerequisite = { focus = LIV_razvernutagitaciyu  }
+	}
+
+	#Реструктуризация воинских частей
+	focus = {
+		id = LIV_restrukturizaciyavoinskihchastey
+		icon = GFX_goal_generic_army_doctrines
+		x = 7
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_usilitarmiyu  } prerequisite = { focus = LIV_obespechitarmiyu  }
+        completion_reward = {
+            country_event = {
+                id = LIV.2
+            }
+        }
+	}
+
+	#Упор на технику
+	focus = {
+		id = LIV_upornatehniku
+		icon = GFX_focus_generic_army_tanks2
+		x = 9
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+        available = {
+            has_country_flag = LIV_upornatehniku_flag
+        }
+		prerequisite = { focus = LIV_restrukturizaciyavoinskihchastey  }
+		mutually_exclusive = { focus = LIV_upornaskorost  }
+	}
+
+	#Упор на скорость
+	focus = {
+		id = LIV_upornaskorost
+		icon = GFX_focus_prc_infiltration
+		x = 5
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+        available = {
+            has_country_flag = LIV_upornaskorost_flag
+        }
+		prerequisite = { focus = LIV_restrukturizaciyavoinskihchastey  }
+		mutually_exclusive = { focus = LIV_upornatehniku  }
+		completion_reward = {
+			set_variable = {
+				var = var_LIV_skorost
+				value = 0
+				tooltip = upornaskorost_tt
+			}
+		}
+	}
+
+	#Разделяй...
+	focus = {
+		id = LIV_razdelyay
+		icon = GFX_LIV_razdelyay-586504
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_plamyarazgoraetsya  }
+	}
+
+	#....И властвуй!
+	focus = {
+		id = LIV_ivlastvuy
+		icon = GFX_LIV_ivlastvuy-586506
+		x = 6
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_plamyarazgoraetsya  }
+	}
+
+	#Темп
+	focus = {
+		id = LIV_temp
+		icon = GFX_goal_unknown
+		x = 4
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = LIV_hitrost  } prerequisite = { focus = LIV_manevrennost  }
+		completion_reward = {
+			add_to_variable = {
+				var = var_LIV_skorost
+				value = 3
+				tooltip = temp_tt
+			}
+		}
+	}
+
+	#Маневренность
+	focus = {
+		id = LIV_manevrennost
+		icon = GFX_goal_unknown
+		x = 5
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_upornaskorost  }
+		completion_reward = {
+			add_to_variable = {
+				var = var_LIV_skorost
+				value = 2
+				tooltip = manevrennost_tt
+			}
+		}
+	}
+
+	#Сплоченность
+	focus = {
+		id = LIV_splochennost
+		icon = GFX_goal_generic_national_unity
+		x = 7
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = LIV_upornatehniku  focus = LIV_upornaskorost  }
+        completion_reward = {
+			add_political_power = 100
+            add_stability = 0.05
+            add_timed_idea = {
+                idea = LIV_splochennost_idea
+                days = 180
+            }
+        }
+	}
+
+	#Выход на черные рынки
+	focus = {
+		id = LIV_vyhodnachernyerynki
+		icon = GFX_goal_unknown
+		x = 11
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_upornatehniku  }
+		completion_reward = {
+			add_political_power = -50
+            add_stability = -0.05
+        }
+	}
+
+	#Дьявол в Эрудии
+	focus = {
+		id = LIV_dyavolverudii
+		icon = GFX_goal_unknown
+		x = 13
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_vyhodnachernyerynki  }
+	}
+
+	#Демократическая сталь
+	focus = {
+		id = LIV_demokraticheskayastal
+		icon = GFX_goal_unknown
+		x = 11
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_vyhodnachernyerynki  }
+	}
+
+	#Организовать поток
+	focus = {
+		id = LIV_organizovatpotok
+		icon = GFX_goal_unknown
+		x = 11
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_dyavolverudii  } prerequisite = { focus = LIV_demokraticheskayastal  } prerequisite = { focus = LIV_zakupdinamita  }
+	}
+
+	#Выкрасть техники у СК
+	focus = {
+		id = LIV_vykrasttehnikiusk
+		icon = GFX_goal_unknown
+		x = 9
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_organizovatpotok  }
+	}
+
+	#Инженерные части
+	focus = {
+		id = LIV_inzhenernyechasti
+		icon = GFX_goal_unknown
+		x = 7
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_splochennost  } prerequisite = { focus = LIV_vyhodnachernyerynki  }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 2847 }
+				create_unit = {
+					division = "name = \"Инженерная часть\" division_template = \"Мудрецы\" start_experience_factor = 1.0"
+					owner = LIV
+					count = 3
+				}
+			}
+			add_tech_bonus = {
+				bonus = 2
+				uses = 3
+				category = artillery
+			}
+		}
+	}
+
+	#Закуп динамита
+	focus = {
+		id = LIV_zakupdinamita
+		icon = GFX_goal_unknown
+		x = 9
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_vyhodnachernyerynki  }
+	}
+
+	#Улучшение ПВО
+	focus = {
+		id = LIV_uluchsheniepvo
+		icon = GFX_goal_unknown
+		x = 8
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_zakupdinamita  } prerequisite = { focus = LIV_inzhenernyechasti  }
+		mutually_exclusive = { focus = LIV_uluchshenieartilerii }
+		completion_reward = {
+			add_ideas = LIV_upornapvo
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = artillery
+			}
+		}
+	}
+
+	#Улучшение артилерии
+	focus = {
+		id = LIV_uluchshenieartilerii
+		icon = GFX_goal_unknown
+		x = 6
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_zakupdinamita  } prerequisite = { focus = LIV_inzhenernyechasti  }
+		mutually_exclusive = { focus = LIV_uluchsheniepvo  }
+		completion_reward = {
+			add_ideas = LIV_upornaartu
+			add_tech_bonus = {
+				bonus = 1.5
+				uses = 3
+				category = artillery
+			}
+		}
+	}
+
+	#Правильное позиционирование
+	focus = {
+		id = LIV_pravilnoepozicionirovanie
+		icon = GFX_goal_unknown
+		x = 8
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_bronyanasheytehniki  }
+		completion_reward = {
+			add_political_power = 50
+			IF = {
+				limit = { has_idea = LIV_upornaartu_3}
+				swap_ideas = {
+					remove_idea = LIV_upornaartu_3
+					add_idea = LIV_upornaartu_4
+				}
+			}
+			IF = {
+				limit = { has_idea = LIV_upornapvo_3}
+				swap_ideas = {
+					remove_idea = LIV_upornapvo_3
+					add_idea = LIV_upornapvo_4
+				}
+			}
+		}
+	}
+
+	#Расширить количество инженеров
+	focus = {
+		id = LIV_rasshiritkolichestvoinzhenerov
+		icon = GFX_goal_unknown
+		x = 7
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = LIV_uluchsheniepvo  focus = LIV_uluchshenieartilerii  }
+		completion_reward = {
+			IF = {
+				limit = { has_idea = LIV_upornaartu}
+				swap_ideas = {
+					remove_idea = LIV_upornaartu
+					add_idea = LIV_upornaartu_2
+				}
+			}
+			IF = {
+				limit = { has_idea = LIV_upornapvo}
+				swap_ideas = {
+					remove_idea = LIV_upornapvo
+					add_idea = LIV_upornapvo_2
+				}
+			}
+		}
+	}
+
+	#Броня нашей техники
+	focus = {
+		id = LIV_bronyanasheytehniki
+		icon = GFX_goal_unknown
+		x = 8
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_vykrasttehnikiusk  } prerequisite = { focus = LIV_rasshiritkolichestvoinzhenerov  }
+		completion_reward = {
+			IF = {
+				limit = { has_idea = LIV_upornaartu_2}
+				swap_ideas = {
+					remove_idea = LIV_upornaartu_2
+					add_idea = LIV_upornaartu_3
+				}
+			}
+			IF = {
+				limit = { has_idea = LIV_upornapvo_2}
+				swap_ideas = {
+					remove_idea = LIV_upornapvo_2
+					add_idea = LIV_upornapvo_3
+				}
+			}
+		}
+	}
+
+	#Норильск
+	focus = {
+		id = LIV_norilsk
+		icon = GFX_goal_unknown
+		x = 44
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Круши...
+	focus = {
+		id = LIV_krushi
+		icon = GFX_goal_unknown
+		x = 3
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_datsnaryazhenie  } prerequisite = { focus = LIV_shturmovyeotryady  }
+	}
+
+	#..Обманывай
+	focus = {
+		id = LIV_obmanyvay
+		icon = GFX_goal_unknown
+		x = 5
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = LIV_sabotirovatproizvodstva  } prerequisite = { focus = LIV_datsnaryazhenie  }
+	}
+
+	#Последний заезд
+	focus = {
+		id = LIV_posledniyzaezd
+		icon = GFX_goal_unknown
+		x = 4
+		y = 13
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_krushi  } prerequisite = { focus = LIV_datsnaryazhenie  } prerequisite = { focus = LIV_obmanyvay  }
+		completion_reward = {
+			add_timed_idea = {
+				idea = LIV_posledniy_zaezd
+				days = 30
+			}
+			hidden_effect = {
+				country_event = {
+					id = LIV.4
+					days = 30
+				}
+			}
+		}
+	}
+
+	#Поставить преграды
+	focus = {
+		id = LIV_postavitpregrady
+		icon = GFX_goal_unknown
+		x = 39
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_kerkiness  }
+	}
+
+	#Таллин
+	focus = {
+		id = LIV_tallin
+		icon = GFX_goal_unknown
+		x = 41
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Возвращаясь к прошлому
+	focus = {
+		id = LIV_vozvrashchayaskproshlomu
+		icon = GFX_goal_unknown
+		x = 38
+		y = 4
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Саботировать производства
+	focus = {
+		id = LIV_sabotirovatproizvodstva
+		icon = GFX_goal_unknown
+		x = 5
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = LIV_razveddannye  }
+	}
+
+	#Дать снаряжение
+	focus = {
+		id = LIV_datsnaryazhenie
+		icon = GFX_goal_unknown
+		x = 4
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = LIV_sabotirovatproizvodstva  } prerequisite = { focus = LIV_shturmovyeotryady  }
+		completion_reward = {
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = -1000
+            }
+        }
+	}
+
+	#Тактика молниеносного штурма
+	focus = {
+		id = LIV_taktikamolnienosnogoshturma
+		icon = GFX_goal_unknown
+		x = 4
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = LIV_temp  }
+	}
+
+	#Развед. данные
+	focus = {
+		id = LIV_razveddannye
+		icon = GFX_goal_unknown
+		x = 4
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = LIV_taktikamolnienosnogoshturma  }
+        completion_reward = {
+            country_event = {
+                id = LIV.3
+            }
+        }
+	}
+
+	#Штурмовые отряды
+	focus = {
+		id = LIV_shturmovyeotryady
+		icon = GFX_goal_unknown
+		x = 3
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = LIV_razveddannye  }
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 2847 }
+				create_unit = {
+					division = "name = \"Штурмовой отряд\" division_template = \"Мудрецы\" start_experience_factor = 0.8"
+					owner = LIV
+					count = 5
+				}
+			}
+        }
+	}
+
+    #Керкинесс
+	focus = {
+		id = LIV_kerkiness
+		icon = GFX_goal_unknown
+		x = 39
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			# TK-REW LIV_kerkiness
+			country_event = { id = asteria_tk.2 days = 3 }
+		}
+	}
+	
+	shared_focus = NPV_Aviaciya
+	shared_focus = NPV_Armiya
+	shared_focus = NPV_Industrializaciya
+
+}

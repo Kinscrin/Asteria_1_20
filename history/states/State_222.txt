@@ -1,0 +1,22 @@
+
+state={
+	id=222
+	name="STATE_222"
+
+	history={
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		10075 
+	}
+	manpower=80
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

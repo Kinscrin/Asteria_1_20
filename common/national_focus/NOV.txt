@@ -1,0 +1,45 @@
+focus_tree = {
+	id = NOV
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = NOV
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1500}
+	shared_focus = NPV_Politika
+	shared_focus = NPV_Aviaciya
+	shared_focus = NPV_Armiya
+	shared_focus = NPV_Industrializaciya
+	# >>>TK-NOV-BEGIN
+	focus = {
+		id = TK_NOV_pravda_focus
+		icon = GFX_goal_generic_propaganda
+		cost = 5.00
+		x = 32
+		y = 0
+		completion_reward = {
+			add_ideas = TK_NOV_pravda
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = TK_NOV_new_era
+		icon = GFX_goal_generic_political_pressure
+		cost = 10.00
+		x = 32
+		y = 1
+		prerequisite = { focus = TK_NOV_pravda_focus }
+		completion_reward = {
+			add_political_power = 150
+			if = { limit = { has_idea = TK_NOV_first_prince } remove_ideas = TK_NOV_first_prince }
+			if = { limit = { has_idea = TK_NOV_decline } remove_ideas = TK_NOV_decline }
+			add_ideas = TK_NOV_damn_era
+			recruit_character = TK_NOV_Damn
+			promote_character = TK_NOV_Damn
+		}
+	}
+	# <<<TK-NOV-END
+}

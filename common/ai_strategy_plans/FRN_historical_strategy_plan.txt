@@ -1,0 +1,49 @@
+FRN_historical_plan = {
+	name = "FRN historical plan"
+	desc = "Французкий исторический путь"
+
+	allowed = {
+		original_tag = FRN
+	}
+	
+	enable = {
+		original_tag = FRN
+		#NOT = {	has_country_flag = Sealand_vtoraia_stranica_fokusov_zagryzena }
+		
+		#OR = {
+		#	AND = {
+		#		is_historical_focus_on = yes                            # Временно
+		#		has_game_rule = {
+		#			rule = SOV_ai_behavior
+		#			option = DEFAULT
+		#		}
+		#	}
+		#	has_country_flag = SOV_AI_RANDOM_COMMUNIST_HISTORICAL      # Потом надо будет связать с настройкой игры
+		#	has_game_rule = {
+		#		rule = SOV_ai_behavior
+		#		option = HISTORICAL
+		#	}
+		#}
+	}
+
+	#abort = {
+	#	is_subject = yes
+	#	has_country_flag = Sealand_vtoraia_stranica_fokusov_zagryzena
+	#	OR = {
+    #		has_government = fascism
+    #		has_government = democratic
+	#		has_government = neutrality
+    #    }
+	#}
+
+	ai_national_focuses = {
+		FRN_skolkoletskolkozim
+		FRN_kriticheskoepolozhenie
+		FRN_podnyatopolcheniya
+		
+		FRN_podderzhkavertlanda
+		FRN_znamenatelnyyden
+		FRN_idyomnakompromis
+	}
+
+}

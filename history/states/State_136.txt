@@ -1,0 +1,45 @@
+
+state={
+	id=136
+	name="STATE_136"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		victory_points = {
+			698 4 
+		}
+		victory_points = {
+			47 10 
+		}
+		victory_points = {
+			335 2 
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			335 = {
+				naval_base = 3
+
+			}
+			47 = {
+				naval_base = 5
+
+			}
+			698 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		47 335 364 405 615 698 1665 1944 1990 2193 2824 2829 2835 2837 2842 2858 
+	}
+	manpower=440000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

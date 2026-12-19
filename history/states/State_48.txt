@@ -1,0 +1,32 @@
+
+state={
+	id=48
+	name="STATE_48"
+	resources={
+		steel=30.000
+	}
+
+	history={
+		victory_points = {
+			269 10 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SCH
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		269 404 883 2084 2280 3076 3090 3091 10148 10151 10152 10153 10155 10147 10146
+	}
+	manpower=1402000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

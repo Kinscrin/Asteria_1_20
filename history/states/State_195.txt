@@ -1,0 +1,25 @@
+
+state={
+	id=195
+	name="STATE_195"
+
+	history={
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+
+		}
+
+	}
+
+	provinces={
+		150 483 1336 3045 10094 10096 10097 10098 10099 10100 
+	}
+	manpower=500000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

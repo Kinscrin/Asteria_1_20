@@ -1,0 +1,27 @@
+state={
+	id=173
+	name="STATE_173"
+	provinces={
+		46 313 554 907 1411 1591 1647 2122 2801 
+	}
+	history={
+		victory_points = {
+			907 12
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = SWZ
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			907 = {
+				naval_base = 1
+			}
+		}		
+	}
+	manpower=1971442
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

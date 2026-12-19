@@ -1,0 +1,24 @@
+
+state={
+	id=186
+	name="STATE_186"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		buildings = {
+			infrastructure = 1
+
+		}
+
+	}
+
+	provinces={
+		232 444 541 593 684 776 1251 1361 1448 1760 1821 2384 2576 2672 2680 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

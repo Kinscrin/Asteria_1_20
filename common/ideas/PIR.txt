@@ -1,0 +1,210 @@
+ideas = {
+	country = {
+		more_volunteers = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				send_volunteer_size = 2
+			}
+		}
+		
+		italy_nagrada = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+		
+		vopros_reshen_italy = {
+			picture = goal_generic_demand_territory
+			
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.1
+			}
+		}
+		
+		vopros_reshen_kotots = {
+			picture = goal_generic_demand_territory
+			
+			targeted_modifier = {
+				tag = USS
+				attack_bonus_against = 0.1
+			}
+		}
+		
+		vopros_reshen_piraty = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				army_defence_factor = 0.1
+			}
+		}
+		
+		vigonite_alkashei = {
+			picture = goal_generic_demand_territory
+			
+			targeted_modifier = {
+				tag = FIE
+				attack_bonus_against = 0.1
+			}
+		}
+		
+		gotovte_zopi = {
+			picture = goal_generic_demand_territory
+			
+			targeted_modifier = {
+				tag = WER
+				attack_bonus_against = 0.15
+			}
+		}
+		
+		lovushki_v_vode = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				amphibious_invasion_defence = 0.35
+				naval_invasion_penalty = 0.15
+			}
+		}
+		
+		upor_na_zashitu = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		
+		blat_hata = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.2
+			}
+		}
+		
+		upor_na_krasotu = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				local_non_core_manpower = 0.05
+			}
+		}
+		
+		archa_1 = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				army_org_regain = 0.05
+			}
+		}
+		
+		archa_2 = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		
+		reyter = {
+			picture = goal_generic_demand_territory
+			
+			targeted_modifier = {
+				tag = WER
+				defense_bonus_against = 0.05
+			}
+		}
+		
+		metro_in_progress = {
+			picture = goal_generic_demand_territory
+
+			on_remove = {
+				add_ideas = metro_done
+			}
+			
+			modifier = {
+				civilian_factory_use = 20
+			}
+		}
+		
+		metro_done = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				army_speed_factor = 0.2
+			}
+		}
+		
+		pobeda_piratov = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.2
+			}
+		}
+
+		bik_osemenitel = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.15
+				naval_invasion_penalty = -0.2
+				invasion_preparation = -0.1
+			}
+		}
+		
+		PIR_trofei_sealand_1 = { # Силендские трофеи. 3 уровня
+		
+			picture = generic_goods_red_bonus
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				production_speed_industrial_complex_factor = 0.15
+				industrial_capacity_factory = 0.1
+				industry_repair_factor = 0.25
+			}
+		}
+		
+		PIR_trofei_sealand_2 = { 
+		
+			picture = generic_goods_red_bonus
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				production_speed_buildings_factor = 0.12
+				production_speed_industrial_complex_factor = 0.12
+				industrial_capacity_factory = 0.08
+				industry_repair_factor = 0.20
+			}
+		}
+		
+		PIR_trofei_sealand_3 = { 
+		
+			picture = generic_goods_red_bonus
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.1
+				industrial_capacity_factory = 0.05
+				industry_repair_factor = 0.1
+			}
+		}
+		
+		
+	}
+}

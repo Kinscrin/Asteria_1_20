@@ -1,0 +1,31 @@
+
+state={
+	id=2
+	name="STATE_2"
+	history={
+		victory_points = { 2017 20 }
+		owner = YAG
+		add_core_of = BRO
+		add_core_of = BEF
+	buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			3010 = {
+                naval_base = 5
+            }
+			3035 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		1043 1180 1295 1426 1538 1705 1764 1908 2017 2294 3010 3015 3028 3029 3034 3035 3036 3041 3042 
+	}
+	buildings_max_level_factor=1.000
+    manpower=124000
+    state_category = town
+	resources = {
+        aluminium = 20
+    }
+}

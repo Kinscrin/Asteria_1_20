@@ -1,0 +1,26 @@
+
+state={
+	id=167
+	name="STATE_167"
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = WHI
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            arms_factory = 1
+			795 = {
+				naval_base = 3
+			}
+        }
+	}
+	provinces={
+		751 795 947 1205 1324 1755 1917 2090 2377 2466 2522 3447 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1240000
+    state_category = town
+	resources = {
+    }
+}

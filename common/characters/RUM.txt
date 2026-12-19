@@ -1,0 +1,50 @@
+characters = {
+	RUM_Kalita = {
+		name = "Kalita" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_wer_kalita_large
+				small = GFX_portrait_wer_kalita_small
+			}
+			army={
+				large = GFX_portrait_wer_kalita_large
+				small = GFX_portrait_wer_kalita_small
+			}
+		}
+		
+		country_leader = {
+			ideology = moderatism
+			expire = "1999.1.1.1" 
+			traits = { storonik_cheto_tam }
+			desc = "POLITICS_THORVALD_Wer_Kalita_DESC"
+		}
+		
+		corps_commander = {
+			traits = { media_personality }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = RUM_Kalita
+			traits = {
+				captain_of_industry
+			}
+		}
+		
+		navy_leader = {
+			traits = { naval_lineage }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = 0
+		}
+	}
+}
+	

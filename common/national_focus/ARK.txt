@@ -1,0 +1,1285 @@
+focus_tree = {
+	id = ARK
+	continuous_focus_position = { x = -40 y = 1050 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ARK
+		}
+	}
+	#Вставай Аракинн
+	focus = {
+		id = ARK_vstavayarakinn
+		icon = GFX_goal_unknown
+		x = 21
+		y = 16
+		cost = 5
+		prerequisite = {
+			focus = ARK_vosstanievarmii
+		}
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		mutually_exclusive = { focus = ARK_konfliktulazhen  }
+	}
+
+	#Тактика массированого штурма
+	focus = {
+		id = ARK_taktikamassirovanogoshturma
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_navarahipoymem
+		}
+		x = 24
+		y = 23
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#На варах и поймем
+	focus = {
+		id = ARK_navarahipoymem
+		icon = GFX_goal_unknown
+		prerequisite = {
+		focus = ARK_nestoit
+		}
+		x = 24
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Поднять траты на вооружение
+	focus = {
+		id = ARK_podnyattratynavooruzhenie
+		icon = GFX_goal_unknown
+		x = 18
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Сила денег
+	focus = {
+		id = ARK_siladeneg
+		icon = GFX_goal_unknown
+		x = 18
+		y = 25
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Привлечь деньги
+	focus = {
+		id = ARK_privlechdengi
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_podnyattratynavooruzhenie
+		}
+		x = 17
+		y = 23
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Увеличить военный сектор
+	focus = {
+		id = ARK_uvelichitvoennyysektor
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_podnyattratynavooruzhenie
+		}
+		x = 19
+		y = 23
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	focus = {
+		id = ARK_server
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_ideyaotlichnaya
+		}
+		x = 22
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Объединение учений с Коммандором
+	focus = {
+		id = ARK_obedinenieucheniyskommandorom
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_server
+		}
+		x = 22
+		y = 23
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Успех?
+	focus = {
+		id = ARK_uspeh
+		icon = GFX_goal_unknown
+		x = 23
+		y = 25
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Да здравствуют выборы!
+	focus = {
+		id = ARK_dazdravstvuyutvybory
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_usloviyapodgotovleny
+		}
+		x = 20
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Поднять вопрос об онлайне
+	focus = {
+		id = ARK_podnyatvoprosobonlayne
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_sdelatarakinnsnovavelikim
+		}
+		x = 23
+		y = 19
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Ввод учений?
+	focus = {
+		id = ARK_vvoducheniy
+		icon = GFX_goal_unknown
+		prerequisite = {
+		focus = ARK_podnyatvoprosobonlayne
+		}
+		x = 23
+		y = 20
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Закупка у стран
+	focus = {
+		id = ARK_zakupkaustran
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_modernizirovatoruzhie
+		}
+		x = 27
+		y = 19
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Сервер
+	focus = {
+		id = ARK_server
+		icon = GFX_goal_unknown
+		x = 22
+		y = 21
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Идея отличная
+	focus = {
+		id = ARK_ideyaotlichnaya
+		icon = GFX_goal_unknown
+		prerequisite = {
+		focus = ARK_vvoducheniy
+		}
+		x = 22
+		y = 21
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		mutually_exclusive = { focus = ARK_nestoit  }
+	}
+
+	#Возвращение из бездны
+	focus = {
+		id = ARK_vozvrashchenieizbezdny
+		icon = GFX_ARK_vozvrashchenieizbezdny-476760
+		x = 20
+		y = 0
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Ошибки прошлого
+	focus = {
+		id = ARK_oshibkiproshlogo
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_vozvrashchenieizbezdny
+		}
+		x = 20
+		y = 1
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Отстранить от власти
+	focus = {
+		id = ARK_otstranitotvlasti
+		icon = GFX_ARK_otstranitotvlasti-476777
+		prerequisite = {
+			focus = ARK_oshibkiproshlogo
+		}
+		x = 20
+		y = 2
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Погасшее пламя
+	focus = {
+		id = ARK_pogassheeplamya
+		icon = GFX_ARK_pogassheeplamya-476779
+		prerequisite = {
+			focus = ARK_otstranitotvlasti
+		}
+		x = 20
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Чужой среди своих
+	focus = {
+		id = ARK_chuzhoysredisvoih
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_otstranitotvlasti
+		}
+		x = 18
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Возвращение которое никто не ждал
+	focus = {
+		id = ARK_vozvrashcheniekotoroeniktonezhdal
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_otstranitotvlasti
+		}
+		x = 22
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		completion_reward = {
+			add_stability = -0.05
+	}
+}
+	#Пустыня погрузилась во тьму
+	focus = {
+		id = ARK_pustynyapogruzilasvotmu
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_chuzhoysredisvoih
+		}
+		prerequisite = {
+			focus = ARK_pogassheeplamya
+		}
+		prerequisite = {
+			focus = ARK_vozvrashcheniekotoroeniktonezhdal
+		}
+		x = 20
+		y = 4
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Перемены там, где не ждали
+	focus = {
+		id = ARK_peremenytamgdenezhdali
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_pustynyapogruzilasvotmu
+		}
+		x = 20
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Так будет лучше...
+	focus = {
+		id = ARK_takbudetluchshe
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_peremenytamgdenezhdali
+		}
+		x = 20
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#....Для всех нас
+	focus = {
+		id = ARK_dlyavsehnas
+		icon = GFX_goal_unknown
+		prerequisite = {		
+			focus = ARK_takbudetluchshe
+		}
+		x = 22
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Рокировка
+	focus = {
+		id = ARK_rokirovka
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_dlyavsehnas
+		}
+		x = 20
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Олды
+	focus = {
+		id = ARK_oldy
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_rokirovka
+		}
+		x = 18
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#И
+	focus = {
+		id = ARK_i
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_rokirovka
+		}
+		x = 20
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Новички
+	focus = {
+		id = ARK_novichki
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_rokirovka
+		}
+		x = 22
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Условия подготовлены
+	focus = {
+		id = ARK_usloviyapodgotovleny
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_oldy
+		}
+		prerequisite = {
+			focus = ARK_i
+		}
+		prerequisite = {
+			focus = ARK_novichki
+		}
+		x = 20
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Идеи Страха
+	focus = {
+		id = ARK_ideistraha
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_dazdravstvuyutvybory
+		}
+		x = 19
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		mutually_exclusive = { focus = ARK_ideidzhordana  }
+	}
+
+	#Идеи Джордана
+	focus = {
+		id = ARK_ideidzhordana
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_dazdravstvuyutvybory
+		}
+		x = 21
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Победа чести
+	focus = {
+		id = ARK_pobedachesti
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_ideistraha
+		}
+		x = 19
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Победа денег
+	focus = {
+		id = ARK_pobedadeneg
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_ideidzhordana
+		}
+		x = 21
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Очевидная победа
+	focus = {
+		id = ARK_ochevidnayapobeda
+		icon = GFX_goal_unknown
+		x = 10
+		y = 9
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#лять
+	focus = {
+		id = ARK_lyat
+		icon = GFX_focus_BUL_found_the_brannik
+		prerequisite = {
+			focus = ARK_ochevidnayapobeda
+		}
+		x = 10
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#В СССР
+	focus = {
+		id = ARK_vsssr
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_lyat
+		}
+		x = 10
+		y = 11
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Двухдневное правление
+	focus = {
+		id = ARK_dvuhdnevnoepravlenie
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_vsssr
+		}
+		x = 10
+		y = 12
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Вака
+	focus = {
+		id = ARK_vaka
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_dvuhdnevnoepravlenie
+		}
+		x = 10
+		y = 13
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#"Новый" курс
+	focus = {
+		id = ARK_novyykurs
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_vaka
+		}
+		x = 10
+		y = 14
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Новый мэр для родины
+	focus = {
+		id = ARK_novyymerdlyarodiny
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_novyykurs
+		}
+		x = 10
+		y = 15
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Вопросы о промышленности
+	focus = {
+		id = ARK_voprosyopromyshlennosti
+		icon = GFX_goal_unknown
+		x = 5
+		y = 15
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Тяжелая промышленность
+	focus = {
+		id = ARK_tyazhelayapromyshlennost
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyopromyshlennosti
+		}
+		x = 2
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		mutually_exclusive = { focus = ARK_zhdest  } mutually_exclusive = { focus = ARK_legkayapromyshlennost  }
+	}
+
+	#ЖД есть
+	focus = {
+		id = ARK_zhdest
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyopromyshlennosti
+		}
+		x = 5
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		mutually_exclusive = { focus = ARK_legkayapromyshlennost  } mutually_exclusive = { focus = ARK_tyazhelayapromyshlennost  }
+	}
+
+	#Легкая промышленность
+	focus = {
+		id = ARK_legkayapromyshlennost
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyopromyshlennosti
+		}
+		x = 8
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		mutually_exclusive = { focus = ARK_zhdest  } mutually_exclusive = { focus = ARK_tyazhelayapromyshlennost  }
+	}
+
+	#Проблема с заводами
+	focus = {
+		id = ARK_problemaszavodami
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_tyazhelayapromyshlennost
+		}
+		x = 2
+		y = 17
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Закупка станков
+	focus = {
+		id = ARK_zakupkastankov
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_problemaszavodami
+		}
+		x = 2
+		y = 18
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#СК
+	focus = {
+		id = ARK_sk
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytigeniev
+		}
+		x = 1
+		y = 20
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		mutually_exclusive = { focus = ARK_yusa  }
+	}
+
+	#Найти гениев!
+	focus = {
+		id = ARK_naytigeniev
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_zakupkastankov
+		}
+		x = 2
+		y = 19
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#ДЕЗОДОРАНТ!
+	focus = {
+		id = ARK_dezodorant
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_yazyktela
+			}
+		x = 8
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#ЮСА
+	focus = {
+		id = ARK_yusa
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytigeniev
+		}
+		x = 3
+		y = 20
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Вопросы о религии
+	focus = {
+		id = ARK_voprosyoreligii
+		icon = GFX_goal_unknown
+		x = 14
+		y = 15
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Вспомнить старое
+	focus = {
+		id = ARK_vspomnitstaroe
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyoreligii
+		}
+		x = 13
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Найти священные писания
+	focus = {
+		id = ARK_naytisvyashchennyepisaniya
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyoreligii
+		}
+		x = 15
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Построить церкви
+	focus = {
+		id = ARK_postroitcerkvi
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytisvyashchennyepisaniya
+		}
+		prerequisite = {
+			focus = ARK_vspomnitstaroe
+		}
+		x = 14
+		y = 17
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Следовать писаниям
+	focus = {
+		id = ARK_sledovatpisaniyam
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_postroitcerkvi
+		}
+		x = 14
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Найти проповедников
+	focus = {
+		id = ARK_naytipropovednikov
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_sledovatpisaniyam
+		}
+		x = 14
+		y = 19
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		#completion_reward = {
+			#add_political_power = -60		
+	}
+
+	#А поездов нет
+	focus = {
+		id = ARK_apoezdovnet
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_zhdest
+		}
+		x = 5
+		y = 17
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Пустить паству по миру!
+	focus = {
+		id = ARK_pustitpastvupomiru
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytipropovednikov
+		}
+		x = 14
+		y = 20
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Сделаем больше!
+	focus = {
+		id = ARK_sdelaembolshe
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_apoezdovnet
+		}
+		x = 5
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Язык тела
+	focus = {
+		id = ARK_yazyktela
+		icon = GFX_goal_unknown
+		prerequisite ={
+			focus = ARK_legkayapromyshlennost
+		}
+		x = 8
+		y = 17
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Продавать повсеместно
+	focus = {
+		id = ARK_prodavatpovsemestno
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_dezodorant
+		}
+		x = 8
+		y = 19
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Конец реформ?
+	focus = {
+		id = ARK_konecreform
+		icon = GFX_goal_unknown
+		x = 10
+		y = 22
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Объединение
+	focus = {
+		id = ARK_obedinenie
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_konecreform
+		}
+		x = 10
+		y = 23
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Смена
+	focus = {
+		id = ARK_smena
+		icon = GFX_goal_unknown
+		prerequisite = {	
+			focus = ARK_obedinenie
+		}
+		x = 10
+		y = 24
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Канцлер Аракинна
+	focus = {
+		id = ARK_kanclerarakinna
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_smena
+		}
+		x = 10
+		y = 25
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+	}
+
+	#Восстание в армии
+	focus = {
+		id = ARK_vosstanievarmii
+		icon = GFX_goal_unknown
+		x = 22
+		y = 15
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Конфликт улажен
+	focus = {
+		id = ARK_konfliktulazhen
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_vosstanievarmii
+		}
+		x = 23
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Армия
+	focus = {
+		id = ARK_armiya
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_konfliktulazhen
+		}
+		x = 23
+		y = 17
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Расширить арсенал
+	focus = {
+		id = ARK_rasshiritarsenal
+		icon = GFX_goal_unknown
+		x = 18
+		y = 20
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Сделать Аракинн снова великим
+	focus = {
+		id = ARK_sdelatarakinnsnovavelikim
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_armiya
+		}
+		x = 23
+		y = 18
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Модернизировать оружие
+	focus = {
+		id = ARK_modernizirovatoruzhie
+		icon = GFX_goal_unknown
+		x = 29
+		y = 18
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Не стоит
+	focus = {
+		id = ARK_nestoit
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_vvoducheniy
+		}
+		x = 24
+		y = 21
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Закупка оружия через черные рынки
+	focus = {
+		id = ARK_zakupkaoruzhiyacherezchernyerynki
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_modernizirovatoruzhie
+		}
+		x = 29
+		y = 19
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Закупка у админов
+	focus = {
+		id = ARK_zakupkauadminov
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_modernizirovatoruzhie
+		}
+		x = 31
+		y = 19
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+
+	#Вопросы о броне
+	focus = {
+		id = ARK_voprosyobrone
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_zakupkauadminov
+		}
+		prerequisite = {
+			focus = ARK_zakupkaoruzhiyacherezchernyerynki
+		}
+		prerequisite = {
+			focus = ARK_zakupkaustran
+			}
+		x = 29
+		y = 20
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Найти шахтеров
+	focus = {
+		id = ARK_naytishahterov
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_voprosyobrone
+			}
+		x = 29
+		y = 21
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Шахты в море
+	focus = {
+		id = ARK_shahtyvmore
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytishahterov
+		}
+		x = 27
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+	}
+
+	#Дамаский запас
+	focus = {
+		id = ARK_damaskiyzapas
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytishahterov
+		}
+		x = 29
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Концлагеря Higwayna
+	focus = {
+		id = ARK_konclageryahigwayna
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_naytishahterov
+		}
+		x = 31
+		y = 22
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Экспедиции в ад
+	focus = {
+		id = ARK_ekspediciivad
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_damaskiyzapas
+			}
+		prerequisite = { 
+			focus = ARK_shahtyvmore
+			}
+		prerequisite = {
+			focus = ARK_konclageryahigwayna
+			}
+		x = 29
+		y = 23
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Построить шахты!
+	focus = {
+		id = ARK_postroitshahty
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_nachatraskopki
+		}
+		x = 29
+		y = 25
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Начать раскопки
+	focus = {
+		id = ARK_nachatraskopki
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = ARK_ekspediciivad
+		}
+		x = 29
+		y = 24
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Сверх солдаты
+	focus = {
+		id = ARK_sverhsoldaty
+		icon = GFX_goal_unknown
+		x = 23
+		y = 27
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+	
+}

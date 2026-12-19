@@ -1,0 +1,28 @@
+characters = {
+	BRO_Shmelpops = {
+		name = "Shmelpops" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_bro_shmelpops_large
+				small = GFX_portrait_bro_shmelpops_small
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = shmelpops
+			ledger = civilian
+			allowed = {
+			}
+			available = {
+			}
+			traits = {
+				great_architect
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.0
+			}
+		}
+	}	
+}
+	

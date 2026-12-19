@@ -1,0 +1,118 @@
+ideas = {
+	country = {
+		TK_NOV_first_prince = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.05
+				neutrality_drift = 0.01
+				stability_factor = 0.10
+			}
+		}
+		TK_NOV_decline = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				political_power_factor = -0.05
+				weekly_manpower = -10
+			}
+		}
+		TK_NOV_pravda = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+		TK_NOV_damn_era = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				democratic_drift = 0.05
+				stability_factor = 0.05
+			}
+		}
+		TK_ERU_junta = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				conscription_factor = 0.02
+				political_power_factor = -0.05
+			}
+		}
+		TK_YAG_rv_unexpected = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.05
+			}
+		}
+		TK_YAG_rv_consolidation = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		TK_YAG_rv_infra = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.15
+				production_speed_rail_way_factor = 0.10
+			}
+		}
+		TK_YAG_rv_industry = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+			}
+		}
+		TK_YAG_rv_guns = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_artillery_attack_factor = 0.10
+			}
+		}
+		TK_YAG_rv_economy = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				local_resources_factor = 0.05
+			}
+		}
+		TK_ERU_landing = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				amphibious_invasion = 0.25
+				naval_invasion_capacity = 10
+			}
+		}
+		TK_YAG_rv_new = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+state={
+	id=15
+	name="STATE_15"
+	history={
+		owner = USR
+		add_core_of = USR
+		buildings = {
+            infrastructure = 4
+            industrial_complex = 2
+			3603 = {
+                naval_base = 5
+            }
+        }
+	}
+	provinces={
+		112 428 656 1141 1181 1516 1813 1883 2066 2104 2224 2261 2277 2389 2432 2515 2542 2568 2594 3603 3604 3605 3616 3618 3621 3622 3626 3642 3645 3647 3652 3654 3656 3657 3667 3669 3673 3676 3683 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1380000
+    state_category = large_town
+	resources = {
+        tungsten = 10
+    }
+}

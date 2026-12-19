@@ -1,0 +1,448 @@
+add_namespace = kursk
+
+# Kursk free
+country_event = {
+	id = kursk.1
+	title = kursk.1.t
+	desc = kursk.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.1.a
+		add_stability = -0.05
+		add_war_support = 0.1
+	}
+}
+
+# Kursk fields 
+country_event = {
+	id = kursk.1000
+	title = kursk.1000.t
+	desc = kursk.1000.d
+	picture = GFX_my_reaction_to_that_information
+	
+	trigger = {
+		controls_state = 171
+		NOT = { has_idea = KUS_Kurskie_polya }      
+		#any_country = { NOT = { has_idea = KUS_Kurskie_polya } } # ?? вроде не работает и не нужно
+	    #NOT = { has_country_flag = kontroliryet_kursk_polya }
+		#any_country = { NOT = { has_country_flag = kontroliryet_kursk_polya } }
+	}
+	
+	mean_time_to_happen = {
+        days = 5          
+    }
+
+	option = {
+		name = kursk.1000.a
+		add_ideas = KUS_Kurskie_polya
+		#set_country_flag = kontroliryet_kursk_polya
+	}
+}
+
+# Возможность мерства в Курске
+country_event = {
+	id = kursk.2
+	title = kursk.2.t
+	desc = kursk.2.d
+	picture = GFX_vozd_vertland
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.2.a
+	}
+}
+
+# Про Курск (начало)
+country_event = {
+	id = kursk.3
+	title = kursk.3.t
+	desc = kursk.3.d
+	picture = GFX_vozd_vertland
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.3.a
+	}
+}
+
+# Новый мер в Курске
+country_event = {
+	id = kursk.4
+	title = kursk.4.t
+	desc = kursk.4.d
+	picture = GFX_neko_ark_1984
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.4.a
+	}
+}
+
+# Национализация флотилии
+country_event = {
+	id = kursk.5
+	title = kursk.5.t
+	desc = kursk.5.d
+	picture = GFX_mem_pro_Kursk
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.5.a
+	}
+}
+
+# Битва в Курске
+country_event = {
+	id = kursk.6
+	title = kursk.6.t
+	desc = kursk.6.d
+	picture = GFX_vo_vse_2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.6.a
+		
+	}
+}
+
+# Победа над метяжниками в Курске
+country_event = {
+	id = kursk.7
+	title = kursk.7.t
+	desc = kursk.7.d
+	picture = GFX_yra
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.7.a
+		
+		171 = { 
+			remove_dynamic_modifier = {
+				modifier = KUS_soprotivlenie
+			}
+		}
+			
+		105 = { 
+			remove_dynamic_modifier = {
+				modifier = KUS_soprotivlenie    
+			}
+		}
+		army_experience = 5
+	}
+}
+
+# Потеря контроля над Курском (также и ивент для Вертланда)
+country_event = {
+	id = kursk.8
+	title = kursk.8.t
+	desc = kursk.8.d
+	picture = GFX_aaa
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.8.a
+		add_stability = -0.01
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+	
+	option = {
+		name = kursk.8.b
+		add_stability = -0.01
+		
+		trigger = {	
+			tag = WER     
+		}
+		
+		create_wargoal = {
+			type = puppet_wargoal_focus			 # Тут цель на Курск восставших
+			target = D01         # Не всегда будет работать или вообще не будет работать 
+		}
+		KUS = { give_military_access = WER }
+		clear_variable = temp_var
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = yes
+				add = 1
+			}
+		}
+	}
+	
+	option = {
+		name = kursk.8.c
+		add_stability = -0.01
+		
+		D01 = { change_tag_from = ROOT } 	# Не всегда будет работать или вообще не будет работать
+		
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+# Мятеж в Курске (ивент для Вертланда)
+country_event = {
+	id = kursk.9
+	title = kursk.9.t
+	desc = kursk.9.d
+	picture = GFX_vozd_vertland
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.9.a                # Тут мисиия на помощь + цифирки к механике 
+		add_stability = -0.01
+		KUS = {
+			add_to_variable = {
+				var = sila_silendskoi_administrachii_var
+				value = 100
+			}
+		}
+		ai_chance = {
+			base = 1
+			modifier = {  
+				is_historical_focus_on = yes
+				add = 1
+			}
+		}
+	}
+	
+	option = {
+		name = kursk.9.b
+		add_stability = -0.01
+
+		ai_chance = {
+			base = 1
+			modifier = { 
+				is_historical_focus_on = no
+				add = 2
+			}
+		}
+	}
+}
+
+# Победа мятежников
+country_event = {
+	id = kursk.10
+	title = kursk.10.t
+	desc = kursk.10.d
+	#picture = 
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.10.a
+		add_stability = -0.15
+		WER = {	add_stability = -0.15 }
+		171 = { add_manpower = -500 }
+		3 = { add_manpower = 500 }
+	}
+}
+
+
+# Победа над метяжниками в Курске 2
+country_event = {
+	id = kursk.11
+	title = kursk.11.t
+	desc = kursk.11.d
+	picture = GFX_yra
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.11.a
+		
+		171 = { 
+			remove_dynamic_modifier = {
+				modifier = KUS_soprotivlenie
+			}
+		}
+			
+		105 = { 
+			remove_dynamic_modifier = {
+				modifier = KUS_soprotivlenie    
+			}
+		}
+		army_experience = 15
+		
+		hidden_effect = {
+			SEA = {
+				country_event = {
+					id = kursk.12
+					days = 265
+					random_days = 100
+					random_hours = 12
+				}
+			}
+		}
+	}
+}
+
+# Про бывшего мера Курска
+country_event = {
+	id = kursk.12
+	title = kursk.12.t
+	desc = kursk.12.d
+	picture = GFX_vo_vse_2
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.12.a
+		add_stability = 0.01
+		
+		KUS_Stalker381 = { set_nationality = ROOT }
+		hidden_effect = {
+			SEA = { set_country_flag = Stalker381_vernylsa }
+		}
+		
+		trigger = {
+			OR = {
+				controls_state = 171
+				171 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+			modifier = {  
+				is_historical_focus_on = yes
+				add = 1
+			}
+		}
+	}
+	
+	option = {
+		name = kursk.12.b
+		add_stability = -0.01
+		
+		trigger = {
+			OR = {
+				controls_state = 171
+				171 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer
+					}
+				}
+			}
+		}
+
+	}
+	
+	option = {
+		name = kursk.12.c
+		random = {
+			chance = 60
+			add_stability = 0.01
+			KUS_Stalker381 = { set_nationality = ROOT }
+			hidden_effect = {
+				SEA = { set_country_flag = Stalker381_vernylsa }
+			}
+		}
+		
+		trigger = {
+			OR = {
+				NOT = { controls_state = 171 }
+				NOT = {
+					171 = {
+						has_dynamic_modifier = {
+							modifier = SEA_kontrol_Kurska_modifer
+
+						}
+					}
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+
+# Запрос плюшек у СК
+country_event = {
+	id = kursk.13
+	title = kursk.13.t
+	desc = kursk.13.d
+	picture = GFX_my_reaction_to_that_information
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.13.a
+		add_political_power = 10
+		
+		add_opinion_modifier = {
+			target = FROM
+			modifier = goida 
+		}
+		
+		FROM = {
+			add_opinion_modifier = {
+				target = NOK
+				modifier = goida 
+			}
+
+			add_ideas = KUS_economucheskie_svazi_s_SK
+			add_equipment_to_stockpile = { 
+				type = infantry_equipment
+				amount = 250
+				producer = NOK
+			}
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 1
+				category = land_doctrine
+			}
+		}
+		
+		ai_chance = {
+			base = 0.5
+			modifier = { 
+				is_historical_focus_on = yes
+				add = 2
+			}
+		}
+	}
+	
+	option = {
+		name = kursk.13.b
+		add_political_power = -10
+		
+		ai_chance = {
+			base = 0.5
+		}
+	}
+}
+
+# Ивент ветки разведки
+country_event = {
+	id = kursk.14
+	title = kursk.14.t
+	desc = kursk.14.d
+	picture = GFX_mem_pro_Kursk
+	
+	is_triggered_only = yes
+
+	option = {
+		name = kursk.14.a
+	}
+}

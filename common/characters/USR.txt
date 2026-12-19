@@ -1,0 +1,17 @@
+characters = {
+	USR_Pasha0sMiner = {
+		name = "Pasha0sMiner" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_pasha
+				small = GFX_portrait_ark_sofiysky_small
+			}
+		}
+		country_leader = {
+			ideology = anarchist_communism
+			expire = "1999.1.1" 
+			traits = {}
+		}
+	}
+}
+	

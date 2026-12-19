@@ -1,0 +1,937 @@
+focus_tree = {
+	id = SEV_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SEV
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1500}
+	focus = {
+		id = SEV_Nachalo_puti
+		icon = GFX_focus_SWE_refuge_from_war
+		cost = 2.00
+		x = 12
+		y = 1
+		completion_reward = {
+			add_political_power = 200
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = SEV_Armiya_Severomorska
+		icon = GFX_focus_generic_limited_social_mobilization
+		cost = 5.00
+		x = 27
+		y = 2
+		completion_reward = {
+			army_experience = 25
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 1
+				category = land_doctrine
+			}
+			division_template = {
+				name = "Повстанцы"
+				division_names_group = ENG_INF_01
+			
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT count = 3 allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Polozenie_koroni_Severovorska
+		icon = GFX_focus_hun_elect_a_king
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Nachalo_puti
+		}
+		x = 11
+		y = 2
+		completion_reward = {
+			add_political_power = 50
+			country_event = {
+				id = SEV.1
+			}
+		}
+	}
+	focus = {
+		id = SEV_Promishlennost_Severa
+		icon = GFX_focus_generic_modernize_industry
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Polozenie_koroni_Severovorska
+		}
+		x = 6
+		y = 3
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.7
+				uses = 2
+				category = industry
+			}
+			add_ideas = SEV_Promishlennost_Severa_Idea_1
+		}
+	}
+	focus = {
+		id = SEV_Nashi_fabriki
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Promishlennost_Severa
+		}
+		x = 5
+		y = 4
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Razvit_legkyu_prom
+		icon = GFX_focus_generic_industry_1
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Nashi_fabriki
+		}
+		x = 4
+		y = 5
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+			if = {
+				limit = { has_idea = SEV_Promishlennost_Severa_Idea_3 }
+				swap_ideas = {
+					add_idea = SEV_Promishlennost_Severa_Idea_4
+					remove_idea = SEV_Promishlennost_Severa_Idea_3
+				}
+			}
+			else = {
+				swap_ideas = {
+					add_idea = SEV_Promishlennost_Severa_Idea_2
+					remove_idea = SEV_Promishlennost_Severa_Idea_1
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Nashi_zavodi
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Promishlennost_Severa
+		}
+		x = 7
+		y = 4
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Dobicha_resursov
+		icon = GFX_focus_generic_land_reclamation
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Nashi_fabriki
+		}
+		prerequisite = {
+			focus = SEV_Nashi_zavodi
+		}
+		x = 6
+		y = 5
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 2
+				add_resource = {
+					type = steel
+					amount = 15
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Kopnut_glubje
+		icon = GFX_focus_generic_mining_industry
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Dobicha_resursov
+		}
+		x = 6
+		y = 6
+		completion_reward = {
+			country_event = {
+				id = SEV.2
+			}
+		}
+	}
+	focus = {
+		id = SEV_Razvit_taj_prom
+		icon = GFX_focus_generic_tank_production
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Nashi_zavodi
+		}
+		x = 8
+		y = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+			}
+			if = {
+				limit = { has_idea = SEV_Promishlennost_Severa_Idea_2 }
+				swap_ideas = {
+					add_idea = SEV_Promishlennost_Severa_Idea_4
+					remove_idea = SEV_Promishlennost_Severa_Idea_2
+				}
+			}
+			else = {
+				swap_ideas = {
+					add_idea = SEV_Promishlennost_Severa_Idea_3
+					remove_idea = SEV_Promishlennost_Severa_Idea_1
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Novie_voen_zavodi
+		icon = GFX_focus_generic_reorient_production
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Razvit_taj_prom
+		}
+		x = 8
+		y = 6
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Prodvinutie_zavodi
+		icon = GFX_focus_generic_license_production
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Novie_voen_zavodi
+		}
+		x = 7
+		y = 7
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+						type = arms_factory
+						level = 3
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Nashe_mesto
+		icon = GFX_focus_generic_national_security
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Polozenie_koroni_Severovorska
+		}
+		x = 10
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Hrodgar_nash_drug
+		icon = GFX_focus_generic_diplomatic_treaty
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Nashe_mesto
+		}
+		x = 10
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Prinatie_konstiyucii
+		icon = GFX_focus_usa_voter_registration_act
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Nachalo_puti
+		}
+		x = 13
+		y = 2
+		completion_reward = {
+			add_ideas = SEV_Prinatie_konstiyucii_Idea_1
+			country_event = {
+				id = SEV.3
+			}
+		}
+	}
+	focus = {
+		id = SEV_Snabjenie_fronta
+		icon = GFX_focus_FIN_parmis_devils
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Polozenie_koroni_Severovorska
+		}
+		prerequisite = {
+			focus = SEV_Prinatie_konstiyucii
+		}
+		x = 12
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Stariye_zapasi_CK
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Snabjenie_fronta
+		}
+		x = 12
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Grajdanskaya_podderjka
+		icon = GFX_focus_generic_full_employment
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Hrodgar_nash_drug
+		}
+		prerequisite = {
+			focus = SEV_Stariye_zapasi_CK
+		}
+		x = 11
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Popravka_o_chastnikah
+		icon = GFX_focus_generic_treaty
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Grajdanskaya_podderjka
+		}
+		x = 11
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Konstitucionniy_monarh
+		icon = GFX_focus_rom_handle_king
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Popravka_o_chastnikah
+		}
+		x = 10
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Uluchit_snabjeniye
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Prinatie_konstiyucii
+		}
+		x = 14
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Mobilizaciya_goroda
+		icon = GFX_focus_generic_manpower
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Uluchit_snabjeniye
+		}
+		x = 14
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Razvitie_starih_raionov
+		icon = GFX_goal_generic_construct_civilian
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Mobilizaciya_goroda
+		}
+		prerequisite = {
+			focus = SEV_Stariye_zapasi_CK
+		}
+		x = 13
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Nashi_specialisti
+		icon = GFX_goal_generic_intelligence_exchange
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Razvitie_starih_raionov
+		}
+		x = 13
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Bolshoy_skachok
+		icon = GFX_goal_generic_construction2
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Nashi_specialisti
+		}
+		x = 14
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Noviye_razrabotki
+		icon = GFX_goal_continuous_non_factory_construct
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Popravka_o_chastnikah
+		}
+		prerequisite = {
+			focus = SEV_Nashi_specialisti
+		}
+		x = 12
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Postoika_porta
+		icon = GFX_focus_POL_develop_polish_shipbuilding
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Konstitucionniy_monarh
+		}
+		prerequisite = {
+			focus = SEV_Noviye_razrabotki
+		}
+		x = 9
+		y = 8
+
+	}
+	focus = {
+		id = SEV_Postoika_Senata
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Bolshoy_skachok
+		}
+		prerequisite = {
+			focus = SEV_Noviye_razrabotki
+		}
+		x = 15
+		y = 8
+
+	}
+	focus = {
+		id = SEV_Akademiya_Severomorska
+		icon = GFX_goal_continuous_research
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Prinatie_konstiyucii
+		}
+		x = 18
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Uluchenie_obrazovaniya
+		icon = GFX_goal_generic_scientific_exchange
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Akademiya_Severomorska
+		}
+		x = 18
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Obmen_opitom
+		icon = GFX_focus_generic_concessions
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Uluchenie_obrazovaniya
+		}
+		x = 17
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Otehestvennie_razrabotki
+		icon = GFX_focus_generic_tank_air_support
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Obmen_opitom
+		}
+		mutually_exclusive = {
+			focus = SEV_Nashi_silnie_storoni
+			focus = SEV_Licenzii
+		}
+		x = 18
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Specialisti_promishlennosti
+		icon = GFX_focus_SWE_landsverk
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Uluchenie_obrazovaniya
+		}
+		x = 19
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Licenzii
+		icon = GFX_focus_generic_tankette
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Obmen_opitom
+		}
+		prerequisite = {
+			focus = SEV_Specialisti_promishlennosti
+		}
+		mutually_exclusive = {
+			focus = SEV_Nashi_silnie_storoni
+			focus = SEV_Otehestvennie_razrabotki
+		}
+		x = 16
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Nashi_silnie_storoni
+		icon = GFX_focus_generic_coastal_fort
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Specialisti_promishlennosti
+		}
+		prerequisite = {
+			focus = SEV_Obmen_opitom
+		}
+		mutually_exclusive = {
+			focus = SEV_Otehestvennie_razrabotki
+			focus = SEV_Licenzii
+		}
+		x = 20
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Severnaya_Akademiya_nauk
+		icon = GFX_focus_research
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Nashi_silnie_storoni
+			focus = SEV_Otehestvennie_razrabotki
+			focus = SEV_Licenzii
+		}
+		x = 18
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Stroitelei_v_more
+		icon = GFX_focus_generic_naval_discipline
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Nashi_silnie_storoni
+		}
+		x = 21
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Tanki
+		icon = GFX_focus_FIN_foreign_anti_air
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Armiya_Severomorska
+		}
+		x = 22
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Razvit_proizvodstvo
+		icon = GFX_goal_continuous_armor_production
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Tanki
+		}
+		x = 22
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Tanki_novogo_pokoleniya
+		icon = GFX_goal_generic_army_tanks
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Razvit_proizvodstvo
+		}
+		x = 22
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Samoleti
+		icon = GFX_focus_generic_copy_plane_designs
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Armiya_Severomorska
+		}
+		x = 25
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Razvit_aviaindustriu
+		icon = GFX_goal_continuous_air_production
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Samoleti
+		}
+		x = 25
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Nasha_aviciya
+		icon = GFX_goal_generic_air_fighter
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Razvit_aviaindustriu
+		}
+		x = 25
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Armiya
+		icon = GFX_focus_cze_military_aeronautical_institute
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Armiya_Severomorska
+		}
+		x = 29
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Nasha_doktrina
+		icon = GFX_goal_generic_army_doctrines
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Armiya
+		}
+		x = 29
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Oruzie_pehoti
+		icon = GFX_goal_generic_military_sphere
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Nasha_doktrina
+		}
+		x = 29
+		y = 5
+
+	}
+	focus = {
+		id = SEV_I_Korabl
+		icon = GFX_focus_SWE_Vasa_II
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Armiya_Severomorska
+		}
+		x = 32
+		y = 3
+
+	}
+	focus = {
+		id = SEV_Novie_fabriki
+		icon = GFX_focus_generic_industry_2
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Razvit_legkyu_prom
+		}
+		x = 4
+		y = 6
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Sovremennie_fabriki
+		icon = GFX_focus_generic_industry_3
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Novie_fabriki
+		}
+		x = 5
+		y = 7
+		completion_reward = {
+			60 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEV_Prom_Severomorska
+		icon = GFX_focus_DEN_limited_regulations
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Sovremennie_fabriki
+		}
+		prerequisite = {
+			focus = SEV_Prodvinutie_zavodi
+		}
+		prerequisite = {
+			focus = SEV_Kopnut_glubje
+		}
+		x = 6
+		y = 8
+		completion_reward = {
+			swap_ideas = {
+				add_idea = SEV_Promishlennost_Severa_Idea_5
+				remove_idea = SEV_Promishlennost_Severa_Idea_4
+			}
+		}
+	}
+	focus = {
+		id = SEV_Posledniy_rivok
+		icon = GFX_goal_generic_demand_territory
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Noviye_razrabotki
+		}
+		prerequisite = {
+			focus = SEV_Konstitucionniy_monarh
+		}
+		x = 11
+		y = 8
+
+	}
+	focus = {
+		id = SEV_Dopolnitelnaya_mobilizaciya
+		icon = GFX_focus_generic_full_social_mobilization
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Bolshoy_skachok
+		}
+		prerequisite = {
+			focus = SEV_Noviye_razrabotki
+		}
+		x = 13
+		y = 8
+
+	}
+	focus = {
+		id = SEV_Velikiy_Severomorsk
+		icon = GFX_focus_NOR_the_royal_norwegian_navy
+		cost = 15.00
+		prerequisite = {
+			focus = SEV_Posledniy_rivok
+		}
+		prerequisite = {
+			focus = SEV_Dopolnitelnaya_mobilizaciya
+		}
+		x = 12
+		y = 9
+
+	}
+	focus = {
+		id = SEV_Vse_o_koroblah
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_I_Korabl
+		}
+		x = 32
+		y = 4
+
+	}
+	focus = {
+		id = SEV_Osnova_Armii
+		icon = GFX_goal_rhineland
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Tanki_novogo_pokoleniya
+		}
+		prerequisite = {
+			focus = SEV_Nasha_aviciya
+		}
+		prerequisite = {
+			focus = SEV_Oruzie_pehoti
+		}
+		prerequisite = {
+			focus = SEV_Vse_o_navigacii
+		}
+		x = 24
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Osnova_flota
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Vse_o_navigacii
+		}
+		prerequisite = {
+			focus = SEV_Oruzie_pehoti
+		}
+		prerequisite = {
+			focus = SEV_Nasha_aviciya
+		}
+		prerequisite = {
+			focus = SEV_Tanki_novogo_pokoleniya
+		}
+		x = 30
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Osnova_aviacii
+		icon = GFX_goal_generic_CAS
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Vse_o_navigacii
+		}
+		prerequisite = {
+			focus = SEV_Oruzie_pehoti
+		}
+		prerequisite = {
+			focus = SEV_Nasha_aviciya
+		}
+		prerequisite = {
+			focus = SEV_Tanki_novogo_pokoleniya
+		}
+		x = 27
+		y = 6
+
+	}
+	focus = {
+		id = SEV_Vse_o_navigacii
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Vse_o_koroblah
+		}
+		x = 32
+		y = 5
+
+	}
+	focus = {
+		id = SEV_Pehotu_v_more
+		icon = GFX_focus_generic_little_entente
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Osnova_Armii
+		}
+		prerequisite = {
+			focus = SEV_Osnova_aviacii
+		}
+		x = 25
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Holod_golod_okean
+		icon = GFX_goal_generic_wolf_pack
+		cost = 5.00
+		prerequisite = {
+			focus = SEV_Osnova_aviacii
+		}
+		prerequisite = {
+			focus = SEV_Osnova_flota
+		}
+		x = 29
+		y = 7
+
+	}
+	focus = {
+		id = SEV_Armiya_severa
+		icon = GFX_goal_continuous_boost_freedom
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Pehotu_v_more
+		}
+		prerequisite = {
+			focus = SEV_Holod_golod_okean
+		}
+		x = 27
+		y = 8
+
+	}
+	focus = {
+		id = SEV_Flot_Severomorska
+		icon = GFX_focus_generic_merchant_fleet
+		cost = 10.00
+		prerequisite = {
+			focus = SEV_Stroitelei_v_more
+		}
+		prerequisite = {
+			focus = SEV_Pehotu_v_more
+		}
+		x = 23
+		y = 8
+
+	}
+}

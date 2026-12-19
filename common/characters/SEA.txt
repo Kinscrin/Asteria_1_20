@@ -1,0 +1,412 @@
+characters = {
+	
+	SEA_Briks = {
+		name = "SEA_Briks"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_sealand_Briks
+				small = GFX_Portrait_sealand_small_Briks
+			}
+		}
+		
+		country_leader = {
+			ideology = leninism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "POLITICS_THORVALD_BRIKS_DESC"
+			traits = { popular_figurehead proletariat_internationalist }	
+		}
+		
+		corps_commander = {
+		traits = { media_personality } 
+		skill = 1
+		attack_skill = 1
+		defense_skill = 1
+		planning_skill = 1
+		logistics_skill = 1
+		}
+		
+		advisor = {
+		slot = political_advisor
+		idea_token = SEA_Briks
+		traits = { war_industrialist }
+		
+		available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+		
+		advisor = {
+			slot = high_command
+			idea_token = SEA_Briks_hc
+			traits = { army_chief_organizational_1 }
+			
+			available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+	}
+	SEA_Hatocat = {
+		name = "SEA_Hatocat"
+		portraits = {
+			civilian = {
+				large = "GFX_Portrait_sealand_Hatocat"
+				small = "GFX_Portrait_sealand_small_Hatocat"
+			}
+		}
+		
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "POLITICS_THORVALD_HATOCAT_DESC"
+			traits = { proletariat_internationalist tenacious_negotiator cornered_fox }
+		}
+		
+		corps_commander = {
+		traits = { trickster, commando, career_officer }
+		skill = 3
+		attack_skill = 2
+		defense_skill = 2
+		planning_skill = 2
+		logistics_skill = 2
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Hatocat
+			traits = { y_p }
+			
+			available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+		
+		advisor = {
+			slot = high_command
+			idea_token = SEA_Hatocat_hc
+			traits = {
+				army_infantry_1
+			}
+			
+			available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+	}
+
+	SEA_Shiza = {
+		name = "SEA_Shiza"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Shiza
+				small = GFX_Portrait_sealand_small_Shiza
+			}
+		}
+		
+		#country_leader = {
+		#	#ideology = fascism_ideology
+		#	ideology = falangism
+		#	expire = "1965.1.1.1"
+		#	id = -1
+		#	desc = "POLITICS_THORVALD_SHIZA_DESC"
+		#	traits = { mf empire_builder prince_of_terror }
+		#}
+		
+		corps_commander = {
+			traits = { shiz }
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		
+		advisor={
+			slot = high_command
+			idea_token = SEA_Shiza_hc
+			traits = { army_armored_1 }
+			
+			available = {
+				hidden_trigger = { 
+					NOT = { 
+						has_government = democratic
+						has_country_flag = sbo_porazenie
+					} 
+				}
+			}
+		}
+	}
+	
+	SEA_Voroshilov = {
+		name = "SEA_Voroshilov"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Voroshilov
+				small = GFX_Portrait_sealand_small_Voroshilov
+			}
+		}
+		
+		field_marshal = {
+		traits = { defensive_doctrine, }
+		skill = 2
+		attack_skill = 1
+		defense_skill = 4
+		planning_skill = 1
+		logistics_skill = 1
+		}
+		
+		advisor={
+			slot = army_chief
+			idea_token = SEA_Voroshilov
+			traits = { army_chief_defensive_1 }
+		
+		available = {
+				hidden_trigger = { has_government = communism }
+			}
+	    }
+	}
+	
+	SEA_TimVol = {
+		name = "SEA_TimVol"
+		portraits = {
+		civilian = {
+			large = GFX_Portrait_sealand_TimVol
+			small = GFX_Portrait_sealand_small_TimVol
+			}
+		}
+		
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "POLITICS_THORVALD_TIMVOL_DESC"
+			traits = { reluctant_veteran celebrity_junta_leader }
+		}
+		
+		corps_commander = {
+			traits = { defensive_doctrine }
+			skill = 3
+			attack_skill = 1
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_TimVol
+			traits = { neaktivniy_mid }
+			
+			available = {
+				hidden_trigger = { 
+					NOT = { 
+						has_government = democratic
+						has_country_flag = hynta_porazenie
+					} 
+				}
+			}
+		}
+		
+		advisor = {
+			slot = high_command
+			idea_token = SEA_TimVol_hc
+			traits = { army_chief_drill_1 army_chief_old_guard }
+			
+			available = {
+				hidden_trigger = { NOT = { has_government = democratic } }
+			}
+		}
+	}
+	
+	SEA_Doshuk = {
+		name = "SEA_Doshuk"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Doshuk
+				small = GFX_Portrait_sealand_small_Doshuk
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Doshuk
+			traits = {
+			captain_of_industry
+			}
+		}
+	}
+	
+	SEA_Junglik = {
+		name = "SEA_Junglik"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Junglik
+				small = GFX_Portrait_sealand_small_Junglik
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Junglik
+			traits = { fortification_engineer }
+			
+			available = {
+				hidden_trigger = { SEA = { NOT = { has_country_flag = Junglik_retirovalsa } } }
+			}
+		}
+	}
+	
+	SEA_Vavetrov = {
+		name = "SEA_Vavetrov"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Vavetrov
+				small = GFX_Portrait_sealand_small_Vavetrov
+			}
+			army = {
+				large = GFX_Portrait_sealand_Vavetrov
+				small = GFX_Portrait_sealand_small_Vavetrov
+			}
+		}
+		navy_leader = {
+			traits = { }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = 0
+		}
+		advisor = {
+			slot = navy_chief
+			idea_token = SEA_Vavetrov
+			traits = {
+				navy_chief_commerce_raiding_2
+			}
+			cost = 85
+			
+			available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+	}
+	
+	SEA_Vskuzi = {
+		name = "SEA_Vskuzi"
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_sealand_small_Vskuzi
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Vskuzi
+			traits = {
+				celovek_iz_naroda
+			}
+			available = { hidden_trigger = { NOT = { has_completed_focus = SEA_RaskulachicVskuzi } } }
+		}
+	}
+	
+	SEA_Tazik = {
+		name = "SEA_Tazik"
+		portraits = {
+			civilian = {
+				small = GFX_Portrait_sealand_small_Tazik
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Tazik
+			traits = { molcit }
+		}
+			
+		advisor = {
+			slot = high_command
+			idea_token = SEA_Tazik_hc
+			traits = { army_chief_maneuver_1 }
+		}
+	}
+	
+	SEA_Sandokka = {
+		name = "SEA_Sandokka"
+		portraits = {
+		civilian = {
+			small = GFX_Portrait_sealand_small_Sandokka
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = SEA_Sandokka
+			traits = { head_of_intelligence }
+			
+			available = {
+				has_intelligence_agency = yes
+			}
+			
+			ai_will_do = {
+				factor = 1
+				modifier = {
+					has_intelligence_agency = no
+					factor = 0
+				}
+			}
+		}
+	}
+	
+	SEA_styl_imperia = {
+		name = "SEA_styl_imperia"
+		portraits = {
+		civilian = {
+			large = GFX_Portrait_sealand_styl_imperia
+			}
+		}
+		
+		country_leader = {
+			ideology = falangism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "POLITICS_THORVALD_STYL_SEA_IMPERIA_DESC"
+			traits = { styl }
+		}
+	}
+	
+	SEA_styl_osnovnoi = {
+		name = "SEA_styl_osnovnoi"
+		portraits = {
+		civilian = {
+			large = GFX_Portrait_sealand_styl_osnovnoi
+			}
+		}
+		
+		country_leader = {
+			ideology = leninism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "POLITICS_THORVALD_STYL_SEA_OSNOVNOI_DESC"
+			traits = { styl }
+		}
+	}
+	
+	USS_Bloodydog = {
+		name = "USS_Bloodydog"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Bloodydog
+				small = GFX_Portrait_sealand_small_Bloodydog
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = USS_Bloodydog
+			traits = {
+				stroitel_korablei
+			}
+		}
+	}
+	
+}

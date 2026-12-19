@@ -1,0 +1,409 @@
+﻿HRO_GIL_01 = 
+{
+	name = "Гильдийская дивизия"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Гильдийская дивизия"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dst Гильдийская дивизия" }
+		2 = { "%dnd Гильдийская дивизия" }
+		3 = { "%drd Гильдийская дивизия" }
+		4 = { "%dth Гильдийская дивизия" }
+		5 = { "%dth Гильдийская дивизия" }
+		6 = { "%dth Гильдийская дивизия" }
+		7 = { "%dth Гильдийская дивизия" }
+		8 = { "%dth Гильдийская дивизия" }
+		9 = { "%dth Гильдийская дивизия" }
+		10 = { "%dth Гильдийская дивизия" }
+		11 = { "%dth Гильдийская дивизия" }
+		12 = { "%dth Гильдийская дивизия" }
+		13 = { "%dth Гильдийская дивизия" }
+		14 = { "%dth Гильдийская дивизия" }
+		15 = { "%dth Гильдийская дивизия" }
+		16 = { "%dth Гильдийская дивизия" }
+		17 = { "%dth Гильдийская дивизия" }
+		18 = { "%dth Гильдийская дивизия" }
+		19 = { "%dth Гильдийская дивизия" }
+		20 = { "%dth Гильдийская дивизия" }
+		21 = { "%dst Гильдийская дивизия" }
+		22 = { "%dnd Гильдийская дивизия" }
+		23 = { "%drd Гильдийская дивизия" }
+
+	}
+}
+
+HRO_INF_01 = 
+{
+	name = "Пехотные дивизии"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_GAR_01 }
+
+	fallback_name = "%dth Пехотная дивизия"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		24 = { "Эрендельская пехотная дивизия" }
+		1 = { "%dst Пехотная дивизия" }
+		2 = { "%dnd Пехотная дивизия" }
+		3 = { "%drd Пехотная дивизия" }
+		4 = { "%dth Пехотная дивизия" }
+		5 = { "%dth Пехотная дивизия" }
+		6 = { "%dth Пехотная дивизия" }
+		7 = { "%dth Пехотная дивизия" }
+		8 = { "%dth Пехотная дивизия" }
+		9 = { "%dth Пехотная дивизия" }
+		10 = { "%dth Пехотная дивизия" }
+		11 = { "%dth Пехотная дивизия" }
+		12 = { "%dth Пехотная дивизия" }
+		13 = { "%dth Пехотная дивизия" }
+		14 = { "%dth Пехотная дивизия" }
+		15 = { "%dth Пехотная дивизия" }
+		16 = { "%dth Пехотная дивизия" }
+		17 = { "%dth Пехотная дивизия" }
+		18 = { "%dth Пехотная дивизия" }
+		19 = { "%dth Пехотная дивизия" }
+		20 = { "%dth Пехотная дивизия" }
+		21 = { "%dst Пехотная дивизия" }
+		22 = { "%dnd Пехотная дивизия" }
+		23 = { "%drd Пехотная дивизия" }
+
+	}
+}
+
+HRO_CAV_01 = 
+{
+	name = "Cavalry Division"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { PIR_INF_01 }
+
+	fallback_name = "%d. Dragondivisjon"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d. Dragondivisjon" }
+		2 = { "%d. Dragondivisjon" }
+		3 = { "%d. Dragondivisjon" }
+		4 = { "%d. Dragondivisjon" }
+		5 = { "%d. Dragondivisjon" }
+		6 = { "%d. Dragondivisjon" }
+		7 = { "%d. Dragondivisjon" }
+		8 = { "%d. Dragondivisjon" }
+		9 = { "%d. Dragondivisjon" }
+		10 = { "%d. Dragondivisjon" }
+	}
+}
+
+HRO_MOT_01 = 
+{
+	name = "Motorised Divisions"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "motorized" }
+
+	# Number reservation system will tie to another group.
+	link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Motor Division"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		24 = { "Royal Nepalese Lifeguard Div." }
+		1 = { "%dst Motor Division" }
+		2 = { "%dnd Motor Division" }
+		3 = { "%drd Motor Division" }
+		4 = { "%dth Motor Division" }
+		5 = { "%dth Motor Division" }
+		6 = { "%dth Motor Division" }
+		7 = { "%dth Motor Division" }
+		8 = { "%dth Motor Division" }
+		9 = { "%dth Motor Division" }
+		10 = { "%dth Motor Division" }
+		11 = { "%dth Motor Division" }
+		12 = { "%dth Motor Division" }
+		13 = { "%dth Motor Division" }
+		14 = { "%dth Motor Division" }
+		15 = { "%dth Motor Division" }
+		16 = { "%dth Motor Division" }
+		17 = { "%dth Motor Division" }
+		18 = { "%dth Motor Division" }
+		19 = { "%dth Motor Division" }
+		20 = { "%dth Motor Division" }
+		21 = { "%dst Motor Division" }
+		22 = { "%dnd Motor Division" }
+		23 = { "%drd Motor Division" }
+
+	}
+}
+
+HRO_ARM_01 = 
+{
+	name = "Armored Divisions"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Armored Division"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dst Armored Division" }
+		2 = { "%dnd Armored Division" }
+		3 = { "%drd Armored Division" }
+		4 = { "%dth Armored Division" }
+		5 = { "%dth Armored Division" }
+		6 = { "%dth Armored Division" }
+		7 = { "%dth Armored Division" }
+		8 = { "%dth Armored Division" }
+		9 = { "%dth Armored Division" }
+		10 = { "%dth Armored Division" }
+		11 = { "%dth Armored Division" }
+		12 = { "%dth Armored Division" }
+		13 = { "%dth Armored Division" }
+		14 = { "%dth Armored Division" }
+		15 = { "%dth Armored Division" }
+		16 = { "%dth Armored Division" }
+		17 = { "%dth Armored Division" }
+		18 = { "%dth Armored Division" }
+		19 = { "%dth Armored Division" }
+		20 = { "%dth Armored Division" }
+		21 = { "%dst Armored Division" }
+		22 = { "%dnd Armored Division" }
+		23 = { "%drd Armored Division" }
+
+	}
+}
+
+HRO_MEC_01 = 
+{
+	name = "Mechanized Divisions"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "mechanized"  }
+
+	# Number reservation system will tie to another group.
+	link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Mechanized Division"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		24 = { "Royal Nepalese Lifeguard Div." }
+		1 = { "%dst Mechanized Division" }
+		2 = { "%dnd Mechanized Division" }
+		3 = { "%drd Mechanized Division" }
+		4 = { "%dth Mechanized Division" }
+		5 = { "%dth Mechanized Division" }
+		6 = { "%dth Mechanized Division" }
+		7 = { "%dth Mechanized Division" }
+		8 = { "%dth Mechanized Division" }
+		9 = { "%dth Mechanized Division" }
+		10 = { "%dth Mechanized Division" }
+		11 = { "%dth Mechanized Division" }
+		12 = { "%dth Mechanized Division" }
+		13 = { "%dth Mechanized Division" }
+		14 = { "%dth Mechanized Division" }
+		15 = { "%dth Mechanized Division" }
+		16 = { "%dth Mechanized Division" }
+		17 = { "%dth Mechanized Division" }
+		18 = { "%dth Mechanized Division" }
+		19 = { "%dth Mechanized Division" }
+		20 = { "%dth Mechanized Division" }
+		21 = { "%dst Mechanized Division" }
+		22 = { "%dnd Mechanized Division" }
+		23 = { "%drd Mechanized Division" }
+
+	}
+}
+
+HRO_GAR_01 = 
+{
+	name = "Дивизии Городского гарнизона"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Дивизия Городского гарнизона"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dst Дивизия Городского гарнизона" }
+		2 = { "%dnd Дивизия Городского гарнизона" }
+		3 = { "%drd Дивизия Городского гарнизона" }
+		4 = { "%dth Дивизия Городского гарнизона" }
+		5 = { "%dth Дивизия Городского гарнизона" }
+		6 = { "%dth Дивизия Городского гарнизона" }
+		7 = { "%dth Дивизия Городского гарнизона" }
+		8 = { "%dth Дивизия Городского гарнизона" }
+		9 = { "%dth Дивизия Городского гарнизона" }
+		10 = { "%dth Дивизия Городского гарнизона" }
+		11 = { "%dth Дивизия Городского гарнизона" }
+		12 = { "%dth Дивизия Городского гарнизона" }
+		13 = { "%dth Дивизия Городского гарнизона" }
+		14 = { "%dth Дивизия Городского гарнизона" }
+		15 = { "%dth Дивизия Городского гарнизона" }
+		16 = { "%dth Дивизия Городского гарнизона" }
+		17 = { "%dth Дивизия Городского гарнизона" }
+		18 = { "%dth Дивизия Городского гарнизона" }
+		19 = { "%dth Дивизия Городского гарнизона" }
+		20 = { "%dth Дивизия Городского гарнизона" }
+		21 = { "%dst Дивизия Городского гарнизона" }
+		22 = { "%dnd Дивизия Городского гарнизона" }
+		23 = { "%drd Дивизия Городского гарнизона" }
+
+	}
+}
+
+HRO_MAR_01 = 
+{
+	name = "Marine Divisions"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "marine" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Royal Marine Div."
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dst Royal Marine Div." }
+		2 = { "%dnd Royal Marine Div." }
+		3 = { "%drd Royal Marine Div." }
+		4 = { "%dth Royal Marine Div." }
+		5 = { "%dth Royal Marine Div." }
+		6 = { "%dth Royal Marine Div." }
+		7 = { "%dth Royal Marine Div." }
+		8 = { "%dth Royal Marine Div." }
+		9 = { "%dth Royal Marine Div." }
+		10 = { "%dth Royal Marine Div." }
+
+	}
+}
+
+HRO_MTN_01 = 
+{
+	name = "Маги Хродгара"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%d Дивизия Магов Хродгара"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d Дивизия Магов Хродгара" }
+		2 = { "%d Дивизия Магов Хродгара" }
+		3 = { "%d Дивизия Магов Хродгара" }
+		4 = { "%d Дивизия Магов Хродгара" }
+		5 = { "%d Дивизия Магов Хродгара" }
+		6 = { "%d Дивизия Магов Хродгара" }
+		7 = { "%d Дивизия Магов Хродгара" }
+		8 = { "%d Дивизия Магов Хродгараa" }
+		9 = { "%d Дивизия Магов Хродгара" }
+		10 = { "%d Дивизия Магов Хродгара" }
+
+	}
+}
+
+HRO_PAR_01 = 
+{
+	name = "Paratrooper Divisions"
+
+	for_countries = { HRO }
+
+	can_use = { always = yes }
+
+	division_types = { "paratrooper" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { HRO_INF_01 }
+
+	fallback_name = "%dth Para Division"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%dst Para Division" }
+		2 = { "%dnd Para Division" }
+		3 = { "%drd Para Division" }
+		4 = { "%dth Para Division" }
+		5 = { "%dth Para Division" }
+		6 = { "%dth Para Division" }
+		7 = { "%dth Para Division" }
+		8 = { "%dth Para Division" }
+		9 = { "%dth Para Division" }
+		10 = { "%dth Para Division" }
+
+	}
+}

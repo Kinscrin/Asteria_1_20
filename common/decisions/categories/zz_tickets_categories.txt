@@ -1,0 +1,5 @@
+NOK_tk_imperians_category = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = { original_tag = NOK }
+	visible = { has_country_flag = TK_imperians_near_capital }
+}

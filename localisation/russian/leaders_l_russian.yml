@@ -1,0 +1,41 @@
+﻿l_russian:
+
+ # Франция
+ FRN_QuietNeit:0 "Монарх Квейт"
+ POLITICS_THORVALD_FRN_FalandoNeit_DESC:0 "..."
+ FRN_QuietFasi:0 "Император Квейт"
+ POLITICS_THORVALD_FRN_FalandoFasi_DESC:0 "Божьей милостью мы, Квейт, император и самодержец всефранцузский, король североморский, великий князь крестьянский и прочая, и прочая, и прочая..."
+ FRN_QuietComm:0 "Народник Квейт"
+ POLITICS_THORVALD_FRN_QuietComm_DESC:0 "Народник Квейт..."
+ FRN_Comm:0 "Нардный Комитет"
+ POLITICS_THORVALD_FRN_Comm_DESC:0 "..."
+ 
+ # 
+ RMY_Army:0 "Армия"
+ POLITICS_THORVALD_RMY_Army_DESC:0 "..."
+ 
+ # 
+ MOB_MobaLega:0 "Моба Лега"
+ POLITICS_THORVALD_MOB_MobaLega_DESC:0 "..."
+
+ # 
+ DOO_Doomer:0 "Думер"
+ POLITICS_THORVALD_DOO_Doomers_DESC:0 "..."
+
+ # 
+ CUM_ProvisionalGovernmenOfCUM:0 "Временное правительство ЦУМа"
+ POLITICS_THORVALD_CUM_ProvisionalGovernmenOfCUM_DESC:0 "..."
+
+ # 
+ CEN_ProvisionalWorkersCouncil:0 "Временный рабочий совет"
+ POLITICS_THORVALD_CEN_ProvisionalWorkersCouncil_DESC:0 "..."
+ CEN_SilendskiyApparat:0 "Силендский аппарат"
+ POLITICS_THORVALD_CEN_SilendskiyApparat_DESC:0 "..."
+
+ # Форт Либерио
+ LIO_Falando:0 "Монарх Фаландо"
+ POLITICS_THORVALD_LIO_Falando_DESC:0 "..."
+ 
+  # Швейцария
+ SWZ_AstorRichter:0 "Астор Рихтер"
+ POLITICS_THORVALD_SWZ_AstorRichter_DESC:0 "..."

@@ -1,0 +1,229 @@
+characters = {
+	Wer_Kalita = {
+		name = "Kalita" 
+		
+		portraits = {
+			civilian = {
+				large = GFX_portrait_wer_kalita_large
+				small = GFX_portrait_wer_kalita_small
+			}
+		}
+		
+		country_leader = {
+			ideology = moderatism
+			expire = "1999.1.1.1" 
+			traits = { popular_figurehead }
+			desc = "POLITICS_THORVALD_Wer_Kalita_DESC"
+		}
+		
+		navy_leader = {
+			traits = { naval_lineage }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 2
+			coordination_skill = 2
+			legacy_id = 0
+		}
+	}
+	
+	WER_CommandorCarb = {
+		name = "CommandorCarb"
+		
+		portraits = {
+			civilian = {
+				large = GFX_portrait_WER_Commandor_large
+				small = GFX_portrait_WER_Commandor_small
+			}
+			army={
+				large = GFX_portrait_WER_Commandor_large
+				small = GFX_portrait_WER_Commandor_small
+			}
+		}
+		
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1999.1.1.1" 
+			traits = { armaments_aficionado }
+			#desc = ""
+		}
+		
+		corps_commander = {
+			traits = { old_guard harsh_leader brilliant_strategist }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 1
+		}
+		
+		advisor = {
+			slot = army_chief
+			idea_token = WER_CommandorCarb_hc
+			cost = 250
+			traits = {
+				army_chief_old_guard
+				army_entrenchment_1
+				army_chief_offensive_1
+				army_chief_defensive_1
+			}
+			
+			available = {
+				hidden_trigger = { NOT = { has_government = communism } }
+			}
+		}
+	}
+	
+	WER_BornToKill = {
+		name = "WER_BornToKill"
+		
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_WER_BornToKillGen_large
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_BornToKill
+			traits = {
+				stroitel_infarastryctyri
+			}
+		}
+	}
+	
+	WER_Glauser = {
+		name = "WER_Glauser"
+		
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_WER_glauser_large
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_Glauser
+			traits = {
+				stroitel_zavodov
+			}
+		}
+	}
+	
+	WER_Yennefer = {
+		name = "Yennefer"
+		
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_Yennefer
+			traits = {
+				silent_workhorse
+			}
+		}
+	}
+	
+	WER_Potolotocrab = {
+		name = "WER_Potolotocrab"
+		
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_Potolotocrab
+			traits = { head_of_intelligence }
+			
+			available = {
+				has_intelligence_agency = yes
+			}
+			
+			ai_will_do = {
+				factor = 1
+				modifier = {
+					has_intelligence_agency = no
+					factor = 0
+				}
+			}
+		}
+	}
+	
+	WER_Milineil = {
+		name = "WER_Milineil"
+		
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_Milineil
+			traits = {
+				cancler
+			}
+		}
+	}
+	
+	WER_Dania_Zefir = {
+		name = "WER_Dania_Zefir"
+		
+		portraits = {
+			civilian = {
+				large = GFX_leader_unknown
+				small = GFX_idea_europe_generic_land_2
+			}
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = WER_Dania_Zefir
+			traits = {
+				fascist_demagogue
+			}
+			
+			available = { hidden_trigger = { always = no } }
+			
+			ai_will_do = {
+				base = 0
+				modifier = { 
+					is_historical_focus_on = no
+					factor = 1
+				}
+			}
+		}
+	}
+}
+	

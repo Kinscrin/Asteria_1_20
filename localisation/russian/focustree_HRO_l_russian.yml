@@ -1,0 +1,281 @@
+﻿l_russian:
+HRO_Pervii_gorod_severa:0 "Первый город севера"
+HRO_Pervii_gorod_severa_desc:0 "Эренделл - самый первый северный город на всей Астерии. Это родина гор. Мы должны сохранить его во что бы то не стало!"
+
+HRO_Sobrat_Komissiu:0 "Собрать Королевскую Комиссию"
+HRO_Sobrat_Komissiu_desc:0 "Настало время реформ нашего молодого государства, и для их лучшей реализации нам необходимо собрать Королевскую Комиссию."
+
+HRO_Voennaia_prom:0 "Военная промышленность"
+HRO_Voennaia_prom_desc:0 "Время увеличить нашу военную промышленность."
+
+HRO_Grajdanskaia_prom:0 "Гражданская промышленность"
+HRO_Grajdanskaia_prom_desc:0 "Время увеличить нашу гражданскую промышленность."
+
+HRO_Voorujonnie_sili_Hrodgara:0 "Вооружённые силы Хродгара"
+HRO_Voorujonnie_sili_Hrodgara_desc:0 "Необходимо основать наши собственные Вооружённые силы, для отражения нападок Соединённого Королевства и всех прочих посягательств на нашу Родину."
+
+HRO_Zarucitsa_podderjkoy_souznikov:0 "Заручиться поддержкой союзников"
+HRO_Zarucitsa_podderjkoy_souznikov_desc:0 "Мы должны укрепить наши сформированные союзы для надёжной защиты от внешних угроз."
+
+HRO_Mobilizirovat_torgovcev:0 "Мобилизовать торговцев"
+HRO_Mobilizirovat_torgovcev_desc:0 "Тяжёлое, но необходимое решение, которое нам следует осуществить, чтобы максимально задействовать все возможные силы, для защиты Хродгара."
+
+HRO_Zov_o_pomoshi:0 "Зов о помощи"
+HRO_Zov_o_pomoshi_desc:0 "Пришло время обратиться ко всем неравнодушным во всём мире. Нам необходимо кинуть кличь о помощи всем неравнодушным к борцам за свою свободу."
+
+HRO_Nash_dom_Hrodgar:0 "Наш дом Хродгар"
+HRO_Nash_dom_Hrodgar_desc:0 "Наша задача - укрепить наш дом на столько, на сколько это возможно."
+
+HRO_Konfiskovat_oruzie:0 "Конфисковать оружие"
+HRO_Konfiskovat_oruzie_desc:0 "Нам придётся конфисковать оружие, даже если это не понравится нашим жителям."
+
+
+HRO_Uspokoit_narod:0 "Успокоить народ"
+HRO_Uspokoit_narod_desc:0 "После конфискации средств защиты граждан, мы должны сделать всё, чтобы предотвратить возможные волнения в народе."
+
+HRO_Ykrast_oruzie:0 "Украсть оружие"
+HRO_Ykrast_oruzie_desc:0 "Мы должны присвоить себе вооружение врага, чтобы ослабить его и заполучить преимущество в предстоящих битвах."
+
+HRO_Mobilizovat_Erendell:0 "Мобилизовать Эренделл"
+HRO_Mobilizovat_Erendell_desc:0 "Мы обязаны мобилизовать всех, способных держать ружьё, на борьбу за нашу свободу и независимость против угнетателей."
+
+HRO_Zatknut_pacifistov:0 "Заткнуть пацифистов"
+HRO_Zatknut_pacifistov_desc:0 "Нам необходимо закрыть рот всем несогласным с борьбой за нашу свободу. Либо ты с нами - либо против нас."
+
+HRO_Ukrepit_vlast:0 "Укрепить власть"
+HRO_Ukrepit_vlast_desc:0 "Король должен сосредоточить в своих руках всю власть, чтобы окончательно утвердить законный престол Дома Ратахуков."
+
+HRO_Mobolizirovat_Gildiu:0 "Мобилизовать Гильдию"
+HRO_Mobolizirovat_Gildiu_desc:0 "Гильдия должна отдать свои резервы для отправки их на фронт."
+
+HRO_Ataka:0 "Атака!"
+HRO_Ataka_desc:0 "Пора действовать решительнее, в атаку, солдаты!"
+
+HRO_Za_Hrodgar:0 "За Хродгар!"
+HRO_Za_Hrodgar_desc:0 "За Хродгар!"
+
+HRO_Propaganda_protiv_SK:0 "Пропаганда против СК"
+HRO_Propaganda_protiv_SK_desc:0 "Важнейшая из сил в войне - сила слова. Результаты пропаганды покажут кто прав."
+
+HRO_Pooshrat_geroistvo:0 "Поощрять геройство"
+HRO_Pooshrat_geroistvo_desc:0 "Необходимо развернуть обширную программу по агитации среди населения, для воспитания в умах людей необходимости идти на подвиги ради своей Родины."
+
+HRO_Zashita:0 "Защита"
+HRO_Zashita_desc:0 "Необходимо перейти к глубокой обороне, чтобы накопить наши силы и ударить по врагу во все оружии."
+
+HRO_Mobilizovat_derevni:0 "Мобилизовать деревни"
+HRO_Mobilizovat_derevni_desc:0 "Время провести призыв мобилизации по всему Королевству, не только в городах, но и в отдалённых деревнях. Каждый должен послужить своей Отчизне!"
+
+HRO_Prinat_voennuy_economicu:0 "Принять военную экономику"
+HRO_Prinat_voennuy_economicu_desc:0 "Время поставить нашу экономику на военные рельсы."
+
+HRO_Uroki_voin:0 "Уроки войн"
+HRO_Uroki_voin_desc:0 "Мы должны осознать ошибки нашего прошлого и впредь не совершать их."
+
+HRO_Ulushit_infrastrukturu:0 "Улучшить инфраструктуру"
+HRO_Ulushit_infrastrukturu_desc:0 "Необходимо улучшить нашу инфраструктуру, для скорейшего хода индустриализации и переброски снабжения фронтам."
+
+HRO_Nacionalizirovat_sobstvennost:0 "Национализировать собственность"
+HRO_Nacionalizirovat_sobstvennost_desc:0 "Мы должны сделать необходимое, чтобы полностью контролировать все произодящие силы в нашем государстве, даже если это не понравится буржуазии."
+
+HRO_Postroit_voennie_zavodi:0 "Простроить военные заводы"
+HRO_Postroit_voennie_zavodi_desc:0 "Небольшой скачок роста военной промышленности будет нам только на руку."
+
+HRO_Proverit_konushni:0 "Проверить конюшни"
+HRO_Proverit_konushni_desc:0 "Важно проверить Королевские конюшни, в которых сосредоточена кавалерийская элита нашей страны."
+
+HRO_Proverit_Kolhozi:0 "Проверить колхозы"
+HRO_Proverit_Kolhozi_desc:0 "Наростковые колхозы это основной пункт заработка нашего Королевства, их необходимо чтательно проверить."
+
+HRO_Razvit_gornuy_dobichu:0 "Развить горную добычу"
+HRO_Razvit_gornuy_dobichu_desc:0 "Необходимо развить добычу полезных ископаемых в недрах наших гор."
+
+HRO_Proverit_Zamok:0 "Проверить Замок"
+HRO_Proverit_Zamok_desc:0 "Необходимо провести проверку всего Замка и Крепости Хродгар, устранить возможные неполадки."
+
+HRO_Prisvoit_fabriki:0 "Присвоить фабрики"
+HRO_Prisvoit_fabriki_desc:0 "Настало время притеснить зажравшуюся буржуазию СК и присвоить себе наше национальное достояние."
+
+HRO_Ustranit_vreditelei:0 "Устранить вредителей"
+HRO_Ustranit_vreditelei_desc:0 "Наша задача - полностью искоренить предателей Королевства, перебещиков и изменников Родины. Смертная казнь подойдёт."
+
+HRO_Novaya_vintovka:0 "Новая винтовка"
+HRO_Novaya_vintovka_desc:0 "Улучшенное пехотное вооружение -залог скорой победы."
+
+HRO_Postroit_Zavodi:0 "Построить заводы"
+HRO_Postroit_Zavodi_desc:0 "В быстром темпе необходимо построить новые военные предприятия, для улучшения обороноспособности нашей страны."
+
+HRO_Uluchit_zavodi:0 "Улучшить заводы"
+HRO_Uluchit_zavodi_desc:0 "Для ускоренного производства выпускаемой продукции с предприятий наших военных заводов, необходимо улучшить новосозданные заводы."
+
+HRO_Uluchit_Shkoli:0 "Улучшить школы"
+HRO_Uluchit_Shkoli_desc:0 "Была ли на то Божья воля, или это решение самого Короля Ратахука I, но при нём в нашем Королевстве было построенно большое количество земских школ для крестьян. Наша задача - обновить и улучшить качество образования в них."
+
+HRO_Privlech_Gildiu:0 "Привлечь Гильдию"
+HRO_Privlech_Gildiu_desc:0 "Для реализации назначенного плана по увеличению грамотного населения в нашем Королевства, был издан указ о привлечении Королевской Гильдии Прорецателей к делам образования Хродгара."
+
+HRO_Akademia_alhimii:0 "Королевская Академия Алхимии"
+HRO_Akademia_alhimii_desc:0 "Нам жизненно необходимо построить высшее учебное заведение, для обучения профессиональных специалистов в нашей стране."
+
+HRO_Fabrichnie_specialisti:0 "Фабричные специалисты"
+HRO_Fabrichnie_specialisti_desc:0 "Новые фабричные специалисты."
+
+HRO_Postroit_fabriki:0 "Построить фабрики"
+HRO_Postroit_fabriki_desc:0 "В быстром темпе необходимо построить новые гражданские предприятия, для улучшения уровня жизни в нашей стране."
+
+HRO_Razvit_fabriki:0 "Развить фабрики"
+HRO_Razvit_fabriki_desc:0 "Для ускоренного производства выпускаемой продукции с предприятий наших гражданских фабрик, необходимо улучшить новосозданные мануфактуры."
+
+HRO_Reforma_obrazovania:0 "Реформа образования"
+HRO_Reforma_obrazovania_desc:0 "Настало время реформировать устаревшую систему образования времён Соединённого Королества, и сформировать нашу, отечественную систему, с учётом особенностей жителей севера и менталитета."
+
+HRO_VVS:0 "ВВС"
+HRO_VVS_desc:0 "необходимо Создание Военно Воздушных Сил Королества Хродгара."
+
+
+HRO_Legie_samoleti:0 "Лёгкие самолёты"
+HRO_Legie_samoleti_desc:0 "Сделать упор на лёгкую авиацию."
+
+HRO_Novie_razrabotki:0 "Новые разработки"
+HRO_Novie_razrabotki_desc:0 "Начать новые разработки лёгкой авиации."
+
+HRO_Nashi_istrbiteli:0 "Наши истребители"
+HRO_Nashi_istrbiteli_desc:0 "Сделать ставку на монёвренные истребители."
+
+HRO_Nashi_shturmoviki:0 "Наши штурмовики"
+HRO_Nashi_shturmoviki_desc:0 "Сделать ставку на штурмовую авиацию."
+
+HRO_Razvit_aviaindustriu:0 "Развить авиаиндустрию"
+HRO_Razvit_aviaindustriu_desc:0 "Улучшить нашу авиаиндустрию."
+
+HRO_Nashi_letchiki:0 "Наши лётчики"
+HRO_Nashi_letchiki_desc:0 "Наши Герои-авиаторы делают огромные успехи в небе. Хродгарские Ассы будут греметь на всю Астерию!"
+
+HRO_Srednie_samoleti:0 "Средние самолёты"
+HRO_Srednie_samoleti_desc:0 "Сделать упор на среднюю авиацию."
+
+HRO_Postroit_aerodromi:0 "Построить аэродромы"
+HRO_Postroit_aerodromi_desc:0 "Необходимы большие аэродромы для испытания нашей авиации."
+
+HRO_Novie_chertizi:0 "Новые чертежи"
+HRO_Novie_chertizi_desc:0 "Необходимо начать разработку планов среднего самолёта."
+
+HRO_Morskiye_bombardirovshiki:0 "Морские бомбордировщики"
+HRO_Morskiye_bombardirovshiki_desc:0 "Сделать ставку на морскую авиацию."
+
+HRO_Takticheskiye_bombardirovshiki:0 "Тактические бомбордировщики"
+HRO_Takticheskiye_bombardirovshiki_desc:0 "Сделать ставку на тактическую авиацию."
+
+HRO_Programma_podderjki:0 "Программа поддержки"
+HRO_Programma_podderjki_desc:0 "Разработать программу поддержки сухопутных войск."
+
+HRO_Korolevskiye_VVS:0 "Королевские ВВС"
+HRO_Korolevskiye_VVS_desc:0 "Наши разработки в области авиации достигли немалого успеха. Мы смело можем сказать, что наш воздушный флот - один из лучших на Континенте!"
+
+HRO_Armia_Hrodgara:0 "Армия Хродгара"
+HRO_Armia_Hrodgara_desc:0 "Настало время реорганизовать наши Вооружённые силы."
+
+HRO_Mobilnaya_voina:0 "Мобильная война"
+HRO_Mobilnaya_voina_desc:0 "Быстрая война - залог быстрой победы."
+
+HRO_Novie_taktiki:0 "Новые тактики"
+HRO_Novie_taktiki_desc:0 "Настало время новых стратегий."
+
+HRO_Po_starinke:0 "По-старинке"
+HRO_Po_starinke_desc:0 "Зачем придумывать колесо?"
+
+HRO_Nashi_gori:0 "Наши горы!"
+HRO_Nashi_gori_desc:0 "Валите нахуй, это НАШ дом!"
+
+HRO_Korolevskaya_strogost:0 "Королевская строгость"
+HRO_Korolevskaya_strogost_desc:0 "Наш долг и гордость за Королевство превыше всего."
+
+HRO_Problema_rojdaemosti:0 "Проблема рождаемости"
+HRO_Problema_rojdaemosti_desc:0 "Низкая рождаемость в нашей стране стала огромной проблемой."
+
+HRO_Noviy_chelovek:0 "Новый человек"
+HRO_Noviy_chelovek_desc:0 "Мы - великая нация!"
+
+HRO_Zapret_abortov:0 "Запрет абортов"
+HRO_Zapret_abortov_desc:0 "Никаких абортов, до полного обретения независимости и восстановления экономики!"
+
+HRO_Pehotinci:0 "Пехотинцы"
+HRO_Pehotinci_desc:0 "Упор на пехоту."
+
+HRO_Vspomnit_vse:0 "Вспомнить всё"
+HRO_Vspomnit_vse_desc:0 "Нельзя забывать об ошибках прошлого нашей державы."
+
+HRO_Korolevskaya_kavaleria:0 "Королевская кавалерия"
+HRO_Korolevskaya_kavaleria_desc:0 "Королевские кавалеристы - это звучит гордо."
+
+HRO_Sila_v_edinstve:0 "Сила в единстве"
+HRO_Sila_v_edinstve_desc:0 "А вы как думали?"
+
+HRO_Artileristi:0 "Артилеристы"
+HRO_Artileristi_desc:0 "Сделать упор на артилерийские подразделения."
+
+HRO_VMF:0 "ВМФ"
+HRO_VMF_desc:0 "Мечты о великом севером флоте никогда не покинут эти земли."
+
+HRO_Podvodniy_flot:0 "Подводный флот"
+HRO_Podvodniy_flot_desc:0 "Дёшево и сердито."
+
+HRO_Podvodnaya_voina:0 "Подводная война"
+HRO_Podvodnaya_voina_desc:0 "Надобно улучшить имеющиеся подводныые лодки."
+
+HRO_Esminci_novogo_pokoleniya:0 "Эсминцы нового поколения"
+HRO_Esminci_novogo_pokoleniya_desc:0 "Королевские кораблики делают буль-буль."
+
+HRO_Nadvodniy_flot:0 "Надводный флот"
+HRO_Nadvodniy_flot_desc:0 "Сюда нам надо..."
+
+HRO_Gordost_flota:0 "Гордость флота"
+HRO_Gordost_flota_desc:0 "То, что умеет стрелять."
+
+HRO_Udarniy_flot:0 "Ударный флот"
+HRO_Udarniy_flot_desc:0 "То, что хорошо умеет стрелять."
+
+HRO_Grind_narostov:0 "Гринд наростов"
+HRO_Grind_narostov_desc:0 "Раз все так делают, значит и мы будем."
+
+HRO_Podgotovka_k_nastupleniu:0 "Подготовка к наступлению"
+HRO_Podgotovka_k_nastupleniu_desc:0 "Необходимо тщательно подготовится к неизбежному."
+
+HRO_Na_Kristianiu:0 "На Кристианию!"
+HRO_Na_Kristianiu_desc:0 "Настало время, братья! Вперёд! За независимость!"
+
+HRO_Prinuditelno_mobilizovat:0 "Принудительно мобилизовывать"
+HRO_Prinuditelno_mobilizovat_desc:0 "Денег нет, но вы идёте служить."
+
+HRO_Korolevskie_tanki:0 "Королевские танки"
+HRO_Korolevskie_tanki_desc:0 "Звучит охуительно! Почему бы и да?"
+
+HRO_Mnogocelevoy_flot:0 "Многоцелевой флот"
+HRO_Mnogocelevoy_flot_desc:0 "И там чуто, и там немножечко."
+
+HRO_Razvitie_avianoscev:0 "Развитие авианосцев"
+HRO_Razvitie_avianoscev_desc:0 "Корабли с палубами сделают то, что нам нужно."
+
+HRO_Flot_soprovojdenia:0 "Флот сопровождения"
+HRO_Flot_soprovojdenia_desc:0 "Охранение необходимо любому уважающему себя адмиралу."
+
+HRO_Severniy_flot:0 "Северный флот"
+HRO_Severniy_flot_desc:0 "Смело можно заявить, что мечта о Северном флоте практически осуществленна, осталось сделать, буквально, один шаг."
+
+HRO_Korolevskye_ferfi:0 "Королевские верфи"
+HRO_Korolevskye_ferfi_desc:0 "Они нужны сами знаете зачем."
+
+HRO_Kavaleristi:0 "Кавалеристы"
+HRO_Kavaleristi_desc:0 "Надо, значит надо. Бог вам судья."
+
+HRO_Tankisti:0 "Танкисты"
+HRO_Tankisti_desc:0 "Базированное, правильное решение."
+
+HRO_Sovremennaya_voina:0 "Современная война"
+HRO_Sovremennaya_voina_desc:0 "Необходимо приспосабливаться к современным методам ведения войны."
+
+HRO_Gordost_Admirala:0 "Гордость Адмирала"
+HRO_Gordost_Admirala_desc:0 "Поздравляю, Король! Вы добились успеха в заложении нового флота Севера."
+
+HRO_Armia_Korolevstva:0 "Армия Королевства"
+HRO_Armia_Korolevstva_desc:0 "Во всей Астерии нет армии храбрее и отважнее, чем Армия Хродгара."

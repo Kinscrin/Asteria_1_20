@@ -1,0 +1,338 @@
+sealand_imperia_category = {
+
+	icon = generic_fascism
+
+	priority = 10
+	
+	available = {
+		has_completed_focus = SEA_ImperskieAmbicii
+	}
+	
+	visible = {
+		original_tag = SEA
+		has_completed_focus = SEA_ShizaAktion
+	}
+	
+	allowed = {
+		original_tag = SEA
+	}
+
+}
+
+orujie_category = {
+
+	icon = generic_civil_support
+
+	priority = 10
+	
+	available = {
+	has_completed_focus = SEA_PokupkaOrujie
+	}
+	
+	visible = {
+	original_tag = SEA
+	has_completed_focus = SEA_ShizaAktion
+	}
+	
+	allowed = {
+		original_tag = SEA
+	}
+
+}
+
+#######################################################################
+
+kominform_category = {
+
+	icon = SOV_permanent_revolution
+	
+	picture = GFX_decision_cat_picture_government_in_exile
+	
+	priority = 70
+	
+	visible = {
+		has_government = communism
+		OR = {
+			hidden_trigger = {
+				has_country_flag = kominform_flag
+			}
+			has_country_flag = kominform_flag_partner
+			has_country_flag = kominform_flag_ychasnic
+			
+			hidden_trigger = {
+				AND = {
+					original_tag = SEA
+					has_completed_focus = SEA_SozdanieCominforma
+				}
+			}
+		}
+	}
+	
+	allowed = {
+		#OR = {
+		#	hidden_trigger = {
+		#		has_country_flag = kominform_flag                   # Вероятно, тут комментирование - это лишнее
+		#	}
+		#	has_country_flag = kominform_flag_partner
+		#	has_country_flag = kominform_flag_ychasnic
+		#	
+		#	#hidden_trigger = {
+		#	#	AND = {
+		#	#		original_tag = SEA
+		#	#		has_completed_focus = SEA_SozdanieCominforma
+		#	#	}
+		#	#}
+		#}
+	}
+	
+	available = {
+		has_government = communism
+		OR = {
+			hidden_trigger = {
+				has_country_flag = kominform_flag
+			}
+			has_country_flag = kominform_flag_partner
+			has_country_flag = kominform_flag_ychasnic
+			
+			#hidden_trigger = {
+			#	AND = {
+			#		original_tag = SEA
+			#		has_completed_focus = SEA_SozdanieCominforma
+			#	}
+			#}
+		}
+	}
+
+}
+
+imena_gorodov_category = {
+
+	icon = generic_political_actions
+	
+	priority = 45
+	
+	visible = {
+	hidden_trigger = {
+        OR = {
+			controls_state = 171
+			controls_state = 125
+			controls_state = 164
+			has_country_flag = SEA_kontrol_Kyrska
+			171 = { 
+				has_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+		}
+	}
+	}
+	
+	available = {
+	hidden_trigger = {
+        OR = {
+			controls_state = 171
+			controls_state = 125
+			controls_state = 164
+			has_country_flag = SEA_kontrol_Kyrska
+			171 = { 
+				has_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+		}
+	}
+	}
+	
+	allowed = {
+		original_tag = SEA
+	}
+}
+
+international_recognition = {
+
+	icon = generic_formable_nations
+	
+	priority = 50
+	
+	allowed = {
+		original_tag = SEA
+	}
+	
+	available = {
+		hidden_trigger = {
+			OR = {
+				NOT = { has_country_flag = podgotovka_zavershena } # ??
+				NOT = { has_country_flag = neodnoznachoe_polozenie }
+			}
+		}
+	}
+	
+	visible = {
+		OR = {
+			SEA = { has_idea = SEA_limited_recognition1 }
+			SEA = { has_idea = SEA_limited_recognition2 }
+		}
+		has_country_flag = NachaloDiplomatii_flag
+	}
+}
+
+podgotovka = {
+
+	icon = generic_crisis
+	
+	picture = GFX_decision_cat_picture_spr_the_inevitable_civil_war
+	
+	priority = 100
+	
+	allowed = {
+		original_tag = SEA
+	}
+	
+	visible = {
+		has_completed_focus = SEA_SealandVOpasnosti
+		NOT = { has_country_flag = podgotovka_zavershena }
+	}
+}
+
+boi_s_piratami = {
+
+	icon = border_conflicts
+	
+	picture = GFX_decision_cat_picture_generic_border_conflicts
+	
+	priority = 100
+	
+	allowed = {
+		original_tag = SEA
+	}
+	
+	#available = {
+	#	original_tag = SEA
+	#	has_country_flag = podgotovka_zavershena
+	#}
+	
+	visible = {
+		original_tag = SEA
+		has_country_flag = podgotovka_zavershena
+		NOT = { has_country_flag = neodnoznachoe_polozenie }
+	}
+}
+
+partizanskaia_voina = {
+
+	icon = border_conflicts
+	
+	picture = decision_category_sov_great_patriotic_war
+	
+	priority = 100
+	
+	allowed = {
+		original_tag = SEA
+	}
+	
+	available = {
+		has_country_flag = neodnoznachoe_polozenie
+		has_completed_focus = SEA_NachaloPartizanskoiVoini
+	}
+	
+	visible = {
+		#has_country_flag = neodnoznachoe_polozenie
+		has_completed_focus = SEA_NachaloPartizanskoiVoini
+	}
+}
+
+kurskoe_soprotivlenie = {
+
+	icon = infiltration
+	
+	picture = decision_category_sov_great_patriotic_war
+	
+	priority = 110
+	
+	allowed = {
+		OR = {
+			original_tag = SEA
+			original_tag = KUS
+		}
+	}
+	
+	available = {
+		has_completed_focus = SEA_PodavlenieSeparatisma
+	}
+	
+	visible = {
+		has_completed_focus = SEA_PodavlenieSeparatisma
+	}
+}
+
+
+skomynizdit_resyrsi = {
+	
+	icon = GFX_decision_category_generic_prospect_for_resources
+	
+	#picture = decision_SWI_support_humanitarian_efforts
+	
+	priority = 50
+	
+	allowed = {
+		original_tag = SEA
+	}
+	
+	#available = {
+	#
+	#}
+	
+	visible = {
+		has_completed_focus = SEA_SpizdicResiSMaterika 
+		original_tag = SEA
+	}
+}
+
+smena_portreta_Tima = {
+	
+	icon = GFX_decision_category_generic
+	
+	priority = 25
+	
+	available = {
+		original_tag = SEA
+		has_government = neutrality
+		NOT = { has_country_flag = Tim_sminil_portret }
+	}
+	
+	visible = { 
+		original_tag = SEA
+		has_government = neutrality
+		NOT = { has_country_flag = Tim_sminil_portret }
+	}
+	
+	allowed = {
+		original_tag = SEA
+		#has_government = neutrality
+		#NOT = { has_country_flag = Tim_sminil_portret }
+	}
+
+}
+
+
+Tocho_ne_chiti = {
+
+	icon = GFX_decision_category_generic
+	
+	priority = 1
+	
+	available = {
+		original_tag = SEA
+		is_ai = yes
+	}
+	
+	visible = {
+		original_tag = SEA
+		is_ai = yes
+	}
+	
+	allowed = {
+		original_tag = SEA
+	}
+
+}

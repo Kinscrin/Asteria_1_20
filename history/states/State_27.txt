@@ -1,0 +1,38 @@
+
+state={
+	id=27
+	name="STATE_27"
+	resources={
+	}
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 2
+			2323 = {
+				naval_base = 3
+
+			}
+			1149 = {
+				naval_base = 2
+
+			}
+			690 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		337 461 589 690 800 882 1149 1246 1441 2199 2200 2247 2323 2657 3379 3391 3392 3410 3416 3428 
+	}
+	manpower=506000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

@@ -1,0 +1,38 @@
+
+state={
+	id=126
+	name="STATE_126"
+	history={
+		victory_points = { 2966 20 }
+		victory_points = {
+			817 10
+		}
+		victory_points = {
+			304 2
+		}
+		victory_points = {
+			1725 2
+		}
+		victory_points = {
+			1125 5
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = STR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 5
+            arms_factory = 3
+			air_base = 3
+        }
+	}
+	provinces={
+		90 172 304 342 545 584 709 817 937 1074 1125 1154 1655 1676 1725 1872 2065 2173 2545 2549 2957 2961 2966 2972 2973
+	}
+	buildings_max_level_factor=1.000
+    manpower=6220902
+    state_category = megalopolis
+	resources = {
+        aluminium = 4
+    }
+}

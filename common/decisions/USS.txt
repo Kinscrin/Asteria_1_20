@@ -1,0 +1,1108 @@
+USS_riot = {
+	USS_ChechenSpecialForcesAreSortingItOut = {
+		allowed = { tag = USS }
+		icon = POL_organize_strike_two
+		
+		available = {
+			hidden_trigger = { always = no }
+			has_country_flag = Riot_FortLux
+		}
+		activation = {
+			has_country_flag = Riot_FortLux
+		}
+		visible = {
+			has_country_flag = Riot_FortLux
+		}
+		days_mission_timeout = 600 #Надо стремиться к 60-120
+		#is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 52
+			}
+		}
+		cancel_effect = {}
+		ai_will_do = { factor = 200 }
+		timeout_effect = {
+			country_event = YAG_USS_War.7
+		}
+	}
+}
+
+USS_YagWar = {
+	USS_DiplomaticNoteUnitedStates = { # 
+		icon = generic_speech
+		available = {
+			political_power_daily > 0.1
+		}
+		visible = {
+			has_country_flag = FortLux_Normalise
+		}
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 15
+		cost = 15
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			news_event = { id = asteria.6 days = 2 }
+			UKA = {
+				country_event = { id = YAG_USS_War.16 days = 3 }
+			}
+		}
+	}
+	USS_DiplomaticYAG1 = { # Подготовка ближайших границ и регионов
+		icon = oppression
+		available = { political_power_daily > 0.1 }
+		visible = { has_country_flag = USS_UKA_Conflict }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 20
+		cost = 25
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			set_country_flag = USS_DiplomaticYAG1
+		}
+	}
+	USS_DiplomaticYAG4 = { # Мобилизовать людей для операции	
+		icon = oppression
+		available = { political_power_daily > 0.1 }
+		visible = { has_country_flag = USS_UKA_Conflict }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 30
+		cost = 25
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			add_manpower = 25000
+			add_stability = -0.02
+		}
+	}
+	USS_DiplomaticYAG5 = { # Согласовать вторжение в Украину	
+		icon = generic_operation
+		available = {
+			political_power_daily > 0.1
+			has_country_flag = USS_DiplomaticYAG1
+		}
+		visible = { has_country_flag = USS_UKA_Conflict }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 30
+		cost = 25
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			set_country_flag = USS_DiplomaticYAG5
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 43
+			}
+		}
+	}
+	USS_DiplomaticYAG3 = { # Прощупать оборону Украины
+		icon = generic_ignite_civil_war
+		available = {
+			political_power_daily > 0.1
+			has_country_flag = USS_DiplomaticYAG5
+			has_global_flag = yag_raspad_fired
+		}
+		visible = {
+			has_country_flag = USS_UKA_Conflict
+			NOT = { set_country_flag = UKAWar }
+		}
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 60
+		cost = 25
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			set_country_flag = USS_DiplomaticYAG3
+		}
+		targeted_modifier = {
+			tag = KOT
+				attack_bonus_against = 1.0
+				defense_bonus_against = 0.5
+		}
+		modifier = {
+			political_power_gain = -0.2
+			stability_weekly = -0.01
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 197
+			}
+		}
+	}
+	USS_DiplomaticYAG7 = { # Вторжение	
+		icon = infiltrate_state
+		available = {
+			political_power_daily > 0.1
+			OR = {
+				has_country_flag = USS_DiplomaticYAG5
+			}
+		}
+		visible = { has_country_flag = USS_UKA_Conflict }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 15
+		cost = 25
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = UKA
+				type = annex_everything
+			}
+			set_country_flag = UKAWar
+		}
+	}
+	USS_InterventionInYAG1 = { # Интервенция в Ягоданию
+		icon = generic_prepare_civil_war
+		available = {
+			has_global_flag = yag_raspad_fired
+			political_power_daily > 0.1
+		}
+		visible = {
+			has_global_flag = yag_raspad_fired
+			#196 = { is_fully_controlled_by = USS }
+			#198 = { is_fully_controlled_by = USS }
+		}
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 10
+		cost = 50
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = YAG
+				type = annex_everything
+			}
+		}
+	}
+}
+
+USS_congress = {
+	
+### Прирост в сенат
+	USS_small_lobby_effort = {
+	
+		icon = generic_political_discourse
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+			not = {
+				has_decision = USS_medium_lobby_effort
+			}
+			OR = {
+				political_power_daily > 0.3
+				has_political_power > 10
+			}
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				congress_medium_support_trigger = yes
+				factor = 0.5
+			}
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0.5
+			}
+			modifier = {
+				congress_high_support_trigger = yes
+				factor = 0
+			}
+		}
+		modifier = {
+			political_power_gain = -0.4
+		}
+		days_remove = 30
+		remove_effect = {
+			USS_congress_small_support = yes
+		}
+	}
+	USS_medium_lobby_effort = {
+		icon = generic_political_discourse
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+			not = {
+				has_decision = USS_small_lobby_effort
+			}
+			OR = {
+				political_power_daily > 0.75
+				has_political_power > 35
+			}
+		}
+		cost = 0
+		ai_will_do = {
+			factor = 10
+			modifier = {
+				congress_medium_support_trigger = yes
+				factor = 0.5
+			}
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0.5
+			}
+			modifier = {
+				congress_high_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_remove = 45
+		modifier = {
+			political_power_gain = -0.85
+		}
+		remove_effect = {
+			USS_congress_medium_support = yes
+		}
+	}
+	USS_special_measures = {
+		icon = generic_assassination
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+		}
+		cost = 50
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_re_enable = 90
+		complete_effect = {
+			USS_congress_small_support = yes
+		}
+	}
+	
+### Доп Прирост в сенат
+	USS_use_huac = {
+		icon = oppression
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+		}
+		visible = {
+			has_completed_focus = USS_fbr
+		}
+		cost = 10
+		ai_will_do = {
+			factor = 70
+			modifier = {
+				#congress_low_support_trigger = yes
+				factor = 1
+			}
+		}
+		days_re_enable = 10
+		complete_effect = {
+			USS_congress_small_support = yes
+			add_stability = -0.05
+		}
+	}
+	USS_beat_up_opposition = {
+		icon = oppression
+		available = {
+			#has_government = democratic
+		}
+		visible = {
+			has_completed_focus = USS_vkolonnadiversantovpredateleyrazvedchikovidemonovipublichnyerasstrelykonservatorov
+			#has_completed_focus = 
+		}
+		cost = 10
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_re_enable = 90
+		complete_effect = {
+			add_stability = -0.1
+			USS_congress_small_support = yes
+			add_popularity = { ideology = fascism popularity = 0.02 }
+		}
+	}
+	USS_pay_farm_subsidies = {
+		icon = gre_investment_decisions
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+		}
+		visible = { has_completed_focus = USS_polyanarostavkazhdoyderevne }
+		cost = 0
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_remove = 90
+		modifier = { consumer_goods_factor = 0.05 }
+		remove_effect = {
+			USS_congress_small_support = yes
+		}
+	}
+	USS_give_tax_break = {
+		icon = hol_attract_foreign_investors
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+		}
+		visible = { has_completed_focus = USS_naloginaprodazhunarosta }
+		cost = 0
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_remove = 90
+		modifier = { consumer_goods_factor = 0.05 }
+		remove_effect = {
+			USS_congress_small_support = yes
+		}
+	}
+	USS_WarLoanBonds = {
+		icon = generic_factory
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+			congress_medium_support_trigger = yes
+		}
+		visible = { has_completed_focus = USS_Ek1 }
+		cost = 25
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_remove = 180
+		days_re_enable = 240
+		modifier = {
+			line_change_production_efficiency_factor = 0.3
+			production_lack_of_resource_penalty_factor = 0.5 
+			production_factory_start_efficiency_factor = 0.5 
+		}
+		remove_effect = {
+			USS_senate_small_opposition = yes
+			USS_house_small_opposition = yes
+		}
+	}
+	USS_SubsidiesForTheMIC = {
+		icon = SWE_set_army_budget
+		available = {
+			OR = {
+				check_variable = { senators_support < senators_total }
+				check_variable = { representatives_support < representatives_total }
+			}
+			congress_medium_support_trigger = yes
+		}
+		visible = { OR = { has_completed_focus = USS_Ek3 has_completed_focus = USS_DemocraticTransformationsVands8 } }
+		cost = 25
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				congress_low_support_trigger = yes
+				factor = 0
+			}
+		}
+		days_remove = 180
+		days_re_enable = 240
+		modifier = {
+			production_factory_start_efficiency_factor = 0.25
+			production_speed_arms_factory_factor = 0.5
+		}
+		remove_effect = {
+			USS_senate_medium_opposition = yes
+			USS_house_medium_opposition = yes
+		}
+	}
+
+### Отдача сил сената
+	USS_amend_the_budget = { # Поправки в бюджет
+		icon = generic_welfare
+		available = {
+			congress_medium_support_trigger = yes
+		}
+		visible = {has_government = democratic }
+		cost = 25
+		days_remove = 180
+		days_re_enable = 240
+		ai_will_do = {
+			factor = 40
+			#modifier = {
+			#	congress_low_support_trigger = yes
+			#	factor = 0
+			#}
+		}
+		modifier = { consumer_goods_factor = -0.10 }
+		remove_effect = {
+			USS_congress_medium_opposition = yes
+		}
+	}
+	USS_research_grants = { # Гранты на исследования
+		icon = generic_research
+		available = {
+			congress_medium_support_trigger = yes
+		}
+		visible = {has_government = democratic }
+		cost = 25
+		days_remove = 180
+		days_re_enable = 240
+		ai_will_do = {
+			factor = 40
+			#modifier = {
+			#	congress_low_support_trigger = yes
+			#	factor = 0
+			#}
+		}
+		modifier = { research_speed_factor = 0.08 }
+		remove_effect = {
+			USS_congress_medium_opposition = yes
+		}
+	}
+	
+### Введение в правительство
+	USS_Add_Cartograph = {
+		icon = hol_draw_up_staff_plans
+		cost = 50
+		visible = {
+			has_government = democratic
+			has_completed_focus = USS_vkolonnadiversantovpredateleyrazvedchikovidemonovipublichnyerasstrelykonservatorov
+			NOT = { has_completed_focus = USS_DemocraticTransformations }
+		}
+		fire_only_once = yes
+		available = {
+			congress_medium_support_trigger = yes
+			communism > 0.15
+			has_country_leader = { ruling_only = yes name = "Юме" }
+		}
+		#ai_will_do = {
+		#	factor = 1
+		#}
+		complete_effect = {
+			recruit_character = FLX_Lusse
+			add_popularity = {
+				ideology = communism
+			    popularity = 0.05
+			}
+			USS_congress_large_opposition = yes
+		}
+	}
+	
+### Выборы 1937
+	USS_Election1937 = {
+		icon = eng_trade_unions_support
+		allowed = { tag = USS }
+		available = {
+			#hidden_trigger = { always = no }
+			has_elections = no
+		}
+		visible = {
+			NOT =  { has_government = communism }
+		}
+		days_mission_timeout = 549
+		is_good = yes
+		fire_only_once = yes
+		cancel_effect = {}
+		ai_will_do = { factor = 200 }
+		
+		timeout_effect = {
+			hidden_effect = {
+				news_event = { id = asteria.5 days = 2 }
+				country_event = USS.116
+				set_country_flag = USS_Election1937
+			}
+			
+		}
+	}
+### Выборы 1940
+	USS_Election1940 = {
+		icon = eng_trade_unions_support
+		allowed = { tag = USS }
+		available = {
+			#hidden_trigger = { always = no }
+			has_elections = no
+			has_country_flag = USS_Election1937
+		}
+		activation = {
+			has_country_flag = USS_Election1937
+		}
+		visible = {
+			has_country_flag = USS_Election1937
+			NOT =  { has_government = communism }
+		}
+		days_mission_timeout = 1095
+		is_good = yes
+		fire_only_once = yes
+		cancel_effect = {}
+		ai_will_do = { factor = 200 }
+		
+		timeout_effect = {
+			hidden_effect = {
+				news_event = { id = asteria.5 days = 2 }
+				country_event = USS.117
+				set_country_flag = USS_Election1940
+			}
+		}
+	}
+### Выборы 1943
+	USS_Election1943 = {
+		icon = eng_trade_unions_support
+		allowed = { tag = USS }
+		available = {
+			#hidden_trigger = { always = no }
+			has_elections = no
+			has_country_flag = USS_Election1940
+		}
+		activation = {
+			has_country_flag = USS_Election1940
+		}
+		visible = {
+			has_country_flag = USS_Election1940
+			NOT =  { has_government = communism }
+		}
+		days_mission_timeout = 1095
+		is_good = yes
+		fire_only_once = yes
+		cancel_effect = {}
+		ai_will_do = { factor = 200 }
+		
+		timeout_effect = {
+			hidden_effect = {
+				news_event = { id = asteria.5 days = 2 }
+				country_event = USS.118
+			}
+		}
+	}
+	
+### Постройки
+	USS_Buildings = { # Предложить поддержу по застройке
+		icon = generic_fundraising
+		visible = { has_government = democratic }
+		cost = 5
+		days_remove = 0
+		days_re_enable = 90
+		available = {
+			hidden_trigger = { is_ai = no }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		complete_effect = {
+			hidden_trigger = {
+				USS = {
+					country_event = USS.60
+				}
+			}
+		}
+	}
+	Events_invest_in_state_timeout = {
+		icon = SWI_support_humanitarian_efforts
+		days_mission_timeout = global.days_timeout # value set by player
+		is_good = no
+		
+		available = {
+			hidden_trigger = { is_ai = yes }
+		}
+		activation = {
+			hidden_trigger = { is_ai = no }
+		}
+		days_mission_timeout = 365
+		fixed_random_seed = no # when save is loaded, outcome will be each time random, not predetermined
+		
+		timeout_effect = {
+			activate_mission = mod_events_decision_main_timeout
+			hidden_effect = {
+				random_list = {
+					25 = {
+						modifier = {
+							NOT = {
+								any_owned_state = {
+									is_core_of = ROOT
+									is_controlled_by = ROOT
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = no
+									}
+								}
+							}
+							factor = 0
+						}
+						random_owned_state = {
+							limit = {
+								is_core_of = ROOT
+								is_controlled_by = ROOT
+								free_building_slots = {
+									building = industrial_complex
+									size > 0
+									include_locked = no
+								}
+							}
+							
+							save_global_event_target_as = USS_congress_investment_state
+							state_event = { id = USS.61 trigger_for = controller }
+						}
+					}
+					25 = {
+						modifier = {
+							NOT = {
+								any_owned_state = {
+									is_core_of = ROOT
+									is_controlled_by = ROOT
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = no
+									}
+								}
+							}
+							factor = 0
+						}
+						modifier = {
+							has_completed_focus = USS_military_construction
+							factor = 2
+						}
+						random_owned_state = {
+							limit = {
+								is_core_of = ROOT
+								is_controlled_by = ROOT
+								free_building_slots = {
+									building = arms_factory
+									size > 0
+									include_locked = no
+								}
+							}
+							save_global_event_target_as = USS_congress_investment_state
+							state_event = { id = USS.62 trigger_for = controller }
+						}
+					}
+					25 = { 
+						modifier = {
+							NOT = {
+								any_owned_state = {
+									is_core_of = ROOT
+									is_controlled_by = ROOT
+									is_coastal = yes
+									free_building_slots = {
+										building = dockyard
+										size > 0
+										include_locked = no
+									}
+								}
+							}
+							factor = 0
+						}
+						random_owned_state = {
+							limit = {
+								is_core_of = ROOT
+								is_controlled_by = ROOT
+								free_building_slots = {
+									building = dockyard
+									size > 0
+									include_locked = no
+								}
+							}
+							save_global_event_target_as = USS_congress_investment_state
+							state_event = { id = USS.64 trigger_for = controller }
+						}
+					}
+					25 = {
+						modifier = {
+							NOT = {
+								any_owned_state = {
+									is_core_of = ROOT
+									free_building_slots = {
+										building = infrastructure
+										size > 0
+										include_locked = no
+									}
+								}
+							}
+							factor = 0
+						}
+						modifier = {
+							has_completed_focus = USS_USSCE_projects
+							factor = 2
+						}
+						random_owned_state = {
+							limit = {
+								is_core_of = ROOT
+								is_controlled_by = ROOT
+								free_building_slots = {
+									building = infrastructure
+									size > 0
+									include_locked = no
+								}
+							}
+							save_global_event_target_as = USS_congress_investment_state
+							state_event = { id = USS.63 trigger_for = controller }
+						}
+					}
+				}
+			}
+		}
+	}
+	USS_invest_in_state_factory = {
+		icon = generic_construction
+		visible = { has_government = democratic }
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = USS_congress_invest_in_state_factory_tt
+				any_owned_state = {
+					has_state_flag = USS_congress_build_factory
+					check_variable = { factory_goal = industrial_complex_level }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				has_state_flag = USS_congress_build_factory
+			}
+		}
+
+		days_mission_timeout = 360
+		is_good = no
+		activation = {
+			any_owned_state = {
+				has_state_flag = USS_congress_build_factory
+			}
+		}
+		timeout_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_factory
+				}
+				clr_state_flag = USS_congress_build_factory
+				clear_variable = factory_goal
+			}
+			
+			USS_congress_small_opposition = yes 
+			clr_country_flag = USS_congress_investment
+		}
+		complete_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_factory
+				}
+				clr_state_flag = USS_congress_build_factory
+				clear_variable = factory_goal
+			}
+			ROOT = {
+				USS_congress_medium_support = yes 
+				clr_country_flag = USS_congress_investment
+			}
+			
+		}
+	}
+	USS_invest_in_state_arms_factory = {
+		icon = generic_construction
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = USS_congress_invest_in_state_arms_factory_tt
+				any_owned_state = {
+					has_state_flag = USS_congress_build_arms_factory
+					check_variable = { arms_factory_goal = arms_factory_level }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				has_state_flag = USS_congress_build_arms_factory
+			}
+		}
+
+
+		days_mission_timeout = 360
+		is_good = no
+		activation = {
+			any_owned_state = {
+				has_state_flag = USS_congress_build_arms_factory
+			}
+		}
+		timeout_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_arms_factory
+				}
+				clr_state_flag = USS_congress_build_arms_factory
+				clear_variable = arms_factory_goal
+			}
+			
+			USS_congress_small_opposition = yes 
+			clr_country_flag = USS_congress_investment
+		}
+		complete_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_arms_factory
+				}
+				clr_state_flag = USS_congress_build_arms_factory
+				clear_variable = arms_factory_goal
+			}
+			ROOT = {
+				USS_congress_medium_support = yes 
+				clr_country_flag = USS_congress_investment
+			}
+			
+		}
+	}
+	USS_invest_in_state_dockyard = {
+		icon = generic_construction
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = USS_congress_invest_in_dockyard_tooltip
+				any_owned_state = {
+					has_state_flag = USS_congress_build_dockyard
+					check_variable = { dockyard_goal = building_level@dockyard }
+				}
+			}
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				has_state_flag = USS_congress_build_dockyard
+			}
+		}
+
+		days_mission_timeout = 360
+		is_good = no
+		activation = {
+			any_owned_state = {
+				has_state_flag = USS_congress_build_dockyard
+			}
+		}
+		timeout_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_dockyard
+				}
+				clr_state_flag = USS_congress_build_dockyard
+				clear_variable = dockyard_goal
+			}
+			USS_congress_small_opposition = yes 
+			clr_country_flag = USS_congress_investment
+		}
+		complete_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_dockyard
+				}
+				clr_state_flag = USS_congress_build_dockyard
+				clear_variable = dockyard_goal
+			}
+			ROOT = {
+				USS_congress_medium_support = yes 
+				clr_country_flag = USS_congress_investment
+			}
+		}
+	}
+	USS_invest_in_state_infrastructure = {
+		icon = generic_construction
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = USS_congress_invest_in_state_infrastructure_tt
+				any_owned_state = {
+					has_state_flag = USS_congress_build_infrastructure
+					check_variable = { infrastructure_goal = infrastructure_level }
+				}
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				has_state_flag = USS_congress_build_infrastructure
+			}
+		}
+		days_mission_timeout = 360
+		is_good = no
+		activation = {
+			any_owned_state = {
+				has_state_flag = USS_congress_build_infrastructure
+			}
+		}
+		timeout_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_infrastructure
+				}
+				clr_state_flag = USS_congress_build_infrastructure
+				clear_variable = infrastructure_goal
+			}
+			
+			USS_congress_small_opposition = yes 
+			clr_country_flag = USS_congress_investment
+		}
+		complete_effect = {
+			random_owned_state = {
+				limit = {
+					has_state_flag = USS_congress_build_infrastructure
+				}
+				clr_state_flag = USS_congress_build_infrastructure
+				clear_variable = infrastructure_goal
+			}
+			ROOT = {
+				USS_congress_medium_support = yes 
+				clr_country_flag = USS_congress_investment
+			}
+			
+		}
+	}
+	
+### Новые штаты или округа или агломерации или регионы (блять, я не ебу это ажминистративное деление США)
+	USS_statehood_for_UKA = {
+		icon = generic_operation
+		available = {
+			197 = { not = { is_core_of = ROOT } }
+			political_power_daily > 0.1
+		}
+		visible = {
+			197 = { is_fully_controlled_by = USS }
+			44 = { is_fully_controlled_by = USS }
+			43 = { is_fully_controlled_by = USS }
+			197 = { not = { is_core_of = USS } }
+			44 = { not = { is_core_of = USS } }
+			43 = { not = { is_core_of = USS } }
+		}
+		ai_will_do = {
+			factor = 320
+			#modifier = {
+			#	is_historical_focus_on = yes
+			#	factor = 0
+			#}
+		}
+		fire_only_once = yes
+		days_remove = 240
+		cost = 225
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			USS_congress_add_state = yes
+			197 = { add_core_of = SOS } 
+			44 = { add_core_of = SOS } 
+			43 = { add_core_of = SOS } 
+			197 = { add_core_of = UKS } 
+			44 = { add_core_of = UKS } 
+			43 = { add_core_of = UKS } 
+			add_state_core = 197
+			add_state_core = 44
+			add_state_core = 43
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 43
+			}
+		}
+	}
+	USS_statehood_for_WestRomanovka = {
+		icon = generic_operation
+		available = {
+			198 = { not = { is_core_of = ROOT } }
+			political_power_daily > 0.1
+		}
+		visible = { 198 = { is_fully_controlled_by = USS } 198 = { not = { is_core_of = USS } } }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 120
+		cost = 75
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			USS_congress_add_state = yes
+			198 = { add_core_of = SOS } 
+			198 = {	add_core_of = OMS } 
+			add_state_core = 198
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 198
+			}
+		}
+	}
+	USS_statehood_for_SouthRomanovka = {
+		icon = generic_operation
+		available = {
+			196 = { not = { is_core_of = ROOT } }
+			political_power_daily > 0.1
+		}
+		visible = { 196 = { is_fully_controlled_by = USS } 196 = { not = { is_core_of = USS } } }
+		ai_will_do = { factor = 320 }
+		fire_only_once = yes
+		days_remove = 120
+		cost = 75
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			USS_congress_add_state = yes
+			196 = { add_core_of = SOS } 
+			196 = {	add_core_of = OMS } 
+			add_state_core = 196
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 196
+			}
+		}
+	}
+	
+	
+	
+	
+	
+	
+### Хрень какая-то
+	#USS_reshuffle_congress = {
+	#	available = {
+	#		
+	#	}
+	#	visible = {
+	#		has_completed_focus = USS_union_representation_act
+	#	}
+	#	days_re_enable = 180
+	#	cost = 50
+	#	complete_effect = {
+	#		add_stability = -0.05
+	#		USS_return_majority = yes
+	#	}
+	#}
+}

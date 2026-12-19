@@ -1,0 +1,24 @@
+
+state={
+	id=148
+	name="STATE_148"
+
+	history={
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+
+		}
+
+	}
+
+	provinces={
+		125 175 207 275 476 488 555 565 873 892 1024 1026 1086 1108 1561 1888 1940 1953 2047 2164 2226 2237 2266 2287 2301 2467 2606 3222 3230 3276 3339 
+	}
+	manpower=478000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

@@ -1,0 +1,38 @@
+scripted_gui = {
+
+	open_guides_window = {
+		context_type = player_context
+		parent_window_token = politics_tab
+		window_name = "open_guides_container"
+
+		ai_enabled = {
+			always = no
+		}
+		
+		visible = {
+			OR = {
+				original_tag = SEA
+				original_tag = KUS
+			}
+		}
+
+		triggers = {
+			button_open_click_enabled = {
+				NOT = { has_country_flag = guides_window_open_flag }
+				original_tag = SEA
+			}
+		}
+
+		effects = {
+			button_open_click = {
+				set_country_flag = guides_window_open_flag
+				country_event = {
+					id = guide.1
+					days = 0
+					random_hours = 0
+					random_days = 0
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,120 @@
+yag_politics_category = {
+	yag_peace_usa = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_peace_usa_open }
+		available = { OR = { has_idea = yag_mirovaya_voyna has_idea = yag_mirovaya_voyna_2 } }
+		fire_only_once = yes
+		complete_effect = {
+			remove_ideas = { yag_mirovaya_voyna yag_mirovaya_voyna_2 }
+			add_ideas = yag_posledstviya_voyny
+			add_ideas = civilian_economy
+			news_event = { id = yag_ev.16 }
+			# if = { limit = { country_exists = USA } white_peace = USA }
+		}
+		ai_will_do = { factor = 1 }
+	}
+	yag_declare_war_victory = {
+		icon = generic_political_actions
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_world_victory }
+		target_trigger = {
+			FROM = {
+				exists = yes
+				NOT = { is_subject_of = ROOT }
+				NOT = { has_war_with = ROOT }
+				NOT = { tag = ROOT }
+			}
+		}
+		cost = 10
+		complete_effect = { declare_war_on = { target = FROM type = annex_everything } }
+		ai_will_do = { factor = 1 }
+	}
+}
+
+yag_alliance_category = {
+	yag_invite_friend = {
+		icon = generic_democracy
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_alliance_open }
+		target_trigger = {
+			FROM = {
+				has_country_flag = yag_friend_candidate
+				NOT = { is_in_faction_with = ROOT }
+			}
+		}
+		available = { is_faction_leader = yes }
+		cost = 20
+		complete_effect = { add_to_faction = FROM }
+		ai_will_do = { factor = 1 }
+	}
+}
+
+yag_cities_category = {
+	# проверка актива мэров: по одному городу за раз, 25 ПВ, 30 дней
+	yag_check_city = {
+		icon = generic_industry
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_city_checks_open }
+		available = { NOT = { has_country_flag = yag_city_check_active } }
+		state_target = any_owned_state
+		target_trigger = {
+			FROM = {
+				is_owned_by = ROOT
+				is_core_of = ROOT
+				NOT = { has_state_flag = yag_city_checked }
+			}
+		}
+		cost = 25
+		days_remove = 30
+		complete_effect = { set_country_flag = yag_city_check_active }
+		remove_effect = {
+			clr_country_flag = yag_city_check_active
+			FROM = {
+				set_state_flag = yag_city_checked
+				add_dynamic_modifier = { modifier = yag_city_checked }
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+}
+
+yag_sk_category = {
+	yag_sk_join_war = {
+		icon = generic_independence
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_sk_decisions_open }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			# !!! Вступление в войну СК против повстанцев — привяжите теги: SK = { ... }, declare_war_on
+			army_experience = 25
+			add_war_support = 0.05
+		}
+		ai_will_do = { factor = 1 }
+	}
+	yag_sk_steal_rifles = {
+		icon = generic_independence
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_sk_decisions_open }
+		cost = 25
+		days_re_enable = 60
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = YAG }
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 1 }
+	}
+	yag_sk_steal_tech = {
+		icon = generic_independence
+		allowed = { original_tag = YAG }
+		visible = { has_country_flag = yag_sk_decisions_open }
+		cost = 50
+		days_re_enable = 90
+		complete_effect = {
+			add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 100 producer = YAG }
+			add_stability = -0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

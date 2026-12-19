@@ -1,0 +1,39 @@
+
+state={
+	id=193
+	name="STATE_193"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = FRN
+		add_core_of = HRO
+		victory_points = {
+			1390 5 
+		}
+		victory_points = {
+			1668 2 
+		}
+		buildings = {
+			infrastructure = 1
+			1390 = {
+				naval_base = 1
+
+			}
+			1668 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		67 87 614 700 778 785 1370 1390 1668 2150 2556 2796 2797 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

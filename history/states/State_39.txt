@@ -1,0 +1,41 @@
+
+state={
+	id=39
+	name="STATE_39"
+	resources={
+		steel=18.000
+	}
+
+	history={
+		victory_points = {
+			2434 20 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = SAR
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 3
+			1976 = {
+				naval_base = 5
+
+			}
+			644 = {
+				naval_base = 4
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		135 305 467 479 540 644 683 704 1682 1841 1976 2434 2450 
+	}
+	manpower=1060000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

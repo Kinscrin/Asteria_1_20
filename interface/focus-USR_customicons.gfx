@@ -1,0 +1,69 @@
+spriteTypes = {	
+
+	# USSR
+	
+	SpriteType = {
+		name = "GFX_USS_3dnevka"
+		texturefile = "gfx/interface/goals/GFX_USS_3dnevka.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_4dnevka"
+		texturefile = "gfx/interface/goals/GFX_USS_4dnevka.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_5dnevka"
+		texturefile = "gfx/interface/goals/GFX_USS_5dnevka.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_atom"
+		texturefile = "gfx/interface/goals/GFX_USS_atom.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_bomb"
+		texturefile = "gfx/interface/goals/GFX_USS_bomb.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_club"
+		texturefile = "gfx/interface/goals/GFX_USS_club.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_migrant"
+		texturefile = "gfx/interface/goals/GFX_USS_migrant.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_mobilization"
+		texturefile = "gfx/interface/goals/GFX_USS_mobilization.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_NKVD"
+		texturefile = "gfx/interface/goals/GFX_USS_NKVD.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_odeshda"
+		texturefile = "gfx/interface/goals/GFX_USS_odeshda.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_ook"
+		texturefile = "gfx/interface/goals/GFX_USS_ook.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_pasha"
+		texturefile = "gfx/interface/goals/GFX_USS_pasha.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_school"
+		texturefile = "gfx/interface/goals/GFX_USS_school.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_vodka"
+		texturefile = "gfx/interface/goals/GFX_USS_vodka.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_ychenia"
+		texturefile = "gfx/interface/goals/GFX_USS_ychenia.dds"
+	}
+	SpriteType = {
+		name = "GFX_USS_zastroika"
+		texturefile = "gfx/interface/goals/GFX_USS_zastroika.dds"
+	}
+}

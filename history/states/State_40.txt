@@ -1,0 +1,33 @@
+
+state={
+	id=40
+	name="STATE_40"
+
+	history={
+		victory_points = {
+			1938 17 
+		}
+		owner = YAG
+		add_core_of = YAG
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			dockyard = 1
+			air_base = 4
+			1938 = {
+				naval_base = 5
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		527 1938 3219 3248 
+	}
+	manpower=1200000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

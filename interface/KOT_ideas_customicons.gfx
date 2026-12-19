@@ -1,0 +1,75 @@
+spriteTypes = { 
+	##Icon For: Паранормальный Енот
+	SpriteType = { 
+		name = "hcsXxalU-483275"
+		texturefile = "gfx/interface/ideas/KOT/hcsXxalU-483275.dds"
+	}
+
+	##Icon For: Гантер
+	SpriteType = { 
+		name = "jitWdebf-483269"
+		texturefile = "gfx/interface/ideas/KOT/jitWdebf-483269.dds"
+	}
+
+	##Icon For: Басакухито
+	SpriteType = { 
+		name = "uLAWnXiR-484113"
+		texturefile = "gfx/interface/ideas/KOT/uLAWnXiR-484113.dds"
+	}
+
+	##Icon For: Триада Регентов
+	SpriteType = { 
+		name = "IVwytWNj-483268"
+		texturefile = "gfx/interface/ideas/KOT/IVwytWNj-483268.dds"
+	}
+
+	##Icon For: 科托維茨基研究所北方分部實驗室
+	SpriteType = { 
+		name = "YKxdaGNi-611531"
+		texturefile = "gfx/interface/ideas/KOT/YKxdaGNi-611531.dds"
+	}
+
+	##Icon For: 南方工業關注
+	SpriteType = { 
+		name = "jmOUqHFb-611556"
+		texturefile = "gfx/interface/ideas/KOT/jmOUqHFb-611556.dds"
+	}
+
+	##Icon For: 巴斯克國家航空研究所
+	SpriteType = { 
+		name = "sfeWuYiE-611514"
+		texturefile = "gfx/interface/ideas/KOT/sfeWuYiE-611514.dds"
+	}
+
+	##Icon For: 科托維茨基衛隊團總部軍事學院
+	SpriteType = { 
+		name = "DIEgRBqX-611513"
+		texturefile = "gfx/interface/ideas/KOT/DIEgRBqX-611513.dds"
+	}
+
+	##Icon For: 科托維茨基國家研究所北方分院實驗室部（中國石化集團）
+	SpriteType = { 
+		name = "xiFZflGE-611545"
+		texturefile = "gfx/interface/ideas/KOT/xiFZflGE-611545.dds"
+	}
+
+	##Icon For: 黑森林放射物理局
+	SpriteType = { 
+		name = "eVzCqgfO-611523"
+		texturefile = "gfx/interface/ideas/KOT/eVzCqgfO-611523.dds"
+	}
+
+	##Icon For: Sinopec Group
+	SpriteType = { 
+		name = "XntaOoed-611525"
+		texturefile = "gfx/interface/ideas/KOT/XntaOoed-611525.dds"
+	}
+
+	##Icon For: Maxccf
+	SpriteType = { 
+		name = "HQTNJwEO-484111"
+		texturefile = "gfx/interface/ideas/KOT/HQTNJwEO-484111.dds"
+	}
+
+ 
+ }

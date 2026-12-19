@@ -1,0 +1,97 @@
+characters={
+	  BEF_DA={
+		name="BEF_DA"
+		portraits={
+		civilian={
+				large= GFX_Portrait_belfast_DA
+			}
+		}
+		country_leader={
+			ideology=socialism
+			expire="1965.1.1.1"
+			id=-1
+			traits = { }
+			# desc = "POLITICS_THORVALD_DA_DESC"
+		}
+		
+	  }
+	  
+	  BEF_NA={
+		name="BEF_NA"
+		portraits={
+		civilian={
+				large= GFX_Portrait_belfast_NA
+			}
+		}
+		country_leader={
+			ideology=despotism
+			expire="1965.1.1.1"
+			id=-1
+			traits = { }
+			# desc = "POLITICS_THORVALD_NA_DESC"
+		}
+		
+	  }
+	  
+	  BEF_SA={
+		name="BEF_SA"
+		portraits={
+		civilian={
+				large= GFX_Portrait_belfast_SA
+			}
+		}
+		country_leader={
+			ideology=marxism
+			expire="1965.1.1.1"
+			id=-1
+			traits = { }
+			desc = "POLITICS_THORVALD_SA_DESC"
+		}
+		
+	  }
+	  BEF_styl={
+		name="BEF_styl"
+		portraits={
+		civilian={
+				large= GFX_Portrait_belfast_styl
+			}
+		}
+		country_leader={
+			ideology=anarchism
+			expire="1965.1.1.1"
+			id=-1
+			traits = { styl }
+			desc = "POLITICS_THORVALD_STYL_DESC"
+		}
+		
+	  }
+	  
+	  BEF_Dabi={
+		name="BEF_Dabi"
+		portraits={
+		civilian={
+				large=GFX_Portrait_belfast_Dabi
+				small=GFX_Portrait_belfast_small_Dabi
+			}
+		}
+		corps_commander = {
+		traits = {   }
+		skill = 1
+		attack_skill = 1
+		defense_skill = 1
+		planning_skill = 1
+		logistics_skill = 2
+        		
+		} 
+		advisor={
+			slot = political_advisor
+			idea_token = BEF_Dabi
+			traits = {
+				captain_of_industry
+			}
+		}
+	}
+}
+
+
+

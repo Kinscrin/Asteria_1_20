@@ -1,0 +1,522 @@
+add_namespace = WW2
+
+### Предложение Котоцистов
+country_event = {
+	id = WW2.1
+	title = WW2.1.t # Предложение Котоцистов
+	desc = WW2.1.d
+	picture = GFX_report_event_gre_allied_diplomacy
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.1.a # Конечно согласны
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		set_global_flag = YAG_Approval
+	}
+}
+
+country_event = {
+	id = WW2.2
+	title = WW2.2.t # Митинг: Итальянское население против войны
+	desc = WW2.2.d
+	picture = GFX_report_event_DEN_celebration
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = WW2.2.a # 
+		KOT = {
+			country_event = { id = WW2.3 days = 15 }
+		}
+	}
+}
+country_event = {
+	id = WW2.3
+	title = WW2.3.t # Вилла Сонни Виконти 
+	desc = WW2.3.d
+	picture = GFX_report_event_NOR_storting
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = WW2.3.a # 
+		KOT = {
+			country_event = { id = WW2.4 days = 10 }
+		}
+	}
+}
+country_event = {
+	id = WW2.4
+	title = WW2.4.t # Италия взбудоражена
+	desc = WW2.4.d
+	picture = GFX_report_event_spr_anarchist_uprising
+	fire_only_once = yes
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.4.a # 
+		KOT = {
+			country_event = { id = WW2.7 days = 30 }
+		}
+	}
+}
+country_event = {
+	id = WW2.7
+	title = WW2.7.t # Итальянское восстание!
+	desc = WW2.7.d
+	picture = GFX_report_event_bul_military_parade_vidin
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = WW2.7.a # Это абсурд!
+		ITL = {
+			transfer_state = 160
+			country_event = { id = WW2.10 days = 60 }
+			country_event = { id = WW2.12 days = 1 }
+		}
+		KOT = {
+			transfer_units_fraction= {
+				target = ITL
+				size = 0.20
+			}
+		}
+	}
+	option = {
+		name = WW2.7.b # Сесть за Италию
+		ITL = {
+			country_event = { id = WW2.10 days = 60 }
+			country_event = { id = WW2.12 days = 1 }
+			transfer_state = 160
+			change_tag_from = KOT
+		}
+		KOT = {
+			transfer_units_fraction= {
+				target = ITL
+				size = 0.25
+			}
+		}
+	}
+}
+country_event = {
+	id = WW2.12
+	title = WW2.12.t # Боримся!
+	desc = WW2.12.d
+	picture = GFX_report_event_gre_city_devastated
+	
+	is_triggered_only = yes	
+	
+	option = {
+		name = WW2.12.a # 
+		ITL = {
+			declare_war_on = {
+				type = independence_wargoal
+				target = KOT
+			}
+		}
+	}
+}
+country_event = {
+	id = WW2.10
+	title = WW2.10.t # Битва за Тарков
+	desc = WW2.10.d
+	picture = GFX_report_event_gre_political_upheaval
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.10.a # Вот чёрт....
+		random_list = {
+			30 = {
+				news_event = { id = asteria.10 days = 2 }
+				KOT = {
+					transfer_units_fraction = {
+						target = ITL
+						size = 0.05
+					}
+				}
+			}
+			70 = {
+				news_event = { id = asteria.9 days = 2 }
+				country_event = { id = WW2.11 days = 3 }
+				random_list = {
+					25 = {
+						KOT = {
+							transfer_units_fraction = {
+								target = ITL
+								size = 0.03
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 2 allow_spawning_on_enemy_provs = yes
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						KOT = {
+							transfer_units_fraction = {
+								target = ITL
+								size = 0.03
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 2 allow_spawning_on_enemy_provs = yes
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+				}
+			}
+		}
+		
+	}
+}
+country_event = {
+	id = WW2.11
+	title = WW2.11.t # Нас откинули от Таркова
+	desc = WW2.11.d
+	picture = GFX_report_event_swedish_soldier
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.11.a # Вот чёрт....
+		random_list = {
+			30 = {
+				news_event = { id = asteria.10 days = 2 }
+				KOT = {
+					transfer_units_fraction = {
+						target = ITL
+						size = 0.05
+					}
+				}
+			}
+			70 = {
+				news_event = { id = asteria.9 days = 2 }
+				country_event = { id = WW2.10 days = 3 }
+				random_list = {
+					25 = {
+						KOT = {
+							transfer_units_fraction = {
+								target = ITL
+								size = 0.03
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 2 allow_spawning_on_enemy_provs = yes
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						KOT = {
+							transfer_units_fraction = {
+								target = ITL
+								size = 0.03
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 2 allow_spawning_on_enemy_provs = yes
+							}
+						}
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = ITL	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+					25 = {
+						158 = {
+							create_unit = {
+								division = "name = \"Rebels\" division_template = \"Повстанцы\" start_experience_factor = 0.2"
+								owner = KOT	count = 1 allow_spawning_on_enemy_provs = yes
+							}
+						}
+					}
+				}
+			}
+		}
+		
+	}
+}
+
+### Вольфбург или война (для юсы от Котов)
+country_event = {
+	id = WW2.5
+	title = WW2.5.t
+	desc = WW2.5.d
+	picture = GFX_report_event_soldiers_marching
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.5.a # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_war_support = 0.1
+		set_global_flag = RequestVolfbyrg
+		If = {
+			Limit = {
+				has_global_flag = YAG_Approval
+			}
+			51 = { add_core_of = KOT }
+			KOT = {
+				declare_war_on = {
+					type = take_core_state
+					target = USS
+					generator = { 51 54 }
+				}
+			}
+			USS = {
+				country_event = { id = WW2.6 days = 3 }
+			}
+			WER = {
+				country_event = { id = WW2.8 days = 3 }
+			}
+		}
+		Else = {
+			51 = { add_core_of = KOT }
+			KOT = {
+				declare_war_on = {
+					type = take_core_state
+					target = USS
+					generator = { 51 54 }
+				}
+			}
+		}
+	}
+		
+	option = {
+		name = WW2.5.b # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		set_global_flag = wwii_ne_bydet
+        51 = { add_core_of = KOT }
+        KOT = {
+            transfer_state = 51
+			transfer_state = 54
+            add_timed_idea = {
+                idea = reparations_from_usa
+                days = 360
+            }
+        }
+        add_political_power = -100
+        add_stability = -0.05
+        add_war_support = 0.10
+        add_popularity = {
+            ideology = democratic
+            popularity = -0.2
+        }
+        add_timed_idea = {
+            idea = reparations_to_kot
+            days = 360
+        }
+	}
+}
+### Вольфбург или война (для юсы от Ягод)
+country_event = {
+	id = WW2.6
+	title = WW2.6.t
+	desc = WW2.6.d
+	picture = GFX_report_event_soldiers_marching
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.6.a # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_war_support = 0.1
+		set_global_flag = RequestVolfbyrg
+		hidden_effect = {
+			add_named_threat = {
+				threat = 10
+				name = 
+			}
+		}
+		YAG = {
+			declare_war_on = {
+				type = take_core_state
+				target = USS
+				generator = { 50 55 }
+			}
+		}
+        UKA = {
+			If = {
+				Limit = { is_puppet_of = YAG }
+				declare_war_on = {
+					type = take_core_state
+					target = USS
+					generator = { 42 }
+				}
+			}
+			Else = {  }
+        }
+	}
+	
+	option = {
+		name = WW2.6.b # "Fucking shit, придется отступить - мы не можем позволить себе войну."
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		set_global_flag = wwii_ne_bydet
+        YAG = {
+            transfer_state = 50
+            transfer_state = 55
+            add_timed_idea = {
+                idea = reparations_from_usa
+                days = 360
+            }
+        }
+        UKA = {
+			If = {
+				Limit = { is_puppet_of = YAG }
+				transfer_state = 42
+			}
+			Else = {  }
+        }
+        add_political_power = -100
+        add_stability = -0.05
+        add_war_support = 0.10
+        add_popularity = {
+            ideology = democratic
+            popularity = -0.2
+        }
+        add_timed_idea = {
+            idea = reparations_to_kot
+            days = 360
+        }
+	}
+}
+
+### Вести о ВМВ в Вертланде
+country_event = {
+	id = WW2.8
+	title = WW2.8.t
+	desc = WW2.8.d
+	picture = GFX_report_event_soviet_german_soldier_handshake
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.8.a # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+        WER = {
+			country_event = { id = WW2.9 days = 60 }
+        }
+	}
+	option = {
+		name = WW2.8.b # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}
+### Вступление Вертланда
+country_event = {
+	id = WW2.9
+	title = WW2.9.t
+	desc = WW2.9.d
+	picture = GFX_report_event_soviet_tank_parade
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WW2.9.a # 
+        WER = {
+			declare_war_on = {
+				type = liberate_wargoal
+				target = KOT
+			}
+        }
+	}
+}

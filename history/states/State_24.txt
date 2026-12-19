@@ -1,0 +1,43 @@
+
+state={
+	id=24
+	name="STATE_24"
+	resources={
+		aluminium=30
+	}
+
+	history={
+		victory_points = {
+			251 15 
+		}
+		owner = YAG
+		add_core_of = YAG
+		buildings = {
+			infrastructure = 2
+			#industrial_complex = 1
+			#arms_factory = 1
+			251 = {
+				naval_base = 5
+
+			}
+			3548 = {
+				naval_base = 3
+
+			}
+			3509 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		251 375 378 392 869 981 1013 1163 1252 1423 1537 1863 1967 2019 2128 2157 2288 2312 2477 3509 3515 3517 3519 3521 3529 3536 3538 3539 3542 3548 3549 3551 3555 3560 3567 3572 
+	}
+	manpower=758000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

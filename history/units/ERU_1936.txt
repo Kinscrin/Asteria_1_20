@@ -1,0 +1,49 @@
+﻿division_template = {
+	name = "Пехотка"
+	division_names_group = ENG_INF_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		artillery_brigade = { x = 0 y = 2 }
+        infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+        infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		artillery_brigade = { x = 2 y = 2 }
+	}
+	support = {
+       	engineer = { x = 0 y = 0 }
+       	artillery = { x = 0 y = 1 }
+	}
+}
+units = {	
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 1
+		}
+		location = 2172
+		division_template = "Пехотка"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 2
+		}
+		location = 2172
+		division_template = "Пехотка"
+		start_experience_factor = 0.1
+	}
+	division= {	# "Пехота"
+		division_name = {
+				is_name_ordered = yes
+				name_order = 3
+		}
+		location = 3734
+		division_template = "Пехотка"
+		start_experience_factor = 0.1
+	}
+}

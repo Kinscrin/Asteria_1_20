@@ -1,0 +1,905 @@
+add_namespace = YAG_USS_War
+add_namespace = YAG_CW
+
+### Начальный у Ягод 
+country_event = {
+	id = YAG_USS_War.1
+	title = YAG_USS_War.1.t
+	desc = YAG_USS_War.1.d
+
+	picture = GFX_report_event_generic_sign_treaty2
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.1.a
+		UKA = {
+			country_event = { id = YAG_USS_War.2 days = 10 }
+		}
+	}
+}
+
+### Рекомендации от Ягодании 1
+country_event = {
+	id = YAG_USS_War.2
+	title = YAG_USS_War.2.t
+	desc = YAG_USS_War.2.d
+
+	picture = GFX_report_event_second_vienna_award_pact
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.2.a
+		USS = {
+			country_event = { id = YAG_USS_War.4 days = 180 }
+			country_event = { id = YAG_USS_War.5 days = 460 }
+			country_event = { id = YAG_USS_War.8 days = 790 }
+			country_event = { id = YAG_USS_War.6 days = 635 }
+		}
+	}
+	option = {
+		name = YAG_USS_War.2.b
+		YAG = {
+			country_event = { id = YAG_USS_War.11 days = 10 }
+		}
+	}
+}
+### Рекомендации от Ягодании 2 
+country_event = {
+	id = YAG_USS_War.3
+	title = YAG_USS_War.3.t
+	desc = YAG_USS_War.3.d
+
+	picture = GFX_report_event_bul_ff_troops_panzer
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.3.a
+		USS = {
+			country_event = { id = YAG_USS_War.4 days = 180 }
+			country_event = { id = YAG_USS_War.5 days = 460 }
+			country_event = { id = YAG_USS_War.8 days = 790 }
+			country_event = { id = YAG_USS_War.6 days = 635 }
+		}
+	}
+	option = {
+		name = YAG_USS_War.3.b
+		YAG = {
+			country_event = { id = YAG_USS_War.11 days = 10 }
+		}
+	}
+}
+### Заблудившиеся граждане... 
+country_event = {
+	id = YAG_USS_War.4
+	title = YAG_USS_War.4.t
+	desc = YAG_USS_War.4.d
+
+	picture = GFX_report_event_FIN_simo_hayha
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.4.a
+	}
+}
+### Украинская разведка поймана 
+country_event = {
+	id = YAG_USS_War.5
+	title = YAG_USS_War.5.t
+	desc = YAG_USS_War.5.d
+
+	picture = GFX_report_event_china_infiltration
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.5.a
+	}
+}
+### Восстание в форте Люкс 
+country_event = {
+	id = YAG_USS_War.6
+	title = YAG_USS_War.6.t
+	desc = YAG_USS_War.6.d
+
+	picture = GFX_report_event_ITA_italian_civil_war
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.6.a
+		news_event = { id = asteria.8 days = 2 }
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		USS = {
+			set_country_flag = Riot_FortLux
+		}
+	}
+	option = {
+		name = YAG_USS_War.6.b # Это абсурд!
+		ai_chance = {
+			factor = 0
+		}
+		FLX = {
+			transfer_state = 52
+		}
+		FLX = {
+			country_event = { id = YAG_USS_War.17 days = 3 }
+		}
+		USS = {
+			set_country_flag = Riot_FortLux
+			transfer_units_fraction= {
+				target = FLX
+				size = 0.07
+			}
+		}
+	}
+	option = {
+		name = YAG_USS_War.6.c # Сесть за Форт Люкс
+		FLX = {
+			transfer_state = 52
+			change_tag_from = USS
+			country_event = { id = YAG_USS_War.17 days = 1 }
+		}
+		USS = {
+			set_country_flag = Riot_FortLux
+			transfer_units_fraction= {
+				target = FLX
+				size = 0.20
+			}
+		}
+	}
+}
+### Восстание остановлено 
+country_event = {
+	id = YAG_USS_War.7
+	title = YAG_USS_War.7.t
+	desc = YAG_USS_War.7.d
+
+	picture = GFX_report_event_NOR_quisling_and_terboven
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.7.a
+		YAG = {
+			country_event = { id = YAG_USS_War.12 days = 10 }
+		}
+		USS = {
+			country_event = { id = YAG_USS_War.9 days = 300 }
+			set_country_flag = FortLux_Normalise
+		}
+	}
+}
+### Украинские шпионы... Примкнувший украинский шпион - 2314 
+country_event = {
+	id = YAG_USS_War.8
+	title = YAG_USS_War.8.t
+	desc = YAG_USS_War.8.d
+	
+	picture = GFX_report_event_NOR_quisling_meeting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.8.a
+	}
+}
+### Украинский налёт на близстоящие территории 
+country_event = {
+	id = YAG_USS_War.9
+	title = YAG_USS_War.9.t
+	desc = YAG_USS_War.9.d
+
+	picture = GFX_report_event_spr_the_maquis
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.9.a
+		USS = {
+			country_event = { id = YAG_USS_War.10 days = 50 }
+		}
+	}
+}
+### Ответный налёт 
+country_event = {
+	id = YAG_USS_War.10
+	title = YAG_USS_War.10.t
+	desc = YAG_USS_War.10.d
+
+	picture = GFX_report_event_yugoslavia_partisans
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.10.a
+		UKA = {
+			country_event = { id = YAG_USS_War.13 days = 10 }
+		}
+		USS = {
+			set_country_flag = USS_UKA_Conflict
+		}
+	}
+}
+### Неподчинение Украины 
+country_event = {
+	id = YAG_USS_War.11
+	title = YAG_USS_War.11.t
+	desc = YAG_USS_War.11.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.11.a
+		UKA = { 
+			country_event = { id = YAG_USS_War.3 days = 10 }
+			retire_country_leader = yes
+		}
+	}
+}
+### Украинская разведка действует несобранно 
+country_event = {
+	id = YAG_USS_War.12
+	title = YAG_USS_War.12.t
+	desc = YAG_USS_War.12.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.12.a
+	}
+}
+### Стравленные народы 
+country_event = {
+	id = YAG_USS_War.13
+	title = YAG_USS_War.13.t
+	desc = YAG_USS_War.13.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.13.a
+		UKA = {
+			country_event = { id = YAG_USS_War.14 days = 13 }
+		}
+	}
+}
+### Слишком поздно 
+country_event = {
+	id = YAG_USS_War.14
+	title = YAG_USS_War.14.t
+	desc = YAG_USS_War.14.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.14.a
+	}
+}
+### Всё скаталось в один большой ком 
+country_event = {
+	id = YAG_USS_War.15
+	title = YAG_USS_War.15.t
+	desc = YAG_USS_War.15.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.15.a
+	}
+}
+### Дипломатическая нота США против терроризма 
+country_event = {
+	id = YAG_USS_War.16
+	title = YAG_USS_War.16.t
+	desc = YAG_USS_War.16.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.16.a
+		UKA = {
+			country_event = { id = YAG_USS_War.15 days = 10 }
+		}
+	}
+}
+### Форт обява 
+country_event = {
+	id = YAG_USS_War.17
+	title = YAG_USS_War.17.t # Боремся!
+	desc = YAG_USS_War.17.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = YAG_USS_War.17.a
+		FLX = {
+			declare_war_on = {
+				type = independence_wargoal
+				target = USS
+			}
+		}
+	}
+}
+
+
+
+
+
+
+
+### Распад Ягодании (belfast)
+country_event = {
+	id = YAG_CW.1
+	title = YAG_CW.1.t
+	desc = YAG_CW.1.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			BRO = {
+				transfer_state = 1
+				transfer_state = 2
+				transfer_state = 13
+				transfer_state = 207
+				add_ideas = VARLORD_Varvorld
+				if = {
+					limit = { 12 = { is_owned_and_controlled_by = YAG } }
+					transfer_state = 12
+					transfer_state = 208
+				}
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = BRO
+					size = 0.1
+				}
+			}
+			
+			set_global_flag = yag_raspad_fired
+			country_event = {
+				id = YAG_CW.2
+				hours = 12
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.3
+				hours = 12
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.4
+				hours = 12
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.5
+				hours = 18
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.6
+				hours = 22
+				random_hours = 6
+			}
+			country_event = {
+				id = YAG_CW.7
+				days = 1
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.8
+				days = 1
+				hours = 6
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.9
+				days = 1
+				hours = 6
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.10
+				days = 1
+				hours = 10
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.11
+				days = 1
+				hours = 10
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.12
+				days = 1
+				hours = 10
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.13
+				days = 1
+				hours = 16
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.14
+				days = 1
+				hours = 16
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.15
+				days = 1
+				hours = 2
+				random_hours = 8
+			}
+			country_event = {
+				id = YAG_CW.16
+				days = 1
+				hours = 4
+				random_hours = 8
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Северная Ягодания
+country_event = {
+	id = YAG_CW.2
+	title = YAG_CW.2.t
+	desc = YAG_CW.2.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			NOY = {
+				transfer_state = 29
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = NOY
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Сирокава
+country_event = {
+	id = YAG_CW.3
+	title = YAG_CW.3.t
+	desc = YAG_CW.3.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			SIR = {
+				transfer_state = 30
+				transfer_state = 31
+				transfer_state = 37
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = SIR
+					size = 0.15
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Сингономийская Федерация
+country_event = {
+	id = YAG_CW.4
+	title = YAG_CW.4.t
+	desc = YAG_CW.4.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			SAN = {
+				transfer_state = 36
+				transfer_state = 38
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = SAN
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Южно-Астерийская Республика
+country_event = {
+	id = YAG_CW.5
+	title = YAG_CW.5.t
+	desc = YAG_CW.5.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			SAR = {
+				transfer_state = 39
+				transfer_state = 206
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = SAR
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Барселонская коммуна
+country_event = {
+	id = YAG_CW.6
+	title = YAG_CW.6.t
+	desc = YAG_CW.6.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			CAL = {
+				transfer_state = 34
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = CAL
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Анархисты
+country_event = {
+	id = YAG_CW.7
+	title = YAG_CW.7.t
+	desc = YAG_CW.7.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			ANR = {
+				transfer_state = 168
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = ANR
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Русиния
+country_event = {
+	id = YAG_CW.8
+	title = YAG_CW.8.t
+	desc = YAG_CW.8.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			RUS = {
+				transfer_state = 22
+				transfer_state = 23
+				transfer_state = 27
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = RUS
+					size = 0.15
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Турин
+country_event = {
+	id = YAG_CW.9
+	title = YAG_CW.9.t
+	desc = YAG_CW.9.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			TUI = {
+				transfer_state = 35
+				transfer_state = 169
+				transfer_state = 170
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = TUI
+					size = 0.2
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Республ Бобра
+country_event = {
+	id = YAG_CW.10
+	title = YAG_CW.10.t
+	desc = YAG_CW.10.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			BOB = {
+				transfer_state = 33
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = BOB
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Туринский Доминион
+country_event = {
+	id = YAG_CW.11
+	title = YAG_CW.11.t
+	desc = YAG_CW.11.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			DZA = {
+				transfer_state = 32
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = DZA
+					size = 0.1
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Белые партизаны
+country_event = {
+	id = YAG_CW.12
+	title = YAG_CW.12.t
+	desc = YAG_CW.12.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			WHI = {
+				transfer_state = 167
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = WHI
+					size = 0.1
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Партизаны
+country_event = {
+	id = YAG_CW.13
+	title = YAG_CW.13.t
+	desc = YAG_CW.13.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			REP = {
+				transfer_state = 166
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = REP
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Орден Святого Адилера
+country_event = {
+	id = YAG_CW.14
+	title = YAG_CW.14.t
+	desc = YAG_CW.14.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			ADI = {
+				transfer_state = 28
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = ADI
+					size = 0.15
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Вольный город Анапа
+country_event = {
+	id = YAG_CW.15
+	title = YAG_CW.15.t
+	desc = YAG_CW.15.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			ANA = {
+				transfer_state = 26
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = ANA
+					size = 0.05
+				}
+			}
+		}
+	}
+}
+
+### Распад Ягодании - Лесния
+country_event = {
+	id = YAG_CW.16
+	title = YAG_CW.16.t
+	desc = YAG_CW.16.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+
+	immediate = {
+		hidden_effect = {
+			LES = {
+				transfer_state = 4
+				transfer_state = 20
+				transfer_state = 21
+				transfer_state = 204
+				add_ideas = VARLORD_Varvorld
+			}
+			YAG = {
+				transfer_units_fraction= {
+					target = LES
+					size = 0.01
+				}
+			}
+		}
+	}
+}

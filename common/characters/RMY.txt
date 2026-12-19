@@ -1,0 +1,16 @@
+characters = {
+	RMY_Army = {
+		name = "RMY_Army" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Army_Army
+				small = GFX_Portrait_Army_Army_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_RMY_Army_DESC"
+		}
+	}
+}

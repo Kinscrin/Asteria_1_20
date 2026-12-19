@@ -1,0 +1,31 @@
+
+state={
+	id=50
+	name="STATE_50"
+	resources={
+		tungsten=10.000
+	}
+
+	history={
+		victory_points = {
+			1930 10 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		add_core_of = OMS
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			air_base = 3
+		}
+	}
+
+	provinces={
+		729 1522 1930 3210 10202
+	}
+	manpower=292000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

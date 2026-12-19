@@ -1,0 +1,34 @@
+characters = {
+	ERU_Dutka = {
+		name = "_Dutka_" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_eru_dutka_large
+				small = GFX_portrait_eru_dutka_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			traits = { blatnoi_admin2 }
+		}
+	}
+	ERU_Vito = {
+		name = "Vito" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_ERU_Vito
+				small = GFX_Portrait_ERU_Vito_small
+			}
+		}
+		corps_commander = {
+			traits = { substance_addict } 
+			skill = 2
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 2
+		}
+	}
+}
+	

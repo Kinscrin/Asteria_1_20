@@ -1,0 +1,197 @@
+add_namespace = turin
+country_event = {
+	id = turin.1
+	title = {
+		text = turin.1.t
+	}
+
+	desc = turin.1.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.1.a
+	}
+}
+country_event = {
+	id = turin.2
+	title = {
+		text = turin.2.t
+	}
+
+	desc = turin.2.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.2.a
+		remove_ideas = vremennoe_pravytelstvo
+		set_politics = {
+	ruling_party = fascism
+    elections_allowed = no
+        }
+	}
+}
+country_event = {
+	id = turin.3
+	title = {
+		text = turin.3.t
+	}
+
+	desc = turin.3.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.3.a
+		remove_ideas = vremennoe_pravytelstvo
+		set_politics = {
+	ruling_party = communism
+    elections_allowed = no
+        }
+	}
+}
+country_event = {
+	id = turin.4
+	title = {
+		text = turin.4.t
+	}
+
+	desc = turin.4.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.4.a
+        TUI = {
+		annex_country = {
+		target = ROOT
+		transfer_troops = yes 
+		    }
+		}
+	}
+	option = {
+		name = turin.4.b
+		    TUI = {
+                create_wargoal = {
+                    type = take_state_focus
+                    target = ROOT
+                    expire = 0
+                    generator = { 6 }
+                }
+            }
+    }
+}
+country_event = {
+	id = turin.5
+	title = {
+		text = turin.5.t
+	}
+
+	desc = turin.5.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.5.a
+		send_equipment = {
+            equipment = infantry_equipment
+            amount = 1000
+            target = TUI
+        }
+		add_political_power = 100
+        TUI = {
+		    add_political_power = -100
+            country_event = {
+                days = 7
+                id = turin.6
+            }
+        }
+	}
+	option = {
+		name = turin.5.b
+		    TUI = {
+                country_event = {
+                    days = 7
+                    id = turin.7
+                }
+            }
+        }
+	}
+country_event = {
+	id = turin.6
+	title = {
+		text = turin.6.t
+	}
+
+	desc = turin.6.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.6.a
+		add_stability = 0.03
+	}
+}
+country_event = {
+	id = turin.7
+	title = {
+		text = turin.7.t
+	}
+
+	desc = turin.7.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.7.a
+		add_stability = -0.03
+	}
+}
+country_event = {
+	id = turin.8
+	title = {
+		text = turin.8.t
+	}
+
+	desc = turin.8.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.8.a
+		every_state = {
+		    limit = { is_owned_by = ROOT  is_claimed_by = TUI }
+	    	TUI = { transfer_state = PREV }
+		}
+	}
+	option = {
+		name = turin.8.b
+		    TUI = {
+                create_wargoal = {
+                    type = take_state_focus
+                    target = ROOT
+                    expire = 0
+                    generator = { 6 }
+                }
+            }
+    }
+}
+country_event = {
+	id = turin.9
+	title = {
+		text = turin.9.t
+	}
+
+	desc = turin.9.d
+	is_triggered_only = yes
+
+	option = {
+		name = turin.9.a
+        every_state = {
+		    limit = { is_owned_by = ROOT  is_claimed_by = TUI }
+	    	TUI = { transfer_state = PREV }
+		}
+	}
+	option = {
+	    name = turin.9.b
+		TUI = {
+		    create_wargoal = {
+		        type = annex_everything
+		        target = ROOT
+	        }
+        }
+	}
+}

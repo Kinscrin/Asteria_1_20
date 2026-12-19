@@ -1,0 +1,164 @@
+characters = {
+	HRO_Ratahook = {
+		name = "Ratahook" 
+		portraits = {
+			civilian={
+				large = GFX_portrait_large_ratahook
+				small = GFX_portrait_nok_aludark_small
+			}
+			army = {
+				large = GFX_portrait_hro_Ratahook_large
+				small = GFX_portrait_nok_aludark_small
+			}
+		}
+		
+	country_leader = {
+		name = "Ratahook"
+            ideology = despotism
+            expire = "1999.1.1.1"
+			traits = { the_soldier_king freedom_fighter }
+			desc = Ratahook_DESC_desc
+        }
+		
+        corps_commander = {
+			traits = { media_personality winter_specialist trait_mountaineer }
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			}
+		}
+	HRO_Donutcal = {
+		name = "Donut100cal"
+		portraits = {
+			civilian={
+                large = GFX_portrait_small_donutcal
+                small = GFX_portrait_small_donutcal
+            }
+			army = {
+				large = GFX_portrait_small_donutcal
+				small = GFX_portrait_small_donutcal
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_Donutcal
+            traits = {
+                fortification_engineer
+            }
+        }
+		corps_commander = {
+			traits = { winter_specialist defensive_doctrine }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 2
+			}
+		}
+	HRO_Andrelevit = {
+		name = "Andrelevit"
+		portraits = {
+			civilian={
+                large = GFX_portrait_hro_Ratahook_large
+                small = GFX_portrait_nok_aludark_small
+            }
+			army = {
+				large = GFX_portrait_hro_Ratahook_large
+				small = GFX_portrait_nok_aludark_small
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_Andrelevit
+            traits = {
+                prince_of_terror fascist_sympathies
+            }
+        }
+		corps_commander = {
+			traits = { trait_engineer winter_specialist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 2
+			planning_skill = 1
+			logistics_skill = 1
+			}
+		}
+	HRO_redtiger = {
+		name = "redtiger"
+		portraits = {
+			civilian={
+                large = GFX_portrait_hro_Ratahook_large
+                small = GFX_portrait_nok_aludark_small
+            }
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_redtiger
+            traits = {
+                compassionate_gentleman silent_workhorse
+				}
+			}
+		}
+	HRO_Santa = {
+		name = "Santa"
+		portraits = {
+			civilian={
+                large = GFX_portrait_hro_Ratahook_large
+                small = GFX_portrait_small_santa
+            }
+			army = {
+				large = GFX_portrait_hro_Ratahook_large
+				small = GFX_portrait_small_santa
+			}
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_Santa
+            traits = {
+                humble
+			}
+		}
+		corps_commander = {
+			traits = { trait_engineer winter_specialist }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+			}
+		}
+	HRO_Kitel = {
+		name = "Kitel"
+		portraits = {
+			civilian={
+                large = GFX_portrait_hro_Ratahook_large
+                small = GFX_portrait_nok_aludark_small
+            }
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_Kitel
+            traits = {
+                social_reformer silent_mule
+				}
+			}
+		}
+	HRO_RoKss = {
+		name = "RoKss"
+		portraits = {
+			civilian={
+                large = GFX_portrait_hro_Ratahook_large
+                small = GFX_portrait_small_Rokss
+            }
+		}
+		advisor = {
+            slot = political_advisor
+            idea_token = HRO_RoKss
+            traits = {
+                captain_of_industry
+				}
+			}
+		}
+	}

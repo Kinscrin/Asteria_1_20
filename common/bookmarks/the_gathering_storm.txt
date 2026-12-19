@@ -1,0 +1,401 @@
+bookmarks = {
+	bookmark = {
+		name = "GATHERING_STORM_NAME"
+		desc = "GATHERING_STORM_DESC"
+		date = 1936.1.1.12
+		picture = "GFX_select_date_1936"
+		default_country = "NOK"
+		default = yes
+		
+		"NOK"={
+			history = NOK_opisanie
+			ideology = neutrality
+			ideas = {
+				NOK_korypchia_1
+			}
+			focuses = {
+				NOK_demokratizaciya
+				NOK_vovlechmagov
+				NOK_buntashnoevremya
+			}
+		}
+		
+		"USS"={
+			history = USS_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				USS_Introduction1
+				USS_razmyshleniyayumi
+				USS_ukrepleniepoziciy
+			}
+		}
+		
+		"YAG"={
+			history = YAG_opisanie
+			ideology = neutrality
+			ideas = {
+				yag_problema_undergrounda
+				yag_revolyutsiya_pavuka
+				yag_vopros_bristolem
+			}
+			focuses = {
+				yag_peregovorysandegraundom
+				yag_bristolskiyvopros
+				yag_razobratsyaspavukom
+			}
+		}
+		
+		"WER"={
+			history = WER_opisanie
+			ideology = democratic
+			ideas = {
+				WER_razdroblenost_regionov
+			}
+			focuses = {
+				WER_panikavreyhstage
+				WER_ucheniyakomandoraeveryone
+				WER_chetyryohnedelnyyplan
+			}
+		}
+		
+		"ARK"={
+			history = ARK_opisanie
+			ideology = neutrality
+			ideas = {
+
+			}
+			focuses = {
+				ARK_vozvrashchenieizbezdny
+				ARK_lyat
+				ARK_ideidzhordana
+			}
+		}
+		
+		"KOT"={
+			history = KOT_opisanie
+			ideology = neutrality
+			ideas = {
+
+			}
+			focuses = {
+				KOT_zakupit_snaryagi_u_ato
+				KOT_volfburg_or_war
+				KOT_allians_s_yagodaniei
+			}
+		}
+		
+		"ERU"={
+			history = ERU_opisanie
+			ideology = neutrality
+			ideas = {
+				church_judgement
+			}
+			focuses = {
+				ERU_ukrast_mertvetsov
+				ERU_evolution_moment
+				ERU_proclaim_northern_empire
+			}
+		}
+		
+		"---"={
+			history = history_opisanie
+		}
+
+		"PIR"={
+			minor = yes
+			history = PIR_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				PIR_loliziavianosec
+				PIR_chtozasilendsuka
+				PIR_tarkov
+			}
+		}
+
+		"SEA"={
+			minor = yes
+			history = SEA_GATHERING_STORM_DESC
+			ideology = communism
+			ideas = {
+				SEA_limited_recognition1
+			}
+			focuses = {
+				SEA_PervayaPyatidnevka
+				SEA_SozdanieCominforma
+				SEA_AnimePropaganda
+			}
+		}
+
+		"USR"={
+			minor = yes
+			history = USR_opisanie
+			ideology = communism
+			ideas = {
+				USR_Anarhia
+			}
+			focuses = {
+				USR_sturm_night_club
+				USR_bombeshka_moskvi_everyday
+				USR_nachalo_project_ook
+			}
+		}
+
+		"KNR"={
+			minor = yes
+			history = KNR_opisanie
+			ideology = communism
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"UNR"={
+			minor = yes
+			history = UNR_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"UKA"={
+			minor = yes
+			history = UKA_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		
+		"FIE"={
+			minor = yes
+			history = FIE_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+	bookmark = {
+		name = "YAG_SCEN_1939_NAME"
+		desc = "YAG_SCEN_1939_DESC"
+		date = 1939.4.1.12
+		picture = "GFX_select_date_1939"
+		default_country = "NOK"
+		
+		"NOK"={
+			history = NOK_opisanie
+			ideology = neutrality
+			ideas = {
+				NOK_korypchia_1
+			}
+			focuses = {
+				NOK_demokratizaciya
+				NOK_vovlechmagov
+				NOK_buntashnoevremya
+			}
+		}
+		
+		"USS"={
+			history = USS_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				USS_Introduction1
+				USS_razmyshleniyayumi
+				USS_ukrepleniepoziciy
+			}
+		}
+		
+		"YAG"={
+			history = YAG_opisanie
+			ideology = neutrality
+			ideas = {
+				yag_problema_undergrounda
+				yag_revolyutsiya_pavuka
+				yag_vopros_bristolem
+			}
+			focuses = {
+				yag_peregovorysandegraundom
+				yag_bristolskiyvopros
+				yag_razobratsyaspavukom
+			}
+		}
+		
+		"WER"={
+			history = WER_opisanie
+			ideology = democratic
+			ideas = {
+				WER_razdroblenost_regionov
+			}
+			focuses = {
+				WER_panikavreyhstage
+				WER_ucheniyakomandoraeveryone
+				WER_chetyryohnedelnyyplan
+			}
+		}
+		
+		"ARK"={
+			history = ARK_opisanie
+			ideology = neutrality
+			ideas = {
+
+			}
+			focuses = {
+				ARK_vozvrashchenieizbezdny
+				ARK_lyat
+				ARK_ideidzhordana
+			}
+		}
+		
+		"KOT"={
+			history = KOT_opisanie
+			ideology = neutrality
+			ideas = {
+
+			}
+			focuses = {
+				KOT_zakupit_snaryagi_u_ato
+				KOT_volfburg_or_war
+				KOT_allians_s_yagodaniei
+			}
+		}
+		
+		"ERU"={
+			history = ERU_opisanie
+			ideology = neutrality
+			ideas = {
+				church_judgement
+			}
+			focuses = {
+				ERU_ukrast_mertvetsov
+				ERU_evolution_moment
+				ERU_proclaim_northern_empire
+			}
+		}
+		
+		"---"={
+			history = history_opisanie
+		}
+
+		"PIR"={
+			minor = yes
+			history = PIR_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				PIR_loliziavianosec
+				PIR_chtozasilendsuka
+				PIR_tarkov
+			}
+		}
+
+		"SEA"={
+			minor = yes
+			history = SEA_GATHERING_STORM_DESC
+			ideology = communism
+			ideas = {
+				SEA_limited_recognition1
+			}
+			focuses = {
+				SEA_PervayaPyatidnevka
+				SEA_SozdanieCominforma
+				SEA_AnimePropaganda
+			}
+		}
+
+		"USR"={
+			minor = yes
+			history = USR_opisanie
+			ideology = communism
+			ideas = {
+				USR_Anarhia
+			}
+			focuses = {
+				USR_sturm_night_club
+				USR_bombeshka_moskvi_everyday
+				USR_nachalo_project_ook
+			}
+		}
+
+		"KNR"={
+			minor = yes
+			history = KNR_opisanie
+			ideology = communism
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"UNR"={
+			minor = yes
+			history = UNR_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+
+		"UKA"={
+			minor = yes
+			history = UKA_opisanie
+			ideology = neutrality
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		
+		"FIE"={
+			minor = yes
+			history = FIE_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		
+		effect = {
+			randomize_weather = 22345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

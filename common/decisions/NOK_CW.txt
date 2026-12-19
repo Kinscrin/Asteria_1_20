@@ -1,0 +1,232 @@
+NOK_CW_category = {
+	NOK_CW_decision_rebels = {
+	
+		allowed = {
+			tag = LIV
+		}
+		
+		available = {
+			115 = { is_controlled_by_ROOT_or_ally = yes }
+			118 = { is_controlled_by_ROOT_or_ally = yes }
+			119 = { is_controlled_by_ROOT_or_ally = yes }
+			125 = { is_controlled_by_ROOT_or_ally = yes }
+			126 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		activation = {
+			always = no
+		}
+		
+		cancel_trigger = {
+			has_war = no
+		}
+		
+		is_good = no
+		
+		days_mission_timeout = 730
+		
+		complete_effect = {
+			add_political_power = 150
+			add_stability = 0.3
+			every_other_country = {
+				limit = {
+					is_in_faction_with = LIV
+					has_war_with = NOK
+				}
+				add_political_power = 100
+				add_stability = 0.2
+			}
+			white_peace = NOK
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						NOK = {
+							is_faction_leader = yes
+						}
+					}
+					every_enemy_country = {
+						limit = {
+							is_in_faction_with = NOK
+						}
+						ROOT = { white_peace = LIV }
+					}
+				}
+				if = {
+					limit = {
+						any_allied_country = {
+							has_war_with = NOK
+						}
+					}
+					every_other_country = {
+						limit = {
+							is_in_faction_with = LIV
+							has_war_with = NOK
+						}
+						ROOT = { white_peace = NOK }
+					}
+				}
+				
+				transfer_state = 141
+				transfer_state = 137
+				transfer_state = 125
+				transfer_state = 135
+				transfer_state = 142
+				transfer_state = 126
+				transfer_state = 127
+				transfer_state = 132
+				transfer_state = 131
+				transfer_state = 130
+				transfer_state = 128
+				transfer_state = 133
+				transfer_state = 129
+				transfer_state = 190
+				
+				HRO = {
+					transfer_state = 114
+					transfer_state = 122
+					transfer_state = 123
+					transfer_state = 134
+					transfer_state = 136
+				}
+				
+				TAL = {
+					transfer_state = 116
+					transfer_state = 124
+					transfer_state = 138
+					transfer_state = 139
+					transfer_state = 176
+					transfer_state = 177
+					transfer_state = 191
+				}
+				
+				KER = {
+					transfer_state = 140
+					transfer_state = 145
+				}
+				
+				NRL = {
+					transfer_state = 121
+					transfer_state = 143
+					transfer_state = 186
+					transfer_state = 187
+					transfer_state = 188
+				}
+			}
+		}
+		
+		timeout_effect = {
+				add_ideas = REBELS_Zatyanutaya_voina
+			every_other_country = {
+				limit = {
+					is_in_faction_with = LIV
+					has_war_with = NOK
+				}
+				add_ideas = REBELS_Zatyanutaya_voina
+			}
+		}
+	}
+	
+	NOK_CW_decision_NOK = {
+	
+		allowed = {
+			tag = NOK
+		}
+		
+		available = {
+			115 = { is_controlled_by_ROOT_or_ally = yes }
+			118 = { is_controlled_by_ROOT_or_ally = yes }
+			119 = { is_controlled_by_ROOT_or_ally = yes }
+			125 = { is_controlled_by_ROOT_or_ally = yes }
+			126 = { is_controlled_by_ROOT_or_ally = yes }
+		}
+		
+		activation = {
+			always = no
+		}
+		
+		cancel_trigger = {
+			has_war = no
+		}
+		
+		is_good = no
+		
+		days_mission_timeout = 730
+		
+		complete_effect = {
+			add_political_power = 150
+			add_stability = 0.3
+			every_other_country = {
+				limit = {
+					is_in_faction_with = NOK
+					has_war_with = LIV
+				}
+				add_political_power = 100
+				add_stability = 0.2
+			}
+			white_peace = LIV
+			
+			hidden_effect = {
+				if = {
+					limit = {
+						LIV = {
+							is_faction_leader = yes
+						}
+					}
+					every_enemy_country = {
+						limit = {
+							is_in_faction_with = LIV
+						}
+						ROOT = { white_peace = NOK }
+					}
+				}
+				if = {
+					limit = {
+						any_allied_country = {
+							has_war_with = LIV
+						}
+					}
+					every_other_country = {
+						limit = {
+							is_in_faction_with = NOK
+							has_war_with = LIV
+						}
+						ROOT = { white_peace = LIV }
+					}
+				}
+				
+				transfer_state = 60
+				transfer_state = 61
+				transfer_state = 110
+				transfer_state = 111
+				transfer_state = 112
+				transfer_state = 113
+				transfer_state = 115
+				transfer_state = 117
+				transfer_state = 118
+				transfer_state = 119
+				transfer_state = 120
+				transfer_state = 144
+				transfer_state = 172
+				transfer_state = 173
+				transfer_state = 174
+				transfer_state = 178
+				transfer_state = 179
+				transfer_state = 192
+				transfer_state = 193
+				transfer_state = 194
+			}
+		}
+		
+		timeout_effect = {
+			add_ideas = REBELS_Zatyanutaya_voina
+			every_other_country = {
+				limit = {
+					is_in_faction_with = NOK
+					has_war_with = LIV
+				}
+				add_ideas = REBELS_Zatyanutaya_voina
+			}
+		}
+	}
+}

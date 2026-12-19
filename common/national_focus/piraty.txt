@@ -1,0 +1,2351 @@
+focus_tree = {
+	id = piraty
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = PIR
+		}
+	}
+	continuous_focus_position = {x = 50 y = 1250}
+	#Предыстория
+	focus = {
+		id = PIR_predystoriya
+		icon = GFX_PIR_predystoriya
+		x = 28
+		y = 0
+		ai_will_do = {
+			base = 5
+		}
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+	
+	#Покинутые Посейдоном
+	focus = {
+		id = PIR_pokinutyeposeydonom
+		icon = GFX_PIR_pokinutyeposeydonom
+		prerequisite = { focus = PIR_predystoriya }
+		x = 27
+		y = 1
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_political_power = 5
+		}
+	}
+
+	#Но найденные песком
+	focus = {
+		id = PIR_nonaydennyepeskom
+		icon = GFX_PIR_nonaydennyepeskom
+		prerequisite = { focus = PIR_predystoriya }
+		x = 29
+		y = 1
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_political_power = -5
+		}
+	}
+	
+	#Yo, B A P B A P!
+	focus = {
+		id = PIR_yobapbap
+		icon = GFX_PIR_yobapbap
+		prerequisite = { focus = PIR_nonaydennyepeskom }
+		prerequisite = { focus = PIR_pokinutyeposeydonom }
+		x = 28
+		y = 2
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			set_technology = { basic_ship_hull_carrier = 1 }
+			create_equipment_variant = {
+				name = "Sanya BAPBAP"
+				type = ship_hull_carrier_1
+				name_group = FRA_CV_HISTORICAL
+				parent_version = 0
+				modules = {
+					fixed_ship_deck_slot_1 = ship_deck_space
+					fixed_ship_deck_slot_2 = ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_2
+					fixed_ship_secondaries_slot = dp_ship_secondaries_2
+					front_1_custom_slot = empty
+				}
+			}
+			add_equipment_production = {
+				equipment = {
+					type = ship_hull_carrier_1
+					creator = "PIR" 
+					version_name = "Sanya BAPBAP"
+				}
+				requested_factories = 1
+				progress = 1
+				amount = 1
+			}
+			163 = {
+				add_extra_state_shared_building_slots = 2
+			}
+			163 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			163 = {
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	#Связи, но я не связист
+	focus = {
+		id = PIR_svyazinoyanesvyazist
+		icon = GFX_PIR_svyazinoyanesvyazist
+		prerequisite = { focus = PIR_yobapbap }
+		x = 26
+		y = 3
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			division_template = {
+					name = "piraty_division"
+					division_names_group = PIR_INF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya piraty division.\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3ya piraty division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4ya piraty division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2ya piraty division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"5ya piraty division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+			}
+		}
+	}
+
+	#Отдай сюда свой остров, клоун
+	focus = {
+		id = PIR_otdaysyudasvoyostrovkloun
+		icon = GFX_PIR_otdaysyudasvoyostrovkloun
+	    prerequisite = { focus = PIR_yobapbap }
+		x = 28
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 2
+			}
+			# load_focus_tree = Stroika_Krima_focus # че это за дерьмо, покажите мне человека, которй это делал
+            hidden_effect = {
+				unlock_national_focus = PIR_chetampokrymu
+			}
+			custom_effect_tooltip = PIR_otrkil_krim
+		}
+	}
+
+	#Родные незнакомцы
+	focus = {
+		id = PIR_rodnyeneznakomcy
+		icon = GFX_PIR_rodnyeneznakomcy
+		prerequisite = { focus = PIR_yobapbap }
+		x = 30
+		y = 3
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_political_power = 50
+			division_template = {
+				name = "piraty_division"
+				division_names_group = PIR_PEH_03
+				is_locked = no
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+				}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1ya kapibara division.\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2ya kapibara division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"1ya norilsk division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2ya norilsk  division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3ya norilsk division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4ya norilsk division\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+			}
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = casceu
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = nzerod8
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = nome
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = manfrint
+		}
+	}
+
+	#Пути назад нет...
+	focus = {
+		id = PIR_putinazadnet
+		icon = GFX_PIR_putinazadnet
+		prerequisite = { focus = PIR_svyazinoyanesvyazist }
+		prerequisite = { focus = PIR_otdaysyudasvoyostrovkloun }
+		prerequisite = { focus = PIR_rodnyeneznakomcy }
+		x = 28
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			country_event = { id = piraty.4 hours = 6 }
+			reverse_add_opinion_modifier = { 
+				target = WER
+				modifier = dapoebatmne_opinion
+			}
+			hidden_effect = {
+				unlock_national_focus = PIR_chetampopolitike
+			}
+			custom_effect_tooltip = PIR_otrkil_politiku
+		}
+	}
+	
+	#Project X
+	focus = {
+		id = PIR_project_x
+		icon = GFX_PIR_project_x
+		prerequisite = { focus = PIR_putinazadnet }
+		x = 26
+		y = 5
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+		add_political_power = 100
+			add_war_support = 0.1
+			add_tech_bonus = { 
+				bonus = 1 
+				uses = 1
+				category = armor 
+			}
+			add_tech_bonus = { 
+				bonus = 1
+				uses = 1
+				category = artillery
+			}
+			add_tech_bonus = { 
+				bonus = 1
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	#Чудики с планеты jopa
+	focus = {
+		id = PIR_chudikisplanetyjopa
+		icon = GFX_PIR_chudikisplanetyjopa
+		prerequisite = { focus = PIR_project_x}
+		x = 26
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {     # Что тут должно быть? Ивент?
+		 
+		}
+	}
+
+	#Разговор с Силендом
+	focus = {
+		id = PIR_razgovorssilendom
+		icon = GFX_PIR_razgovorssilendom
+		prerequisite = { focus = PIR_chudikisplanetyjopa }
+		x = 26
+		y = 7
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		
+		bypass = {
+			OR = {
+				SEA = { exists = no }
+				SEA = { is_in_faction_with = PIR }
+				SEA = {	is_puppet = yes }
+			}
+		}
+		
+		completion_reward = { # Тут должен быть ивент + этот фокус должен выполнять фокус Силенда
+			
+		}
+	}
+
+	#Что за Силенд сука?
+	focus = {
+		id = PIR_chtozasilendsuka
+		icon = GFX_PIR_chtozasilendsuka
+		prerequisite = { focus = PIR_razgovorssilendom }
+		x = 24
+		y = 8
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		
+		bypass = {
+			OR = {
+				SEA = { exists = no }
+				SEA = { is_in_faction_with = PIR }
+				SEA = {	is_puppet = yes }
+			}
+		}
+		
+		available = { 
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				SEA = { has_country_flag = podgotovka_zavershena }
+			}
+		}
+		
+		completion_reward = { 
+			
+			custom_effect_tooltip = info_pro_efekti_fokusa
+			country_event = { id = piraty.5 hours = 6 }
+			add_named_threat = {
+				threat = 5
+				name = "Силендский Ультиматум"
+			}
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -50
+					producer = PIR
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 10
+					producer = SEA
+				}
+				add_manpower = -60
+				army_experience = 25
+				air_experience = 5
+				navy_experience  = 5
+				add_political_power = -35
+				add_command_power = -85
+				add_stability = -0.12
+		
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_global_flag = Sealand_submod_vkluchen }
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -60
+					producer = PIR
+				}
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 10
+					producer = SEA
+				}
+				add_manpower = -600
+			}
+			
+			
+		}
+	}
+
+	#Битва за Силенд
+	focus = {
+		id = PIR_bitvazasilend
+		icon = GFX_PIR_bitvazasilend
+		prerequisite = { focus = PIR_chtozasilendsuka }
+		x = 26
+		y = 9
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		
+		bypass = {
+			OR = {
+				SEA = { exists = no }
+				SEA = { is_in_faction_with = PIR }
+				SEA = {	is_puppet = yes }
+			}
+		}
+		
+		completion_reward = {
+			
+			custom_effect_tooltip = info_pro_efekti_fokusa
+			add_political_power = 40
+			add_stability = 0.10
+			
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				custom_effect_tooltip = baffi_piratov
+				custom_effect_tooltip = ykarali_podlodky
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_global_flag = Sealand_submod_vkluchen }
+				}
+				add_fuel = 1000
+				add_timed_idea = {
+					idea = PIR_trofei_sealand_2
+					days = 190
+				}
+			}
+			
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				SEA = {
+					transfer_ship = {
+						prefer_name = "Подводная Жена"
+						type = submarine
+						target = PIR
+						exclude_refitting = no
+					}
+				}
+			}
+			
+			#state_event = {    # Что это??
+			#	id = lodo4ka.2
+			#	days = 1
+			#	random = 12
+			#	random_days = 1
+			#	trigger_for = controller
+			#}
+		}
+	}
+	
+	# эЭэ куДа!
+	focus = {
+		id = PIR_eee_kuda
+		icon = GFX_PIR_eee_kuda
+		prerequisite = { focus = PIR_bitvazasilend }
+		x = 28
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		
+		bypass = {
+			OR = {
+				SEA = { exists = no }
+				SEA = { is_in_faction_with = PIR }
+				SEA = {	is_puppet = yes }
+			}
+		}
+		
+		completion_reward = { # Тут должен быть ивент
+		
+			custom_effect_tooltip = info_pro_efekti_fokusa
+			add_stability = -0.05
+			
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				PIR = {
+					transfer_ship = {
+						prefer_name = "Подводная Жена"
+						type = submarine
+						target = SEA
+						exclude_refitting = no
+					}
+				}
+				custom_effect_tooltip = podlodky_vernyli
+			}
+		
+			#state_event = {     # Что это??
+			#	id = lodo4ka.2
+			#	days = 1
+			#	random = 12
+			#	random_days = 1
+			#	trigger_for = controller
+			#}
+		}
+	}
+
+	#Ez Lodo4ka
+	focus = {
+		id = PIR_ez_lodo4ka
+		icon = GFX_PIR_ez_lodo4ka
+		prerequisite = { focus = PIR_eee_kuda }
+		x = 26
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		
+		bypass = {
+			OR = {
+				SEA = { exists = no }
+				SEA = { is_in_faction_with = PIR }
+				SEA = {	is_puppet = yes }
+			}
+		}
+		
+		completion_reward = { # Тут должен быть ивент
+			
+			custom_effect_tooltip = info_pro_efekti_fokusa
+			add_stability = 0.05
+		
+			if = {
+				limit = {
+					has_global_flag = Sealand_submod_vkluchen
+				}
+				SEA = {
+					transfer_ship = {
+						prefer_name = "Подводная Жена"
+						type = submarine
+						target = PIR
+						exclude_refitting = no
+					}
+				}
+				custom_effect_tooltip = ykarali_podlodky
+			}
+			
+			if = {
+				limit = {
+					NOT = { has_global_flag = Sealand_submod_vkluchen }
+				}
+				if = {
+					limit = { has_dlc = "Man the Guns" }
+					set_technology = {
+						early_ship_hull_submarine = 1
+					}
+				}
+				if = {
+					limit = { NOT = { has_dlc = "Man the Guns" } }
+					set_technology = {
+						early_submarine = 1
+					}
+				}
+				create_equipment_variant = {
+				name = "Надводная Лодка"								
+				type = ship_hull_submarine_1
+				name_group = FRA_CV_HISTORICAL # Переделать категорию
+				parent_version = 0
+				allow_without_tech = yes
+				modules = {
+                    fixed_ship_engine_slot = sub_ship_engine_1
+					fixed_ship_torpedo_slot = ship_torpedo_sub_1
+					rear_1_custom_slot = ship_mine_layer_sub
+					rear_2_custom_slot = ship_torpedo_sub
+				}
+				obsolete = yes
+				}
+				create_ship = {
+				type = ship_hull_submarine_1
+				equipment_variant = "Надводная Лодка"
+				creator = PIR
+				name = "Надводная Лодка"
+				}
+			}
+			
+			#state_event = {   # Что это??
+			#	id = lodo4ka.1
+			#	days = 5
+			#	random = 25
+			#	random_days = 5
+			#	trigger_for = controller
+			#}
+		}
+	}
+	
+	#EZ +25
+	focus = {
+		id = PIR_ez25
+		icon = GFX_PIR_ez25
+		prerequisite = { focus = PIR_ez_lodo4ka }
+		x = 24
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			# load_focus_tree = Stroika_Krima_focus
+			# unlock_national_focus = Che_tam_po_Krimy
+		}
+	}
+	
+	#Старые знакомые, новые места
+	focus = {
+		id = PIR_staryeznakomyenovyemesta
+		icon = GFX_PIR_staryeznakomyenovyemesta
+		prerequisite = { focus = PIR_ez25 }
+		x = 26
+		y = 13
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = medium_tank_chassis_1
+				amount = 100
+				producer = PIR
+			}
+		}
+	}
+	
+	#Забираю, то, что принадлежит по праву
+	focus = {
+		id = PIR_zabirayutochtoprinadlezhitpopravu
+		icon = GFX_PIR_zabirayutochtoprinadlezhitpopravu
+		prerequisite = { focus = PIR_staryeznakomyenovyemesta }
+		prerequisite = { focus = PIR_fortvzyat }
+		x = 28
+		y = 14
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.8 hours = 6 }
+			add_opinion_modifier = {
+				target = UNR
+				modifier = large_decrease
+			}
+		}
+	}
+	
+	#Где ваш Коммандор блять?
+	focus = {
+		id = PIR_gdevashkommandorblyat
+		icon = GFX_PIR_gdevashkommandorblyat
+		prerequisite = { focus = PIR_zabirayutochtoprinadlezhitpopravu }
+		x = 28
+		y = 15
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		} 
+		completion_reward = {
+			country_event = { id = piraty.9 hours = 6 }
+			163 = {
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+				}
+			}
+		}
+	}
+	
+	#А что с ебалом?
+	focus = {
+		id = PIR_achtosebalom
+		icon = GFX_PIR_achtosebalom
+		prerequisite = { focus = PIR_gdevashkommandorblyat }
+		x = 26
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = pobeda_piratov
+				days = 180
+			}
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PIR_VIBRAL_ne_dobivat
+				has_country_flag = dobivat_wer
+			}
+		}
+	}
+	
+	#Добейте выживших
+	focus = {
+		id = PIR_dobeytevyzhivshih
+		icon = GFX_PIR_dobeytevyzhivshih
+		prerequisite = { focus = PIR_achtosebalom }
+		x = 27
+		y = 17
+		cost = 11
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		} 
+		completion_reward = {
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = UNR
+			}
+			add_named_threat = {
+				threat = 5
+				name = "Добейте выживших"
+			}
+		}
+	}
+	
+	#Коммандору никто не пишет
+	focus = {
+		id = PIR_kommandoruniktonepishet
+		icon = GFX_PIR_kommandoruniktonepishet
+		prerequisite = { focus = PIR_gdevashkommandorblyat }
+		x = 30
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_state_claim = 89
+			add_state_claim = 88
+			add_state_claim = 105
+			if = {
+				limit = { has_country_flag = dobivat_wer }
+				country_event = { id = piraty.14 hours = 6 }
+			}
+		}
+		#available = {
+		#	custom_trigger_tooltip = {
+		#		tooltip = PIR_VIBRAL_dobivat
+		#		has_country_flag = ne_dobivat_wer
+		#	}
+		#}
+	}
+
+	#Пиздуйте с позором
+	focus = {
+		id = PIR_pizduytespozorom
+		icon = GFX_PIR_pizduytespozorom
+		prerequisite = { focus = PIR_kommandoruniktonepishet }
+		x = 29
+		y = 17
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Смерть за углом
+	focus = {
+		id = PIR_smertzauglom
+		icon = GFX_PIR_smertzauglom
+		prerequisite = { focus = PIR_dobeytevyzhivshih }
+		prerequisite = { focus = PIR_pizduytespozorom }
+		prerequisite = { focus = PIR_gdevashkommandorblyat }
+		x = 28
+		y = 18
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+	}
+	
+	#Первый набег
+	focus = {
+		id = PIR_pervyynabeg
+		icon = GFX_PIR_pervyynabeg
+		prerequisite = { focus = PIR_putinazadnet }
+		x = 30
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			hidden_effect = {
+				country_event = {
+					id = piraty.6
+					days = 1
+					# random_hours = 12
+					# random_days = 1
+					# trigger_for = controller
+				}
+			}
+			WER = { add_stability = -0.15 }
+			army_experience = 100
+			add_named_threat = {
+				threat = 5
+				name = "Пиратский Рейд"
+			}
+		}
+	}
+	
+	#ХНР и её морские владения
+	focus = {
+		id = PIR_hnrieyomorskievladeniya
+		icon = GFX_PIR_hnrieyomorskievladeniya
+		prerequisite = { focus = PIR_pervyynabeg }
+		x = 30
+		y = 6
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.13 hours = 6 }
+		}
+	}
+
+	#Че там по политике?
+	focus = {
+		id = PIR_chetampopolitike
+		icon = GFX_PIR_chetampopolitike
+		x = 13
+		y = 0
+		cost = 0
+		available = { always = no }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#ЫААААА СУКАААА ГОТОВЬТЕ ЖОПЫ
+	focus = {
+		id = PIR_yaaaaasukaaaagotovtezhopy
+		icon = GFX_PIR_yaaaaasukaaaagotovtezhopy
+		prerequisite = { focus = PIR_pora }
+		prerequisite = { focus = PIR_sdelateto }
+		x = 30
+		y = 8
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		} 
+		completion_reward = {
+			add_war_support = 0.2
+			add_timed_idea = {
+				idea = gotovte_zopi
+				days = 180
+			}
+		}
+		available = { has_completed_focus = PIR_staryeznakomyenovyemesta }
+	}
+
+	#Подготовить бойцов
+	focus = {
+		id = PIR_podgotovitboycov
+		icon = GFX_PIR_podgotovitboycov
+		prerequisite = { focus = PIR_yaaaaasukaaaagotovtezhopy }
+		x = 30
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#Сделать это
+	focus = {
+		id = PIR_sdelateto
+		icon = GFX_PIR_sdelateto
+		prerequisite = { focus = PIR_hnrieyomorskievladeniya }
+		x = 29
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			division_template = {
+					name = "piraty_division"
+					division_names_group = PIR_INF_01
+					is_locked = no
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+					}
+				}
+			capital_scope = {
+			create_unit = { 
+						division = "name = \"8ya piraty division.\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+					}
+					create_unit = { 
+						division = "name = \"9ya piraty division.\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+					}
+					create_unit = { 
+						division = "name = \"7ya piraty division.\" division_template = \"piraty_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+					}
+		}
+		}
+	}
+
+	#Ситуация с Тарковым
+	focus = {
+		id = PIR_situaciyastarkovym
+		icon = GFX_PIR_situaciyastarkovym
+		prerequisite = { focus = PIR_chetampopolitike }
+		x = 13
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Так, а че, какую палочку то выбираем?
+	focus = {
+		id = PIR_takachekakuyupalochkutovybiraem
+		icon = GFX_PIR_takachekakuyupalochkutovybiraem
+		prerequisite = { focus = PIR_situaciyastarkovym }
+		mutually_exclusive = { focus = PIR_mneetonenuzhno }
+		x = 11
+		y = 2
+		cost = 9
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Пора?
+	focus = {
+		id = PIR_pora
+		icon = GFX_PIR_pora
+		prerequisite = { focus = PIR_hnrieyomorskievladeniya }
+		x = 31
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			create_equipment_variant = {
+						name = "Nadvodnya Lodka"
+						type = ship_hull_carrier_2
+						name_group = FRA_CV_HISTORICAL
+						parent_version = 0
+						modules = {
+							fixed_ship_deck_slot_1 = ship_deck_space
+							fixed_ship_deck_slot_2 = ship_deck_space
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = carrier_ship_engine_2
+							fixed_ship_secondaries_slot = dp_ship_secondaries_2
+							front_1_custom_slot = empty
+						}
+					}
+					add_equipment_production = {
+						equipment = {
+							type = ship_hull_carrier_2
+							creator = "PIR" 
+							version_name = "Nadvodnya Lodka"
+						}
+						requested_factories = 1
+						progress = 1
+						amount = 1
+					}
+		}
+	}
+
+	#ТОЧНО?
+	focus = {
+		id = PIR_tochno
+		icon = GFX_PIR_tochno
+		prerequisite = { focus = PIR_sdelateto }
+		x = 28
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = industrial_complex
+				level = 3
+			}
+		}
+	}
+
+	#ГОТОВЫ!?!??!
+	focus = {
+		id = PIR_gotovy
+		icon = GFX_PIR_gotovy
+		prerequisite = { focus = PIR_pora }
+		x = 32
+		y = 8
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_offsite_building = {
+				type = arms_factory
+				level = 3
+			}
+		}
+	}
+
+	#Тарков
+	focus = {
+		id = PIR_tarkov
+		icon = GFX_PIR_tarkov
+		prerequisite = { focus = PIR_takachekakuyupalochkutovybiraem }
+		mutually_exclusive = { focus = PIR_volfburg }
+		x = 12
+		y = 3
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			# добровольцы в котоцизме
+			add_opinion_modifier = { target = KOT modifier = huge_increase }
+			add_opinion_modifier = { target = ITL modifier = large_decrease }
+			add_opinion_modifier = { target = USS modifier = small_decrease }
+		}
+	}
+
+	#Путь до форта стали
+	focus = {
+		id = PIR_putdofortastali
+		icon = GFX_PIR_putdofortastali
+		prerequisite = { focus = PIR_podgotovitboycov }
+		x = 30
+		y = 10
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		} 
+		completion_reward = {
+			add_manpower = 1000
+			country_event = { id = piraty.7 hours = 6 }
+		}
+	}
+	
+	#Бой у форта
+	focus = {
+		id = PIR_boyuforta
+		icon = GFX_PIR_boyuforta
+		prerequisite = { focus = PIR_putdofortastali }
+		x = 30
+		y = 11
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		} 
+		completion_reward = {
+			WER = {
+				add_manpower = -1000
+			}
+			add_manpower = -300
+		}
+	}
+
+	#Вошли в столицу
+	focus = {
+		id = PIR_voshlivstolicu
+		icon = GFX_PIR_voshlivstolicu
+		prerequisite = { focus = PIR_boyuforta }
+		x = 30
+		y = 12
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			news_event = { id = asteria.2 days = 3 }
+			add_named_threat = {
+				threat = 10
+				name = "Рейхстаг Взят"
+			}
+		}
+	}
+
+	#Форт взят
+	focus = {
+		id = PIR_fortvzyat
+		icon = GFX_PIR_fortvzyat
+		prerequisite = { focus = PIR_voshlivstolicu }
+		x = 30
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			country_event = { id = piraty.10 hours = 6 }
+			add_political_power = 100
+			88 = {
+				damage_building = {
+					type = infrastructure
+					damage = 5
+				}
+				remove_building = {
+					type = arms_factory
+					level = 2
+				}
+			}
+		}
+	}
+
+	#Кенты из Ягодании
+	focus = {
+		id = PIR_kentyizyagodanii
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = PIR_chetampopolitike }
+		x = 6
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		} 
+		completion_reward = {
+			country_event = { id = piraty.2000 hours = 6 }
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = YAG
+			}
+		}
+	}
+
+	#Аракинн
+	focus = {
+		id = PIR_arakinn
+		icon = GFX_PIR_arakinn
+		prerequisite = { focus = PIR_kentyizyagodanii }
+		x = 6
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			country_event = { id = piraty.2001 hours = 6 }
+			add_stability = 0.05
+		}
+	}
+	
+	#Это было мне домом, и домом прекрасным
+	focus = {
+		id = PIR_etobylomnedomomidomomprekrasnym
+		icon = GFX_PIR_etobylomnedomomidomomprekrasnym
+		prerequisite = { focus = PIR_arakinn }
+		mutually_exclusive = { focus = PIR_nettebeproshcheniyasginvotme }
+		x = 5
+		y = 3
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = { always = no }
+	}
+
+	#Нет тебе прощения, сгинь во тьме!
+	focus = {
+		id = PIR_nettebeproshcheniyasginvotme
+		icon = GFX_PIR_nettebeproshcheniyasginvotme
+		prerequisite = { focus = PIR_arakinn }
+		mutually_exclusive = { focus = PIR_etobylomnedomomidomomprekrasnym }
+		x = 7
+		y = 3
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		available = { always = no }
+	}
+
+	#Договор с Софийским
+	focus = {
+		id = PIR_dogovorssofiyskim
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_etobylomnedomomidomomprekrasnym }
+		x = 4
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			diplomatic_relation = {
+				country = ARK
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+
+	#Взять себе порты
+	focus = {
+		id = PIR_vzyatsebeporty
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_nettebeproshcheniyasginvotme }
+		x = 8
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			# мос-эйсли
+			add_state_core = 71
+			add_state_core = 108
+			# дамаск
+			add_state_core = 65
+			add_state_core = 66
+		}
+	}
+	
+	#ФОГ
+	focus = {
+		id = PIR_fog
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_dogovorssofiyskim focus = PIR_vzyatsebeporty }
+		x = 6
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_opinion_modifier = {
+				target = FIE
+				modifier = plohie_dip_otnoshenia
+			}
+			# country_event = {id = 10 наркоманов}
+			# нападение пиратов ^^^
+		}
+	}
+
+	#ФОГ и наши проблемы?
+	focus = {
+		id = PIR_foginashiproblemy
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_fog }
+		x = 4
+		y = 6
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		mutually_exclusive = { focus = PIR_fogiegoproblemy }
+		completion_reward = {
+			FIE = {
+				add_opinion_modifier = {
+					target = PIR
+					modifier = large_increase
+				}
+			}
+			# event = конфликт улажен
+		}
+	}
+
+	#Невмешательство к пиратам
+	focus = {
+		id = PIR_nevmeshatelstvokpiratam
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_foginashiproblemy }
+		x = 5
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			diplomatic_relation = {
+				country = FIE
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+
+	#ФОГ...  и его проблемы
+	focus = {
+		id = PIR_fogiegoproblemy
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_fog }
+		x = 8
+		y = 6
+		cost = 7
+		mutually_exclusive = { focus = PIR_foginashiproblemy }
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = FIE
+			}
+			add_named_threat = {
+				threat = 5
+				name="ФОГ...  и его проблемы"
+			}
+		}
+	}
+
+	#Выгоните этих алкашей с островов
+	focus = {
+		id = PIR_vygoniteetihalkasheysostrovov
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_fogiegoproblemy }
+		x = 7
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = vigonite_alkashei
+				days = 180
+			}
+		}
+	}
+	
+	#Туман рассеян
+	focus = {
+		id = PIR_tumanrasseyan
+		icon = GFX_PIR_tumanrasseyan
+		prerequisite = {
+			focus = PIR_nevmeshatelstvokpiratam
+			focus = PIR_vygoniteetihalkasheysostrovov
+		}
+		x = 6
+		y = 8
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	#Ход конем
+	focus = {
+		id = PIR_hodkonem
+		icon = GFX_PIR_hodkonem
+		prerequisite = { focus = PIR_tarkov }
+		x = 10
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = more_volunteers
+				days = 360
+			}
+		}
+	}
+
+	#Что о награде?
+	focus = {
+		id = PIR_chtoonagrade
+		icon = GFX_PIR_chtoonagrade
+		prerequisite = { focus = PIR_grrrraa }
+		x = 10
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = italy_nagrada
+				days = 180
+			}
+		}
+	}
+
+	#Как хотите
+	focus = {
+		id = PIR_kakhotite
+		icon = GFX_PIR_kakhotite
+		prerequisite = { focus = PIR_zaymyomsyasvoimidelami }
+		x = 15
+		y = 4
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.00
+				uses = 1
+				category = industry
+			}
+		}
+	}
+	
+	#Полутаться на варе в Таркове
+	focus = {
+		id = PIR_polutatsyanavarevtarkove
+		icon = GFX_PIR_polutatsyanavarevtarkove
+		prerequisite = { focus = PIR_kakhotite }
+		x = 15
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+			}
+		}
+	}
+
+	#Вопрос решен
+	focus = {
+		id = PIR_voprosreshen
+		icon = GFX_PIR_voprosreshen
+		prerequisite = {
+			focus = PIR_chtoonagrade
+			focus = PIR_tuzpik
+			focus = PIR_polutatsyanavarevtarkove
+		}
+		x = 13
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			if = {
+				limit = { has_completed_focus = PIR_volfburg }
+				add_ideas = vopros_reshen_italy
+			}
+			else_if = {
+				limit = { has_completed_focus = PIR_tarkov }
+				add_ideas = vopros_reshen_kotots
+			}
+			else_if = {
+				limit = { has_completed_focus = PIR_mneetonenuzhno }
+				add_ideas = vopros_reshen_piraty
+			}
+		}
+	}
+
+	#Жмурки в Ягодании
+	focus = {
+		id = PIR_zhmurkivyagodanii
+		icon = GFX_PIR_zhmurkivyagodanii
+		prerequisite = {
+			focus = PIR_nuitakoemozhetbyt
+			focus = PIR_loliziavianosec
+		}
+		x = 20
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_FRA_OCCUPATION_COST
+		}
+		available = {
+			has_global_flag = yag_raspad_fired
+		}
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	#Туз пик
+	focus = {
+		id = PIR_tuzpik
+		icon = GFX_PIR_tuzpik
+		prerequisite = { focus = PIR_hodkonem }
+		x = 12
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			add_stability = -0.1
+		}
+	}
+
+	#Вольфбург
+	focus = {
+		id = PIR_volfburg
+		icon = GFX_PIR_volfburg
+		prerequisite = { focus = PIR_takachekakuyupalochkutovybiraem }
+		x = 10
+		y = 3
+		mutually_exclusive = { focus = PIR_tarkov }
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		completion_reward = {
+			# добровольцы в италии
+			add_opinion_modifier = { target = KOT modifier = large_decrease }
+			add_opinion_modifier = { target = YAG modifier = small_decrease }
+			add_opinion_modifier = { target = ITL modifier = huge_increase }
+			add_opinion_modifier = { target = USS modifier = large_increase }
+		}
+	}
+
+	#ГРРРРАА!
+	focus = {
+		id = PIR_grrrraa
+		icon = GFX_PIR_grrrraa
+		prerequisite = { focus = PIR_volfburg }
+		x = 12
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = more_volunteers
+				days = 360
+			}
+		}
+	}
+
+	#USA и авианосец
+	focus = {
+		id = PIR_usaiavianosec
+		icon = GFX_PIR_usaiavianosec
+		prerequisite = { focus = PIR_chetampopolitike }
+		x = 20
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.2002 days = 7 }
+		}
+	}
+	
+	#Собрать команду
+	focus = {
+		id = PIR_sobratkomandu
+		icon = GFX_PIR_sobratkomandu
+		prerequisite = { focus = PIR_usaiavianosec }
+		mutually_exclusive = { focus = PIR_mozhetekspromtom }
+		x = 21
+		y = 2
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			country_event = { id = piraty.2003 days = 10 }
+		}
+		available = { always = no }
+	}
+	
+	#Подготовить план
+	focus = {
+		id = PIR_podgotovitplan
+		icon = GFX_PIR_podgotovitplan
+		prerequisite = { focus = PIR_sobratkomandu }
+		x = 22
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.2004 days = 7 }
+		}
+		available = {
+			has_country_flag = PIR_komandasobrana
+		}
+	}
+	
+	#Лол, изи авианосец
+	focus = {
+		id = PIR_loliziavianosec
+		icon = GFX_PIR_loliziavianosec
+		prerequisite = {
+			focus = PIR_podgotovitplan
+			focus = PIR_mozhetekspromtom
+		}
+		x = 21
+		y = 4
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {										# Лучше вместо создания этот авианосец был бы передан от страны к стране
+			country_event = { id = piraty.2005 days = 3 }
+			set_technology = { basic_ship_hull_carrier = 1 }
+			create_equipment_variant = {
+				name = "Капитан Залупа"
+				type = ship_hull_carrier_1
+				name_group = FRA_CV_HISTORICAL
+				parent_version = 0
+				modules = {
+					fixed_ship_deck_slot_1 = ship_deck_space
+					fixed_ship_deck_slot_2 = ship_deck_space
+					fixed_ship_anti_air_slot = ship_anti_air_1
+					fixed_ship_radar_slot = empty
+					fixed_ship_engine_slot = carrier_ship_engine_2
+					fixed_ship_secondaries_slot = dp_ship_secondaries_2
+					front_1_custom_slot = empty
+				}
+			}
+			add_equipment_production = {
+				equipment = {
+					type = ship_hull_carrier_1
+					creator = "PIR" 
+					version_name = "Капитан Залупа"
+				}
+				requested_factories = 1
+				progress = 1
+				amount = 1
+			}
+		}
+		available = { always = no }
+	}
+
+	#Может экспромтом?
+	focus = {
+		id = PIR_mozhetekspromtom
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_usaiavianosec }
+		mutually_exclusive = { focus = PIR_sobratkomandu }
+		x = 19
+		y = 2
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = { always = no }
+	}
+	
+	#ну и такое может быть
+	focus = {
+		id = PIR_nuitakoemozhetbyt
+		icon = GFX_PIR_nuitakoemozhetbyt
+		prerequisite = {
+			focus = PIR_podgotovitplan
+			focus = PIR_mozhetekspromtom
+		}
+		x = 19
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.2006 days = 3 }
+			add_opinion_modifier = {
+				target = USS
+				modifier = plohie_dip_otnoshenia
+			}
+		}
+		available = { always = no }
+	}
+
+	#Мне это не нужно
+	focus = {
+		id = PIR_mneetonenuzhno
+		icon = GFX_PIR_mneetonenuzhno
+		prerequisite = { focus = PIR_situaciyastarkovym }
+		mutually_exclusive = { focus = PIR_takachekakuyupalochkutovybiraem }
+		x = 15
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = support_tech
+				category = infantry_weapons
+			}
+		}
+	}
+	
+	#Займёмся своими делами
+	focus = {
+		id = PIR_zaymyomsyasvoimidelami
+		icon = GFX_PIR_zaymyomsyasvoimidelami
+		prerequisite = { focus = PIR_mneetonenuzhno }
+		x = 15
+		y = 3
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.75
+				uses = 2
+				category = armor
+				category = motorized_equipment
+			}
+		}
+	}
+
+	#Раздробленность Ягодании
+	focus = {
+		id = PIR_razdroblennostyagodanii
+		icon = GFX_PIR_razdroblennostyagodanii
+		prerequisite = { focus = PIR_zhmurkivyagodanii }
+		x = 20
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = { id = piraty.11 hours = 6 }
+		}
+	}
+
+	#Вступить на чьей то стороне
+	focus = {
+		id = PIR_vstupitnacheytostorone
+		icon = GFX_PIR_vstupitnacheytostorone
+		prerequisite = { focus = PIR_razdroblennostyagodanii }
+		mutually_exclusive = {
+			focus = PIR_avotchtokasaetsyaristolya
+			focus = PIR_etodelosamoyyagodanii
+		}
+		x = 20
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PIR_VIBRAL_INTERVENTION
+				has_country_flag = PIR_INTERVENTION
+			}
+		}
+		completion_reward = {
+			add_named_threat = {
+				threat = 8
+				name = "Интервенция пиратов в Ягоданию"
+			}
+			custom_effect_tooltip = PIR_decision_yagodania_tooltip
+		}
+	}
+
+	#Это дело самой Ягодании
+	focus = {
+		id = PIR_etodelosamoyyagodanii
+		icon = GFX_PIR_etodelosamoyyagodanii
+		prerequisite = { focus = PIR_razdroblennostyagodanii }
+		mutually_exclusive = {
+			focus = PIR_vstupitnacheytostorone
+			focus = PIR_avotchtokasaetsyaristolya
+		}
+		x = 22
+		y = 7
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PIR_VIBRAL_PEACE
+				has_country_flag = PIR_PEACE
+			}
+		}
+		completion_reward = {
+			add_named_threat = {
+				threat = -3
+				name = "Невмешательство пиратов в Ягоданию"
+			}
+		}
+	}
+
+	#А вот что касается Ьристоля...
+	focus = {
+		id = PIR_avotchtokasaetsyaristolya
+		icon = GFX_PIR_avotchtokasaetsyaristolya
+		prerequisite = { focus = PIR_razdroblennostyagodanii }
+		mutually_exclusive = {
+			focus = PIR_vstupitnacheytostorone
+			focus = PIR_etodelosamoyyagodanii
+		}
+		x = 17
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = PIR_VIBRAL_BRISTOL
+				has_country_flag = PIR_BRISTOL
+			}
+		}
+		completion_reward = {
+			add_named_threat = {
+				threat = 6
+				name = "Нападение пиратов на бристоль"
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = BRO
+			}
+		}
+	}
+
+	#Ну типа
+	focus = {
+		id = PIR_nutipa
+		icon = GFX_PIR_nutipa
+		prerequisite = { focus = PIR_avotchtokasaetsyaristolya }
+		x = 16
+		y = 8
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			release_puppet = BRO
+		}
+		available = {
+			12 = { is_owned_by = PIR }
+			13 = { is_owned_by = PIR }
+		}
+	}
+
+	#СОЗДАЙТЕ ЬРИСТОЛЬ!
+	focus = {
+		id = PIR_sozdayteristol
+		icon = GFX_PIR_sozdayteristol
+		prerequisite = { focus = PIR_avotchtokasaetsyaristolya }
+		x = 18
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_FRA_POLITICAL_VIOLENCE
+		}
+		completion_reward = {
+			12 = { add_core_of = PIR set_state_name = "Северный Ьристоль" }
+			13 = { add_core_of = PIR set_state_name = "Южный Ьристоль" }
+		}
+		available = {
+			12 = { is_owned_by = PIR }
+			13 = { is_owned_by = PIR }
+		}
+	}
+
+	#FREE(RIO)SORREK
+	focus = {
+		id = PIR_freeriosorrek
+		icon = GFX_PIR_freeriosorrek
+		prerequisite = { focus = PIR_voprosreshen }
+		prerequisite = { focus = PIR_tumanrasseyan }
+		x = 13
+		y = 11
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			add_state_claim = 113
+			add_state_claim = 122
+			add_state_claim = 123
+			add_state_claim = 112
+			create_wargoal = {
+				type = take_claimed_state
+				target = NOK
+			}
+			add_named_threat = {
+				threat = 10
+				name = "Пираты в СК"
+			}
+		}
+	}
+
+	#Гигачад на политической карте
+	focus = {
+		id = PIR_gigachadnapoliticheskoykarte
+		icon = GFX_PIR_kotenok
+		prerequisite = { focus = PIR_freeriosorrek }
+		x = 13
+		y = 13
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_ideas = bik_osemenitel
+		}
+	}
+
+	#Че там по Крыму?
+	focus = {
+		id = PIR_chetampokrymu
+		icon = GFX_goal_unknown
+		x = 40
+		y = 0
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		available = { always = no }
+	}
+	
+	#Мэр Крыма?
+	focus = {
+		id = PIR_merkryma
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_chetampokrymu }
+		x = 40
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			country_event = { id = piraty.1000 hours = 6 }
+		}
+	}
+	
+	#Вохилмент
+	focus = {
+		id = PIR_vohilment
+		icon = GFX_PIR_vohilment_focus
+		prerequisite = { focus = PIR_merkryma }
+		mutually_exclusive = { focus = PIR_archa }
+		x = 38
+		y = 2
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		available = { always = no }
+	}
+
+	#Арча
+	focus = {
+		id = PIR_archa
+		icon = GFX_PIR_archa
+		prerequisite = { focus = PIR_merkryma }
+		mutually_exclusive = { focus = PIR_vohilment }
+		x = 42
+		y = 2
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = { always = no }
+	}
+	
+	#Говно стена
+	focus = {
+		id = PIR_govnostena
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_merkryma }
+		x = 40
+		y = 3
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			country_event = { id = piraty.1001 hours = 6 }
+		}
+	}
+	
+	#Превратить говно стену в достойную защиту
+	focus = {
+		id = PIR_prevratitgovnostenuvdostoynuyuzashchitu
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_vohilment }
+		prerequisite = { focus = PIR_govnostena }
+		x = 39
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			163 = {
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 10015
+				}
+				add_building_construction = {
+					type = bunker
+					level = 3
+					instant_build = yes
+					province = 10013
+				}
+			}
+		}
+	}
+	
+	#Ловушки в воде
+	focus = {
+		id = PIR_lovushkivvode
+		icon = GFX_PIR_lovushkivvode
+		prerequisite = { focus = PIR_prevratitgovnostenuvdostoynuyuzashchitu }
+		x = 37
+		y = 5
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			add_ideas = lovushki_v_vode
+		}
+	}
+	
+	#Упор на защиту
+	focus = {
+		id = PIR_upornazashchitu
+		icon = GFX_PIR_upornazashchitu
+		prerequisite = { focus = PIR_lovushkivvode }
+		x = 38
+		y = 6
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = upor_na_zashitu
+				days = 360
+			}
+		}
+	}
+	
+	#Снос говно стены
+	focus = {
+		id = PIR_snosgovnosteny
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_archa }
+		prerequisite = { focus = PIR_govnostena }
+		x = 41
+		y = 4
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+		}
+	}
+	
+	#Отстроим блат хату
+	focus = {
+		id = PIR_otstroimblathatu
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_snosgovnosteny }
+		x = 43
+		y = 5
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_timed_idea = {
+				idea = blat_hata
+				days = 180
+			}
+		}
+	}
+
+	#Упор на красоту
+	focus = {
+		id = PIR_upornakrasotu
+		icon = GFX_PIR_upornakrasotu
+		prerequisite = { focus = PIR_otstroimblathatu }
+		x = 42
+		y = 6
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_ideas = upor_na_krasotu
+		}
+	}
+
+	#Наместник Силенда
+	focus = {
+		id = PIR_namestniksilenda
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = PIR_upornazashchitu
+			focus = PIR_upornakrasotu
+		}
+		x = 40
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		
+		available = { 
+			has_completed_focus = PIR_bitvazasilend
+			OR = {
+				SEA = { exists = yes }
+				SEA = { NOT = { is_in_faction_with = PIR } }
+				SEA = {	is_puppet = no }
+			}
+		}
+		
+		completion_reward = {
+			country_event = { id = piraty.1002 hours = 6 }
+		}
+	}
+	
+	#Рейтер
+	focus = {
+		id = PIR_reyter
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_namestniksilenda }
+		x = 38
+		y = 8
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		available = { always = no }
+	}
+	
+	#Воспоминания о Рейтере
+	focus = {
+		id = PIR_vospominaniyaoreytere
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_reyter}
+		x = 37
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+
+	#Рокировка
+	focus = {
+		id = PIR_rokirovka
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_namestniksilenda }
+		x = 42
+		y = 8
+		cost = 0
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = { always = no }
+	}
+
+	#Снова Арча?
+	focus = {
+		id = PIR_snovaarcha
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_rokirovka }
+		x = 43
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+
+	#Изучить секретные ходы
+	focus = {
+		id = PIR_izuchitsekretnyehody
+		icon = GFX_goal_unknown
+		prerequisite = {
+			focus = PIR_reyter
+			focus = PIR_rokirovka
+		}
+		x = 40
+		y = 9
+		cost = 9
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			country_event = { id = piraty.1003 hours = 6 }
+		}
+	}
+
+	#ВЫ ЧЕ ВАШЕ КОНЧЕННЫЕ?
+	focus = {
+		id = PIR_vychevashekonchennye
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_izuchitsekretnyehody }
+		prerequisite = { focus = PIR_vospominaniyaoreytere }
+		x = 39
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_political_power = -100
+		}
+	}
+
+	#Это...Это...Это....ах..ха..АХАХАХХАХАХАХА
+	focus = {
+		id = PIR_etoetoetoahhaahahahhahahaha
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_izuchitsekretnyehody }
+		prerequisite = { focus = PIR_snovaarcha }
+		x = 41
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_political_power = -50
+		}
+	}
+
+	#Запечатайте этот бред
+	focus = {
+		id = PIR_zapechatayteetotbred
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_vychevashekonchennye }
+		x = 38
+		y = 11
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			add_stability = 0.1
+			SEA = {	add_stability = -0.02 }
+			#3 = {
+			#	add_building_construction = {
+			#		type = infrastructure
+			#		level = 2
+			#	}
+			#}
+		}
+	}
+
+	#Сделаем ка метро
+	focus = {
+		id = PIR_sdelaemkametro
+		icon = GFX_goal_unknown
+		prerequisite = { focus = PIR_etoetoetoahhaahahahhahahaha }
+		x = 42
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		completion_reward = {
+			SEA = {	add_stability = -0.02 }
+			add_timed_idea = {
+				idea = metro_in_progress
+				days = 100
+			}
+			custom_effect_tooltip = PIR_metro_lublino_stroika
+		}
+	}
+}

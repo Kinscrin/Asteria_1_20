@@ -1,0 +1,100 @@
+capital = 60
+
+OOB = "SEV_1936"
+
+set_research_slots = 3
+
+set_party_name = {
+	ideology = communism
+	long_name = SEV_communism_party_long
+	name = SEV_communism_party
+}
+
+set_party_name = {
+	ideology = fascism
+	long_name = SEV_fascism_party
+	name = SEV_fascism_party_long
+}
+
+set_party_name = {
+	ideology = neutrality
+	long_name = SEV_neutrality_party_long
+	name = SEV_neutrality_party
+}
+
+set_party_name = {
+	ideology = democratic
+	long_name = SEV_democratic_party_long
+	name = SEV_democratic_party
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	basic_train = 1
+}
+
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+	set_technology = {
+		early_destroyer = 1
+		basic_submarine = 1
+		early_submarine = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		basic_naval_mines = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		basic_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+	}
+}
+
+if = {
+	limit = { NOT = { has_dlc = "Man the Guns" } }
+	set_technology = { transport = 1 }
+}
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = { mtg_transport = 1 }
+}
+
+set_stability = 0.5
+
+set_war_support = 0.5
+
+add_political_power = 50
+
+set_convoys = 100
+add_manpower = 1500
+
+set_popularities = {
+	democratic = 15
+	fascism = 15
+	communism = 15
+	neutrality = 55
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.2.11"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+recruit_character = SEV_VI2TE 
+recruit_character = SEV_ZhekaXtra
+recruit_character = SEV_Filin320

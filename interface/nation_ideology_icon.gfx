@@ -1,0 +1,82 @@
+spriteTypes = {	
+	
+	SpriteType = { # Силенд
+		name = "GFX_ideology_SEA_communism_group"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_COL_communism_group.dds"
+	}
+
+	SpriteType = { # СССР Паши Майнера
+		name = "GFX_ideology_USR_communism_group"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_USR_communism_group.dds"    # Взято из мода КайзерРедукс
+	}
+
+	SpriteType = { # 1 уровень
+		name = "GFX_ideology_SEA_falangism"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_COL_falangism.dds" 
+	}
+
+	SpriteType = { # 2 уровень
+		name = "GFX_ideology_SEA_fascism_ideology"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_COL_fascism_ideology.dds" 
+	}
+
+	SpriteType = { # Силендская Империя
+		name = "GFX_ideology_SEE_fascism_group"												# Не работает
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_SEE_fascism_group.dds"
+	}
+	
+	SpriteType = { # Силенд нейтраитет
+		name = "GFX_ideology_SEA_neutrality_group"
+		texturefile = "gfx/interface/ideologies/party/military_administration.dds"        # Взято из мода Докрейх
+	}
+	
+	SpriteType = { # Курск коммунизм
+		name = "GFX_ideology_KUS_communism_group"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_KUS_communism_group.dds"    # Взято из мода TNO
+	}
+	
+	SpriteType = { # Вертланд модератизм
+		name = "GFX_ideology_WER_moderatism"
+		texturefile = "gfx/interface/ideologies/party/WER_1.dds"
+	}
+	
+	SpriteType = { # ХНР
+		name = "GFX_ideology_KNR_communism_group"
+		texturefile = "gfx/interface/ideologies/party/GFX_ideology_HNR_communism_group.dds"
+	}
+	
+	SpriteType = { # Пи**ты
+		name = "GFX_ideology_PIR_fascism_group" 
+		texturefile = "gfx/interface/ideologies/party/pirati.dds"
+	}
+	
+		SpriteType = { # Пи**ты
+		name = "GFX_ideology_PIR_neutrality_group" 
+		texturefile = "gfx/interface/ideologies/party/pirati.dds"
+	}
+	
+		SpriteType = { # Пи**ты
+		name = "GFX_ideology_PIR_democratic_group" 
+		texturefile = "gfx/interface/ideologies/party/pirati.dds"
+	}
+	
+		SpriteType = { # Пи**ты
+		name = "GFX_ideology_PIR_communism_group" 
+		texturefile = "gfx/interface/ideologies/party/pirati.dds"
+	}
+	
+		SpriteType = { # Белфаст демократия
+		name = "GFX_ideology_BEF_democratic_group" 
+		texturefile = "gfx/interface/ideologies/party/2.dds"
+	}
+	
+		SpriteType = { # Белфаст коммунизм
+		name = "GFX_ideology_BEF_communism_group" # Надо доделать
+		texturefile = "gfx/interface/ideologies/party/3deb8de3fa332774.dds"
+	}
+	
+		SpriteType = { # Чеченские Штаты Америки USS 
+		name = "GFX_ideology_ " # Надо доделать
+		texturefile = "gfx/interface/ideologies/party/13c26de97a55a1c1.dds"
+	}
+}

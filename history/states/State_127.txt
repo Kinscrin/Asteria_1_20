@@ -1,0 +1,47 @@
+
+state={
+	id=127
+	name="STATE_127"
+	resources={
+		tungsten=4.000
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = IVA
+		victory_points = {
+			2614 14 
+		}
+		victory_points = {
+			75 5 
+		}
+		victory_points = {
+			2571 5 
+		}
+		victory_points = {
+			2565 5 
+		}
+		victory_points = {
+			1456 5 
+		}
+		victory_points = {
+			437 5 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 5
+		}
+
+	}
+
+	provinces={
+		2 4 73 75 89 155 156 274 319 348 424 442 659 769 1021 1093 1242 1291 1469 1515 1518 1683 2418 2436 2565 2571 2614 2666 2996 3012 3037 
+	}
+	manpower=670000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

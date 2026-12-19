@@ -1,0 +1,170 @@
+characters = {
+	UNR_A_zucchini_fort = {
+		name = "Zucchini"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_zucchini_fort
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_zucchini_fort }
+		}
+	}
+	UNR_A_zucchini_fav = {
+		name = "Zucchini"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_zucchini_fav
+			cost = 100
+			allowed = { original_tag = UNR }
+			visible = { has_completed_focus = UNR_Umerenno }
+			traits = { UNR_t_zucchini_fav }
+		}
+	}
+	UNR_A_maxim_industry = {
+		name = "MaximZinchuk"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_maxim_industry
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_maxim_industry }
+		}
+	}
+	UNR_A_maxim_executioner = {
+		name = "MaximZinchuk"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_maxim_executioner
+			cost = 100
+			allowed = { original_tag = UNR }
+			visible = { has_completed_focus = UNR_PutchKRVPUO }
+			traits = { UNR_t_maxim_executioner }
+		}
+	}
+	UNR_A_maxim_econ = {
+		name = "MaximZinchuk"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_maxim_econ
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_maxim_econ }
+		}
+	}
+	UNR_A_maxim_fin = {
+		name = "MaximZinchuk"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_maxim_fin
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_maxim_fin }
+		}
+	}
+	UNR_A_dankor = {
+		name = "Dankor"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_dankor
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_dankor }
+		}
+	}
+	UNR_A_gaben = {
+		name = "Gaben"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_gaben
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_gaben }
+		}
+	}
+	UNR_A_arthas = {
+		name = "Arthas"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_arthas
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_arthas }
+		}
+	}
+	UNR_A_degold = {
+		name = "deGold"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_degold
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_degold }
+		}
+	}
+	UNR_A_fireg = {
+		name = "Fire_G"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_fireg
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_fireg }
+		}
+	}
+	UNR_A_gavari = {
+		name = "Gavari"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_gavari
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_gavari }
+		}
+		advisor = { slot = air_chief idea_token = UNR_C_gavari_air allowed = { original_tag = UNR } visible = { has_completed_focus = UNR_g_leleka } cost = 100 traits = { UNR_t_gavari_air } }
+	}
+	UNR_A_ota = {
+		name = "ОТА"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_ota
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_ota }
+		}
+	}
+	UNR_A_histwar = {
+		name = "Historical_Warrior"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_histwar
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_histwar }
+		}
+	}
+	UNR_A_praman = {
+		name = "PrAmAn12"
+		portraits = { civilian = { } }
+		advisor = {
+			slot = political_advisor
+			idea_token = UNR_A_praman
+			cost = 100
+			allowed = { original_tag = UNR }
+			traits = { UNR_t_praman }
+		}
+	}
+}

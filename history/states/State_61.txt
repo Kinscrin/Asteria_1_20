@@ -1,0 +1,48 @@
+
+state={
+	id=61
+	name="STATE_61"
+	resources={
+		steel=13.000
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = FRN
+		add_core_of = HRO
+		victory_points = {
+			1961 20 
+		}
+		victory_points = {
+			2821 10 
+		}
+		victory_points = {
+			2802 7 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			dockyard = 1
+			1961 = {
+				naval_base = 3
+
+			}
+			2821 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		139 490 607 1049 1063 1094 1136 1237 1961 1980 2516 2548 2795 2802 2821 2830 2831 
+	}
+	manpower=1002000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

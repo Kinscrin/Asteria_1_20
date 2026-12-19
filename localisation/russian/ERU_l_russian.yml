@@ -1,0 +1,30 @@
+﻿l_russian:
+ 
+ # Партии
+ ERU_democratic_party:0 "Культ"
+ ERU_democratic_party_russian_long:0 "Культ"
+ ERU_democratic_party_russian:0 "Культ"
+ ERU_communism_party:0 "Культ"
+ ERU_communism_party_russian_long:0 "Культ"
+ ERU_communism_party_russian:0 "Культ"
+ ERU_neutrality_party:0 "Культ"
+ ERU_neutrality_party_russian_long:0 "Культ"
+ ERU_neutrality_party_russian:0 "Культ"
+ ERU_fascism_party:0 "Культ"
+ ERU_fascism_party_russian_long:0 "Культ"
+ ERU_fascism_party_russian:0 "Культ"
+ 
+ # Фокусы
+ ERU_porazhenie:0 "Поражение"
+ ERU_industrialization:0 "Индустриализация"
+ ERU_bolshe_fabrik:0 "Больше фабрик"
+ ERU_noviy_dvorets:0 "Новый двроец"
+ ERU_ukrast_mertvetsov:0 "Украсть мертвецов"
+ ERU_unite_the_cultists:0 "Объедениться с остатками Культа"
+ ERU_start_guns_production:0 "Начать производство винтовок"
+ ERU_poluchit_voennie_fabriki:0 "Получить военные заводы"
+ ERU_mirnaya_erudia:0 "Мирная Эрудия"
+ ERU_torgoviy_souz_s_NOK:0 "Торговый союз с СК"
+ ERU_torgoviy_souz_s_YAG:0 "Торговое соглащение с Ягоданией"
+ ERU_mirovoe_priznanie:0 "Мировое признание"
+ ERU_erudian_crisis:0 "Эрудийский кризис"

@@ -1,0 +1,888 @@
+ideas = {
+
+country = {
+
+	SEA_volunteer1 = {
+
+		allowed = {
+			always = no
+		}
+
+		allowed_civil_war = {
+			always = no
+		}
+
+		removal_cost = -1
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+
+		#picture = generic_volunteer_expedition_bonus
+		picture = generic_communist_army
+
+		rule = {
+			can_send_volunteers = yes
+		}
+		modifier = {
+			send_volunteer_size = 1
+			send_volunteers_tension = -0.85
+			send_volunteer_divisions_required = -1
+			lend_lease_tension = -0.25
+			}
+		}
+		
+	SEA_volunteer2 = {
+
+		allowed = {
+			always = no
+		}
+
+		allowed_civil_war = {
+			always = no
+		}
+
+		removal_cost = -1
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+
+		#picture = generic_volunteer_expedition_bonus
+		picture = generic_communist_army
+
+		rule = {
+			can_send_volunteers = yes
+		}
+		modifier = {
+			send_volunteer_size = 1
+			send_volunteers_tension = -0.85
+			send_volunteer_divisions_required = -1
+			send_volunteer_factor = 0.75
+			request_lease_tension = -0.80
+			lend_lease_tension = -0.85
+			}
+		}
+		
+	SEA_sbor_resursov = {
+
+		allowed = {
+			always = no
+		}
+
+		allowed_civil_war = {
+			always = yes
+		}
+
+		removal_cost = -1
+
+		picture = generic_supply_depot
+
+		modifier = {
+				equipment_capture_factor = 0.15
+				#license_purchase_cost_factor = -0.15 # Вроде надо привязывать к конкр. оборудованию 
+				license_purchase_cost = -0.15 
+				max_fuel_factor = 0.1
+			}
+		}
+	
+	SEA_refugees = {
+
+		allowed = {
+			always = no
+		}
+
+		allowed_civil_war = {
+			always = yes
+		}
+
+		removal_cost = -1
+
+		picture = hol_shell_shocked_spectator
+
+		modifier = {
+			stability_factor = -0.05
+			monthly_population = 0.35
+			weekly_manpower = 20
+			}
+		}
+	
+	SEA_limited_recognition1 = {		
+			#picture = gre_aete
+			picture = chi_incompetent_officers
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				#trade_opinion_factor = -0.35
+				stability_factor = -0.35
+				political_power_factor = -0.35
+				conscription_factor = -0.15
+			}
+			
+		}
+		
+	SEA_limited_recognition2 = {		
+			picture = chi_incompetent_officers
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				#trade_opinion_factor = -0.15
+				stability_factor = -0.25
+				political_power_factor = -0.15
+				conscription_factor = -0.05
+			}
+			
+		}
+		
+	SEA_destruction_from_pirates1 = {		
+			picture = pirati_razrusili_1
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = -0.35
+				political_power_factor = -0.1
+				industrial_capacity_factory = -0.3
+				production_factory_max_efficiency_factor = -0.2
+				production_speed_industrial_complex_factor = -0.2
+				conscription_factor = -0.25
+				research_speed_factor = -0.3
+			}
+			
+		}
+		
+	SEA_destruction_from_pirates2 = {		
+			picture = pirati_razrusili_2
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = -0.25
+				political_power_factor = -0.05
+				industrial_capacity_factory = -0.2
+				production_factory_max_efficiency_factor = -0.1
+				production_speed_industrial_complex_factor = -0.1
+				conscription_factor = -0.15
+				research_speed_factor = -0.15
+			}
+			
+		}
+		
+	SEA_destruction_from_pirates3 = {		
+			picture = pirati_razrusili_3
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.02
+				industrial_capacity_factory = -0.1
+				production_factory_max_efficiency_factor = -0.05
+				production_speed_industrial_complex_factor = -0.05
+				conscription_factor = -0.05
+				research_speed_factor = -0.02
+			}
+			
+		}
+		
+	SEA_partizani = {		
+			picture = partizan
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				conscription = 0.05
+				war_support_factor = 0.2
+				army_core_attack_factor = 0.25
+				army_core_defence_factor = 0.2
+				#experience_gain_army = 0.1
+			}
+			
+		}
+		
+	SEA_america_bur = {		
+			picture = bur
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_speed_supply_node_factor = 0.7
+				production_speed_rail_way_factor = 0.7
+				army_speed_factor = 0.05
+				stability_factor = 0.05
+			}
+			
+		}
+		
+	SEA_metro1 = {
+			picture = metro_1
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_speed_factor = 0.07
+				supply_factor = 0.1
+				attrition = -0.03
+			}
+		}
+		
+	SEA_metro2 = {
+			picture = metro_2
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_speed_factor = 0.15 
+				supply_factor = 0.15
+				attrition = -0.05
+			}
+		}
+		
+	SEA_legendary_finka_NKVD_against_pirates = {		
+			picture = finka_NKVD_vs_pirates
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				conscription = 0.1
+				war_support_factor = 0.15
+				experience_gain_army = 0.15
+			}
+			targeted_modifier = {
+				tag = PIR
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.15
+			}
+			
+		}
+		
+	SEA_anime_propoganda = {		
+			picture = Anime
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			cancel = {
+				NOT = {	has_government = communism }
+			}
+			
+			modifier = {
+				communism_drift = 0.01
+				stability_factor = 0.05
+				monthly_population = 0.35
+				weekly_manpower = 10
+				political_power_factor = 0.05
+			}
+		}
+	
+	WER_Sealand_attache = {		
+			picture = attache_Sealand
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			#allowed_to_remove = {
+			#	NOT = { country_exists = SEA }
+			#	NOT = { has_government = fascism }
+			#	has_war_with = SEA
+			#}
+			
+			cancel = {
+				OR = {
+					NOT = { country_exists = SEA }
+					has_government = fascism       # Мб сделать динамическим
+					has_war_with = SEA
+				}
+			}
+			
+			on_add = {
+				add_political_power = 15
+			}
+			
+			on_remove = {
+				add_political_power = -15
+			}
+			
+			modifier = {
+			    army_org_factor = 0.02
+				planning_speed = 0.05
+				conscription = 0.005
+			}
+		}
+		
+	SEA_NKVD_1 = {
+
+		allowed_civil_war = {
+			always = no
+		}
+
+		#removal_cost = -1
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+
+		picture = nkvd
+
+		modifier = {
+				decryption_factor = 0.15
+				encryption_factor = 0.25
+				foreign_subversive_activites = -0.25
+				subversive_activites_upkeep = -0.05
+				intel_network_gain = 0.2
+			}
+		}
+		
+	SEA_NKVD_2 = {
+
+		allowed_civil_war = {
+			always = no
+		}
+
+		#removal_cost = -1
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+
+		picture = nkvd_2
+
+		modifier = {
+				agency_upgrade_time = -0.1
+				operative_slot = 1
+				enemy_operative_recruitment_chance = 0.1
+				occupied_operative_recruitment_chance = 0.12
+				operative_death_on_capture_chance = 0.1
+				decryption_factor = 0.15
+				encryption_factor = 0.25
+				foreign_subversive_activites = -0.30
+				subversive_activites_upkeep = -0.05
+				intel_network_gain = 0.25
+			}
+		}
+	
+	SEA_NechegoTerat = {
+	
+		allowed_civil_war = {
+			always = yes
+		}
+
+		#removal_cost = -1
+
+		picture = FRA_scw_intervention_republicans_focus
+
+		modifier = {
+				war_support_factor = 0.055
+				defensive_war_stability_factor = 0.035
+				weekly_casualties_war_support = 0.005
+				weekly_convoys_war_support = 0.005
+				weekly_bombing_war_support = 0.005
+				army_morale_factor = 0.05
+			}
+	}
+	
+	SEA_rednavy_idea = {
+	
+		allowed = {
+			original_tag = SEA
+		}
+			
+		allowed_civil_war = { always = yes }
+		
+		removal_cost = -1
+		
+		picture = Red_Navy
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+			
+		modifier = {
+			critical_receive_chance = 0.20
+			navy_anti_air_attack = 15
+			naval_coordination = 0.25
+			industrial_capacity_dockyard = 0.25
+		}
+	}
+		
+	SEA_yroki_idea = {
+	
+		allowed = {
+			original_tag = SEA
+		}
+				
+		allowed_civil_war = { always = yes }
+			
+		removal_cost = -1
+			
+		picture = fra_acf
+		
+		modifier = {
+			convoy_raiding_efficiency_factor = 0.25
+		}     
+	}
+	
+	SEA_new_red_navy_idea = {
+	
+		allowed = {
+			original_tag = SEA
+		}
+				
+		allowed_civil_war = { always = yes }
+			
+		removal_cost = -1
+		
+		picture = Red_Navy
+		
+		cancel = {
+			NOT = {	has_government = communism }
+		}
+			
+		modifier = {		
+			navy_anti_air_attack = 0.25
+			naval_coordination = 0.30
+			industrial_capacity_dockyard = 0.30
+			naval_defense_factor = 0.5
+			naval_morale = 15
+		}
+	}
+	
+	
+	KUS_Kurskie_polya = {		
+			picture = citizen_militia_1 # POL_looming_peasants_strike
+			
+			allowed_civil_war = {
+				always = no
+			} 
+			
+			cancel = {
+				NOT = { controls_state = 171 }
+			}
+			
+			#on_remove = {
+			#	clear_country_flag = kontroliryet_kursk_polya
+			#}
+			
+			modifier = {
+				stability_factor = 0.01
+				#production_factory_max_efficiency_factor = 0.05
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_buildings_factor = 0.05
+				monthly_population = 0.02
+			}
+			
+		}
+		
+	KUS_NeregylarnayaArmia = {
+	
+		allowed_civil_war = {
+			always = yes
+		}
+
+		#removal_cost = -1
+
+		picture = ETH_the_common_soldier
+
+		modifier = {
+				war_support_factor = 0.05
+				army_morale_factor = -0.10
+				army_org_factor = -0.15
+				planning_speed = -0.15
+				army_speed_factor = 0.05 
+				supply_factor = 0.05
+				conscription = 0.10
+				equipment_capture_factor = 0.10
+			}
+	}
+	
+	KUS_SealandskieDobrovolchi = {
+	
+		allowed_civil_war = {
+			always = no
+		}
+
+		#removal_cost = -1
+
+		picture = eng_imperial_conscription
+
+		modifier = {
+				army_morale_factor = 0.01
+				conscription = 0.05
+				army_org_factor = 0.05
+				weekly_manpower = 50
+			}
+	}
+	
+	KUS_Kontrrazvedka_1 = {
+
+		allowed_civil_war = {
+			always = yes
+		}
+
+		#removal_cost = -1
+
+		picture = generic_spy_coup
+
+		modifier = {
+				decryption_factor = 0.20
+				encryption_factor = 0.10
+				foreign_subversive_activites = -0.20
+				subversive_activites_upkeep = -0.10
+			}
+	}
+	
+	KUS_economucheskie_svazi_s_SK = {
+			picture = generic_foreign_capital
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				OR = {
+					NOT = { country_exists = NOK }
+					has_government = fascism       # Мб сделать динамическим
+					has_war_with = NOK
+				}
+			}
+			
+			on_add = {
+				add_political_power = 5
+			}
+			
+			on_remove = {
+				add_political_power = -5
+			}
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_speed_buildings_factor = 0.10
+				production_factory_max_efficiency_factor = 0.02
+			}
+			targeted_modifier = {
+				tag = NOK
+				trade_cost_for_target_factor = -0.4
+				extra_trade_to_target_factor = 0.2
+			}
+		}
+	
+	
+	KUS_integrachia_v_SK = {
+			picture = sovetniki_SK
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				OR = {
+					NOT = { country_exists = NOK }
+					has_government = fascism       # Мб сделать динамическим
+					has_war_with = NOK
+				}
+			}
+			
+			on_add = {
+				add_political_power = 5
+			}
+			
+			on_remove = {
+				add_political_power = -5
+			}
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_speed_buildings_factor = 0.15
+				production_factory_max_efficiency_factor = 0.05
+			}
+			targeted_modifier = {
+				tag = NOK
+				trade_cost_for_target_factor = -0.55
+				extra_trade_to_target_factor = 0.45
+			}
+		}
+		
+	KUS_StabAPK = {
+
+		allowed_civil_war = {
+			has_government = fascism
+		}
+		
+		cancel = {
+			NOT = { has_government = fascism }
+		}
+
+		#removal_cost = -1
+
+		picture = can_send_in_the_zombies
+
+		modifier = {
+			conscription_factor = 0.05
+			political_power_factor = 0.01
+			command_power_gain = 0.01
+			war_support_factor = 0.01
+			mobilization_speed = 0.05
+			
+		}
+		
+		targeted_modifier = {
+			tag = PIR
+			attack_bonus_against = 0.10
+			defense_bonus_against = 0.05
+		}
+	}
+		
+	Kominform_economic = {		
+			picture = Kominform_SEV
+			allowed_civil_war = {
+				always = no
+			}
+			modifier = {
+				production_factory_max_efficiency_factor = 0.02
+			}
+		}
+	
+	Kominform_nabludatel = {		
+			picture = SOV_system_decentralization
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_nabludatel }
+				has_government = fascism
+			}
+			
+			on_add = {
+				add_political_power = 5
+				set_country_flag = kominform_flag_nabludatel
+			}
+			
+			on_remove = {
+				add_political_power = -5
+				clr_country_flag = kominform_flag_nabludatel
+			}
+			
+			modifier = {
+				
+			}
+		}
+		
+	Kominform_partner = {		
+			picture = SOV_system_decentralization
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_partner }
+				has_government = fascism
+				OR = {
+					is_puppet_of = ERU        
+					is_puppet_of = PIR 
+					is_puppet_of = USR 
+				}
+			}
+			
+			on_add = {
+				add_political_power = 5
+				set_country_flag = kominform_flag_partner
+			}
+			
+			on_remove = {
+				add_political_power = -5
+				clr_country_flag = kominform_flag_partner
+			}
+			
+			modifier = {
+				
+			}
+		}
+		
+	Kominform_ychasnic = {
+			picture = SOV_system_decentralization
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+				OR = {
+					has_government = fascism
+					has_government = neutrality
+					has_government = democratic
+				}
+				OR = {
+					is_puppet_of = ERU        
+					is_puppet_of = PIR 
+					is_puppet_of = USR 
+				}
+			}
+			
+			on_add = {
+				add_political_power = 5
+				set_country_flag = kominform_flag_ychasnic
+			}
+			
+			on_remove = {
+				add_political_power = -5
+				clr_country_flag = kominform_flag_ychasnic
+			}
+			
+			modifier = {
+				hidden_modifier = {
+					send_volunteer_size = 1
+					send_volunteers_tension = -0.85
+					send_volunteer_divisions_required = -1
+					lend_lease_tension = -0.25
+				}
+			}
+		}
+		
+	Kominform_dobrovolchi = {		
+			#picture = SOV_war_heroes
+			picture = spr_international_brigades
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+			}
+			
+			modifier = {
+				army_morale_factor = 0.01
+				weekly_manpower = 125
+			}
+		}
+		
+	Kominform_agrarnie_specialisti = {		
+			picture = gre_agricultural_communes
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+			}
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.10
+				production_speed_infrastructure_factor = 0.05
+				monthly_population = 0.02
+			}
+		}
+		
+	Kominform_infrastryctyrnie_specialisti = {		
+			picture = SOV_soviet_railways
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+			}
+			
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_speed_supply_node_factor = 0.05
+				production_speed_rail_way_factor = 0.05
+				production_speed_infrastructure_factor = 0.05
+			}
+		}
+		
+	Kominform_voenie_specialisti = {
+			picture = saf_soviet_advisers
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+			}
+			
+			modifier = {
+				army_org_factor = 0.05
+				planning_speed = 0.15
+			}
+		}
+		
+	Kominform_naychnie_specialisti = {	
+			picture = jap_supremacy_of_technology
+			
+			allowed_civil_war = {
+				always = no
+			}
+			
+			cancel = {
+				NOT = {	has_country_flag = kominform_flag_ychasnic }
+			}
+			
+			modifier = {
+				research_speed_factor = 0.15
+			}
+		}
+	
+			
+	}
+	
+	hidden_ideas = {
+	
+		SEA_Sealand_platdorma = {
+		
+			picture = citizen_militia_1
+			
+			allowed_civil_war = {
+				always = yes
+			} 
+			
+			cancel = {
+				
+			}
+			
+			modifier = {
+				industry_air_damage_factor = -0.5
+				resistance_target_on_our_occupied_states = 0.35
+				resistance_growth_on_our_occupied_states = 0.45
+			}
+			
+		}
+		
+		SEA_kostil_chtobi_vse_rabotalo = {
+		
+			picture = citizen_militia_1
+			
+			allowed_civil_war = {
+				always = no
+			} 
+			
+			cancel = {
+				KUS = { has_country_flag = vostanie_nachavos }
+			}
+			
+			on_remove = {
+				SEA = {
+					if = {
+						limit = { NOT = { has_completed_focus = SEA_PodavlenieSeparatisma } }
+						complete_national_focus = SEA_PodavlenieSeparatisma
+					} 
+					#if = {
+					#	limit = { has_country_flag = vostanie_nachavos } }
+					#	set_country_flag = set_country_flag = ne_vipolnen_focus
+					#} 
+				}
+			}
+		}
+	}
+}

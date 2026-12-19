@@ -1,0 +1,891 @@
+focus_tree = {
+	id = 1444
+	continuous_focus_position = { x = -40 y = 1050 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = NOK
+		}
+	}
+	#Пойти на уступки
+	focus = {
+		id = NOK_poytinaustupki
+		icon = GFX_goal_generic_neutrality_focus
+		x = 45
+		y = 0
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = -0.05
+		}
+	}
+
+	#Демократизация
+	focus = {
+		id = NOK_demokratizaciya
+		icon = GFX_goal_generic_major_alliance
+		x = 45
+		y = 1
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_poytinaustupki  }
+		completion_reward = {
+			add_stability = 0.075
+			add_political_power = 100
+		}
+	}
+
+	#Север
+	focus = {
+		id = NOK_sever
+		icon = GFX_NOK_sever
+		x = 48
+		y = 2
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_demokratizaciya  }
+		completion_reward = {
+			country_event = {
+				id = NOK.2
+			}
+		}
+	}
+
+	#Запад
+	focus = {
+		id = NOK_zapad
+		icon = GFX_NOK_zapad
+		x = 42
+		y = 2
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_demokratizaciya  }
+		completion_reward = {
+			country_event = {
+				id = NOK.4
+			}
+		}
+	}
+
+	#Центр
+	focus = {
+		id = NOK_centr
+		icon = GFX_NOK_centr
+		x = 45
+		y = 2
+		cost = 6
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_demokratizaciya  }
+		completion_reward = {
+			country_event = {
+				id = NOK.3
+			}
+		}
+	}
+
+	#Инвестиции в будущее
+	focus = {
+		id = NOK_investiciivbudushchee
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 45
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_centr  }
+		completion_reward = {
+			116 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+			134 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
+			}
+			add_timed_idea = {
+				idea = NOK_investiciivbudushchee_idea
+				days = 250
+			}
+		}
+	}
+
+	#Успокоить буйных
+	focus = {
+		id = NOK_uspokoitbuynyh
+		icon = GFX_NOK_uspokoitbuynyh
+		x = 48
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = NOK_sever  }
+		completion_reward = {
+			add_political_power = -100
+			add_stability = -0.075
+			army_experience = 10
+		}
+	}
+
+	#Вовлечь магов
+	focus = {
+		id = NOK_vovlechmagov
+		icon = GFX_NOK_vovlechmagov
+		x = 42
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = NOK_zapad  }
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+			add_political_power = 50
+		}
+	}
+
+	#Увеличенные налоги для городов
+	focus = {
+		id = NOK_uvelichennyenalogidlyagorodov
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		x = 45
+		y = 5
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = NOK_vovlechmagov  } prerequisite = { focus = NOK_investiciivbudushchee  } prerequisite = { focus = NOK_uspokoitbuynyh  }
+		completion_reward = {
+			country_event = { id = NOK.5 hours = 4}
+		}
+	}
+
+	#Отказаться от этой затеи
+	focus = {
+		id = NOK_otkazatsyaotetoyzatei
+		icon = GFX_focus_generic_monarchy_1
+		available = {
+			has_country_flag = NOK_OTMENA
+		}
+		x = 45
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_uvelichennyenalogidlyagorodov  }
+		completion_reward = {
+			add_stability = 0.1
+		}
+	}
+	
+	
+	##################################################### NOK_CW focus tree
+	
+	#Бунташное время
+	focus = {
+		id = NOK_buntashnoevremya
+		icon = GFX_NOK_buntashnoevremya
+		x = 45
+		y = 9
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+
+		completion_reward = {
+			army_experience = 50
+			air_experience = 75
+			navy_experience = 75
+			add_war_support = 0.1
+		}
+		available = {
+			has_completed_focus = NOK_otkazatsyaotetoyzatei
+		}
+	}
+
+	#Набраться терпения
+	focus = {
+		id = NOK_nabratsyaterpeniya
+		icon = GFX_NOK_nabratsyaterpeniya
+		x = 45
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_buntashnoevremya  }
+		completion_reward = {
+			country_event = {
+				id = NOK.7
+				hours = 6
+			}
+		}
+	}
+
+	#Дело внутри государства
+	focus = {
+		id = NOK_delovnutrigosudarstva
+		icon = GFX_goal_unknown
+		x = 40
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_nabratsyaterpeniya  }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+	#Казачество
+	focus = {
+		id = NOK_kazachestvo
+		icon = GFX_NOK_kazachestvo
+		x = 39
+		y = 12
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = NOK_delovnutrigosudarstva  }
+		completion_reward = {
+			country_event = {
+				id = NOK.8
+			}
+			add_war_support = 0.05
+		}
+	}
+
+	#Проклятый старый форт
+	focus = {
+		id = NOK_proklyatyystaryyfort
+		icon = GFX_NOK_proklyatyystaryyfort
+		x = 41
+		y = 12
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = NOK_delovnutrigosudarstva  }
+		completion_reward = {
+			country_event = {
+				id = NOK.9
+			}
+			add_war_support = 0.05
+		}
+	}
+
+	#Строберрийский инцидент
+	focus = {
+		id = NOK_stroberriyskiyincident
+		icon = GFX_NOK_stroberriyskiyincident
+		x = 40
+		y = 13
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_proklyatyystaryyfort  } prerequisite = { focus = NOK_kazachestvo  }
+		completion_reward = {
+			country_event = {
+				id = NOK.10
+			}
+		}
+	}
+	#Усилить контрразведку
+	focus = {
+		id = NOK_usilitkontrrazvedku
+		icon = GFX_NOK_usilitkontrrazvedku
+		x = 40
+		y = 14
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NOK_stroberriyskiyincident }
+		completion_reward = {
+			IF = {
+				limit = { has_intelligence_agency = no }
+				create_intelligence_agency = {
+					name = "Королевские Разведчики"
+					icon = GFX_intelligence_agency_logo_agency
+				}
+				add_ideas = NOK_severniye_razvedchiki_1
+			}
+			ELSE = {
+				add_ideas = NOK_severniye_razvedchiki_2
+			}
+		}
+	}
+
+	#Огромная промышленность
+	focus = {
+		id = NOK_ogromnayapromyshlennost
+		icon = GFX_focus_generic_industry_3
+		x = 45
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = NOK_nabratsyaterpeniya  }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+			add_ideas = NOK_ogromnya_promka
+		}
+	}
+
+	#Закрытие Цума
+	focus = {
+		id = NOK_zakrytiecuma
+		icon = GFX_NOK_zakrytiecuma
+		x = 43
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_ogromnayapromyshlennost  }
+		completion_reward = {
+			add_stability = -0.05
+			if = {
+				limit = {
+					NOT = { has_idea = limited_exports }
+				}
+				add_ideas = limited_exports
+			}
+			else = {
+				add_ideas = closed_economy
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_2 }
+				swap_ideas = {
+					add_idea = NOK_korypchia_3
+					remove_idea = NOK_korypchia_2
+				}
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_1 }
+				swap_ideas = {
+					add_idea = NOK_korypchia_2
+					remove_idea = NOK_korypchia_1
+				}
+			}
+		}
+	}
+
+	#Обеспечить солдат
+	focus = {
+		id = NOK_obespechitsoldat
+		icon = GFX_NOK_obespechitsoldat
+		x = 46
+		y = 14
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NOK_ogromnayapromyshlennost  }
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 5000
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 1000
+			}
+		}
+	}
+
+	#Военное время
+	focus = {
+		id = NOK_voennoevremya
+		icon = GFX_NOK_voennoevremya
+		x = 45
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_ogromnayapromyshlennost }
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = war_economy
+				}
+				add_political_power = 150
+			}
+			else = {
+				add_ideas = war_economy
+			}
+
+			if = {
+				limit = {
+					has_idea = extensive_conscription
+				}
+				add_political_power = 150
+			}
+			if = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				add_ideas = volunteer_only
+			}
+			if = {
+				limit = {
+					has_idea = volunteer_only
+				}
+				add_ideas = limited_conscription
+			}
+			if = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				add_ideas = extensive_conscription
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+
+	#Дела за рубежом
+	focus = {
+		id = NOK_delazarubezhom
+		icon = GFX_goal_unknown
+		x = 50
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = NOK_nabratsyaterpeniya  }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	#Длинный день стола переговоров
+	focus = {
+		id = NOK_dlinnyydenstolaperegovorov
+		icon = GFX_NOK_dlinnyydenstolaperegovorov
+		x = 50
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = NOK_delazarubezhom  }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+	#3 короля старого мира
+	focus = {
+		id = NOK_3korolyastarogomira
+		icon = GFX_NOK_3korolyastarogomira
+		x = 49
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_dlinnyydenstolaperegovorov  }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+
+	#Южный ветер демократии
+	focus = {
+		id = NOK_yuzhnyyveterdemokratii
+		icon = GFX_NOK_yuzhnyyveterdemokratii
+		x = 51
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_dlinnyydenstolaperegovorov  }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+
+	#Убедить страны
+	focus = {
+		id = NOK_ubeditstrany
+		icon = GFX_NOK_ubeditstrany
+		x = 50
+		y = 14
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_3korolyastarogomira  } prerequisite = { focus = NOK_yuzhnyyveterdemokratii  }
+		completion_reward = {
+			country_event = {
+				id = NOK.11
+			}
+		}
+	}
+
+	#Сумашедший церковник
+	focus = {
+		id = NOK_sumashedshiycerkovnik
+		icon = GFX_NOK_sumashedshiycerkovnik
+		x = 53
+		y = 13
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_dlinnyydenstolaperegovorov  }
+		completion_reward = {
+			country_event = {
+				id = NOK.12
+			}
+		}
+	}
+
+	#Сделка с дьяволом
+	focus = {
+		id = NOK_sdelkasdyavolom
+		icon = GFX_NOK_sdelkasdyavolom
+		x = 53
+		y = 14
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_sumashedshiycerkovnik  }
+		completion_reward = {
+			add_stability = -0.05
+		}
+	}
+
+	#Обсудить условия
+	focus = {
+		id = NOK_obsuditusloviya
+		icon = GFX_goal_unknown
+		x = 50
+		y = 15
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = NOK_ubeditstrany }
+		prerequisite = { focus = NOK_sdelkasdyavolom }
+		completion_reward = {
+			country_event = {
+				id = NOK.13
+				days = 7
+			}
+		}
+	}
+
+	#Развернуть резервы
+	focus = {
+		id = NOK_razvernutrezervy
+		icon = GFX_NOK_razvernutrezervy
+		x = 45
+		y = 16
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NOK_koneckorrupcii }
+		prerequisite = { focus = NOK_usilitkontrrazvedku }
+		prerequisite = { focus = NOK_obsuditusloviya  }
+		
+		completion_reward = {
+			division_template = {
+				name = "Лоялисты"
+				division_names_group = ENG_INF_01
+				
+				regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Loyalists\" division_template = \"Лоялисты\" start_experience_factor = 0.3" owner = ROOT count = 5 allow_spawning_on_enemy_provs = yes
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 500
+			}
+		}
+	}
+
+	#Подготовить аэродромы
+	focus = {
+		id = NOK_podgotovitaerodromy
+		icon = GFX_goal_unknown
+		x = 46
+		y = 17
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_razvernutrezervy  }
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_dlc = "By Blood Alone"
+					}
+				}
+				add_equipment_to_stockpile = {
+					type = fighter_equipment_1
+					amount = 500
+				}
+			}
+			else = {
+				add_equipment_to_stockpile = {
+					type = small_plane_airframe_0
+					amount = 500
+				}
+			}
+			125 = {
+				add_building_construction = {
+					type = air_base
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	#Склады танков
+	focus = {
+		id = NOK_skladytankov
+		icon = GFX_goal_unknown
+		x = 44
+		y = 17
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = NOK_razvernutrezervy  }
+		completion_reward = {
+			add_political_power = -50
+			add_equipment_to_stockpile = {
+				type = medium_tank_chassis
+				amount = 500
+			}
+		}
+	}
+
+	#Новые войска
+	focus = {
+		id = NOK_novyevoyska
+		icon = GFX_NOK_novyevoyska
+		x = 45
+		y = 18
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = NOK_razvernutrezervy  }
+		
+		completion_reward = {
+			division_template = {
+				name = "Базированные"
+				division_names_group = ENG_INF_01
+				
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					artillery_brigade = { x = 2 y = 3 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }
+				}
+			}
+	
+			random_owned_controlled_state = {
+				create_unit = {
+					division = "name = \"Новички\" division_template = \"Базированные\" start_experience_factor = 0.3" owner = ROOT count = 3 allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+
+	#Подъем экономики
+	focus = {
+		id = NOK_podemekonomiki
+		icon = GFX_goal_unknown
+		x = 47
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = NOK_ogromnayapromyshlennost }
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_2 }
+				swap_ideas = {
+					add_idea = NOK_korypchia_3
+					remove_idea = NOK_korypchia_2
+				}
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_1 }
+				swap_ideas = {
+					add_idea = NOK_korypchia_2
+					remove_idea = NOK_korypchia_1
+				}
+			}
+		}
+	}
+
+	#Конец коррупции
+	focus = {
+		id = NOK_koneckorrupcii
+		icon = GFX_goal_unknown
+		x = 45
+		y = 13
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_USA_CONGRESS
+		}
+		prerequisite = { focus = NOK_podemekonomiki } prerequisite = { focus = NOK_zakrytiecuma } prerequisite = { focus = NOK_voennoevremya }
+		completion_reward = {
+			if = {
+				limit = { has_idea = NOK_korypchia_3 }
+				remove_ideas = NOK_korypchia_3
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_2 }
+				remove_ideas = NOK_korypchia_2
+			}
+			if = {
+				limit = { has_idea = NOK_korypchia_1 }
+				remove_ideas = NOK_korypchia_1
+			}
+		}
+	}
+	
+	focus = {
+		id = NOK_Res1
+		icon = GFX_YAG_postavitsolnechnyepaneli-676778
+		x = 46
+		y = 15
+		cost = 20
+		search_filters = { FOCUS_FILTER_RESEARCH }
+		prerequisite = { focus = NOK_obespechitsoldat }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+	# >>>TK-NOK-BEGIN
+	focus = {
+		id = TK_NOK_rv_bridge
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 5.00
+		x = 56
+		y = 0
+		available = { has_country_flag = TK_reidzio_hired }
+		completion_reward = {
+			capital_scope = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = TK_NOK_rv_parliament
+		icon = GFX_goal_generic_political_pressure
+		cost = 5.00
+		x = 56
+		y = 1
+		prerequisite = { focus = TK_NOK_rv_bridge }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	# <<<TK-NOK-END
+}

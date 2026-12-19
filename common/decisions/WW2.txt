@@ -1,0 +1,389 @@
+Des_WW2 = {
+	Des_WW2_1 = { # Затягивание конфликта
+		icon = generic_protection
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				days > 362
+			}
+		}
+		activation = {
+			OR = {
+				original_tag = YAG
+				original_tag = WER
+				original_tag = UKA
+				original_tag = ITL
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			OR = {
+				original_tag = YAG
+				original_tag = WER
+				original_tag = UKA
+				original_tag = ITL
+			}
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		days_mission_timeout = 361
+		selectable_mission = yes
+		is_good = yes
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 51
+			}
+		}
+		ai_will_do = { factor = 200 }
+		timeout_effect = {
+			KOT = {
+				white_peace = {
+					tag = USS
+					message = white_peace_KOT_USS_tt
+				}
+				white_peace = {
+					tag = WER
+					message = white_peace_KOT_USS_tt
+				}
+				white_peace = {
+					tag = ITL
+					message = white_peace_KOT_USS_tt
+				}
+			}
+			ITL = {
+				transfer_state = 158
+				transfer_state = 159
+			}
+			set_global_flag = RequestVolfbyrgEnd
+		}
+	}
+	Des_WW2_Volf_Capture = { # Вольфбург захвачен
+		icon = generic_protection
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				days > 180
+			}
+			51 = { is_fully_controlled_by = KOT }
+		}
+		activation = {
+			original_tag = KOT
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			original_tag = KOT
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		days_mission_timeout = 360
+		selectable_mission = yes
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 51
+			}
+		}
+		ai_will_do = { factor = 200 }
+		complete_effect = {
+			set_global_flag = RequestVolfbyrgEnd
+			KOT = {
+				country_event = KOT.2
+			}
+		}
+	}
+	Des_WW2_Volf_Protected = { # Вольфбург Контратака 1
+		icon = generic_protection
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				days > 30
+			}
+			217 = { is_fully_controlled_by = USS }
+		}
+		activation = {
+			original_tag = USS
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			original_tag = USS
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		days_mission_timeout = 360
+		selectable_mission = yes
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 217
+			}
+		}
+		ai_will_do = { factor = 200 }
+		complete_effect = {
+			USS = {
+				country_event = KOT.4
+			}
+			set_global_flag = RequestVolfbyrgEnd
+		}
+	}
+	
+	RopagandaVSKototcit = { # Пропаганда против Котоцистов
+		icon = eng_propaganda_campaigns
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				days > 30
+			}
+		}
+		activation = {
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			original_tag = USS
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		cost = 50
+		days_remove = 60
+		selectable_mission = yes
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 217
+			}
+		}
+		ai_will_do = { factor = 200 }
+		targeted_modifier = {
+			tag = KOT
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.15
+		}
+		modifier = {
+			political_power_gain = -0.3
+		}
+	}
+	RopagandaVSYagodania = { # 
+		icon = eng_propaganda_campaigns
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				days > 30
+			}
+		}
+		activation = {
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			original_tag = USS
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		cost = 50
+		days_remove = 60
+		selectable_mission = yes
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 39
+			}
+		}
+		ai_will_do = { factor = 200 }
+		targeted_modifier = {
+			tag = YAG
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.35
+		}
+		modifier = {
+			political_power_gain = -0.3
+		}
+	}
+	SendGunsAndMens = { # 
+		icon = generic_protection
+		available = {
+			
+		}
+		activation = {
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			country_exists = ITL
+			original_tag = USS
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		cost = 25
+		selectable_mission = yes
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 217
+			}
+		}
+		ai_will_do = { factor = 200 }
+		complete_effect = {
+		
+		}
+		cancel_effect = {
+		
+		}
+	}
+	USS_InterventionInYAG2 = { # Ультиматуум Ягодам
+		icon = generic_prepare_civil_war
+		available = {
+			has_war_with = yag
+			political_power_daily > 0.1
+			196 = { is_fully_controlled_by = USS }
+			198 = { is_fully_controlled_by = USS }
+			country_exists = YAG
+		}
+		visible = {
+			country_exists = YAG
+			original_tag = USS
+			has_war_with = YAG
+			has_global_flag = RequestVolfbyrg
+			#NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		ai_will_do = { factor = 400 }
+		fire_only_once = yes
+		days_remove = 10
+		cost = 50
+		modifier = {
+			political_power_gain = -0.1
+		}
+		remove_effect = {
+			YAG = {
+				country_event = USS.11
+			}
+		}
+	}
+	USS_UKA_Peace = { # США - Украина мир
+		icon = generic_protection
+		available = {
+			has_global_flag = {
+				flag = RequestVolfbyrg
+				#days > 362
+			}
+			NOT = { has_global_flag = yag_raspad_fired }
+		}
+		activation = {
+			original_tag = UKA
+			has_global_flag = RequestVolfbyrg
+			has_global_flag = yag_raspad_fired
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			original_tag = UKA
+			has_war_with = USS
+			has_global_flag = RequestVolfbyrg
+			has_global_flag = yag_raspad_fired
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		days_mission_timeout = 10
+		selectable_mission = no
+		is_good = yes
+		fire_only_once = yes
+		ai_will_do = { factor = 200 }
+		timeout_effect = {
+			YAG = {
+				end_puppet = UKA
+			}
+			UKA = {
+				white_peace = {
+					tag = USS
+					#message = white_peace_KOT_USS_tt
+				}
+				white_peace = {
+					tag = WER
+					#message = white_peace_KOT_USS_tt
+				}
+				white_peace = {
+					tag = ITL
+					#message = white_peace_KOT_USS_tt
+				}
+			}
+		}
+	}
+	ITL_Riot = { # Затягивание конфликта
+		icon = generic_nationalism
+		available = {
+			KOT = { has_war = no }
+			country_exists = ITL
+		}
+		activation = {
+			OR = {
+				original_tag = YAG
+				original_tag = WER
+				original_tag = UKA
+				original_tag = ITL
+				original_tag = USS
+				original_tag = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		visible = {
+			OR = {
+				original_tag = YAG
+				original_tag = WER
+				original_tag = UKA
+				original_tag = ITL
+			}
+			OR = {
+				has_war_with = USS
+				has_war_with = KOT
+			}
+			has_global_flag = RequestVolfbyrg
+			NOT = { has_global_flag = RequestVolfbyrgEnd }
+		}
+		days_mission_timeout = 70
+		selectable_mission = no
+		is_good = no
+		fire_only_once = yes
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 160
+			}
+		}
+		ai_will_do = { factor = 200 }
+		timeout_effect = {
+			KOT = {
+				country_event = { id = WW2.2 days = 10 }
+			}
+		}
+	}
+}

@@ -1,0 +1,16 @@
+NOK_tk_imperians_category = {
+	TK_NOK_destroy_imperians = {
+		icon = generic_police_action
+		allowed = { original_tag = NOK }
+		visible = { has_country_flag = TK_imperians_near_capital }
+		available = { has_country_flag = TK_imperians_near_capital }
+		cost = 50
+		fire_only_once = yes
+		complete_effect = {
+			capital_scope = { damage_building = { type = infrastructure damage = 3 } }
+			add_war_support = 0.10
+			clr_country_flag = TK_imperians_near_capital
+		}
+		ai_will_do = { factor = 1 }
+	}
+}

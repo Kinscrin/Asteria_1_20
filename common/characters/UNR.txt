@@ -1,0 +1,117 @@
+characters={
+	
+	UNR_Letaso={
+		name="Letaso"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=centrism
+			expire="1965.1.1.1"
+			id=1
+			desc = ""
+			traits = {  }	
+		}
+	}
+	UNR_Fire_G={
+		name="Fire_G"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=centrism
+			expire="1965.1.1.1"
+			id=1
+			desc = ""
+			traits = {  }	
+		}
+		# >>>FIREG-MIL
+		corps_commander = { traits = { } skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+		advisor = { slot = high_command idea_token = UNR_C_fireg_hc allowed = { original_tag = UNR } cost = 100 traits = { UNR_t_fireg_hc } }
+		# <<<FIREG-MIL
+	}
+	UNR_Stul={
+		name="Stul"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=centrism
+			expire="1965.1.1.1"
+			id=1
+			desc = ""
+			traits = {  }	
+		}
+	}
+	UNR_MaximZinchuk={
+		name="MaximZinchuk"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=centrism
+			expire="1965.1.1.1"
+			id=1
+			desc = ""
+			traits = {  }	
+		}
+		# >>>FIREG-MIL
+		corps_commander = { traits = { } skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 2 logistics_skill = 3 legacy_id = -1 }
+		advisor = { slot = high_command idea_token = UNR_C_maxim_hc allowed = { original_tag = UNR } cost = 100 traits = { UNR_t_maxim_hc } }
+		# <<<FIREG-MIL
+	}
+	UNR_Senko={
+		name="Senko"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology 
+			expire="1965.1.1.1"
+			id=2
+			desc = ""
+			traits = {  }	
+		}
+		# >>>FIREG-MIL
+		field_marshal = { traits = { } skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 2 legacy_id = -1 }
+		advisor = { slot = army_chief idea_token = UNR_C_senko_chief allowed = { original_tag = UNR } cost = 100 traits = { UNR_t_senko_chief } }
+		# <<<FIREG-MIL
+	}
+	UNR_Zucchini={
+		name="Zucchini"
+		portraits={
+			civilian={
+#				large=
+#				small=
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology 
+			expire="1965.1.1.1"
+			id=3
+			desc = ""
+			traits = {  }	
+		}
+		# >>>FIREG-MIL
+		corps_commander = { traits = { } skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 3 logistics_skill = 2 legacy_id = -1 }
+		navy_leader = { traits = { } skill = 3 attack_skill = 2 defense_skill = 3 maneuvering_skill = 3 coordination_skill = 2 legacy_id = -1 }
+		advisor = { slot = high_command idea_token = UNR_C_zucchini_hc allowed = { original_tag = UNR } cost = 100 traits = { UNR_t_zucchini_hc } }
+		advisor = { slot = navy_chief idea_token = UNR_C_zucchini_navy allowed = { original_tag = UNR } cost = 100 traits = { UNR_t_zucchini_navy } }
+		# <<<FIREG-MIL
+	}
+}

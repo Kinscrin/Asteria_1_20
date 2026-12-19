@@ -1,0 +1,30 @@
+spriteTypes = {
+	SpriteType = {
+		name = "1_EdGSxetO-839735"
+		texturefile = "gfx/interface/events/1-event/1_EdGSxetO-839735.dds"
+	}
+	SpriteType = {
+		name = "1_OFwevByD-839740"
+		texturefile = "gfx/interface/events/1-event/1_OFwevByD-839740.dds"
+	}
+	SpriteType = {
+		name = "1_dolqLQvC-839713"
+		texturefile = "gfx/interface/events/1-event/1_dolqLQvC-839713.dds"
+	}
+	SpriteType = {
+		name = "1_fDBiyYVd-839730"
+		texturefile = "gfx/interface/events/1-event/1_fDBiyYVd-839730.dds"
+	}
+	SpriteType = {
+		name = "1_jfAPxTvI-839722"
+		texturefile = "gfx/interface/events/1-event/1_jfAPxTvI-839722.dds"
+	}
+	SpriteType = {
+		name = "1_vsdjWutq-839720"
+		texturefile = "gfx/interface/events/1-event/1_vsdjWutq-839720.dds"
+	}
+	SpriteType = {
+		name = "GFX_yag_ev_hanged"
+		texturefile = "gfx/interface/events/yag_ev_hanged.tga"
+	}
+}

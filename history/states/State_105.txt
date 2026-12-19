@@ -1,0 +1,45 @@
+
+state={
+	id=105
+	name="STATE_105"
+	resources={
+		chromium=40.000
+	}
+	history={
+		owner = WER
+		add_core_of = WER
+		add_core_of = KUS
+		#add_claim_by = SEA # Это должно быть по фокусам
+		#victory_points = {
+		#	
+		#}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			#dockyard = 1
+			1825 = {
+				naval_base = 1
+
+			}
+			1358 = {
+				naval_base = 1
+
+			}
+			1348 = {
+				naval_base = 1
+
+			}
+		}
+
+	}
+
+	provinces={
+		233 639 658 758 774 1001 1169 1306 1312 1348 1358 1780 1825 2357 2405 2596 2969 2981 2986 2989 2995 3009 
+	}
+	manpower=465588
+	buildings_max_level_factor=1.000
+	state_category=rural 
+	local_supplies=0.000
+}
+
+

@@ -1,0 +1,16 @@
+characters = {
+	CUM_ProvisionalGovernmenOfCUM = {
+		name = "CUM_ProvisionalGovernmenOfCUM" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_RepublicSpawn_ProvisionalGovernmenOfCUM
+				small = GFX_Portrait_RepublicSpawn_ProvisionalGovernmenOfCUM_small
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_CUM_ProvisionalGovernmenOfCUM_DESC"
+		}
+	}
+}

@@ -1,0 +1,8 @@
+
+
+graphical_culture = FRA
+graphical_culture_2d = FRA
+
+color = { 72 61 139 }
+
+# 175 39 61

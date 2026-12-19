@@ -1,0 +1,64 @@
+
+state={
+	id=52
+	name="STATE_52"
+	resources={
+		steel=40.000
+	}
+
+	history={
+		victory_points = {
+			10163 12 
+		}
+		victory_points = {
+			746 6 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		add_core_of = FLX
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			arms_factory = 2
+			746 = {
+				bunker = 3
+
+			}
+			2008 = {
+				bunker = 1
+
+			}
+			965 = {
+				bunker = 1
+
+			}
+			965 = {
+				bunker = 1
+
+			}
+			1083 = {
+				bunker = 1
+
+			}
+			2403 = {
+				bunker = 1
+
+			}
+			3030 = {
+				bunker = 1
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		17 174 192 572 650 691 746 965 1083 1170 1300 1608 2008 2403 3030 3040 10156 10157 10158 10159 10160 10161 10162 10163 10164 10165 10166 10167 10169 
+	}
+	manpower=138000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

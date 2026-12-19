@@ -1,0 +1,464 @@
+focus_tree = {
+	id = France
+	continuous_focus_position = { x = 10 y = 1580 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = FRN
+		}
+	}
+
+#Сколько лет сколько зим...
+	focus = {
+		id = FRN_skolkoletskolkozim # Название фокуса
+		icon = GFX_focus_attack_france # Название иконки
+		x = 4
+		y = 0 
+		cost = 1 # Время выполнения фокуса
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_STABILITY
+		} # Фильтр
+		completion_reward = {
+			country_event = {
+				id = France.1 days = 1
+			}
+		} # Награды или вызов ивента
+	}
+	#Критическое положение
+	focus = {
+		id = FRN_kriticheskoepolozhenie
+		icon = GFX_goal_unknown
+		x = 4
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_STABILITY
+		}
+		completion_reward = {
+			country_event = {
+				id = France.2 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_skolkoletskolkozim }
+		completion_reward = {
+			army_experience = 15
+			air_experience = 10
+			division_template = {
+                name = "Французское Боевое Ополчение"
+                is_locked = no
+	            regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+				}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN 
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+			}
+		}
+	}
+	#Поддержка Вертланда
+	focus = {
+		id = FRN_podderzhkavertlanda
+		icon = GFX_goal_unknown
+		x = 3
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		completion_reward = {
+			country_event = {
+				id = France.11 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_skolkoletskolkozim  } prerequisite = { focus = FRN_kriticheskoepolozhenie  }
+	}
+	#Поднять ополчения
+	focus = {
+		id = FRN_podnyatopolcheniya
+		icon = GFX_focus_generic_little_entente
+		x = 5
+		y = 2
+		cost = 5
+		prerequisite = { focus = FRN_skolkoletskolkozim  } prerequisite = { focus = FRN_kriticheskoepolozhenie  }
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из порта Ледяной\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Норд-Ебеньград\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Замка Бомбореза\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Замка Бомбореза\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Шуи\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Харстад\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Хаймибург\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.2 start_equipment_factor = 1.0" owner = FRN
+				}
+			}
+		}
+	}
+	#Знаменательный день
+	focus = {
+		id = FRN_znamenatelnyyden
+		icon = GFX_goal_unknown
+		x = 5
+		y = 3
+		cost = 5
+		search_filters = {
+			#FOCUS_FILTER_WAR_SUPPORT
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_STABILITY
+		}
+		completion_reward = {
+			country_event = {
+				id = France.3 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_podnyatopolcheniya  }
+	}
+	#Идём на компромис?
+	focus = {
+		id = FRN_idyomnakompromis
+		icon = GFX_goal_unknown
+		x = 3
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		available = {
+			has_completed_focus = FRN_znamenatelnyyden
+		}
+		completion_reward = {
+			country_event = {
+				id = France.4 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_podderzhkavertlanda  }
+	}
+
+#Отомстить за унижения!
+	focus = {
+		id = FRN_otomstitzaunizheniya
+		icon = GFX_focus_fra_le_deluge
+		x = 6
+		y = 4
+		cost = 5
+		prerequisite = { focus = FRN_znamenatelnyyden  }
+		mutually_exclusive = {
+			focus = FRN_prinyatsvoyopolozhenie 
+			focus = FRN_zabytstaryeobidy
+		}
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_MANPOWER
+		}
+		available = {
+			has_government = fascism
+		}
+		completion_reward = {
+			country_event = {
+				id = France.5 days = 1
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из порта Ледяной\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из г. Норд-Ебеньград\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Замка Бомбореза\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Замка Бомбореза\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+				create_unit = { 
+					division = "name = \"Ополченцы из Шуи\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+				}
+			}
+		}
+	}
+	#Погромы в Крестьянии
+	focus = {
+		id = FRN_pogromyvkrestyanii
+		icon = GFX_goal_unknown
+		x = 6
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = FRN_otomstitzaunizheniya  }
+	}
+	#Жалким преспешникам СК нас не остановить!
+	focus = {
+		id = FRN_zhalkimprespeshnikamsknasneostanovit
+		icon = GFX_focus_eng_global_defense
+		x = 6
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = {
+				id = France.8 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_pogromyvkrestyanii  }
+	}
+
+#Забыть старые обиды
+	focus = {
+		id = FRN_zabytstaryeobidy
+		icon = GFX_focus_BUL_the_peoples_republic_of_bulgaria
+		x = 2
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		available = {
+			has_government = communism
+		}
+		completion_reward = {
+			country_event = {
+				id = France.6 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_idyomnakompromis  }
+		mutually_exclusive = {
+			focus = FRN_prinyatsvoyopolozhenie
+			focus = FRN_otomstitzaunizheniya
+		}
+	}
+	#Миролюбивая политика
+	focus = {
+		id = FRN_mirolyubivayapolitika
+		icon = GFX_goal_unknown
+		x = 2
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = FRN_zabytstaryeobidy  }
+	}
+	#Мы не отступим от своих принципов!
+	focus = {
+		id = FRN_myneotstupimotsvoihprincipov
+		icon = GFX_FRN_myneotstupimotsvoihprincipov-88
+		x = 2
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		completion_reward = {
+			country_event = {
+				id = France.9 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_mirolyubivayapolitika }
+	}
+
+#Принять своё положение
+	focus = {
+		id = FRN_prinyatsvoyopolozhenie
+		icon = GFX_FRN_prinyatsvoyopolozhenie-59
+		x = 4
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+			FOCUS_FILTER_STABILITY
+		}
+		available = {
+			has_government = neutrality
+		}
+		completion_reward = {
+			country_event = {
+				id = France.7 days = 1
+			}
+		}
+		prerequisite = { focus = FRN_znamenatelnyyden  } 
+		prerequisite = { focus = FRN_idyomnakompromis  }
+		mutually_exclusive = { focus = FRN_otomstitzaunizheniya}
+		mutually_exclusive = { focus = FRN_zabytstaryeobidy }
+
+	}
+
+	#Перегрупировать силы
+	focus = {
+		id = FRN_peregrupirovatsily
+		icon = GFX_focus_fra_french_union
+		x = 4
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		completion_reward = {
+			add_ideas = FRN_NewAbsolut1
+		}
+		prerequisite = { focus = FRN_prinyatsvoyopolozhenie  }
+	}
+	
+	#Все не так просто, как кажется
+	focus = {
+		id = FRN_vsenetakprostokakkazhetsya
+		icon = GFX_FRN_vsenetakprostokakkazhetsya-645466
+		x = 4
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			country_event = {
+				id = France.10 days = 1
+			}
+			swap_ideas = {                                   # ЗаМеняет Идею
+				remove_idea = FRN_NewAbsolut1
+				add_idea = FRN_NewAbsolut2
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = NOK
+			}
+		}
+		prerequisite = { focus = FRN_peregrupirovatsily }
+	}
+
+
+
+
+
+
+
+
+	#Врата к гигимонии
+	focus = {
+		id = FRN_vratakgigimonii
+		icon = GFX_focus_AST_never_gallipoli
+		x = 4
+		y = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = {
+			focus = FRN_vsenetakprostokakkazhetsya 
+			focus = FRN_myneotstupimotsvoihprincipov 
+			focus = FRN_zhalkimprespeshnikamsknasneostanovit 
+		}
+	}
+	#Все СК будет под нами!
+	focus = {
+		id = FRN_vseskbudetpodnami
+		icon = GFX_goal_unknown
+		x = 2
+		y = 9
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = FRN_vratakgigimonii }
+	}
+	#Восстановить Кристианию
+	focus = {
+		id = FRN_vosstanovitkristianiyu
+		icon = GFX_goal_unknown
+		x = 1
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = FRN_vseskbudetpodnami }
+	}
+	#План по модернизации "Север"
+	focus = {
+		id = FRN_planpomodernizaciisever
+		icon = GFX_goal_unknown
+		x = 1
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = FRN_vosstanovitkristianiyu }
+	}
+
+	#Восстановить Леберто
+	focus = {
+		id = FRN_vosstanovitleberto
+		icon = GFX_goal_unknown
+		x = 3
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = FRN_vseskbudetpodnami }
+	}
+	#План по модернизации "Юг"
+	focus = {
+		id = FRN_planpomodernizaciiyug
+		icon = GFX_goal_unknown
+		x = 3
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = FRN_vosstanovitleberto }
+	}
+
+	shared_focus = NPV_Aviaciya
+	shared_focus = NPV_Armiya
+	shared_focus = NPV_Industrializaciya
+}

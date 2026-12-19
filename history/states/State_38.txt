@@ -1,0 +1,43 @@
+
+state={
+	id=38
+	name="STATE_38"
+	resources={
+		aluminium=15.000
+	}
+
+	history={
+		victory_points = {
+			128 20 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = SAN
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			104 = {
+				naval_base = 4
+
+			}
+			128 = {
+				naval_base = 5
+
+			}
+			3263 = {
+				naval_base = 4
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		104 128 248 841 1615 1621 2238 2483 3263 
+	}
+	manpower=1460000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

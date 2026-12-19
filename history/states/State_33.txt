@@ -1,0 +1,30 @@
+
+state={
+	id=33
+	name="STATE_33"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = BOB
+		buildings = {
+			infrastructure = 2
+			#industrial_complex = 1
+			#arms_factory = 1
+			904 = {
+				naval_base = 1
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		904 1746 2454 2552 3431 
+	}
+	manpower=400000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

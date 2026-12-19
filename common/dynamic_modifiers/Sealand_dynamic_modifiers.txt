@@ -1,0 +1,161 @@
+#	Example:
+#
+#	example_dynamic_modifier = {
+#		icon = "GFX_idea_unknown" # optional, will show up in guis if icon is specified
+#		enable = { always = yes } #optional, the modifier won't apply if not enabled
+#		remove_trigger = { always = no } #optional, will remove the modifier if true
+#       attacker_modifier = no  # if yes this modifier will also be read in combat for
+#                               # people engaging in the combat even if not in the state
+#
+#		# list of modifiers
+#		fuel_cost = 321
+#		max_fuel = var_max_fuel # will be taken from a variable
+#	}
+#
+#
+#	In a script file:
+#
+#	effect = {
+#		add_dynamic_modifier = {
+#			modifier = example_dynamic_modifier
+#			scope = GER # optional, if you specify this your dynamic modifier scoped to this scope (root is the effect scope)
+#			days = 14 # optional, will be removed after this many days passes
+#		}
+#	}
+#
+#	can be added to countries, states or unit leaders
+#	will only updated daily, unless forced by force_update_dynamic_modifier effect
+
+###################################
+#
+# Sealand
+#
+###################################
+
+SEA_Sealand_modifer = {
+	enable = { always = yes }
+	
+	icon = GFX_modifiers_SOV_defend_moscow
+	
+	custom_modifier_tooltip = pro_platformy_i_podzemelia
+	
+	industry_air_damage_factor = -0.5
+	#resistance_target_on_our_occupied_states = 0.35  # Вроде эти эффекты ничего фактически не выдают
+	#resistance_growth_on_our_occupied_states = 0.25
+}
+
+SEA_kontrol_Belfasta_modifer = {
+	enable = { always = yes }
+	
+	remove_trigger = { 
+		OR = {
+			NOT = { country_exists = SEA }
+			controller = { has_war_with = SEA }
+		}
+	}
+	
+	icon = GFX_modifiers_SOV_invaders_must_die
+	
+	enemy_intel_network_gain_factor_over_occupied_tag = -0.3
+	local_factory_sabotage = -0.25
+	local_manpower = 0.05
+	local_org_regain = 0.05
+	local_supplies_for_controller = 0.05
+	mobilization_speed = 0.05
+	
+	local_resources = -0.65
+	local_factories = -0.6
+}
+
+SEA_kontrol_Kurska_modifer = {
+	enable = { always = yes }
+	
+	remove_trigger = {
+		OR = {
+			NOT = { country_exists = SEA }
+			controller = {
+				original_tag = WER
+				has_war_with = SEA 
+			}
+			controller = {
+				has_war_with = SEA 
+				NOT = { has_civil_war = yes }
+			}
+		}
+	}
+	
+	icon = GFX_modifiers_SOV_invaders_must_die
+	
+	enemy_intel_network_gain_factor_over_occupied_tag = -0.3
+	local_factory_sabotage = -0.25
+	local_manpower = 0.05
+	local_org_regain = 0.05
+	local_supplies_for_controller = 0.05
+	mobilization_speed = 0.05
+	
+	local_resources = -0.65
+	local_factories = -0.6
+}
+
+KUS_soprotivlenie = {
+	enable = { always = yes }
+	
+	icon = GFX_modifiers_bul_macedonian_revolutionaries
+	
+	enemy_intel_network_gain_factor_over_occupied_tag = 0.45
+	local_factory_sabotage = 0.3
+	local_manpower = -0.1
+	local_org_regain = -0.1
+	local_supplies_for_controller = -0.05
+	mobilization_speed = -0.05
+}
+
+SEA_partizani_modifer = {
+	enable = { always = yes }
+	
+	icon = GFX_modifiers_SOV_invaders_must_die
+
+	local_supplies_for_controller = -0.2
+	attrition_for_controller = 0.2
+	army_speed_factor_for_controller = -0.2
+}
+
+SEA_podgotovka_vostania_modifer = {
+	enable = { always = yes }
+	
+	icon = GFX_modifiers_ITA_mafia_on_the_rise
+
+}
+
+SEA_posolstvo_modifer = {
+	enable = { always = yes }
+	
+	remove_trigger = { 
+		OR = {
+			NOT = { country_exists = USS }
+			NOT = { country_exists = SEA }
+			USS = { has_war_with = SEA }
+		}
+	}
+	
+	icon = GFX_modifiers_generic_defense
+}
+
+SEA_posolstvo_modifer_2 = {
+	enable = { always = yes }
+	
+	remove_trigger = { 
+		OR = {
+			NOT = { country_exists = USS }
+			NOT = { country_exists = SEA }
+			USS = { has_war_with = SEA }
+		}
+	}
+	
+	icon = GFX_modifiers_generic_defense
+	
+	#research_speed = 0.1    # Не работает !!
+	local_supplies = 0.25
+	army_speed_factor = 0.15
+	max_fuel_building = 550
+}

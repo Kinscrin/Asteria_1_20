@@ -1,0 +1,25 @@
+
+state={
+	id=70
+	name="STATE_70"
+	history={
+		victory_points = { 617 7 }
+		owner = ARK
+		add_core_of = ARK
+		buildings = {
+            infrastructure = 1
+            #industrial_complex = 1
+            #arms_factory = 1
+			air_base = 1
+			617 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		7 103 214 494 611 617 722 743 744 1398 1862 1873 1893 1896 2346 2559 3398 3446 3464 3472 3496 
+	}
+	buildings_max_level_factor=1.000
+    manpower=100000
+    state_category = town
+}

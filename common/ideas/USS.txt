@@ -1,0 +1,483 @@
+ideas = {
+	country = {
+        reparations_to_kot = {
+			picture = goal_usa_depression_3
+			
+			modifier = {
+                consumer_goods_factor = 0.1
+			}
+		}
+		USS_AnUnassembledArmy = { #Несобранная армия
+			picture = generic_army_problems
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = -0.1
+				command_power_gain = -0.2
+				weekly_manpower = -1
+			}
+		}
+		USS_YumisPatriotism = { #назови идею 'патриотизм Юме'
+			picture = generic_volunteer_expedition_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = 0.1
+				weekly_manpower = 100
+			}
+		}
+		USS_SelfSufficiencyOfThePopulation = { # назови идею 'самодостаточность населения'
+			picture = FRA_matignon_agreements
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				political_power_gain = 0.2
+			}
+		}
+		USS_TheUSAIsACountryOfOpportunity = { #назови идею 'Вашингтон - город возможностей!' // или напиши там на 'США - страна возможностей'
+			picture = generic_democratic_drift_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				research_speed_factor = 0.2
+				research_sharing_per_country_bonus = 0.1
+				military_industrial_organization_funds_gain = 0.15
+				military_industrial_organization_research_bonus = 0.1
+			}
+		}
+		USS_LiquidationOfTheSeparatists = { #назови идею 'ликвидация чеченского сепаратизма' // или сократи там на 'ликвидация сепаратистов'
+			picture = spr_international_brigades
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				autonomy_gain = -0.8
+				production_speed_buildings_factor = -0.2
+				production_speed_industrial_complex_factor = -0.1
+				operation_risk = 0.2
+				command_power_gain = -0.2
+				military_leader_cost_factor = 0.2
+				army_attack_factor = 0.1
+				army_defence_factor = 0.2	
+			}
+		}
+		USS_DEMONS_LED_BY_FOREIGN_INTELLIGENCE = { #назови идею 'ДЕМОНЫ ВЕДОМЫЕ ИНОСТРАННОЙ РАЗВЕДКОЙ'
+			picture = SOV_scientist_defect
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				political_power_gain = -0.2
+				command_power_gain = -0.2
+				#targeted_modifier = {
+			    #	tag = KOT
+			    #		attack_bonus_against = -0.2
+				#	
+				#	tag = NOK
+			    #		attack_bonus_against = -0.2
+				#	
+				#	tag = UKA
+			    #		attack_bonus_against = -0.2
+				#	
+				#	tag = YAG
+			    #		attack_bonus_against = -0.2
+				#}
+			}
+		}
+		USS_PossibleInAgents = { #назови идею 'Возможные Ин Агенты'
+			picture = tur_etatism
+			allowed_civil_war = {
+				always = yes
+			}
+			cancel = {
+				NOT = {	has_government = democratic }
+			}
+			modifier = {
+				hidden_modifier = {
+					weekly_manpower = -10
+					root_out_resistance_effectiveness_factor = -0.5
+					#intelligence_agency_defense = -0.5
+					intel_network_gain_factor = -0.5
+					# intel_network_gain = -0.5
+					## intel_from_operatives_factor = -0.5
+					## intel_from_combat_factor = -0.5
+					# defense_impact_on_blueprint_stealing = 0.5
+					decryption_power_factor = -0.5
+					#commando_trait_chance_factor = -0.5
+					boost_ideology_mission_factor = -0.5
+					operation_risk = 0.5
+					operation_cost = 0.5
+				}
+			}
+		}
+		USS_FightingMassRiots = { #назови идею 'Борьба с массовыми беспорядками'
+			picture = generic_volunteer_expedition_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				weekly_manpower = -500
+				political_power_gain = -0.5
+				command_power_gain = -0.5
+				production_speed_buildings_factor = -1
+				production_speed_industrial_complex_factor = -1
+				military_leader_cost_factor = -0.8
+				army_attack_factor = 0.2
+				army_defence_factor = 0.2
+				party_popularity_stability_factor = 0.5
+				experience_gain_army = 0.5
+				training_time_army_factor = -0.3
+				land_doctrine_cost_factor = -0.5
+				intelligence_agency_defense = 1
+				intel_network_gain_factor = 1
+				intel_network_gain = 1
+				intel_from_operatives_factor = 1
+				intel_from_combat_factor = 1
+				defense_impact_on_blueprint_stealing = -0.5
+				decryption_power_factor = 1
+				commando_trait_chance_factor = 1
+				boost_ideology_mission_factor = 1
+			}
+		}
+		USS_TheTriumphOfEsotericLuxism = { #назови идею 'Торжество Эзотерического Люксизма'
+			picture = fra_aeb
+			allowed_civil_war = {
+				always = yes
+			}
+			#cancel = {
+			#	NOT = {	has_government = democratic }
+			#}
+			modifier = {
+				political_power_gain = 0.2
+				weekly_manpower = 1200
+				party_popularity_stability_factor = 0.2
+				training_time_army_factor = -0.1
+				experience_gain_army = 0.2
+				command_power_gain = 0.2
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			}
+		}
+		USS_MassRepressions = { #назови идею 'Массовые репрессии'
+			picture = spr_political_violence
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				weekly_manpower = -500
+			}
+		}
+		USS_TheFBIisOnGuard = { #назови идею 'ФБР на страже'
+			picture = generic_volunteer_expedition_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.1
+				intelligence_agency_defense = 0.1
+				intel_network_gain_factor = 0.1
+				intel_from_operatives_factor = 0.1
+				intel_from_combat_factor = 0.1
+				decryption_power_factor = 0.1
+				commando_trait_chance_factor = 0.1
+				boost_ideology_mission_factor = 0.1
+				operation_risk = -0.1
+				operation_cost = -0.1
+				female_random_operative_chance = 0.1
+			}
+		}
+		USS_TheFBIisOnGuard2 = { #назови идею 'ФБР на страже'
+			picture = usa_department_of_defense
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.2
+				intelligence_agency_defense = 0.2
+				intel_network_gain_factor = 0.2
+				intel_from_operatives_factor = 0.2
+				intel_from_combat_factor = 0.2
+				decryption_power_factor = 0.2
+				commando_trait_chance_factor = 0.2
+				boost_ideology_mission_factor = 0.2
+				operation_risk = -0.2
+				operation_cost = -0.2
+				female_random_operative_chance = 0.2
+			}
+		}
+		USS_TheFBIisOnGuard3 = { #назови идею 'ФБР на страже'
+			picture = usa_department_of_defense
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.3
+				intelligence_agency_defense = 0.3
+				intel_network_gain_factor = 0.3
+				intel_from_operatives_factor = 0.3
+				intel_from_combat_factor = 0.3
+				decryption_power_factor = 0.3
+				commando_trait_chance_factor = 0.3
+				boost_ideology_mission_factor = 0.3
+				operation_risk = -0.3
+				operation_cost = -0.3
+				female_random_operative_chance = 0.3
+			}
+		}
+		USS_TheFBIisOnGuard4 = { #назови идею 'ФБР на страже'
+			picture = usa_department_of_defense
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.4
+				intelligence_agency_defense = 0.4
+				intel_network_gain_factor = 0.4
+				intel_from_operatives_factor = 0.4
+				intel_from_combat_factor = 0.4
+				decryption_power_factor = 0.4
+				commando_trait_chance_factor = 0.4
+				boost_ideology_mission_factor = 0.4
+				operation_risk = -0.4
+				operation_cost = -0.4
+				female_random_operative_chance = 0.4
+			}
+		}
+		USS_TheFBIisOnGuard5 = { #назови идею 'ФБР на страже'
+			picture = usa_department_of_defense
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.5
+				intelligence_agency_defense = 0.5
+				intel_network_gain_factor = 0.5
+				intel_from_operatives_factor = 0.5
+				intel_from_combat_factor = 0.5
+				decryption_power_factor = 0.5
+				commando_trait_chance_factor = 0.5
+				boost_ideology_mission_factor = 0.5
+				operation_risk = -0.5
+				operation_cost = -0.5
+				female_random_operative_chance = 0.5
+			}
+		}
+		USS_TheFBIisOnGuard6 = { #назови идею 'ФБР на страже'
+			picture = usa_department_of_defense
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_country_leader = { ruling_only = yes name = "Юме" }
+			}
+			modifier = {
+				root_out_resistance_effectiveness_factor = 0.6
+				intelligence_agency_defense = 0.6
+				intel_network_gain_factor = 0.6
+				intel_from_operatives_factor = 0.6
+				intel_from_combat_factor = 0.6
+				decryption_power_factor = 0.6
+				commando_trait_chance_factor = 0.6
+				boost_ideology_mission_factor = 0.6
+				operation_risk = -0.6
+				operation_cost = -0.6
+				female_random_operative_chance = 0.6
+			}
+		}
+		USS_YumisSoldiers = { #назови идею 'Солдаты Юме'
+			picture = generic_generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.1
+				army_attack_factor = 0.1
+			    weekly_manpower = 150
+			}
+		}
+		USS_YumisSoldiers2 = { #назови идею 'Солдаты Юме'
+			picture = generic_generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.3
+				army_attack_factor = 0.1
+			    weekly_manpower = 250
+			}
+		}
+		USS_YumisSoldiers3 = { #назови идею 'Солдаты Юме'
+			picture = generic_generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.3
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			    weekly_manpower = 350
+			}
+		}
+		USS_YumisSoldiers4 = { #назови идею 'Солдаты Юме'
+			picture = generic_generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.3
+				army_attack_factor = 0.15
+				army_defence_factor = 0.1
+			    weekly_manpower = 550
+			}
+		}
+		USS_YumisSoldiers5 = { #назови идею 'Солдаты Юме'
+			picture = generic_generic_communist_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				command_power_gain = 0.3
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+			    weekly_manpower = 700
+			}
+		}
+		USS_BraveAirForceOfYumi = { #назови идею добавь идею "Великие ВВС Юме"
+			picture = generic_air_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				experience_gain_air = 0.10
+				static_anti_air_damage_factor = 0.1
+				air_mission_efficiency = 0.1
+				air_home_defence_factor = 0.1
+			}
+		}
+		USS_TheGreatYumiNavy = { #создай идею 'Бравый Военно-Морской флот Юме'
+			picture = generic_navy_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			#modifier = {
+				#добавь в нее буст на скорость работы верфей в 15%, на урон кораблей в 5%
+			#}
+		}
+		USS_Diplomacy = {
+			picture = generic_usa_conflict
+			allowed_civil_war = {
+				always = yes
+			}
+			available = {
+				has_government = democratic
+			}
+			modifier = {
+				lend_lease_tension = -0.5
+			}
+		}
+		USS_RegularExercises = { # Регулярные учения
+			picture = generic_women_in_the_army
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				weekly_manpower = 500
+				army_defence_factor = 0.1
+				experience_gain_army = 0.12
+				training_time_army_factor = -0.1
+				land_doctrine_cost_factor = -0.05
+			}
+		}
+		USS_EliteSpecnazChechnya = {
+			picture = generic_acquire_tanks
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				weekly_manpower = 100
+				#special_forces = {
+					army_special_forces_max_org_factor = 15
+					#soft_attack = 0.05
+					special_forces_attack_factor = 0.20
+						special_forces_out_of_supply_factor = -0.30
+						special_forces_training_time_factor = -0.50
+					acclimatization_hot_climate_gain_factor = 0.20
+					acclimatization_cold_climate_gain_factor = 0.20
+						mountaineers_special_forces_contribution_factor = -0.25
+						marines_special_forces_contribution_factor = -0.25
+						paratroopers_special_forces_contribution_factor = -0.25
+					army_artillery_defence_factor = 0.05
+					#Я ебался, я поытался, но нихуя не смог army_anti_air_defence_factor = 0.05
+					#Я ебался, я поытался, но нихуя не смог army_anti_tank_defence_factor = 0.05 
+				#}
+				#mountaineers_special_forces_contribution_factor = -0.25
+				#marines_special_forces_contribution_factor = -0.25
+				unit_mountaineers_design_cost_factor = -0.50
+
+				#special_forces_training_time_factor = -0.50
+				#special_forces_out_of_supply_factor = -0.30
+				#special_forces_attack_factor = 0.20
+				#acclimatization_hot_climate_gain_factor = 0.20
+				#acclimatization_cold_climate_gain_factor = 0.20
+			}
+		}
+		USS_DoctrineNewManeuverWar = {
+			picture = generic_acquire_tanks
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				cat_mobile_warfare_cost_factor = -0.5  #Наверное тут - длолжен быть, хз
+				choose_preferred_tactics_cost = -5 #Наверное тут - длолжен быть, хз
+				
+				#delay_cost_factor = 0.6   Бля, ваще хз, я пытался сделать, нихуя, попытался заменить.
+				#elastic_defence_cost_factor = 0.7 Бля, ваще хз, я пытался сделать, нихуя, попытался заменить.
+			}
+		}
+		USS_FormidableForceMotorizedInfantry = {
+			picture = generic_acquire_tanks
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				choose_preferred_tactics_cost = -5 #Наверное тут - длолжен быть, хз
+				cat_mobile_warfare_cost_factor = -0.6 #Бля, я не ебу, трахнули мозги мне, не смог разобраться
+				
+				#mass_motorization_infantry_cost_factor = 0.5 #Бля, я не ебу, трахнули мозги мне, не смог разобраться
+				#mechanised_offensive_cost_factor = 0.4 #Бля, я не ебу, трахнули мозги мне, не смог разобраться
+			}
+		}
+		
+    }
+}

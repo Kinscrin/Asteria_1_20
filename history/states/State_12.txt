@@ -1,0 +1,33 @@
+
+state={
+	id=12
+	name="STATE_12"
+	history={
+		victory_points = { 1476 20 }
+		owner = NOK
+		add_core_of = BRO
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			3092 = {
+                naval_base = 7
+            }
+			3101 = {
+                naval_base = 5
+            }
+			3104 = {
+                naval_base = 6
+            }
+        }
+	}
+	provinces={
+		834 855 1476 2011 2048 2139 2465 3092 3097 3101 3104 3110 3112 3121 
+	}
+	buildings_max_level_factor=1.000
+    manpower=2400000
+    state_category=town
+	resources = {
+        tungsten = 16
+    }
+}

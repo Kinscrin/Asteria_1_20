@@ -1,0 +1,31 @@
+
+state={
+	id=35
+	name="STATE_35"
+	resources={
+		steel=12
+	}
+
+	history={
+		victory_points = {
+			323 20 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = TUI
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			air_base = 4
+		}
+
+	}
+
+	provinces={
+		40 323 964 1106 1951 2244 2658 3420 3424 3430 
+	}
+	manpower=1800000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

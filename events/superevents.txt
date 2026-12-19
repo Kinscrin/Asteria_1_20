@@ -1,0 +1,143 @@
+#####
+## все суперивенты были позаимствованы (спизжены) из сабмода на Kaiserreich про суперивенты
+#####
+
+## это мод самих ивентов, которые вызывают суперивенты :scream:
+
+## Вторая мировая война суперивент
+add_namespace = wwii
+
+### WWII Trigger ###
+news_event = {
+	id = wwii.1
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.1 FROM = [From.GetName]" }
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		KOT = { has_war_with = USS }
+	}
+
+    immediate = {
+        news_event = { id = wwii.2 days = 7 }
+		set_global_flag = wwii_fired
+    }
+}
+
+### WWII for everyone
+news_event = {
+	id = wwii.2
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.2 FROM = [From.GetName]" }
+	title = wwii.2.t
+	desc = wwii.2.d
+	picture = GFX_cult_loss
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = "Ад на земле..."
+		hidden_effect = {
+			set_country_flag = super_event_wwii
+			#set_country_flag = nachalo_wwii      # Уже есть wwii_fired
+		}
+		
+		trigger = {
+			is_ai = no
+		}
+	}
+}
+
+## Третья мировая война суперивент
+add_namespace = ww3
+
+### WW3 Trigger ###
+news_event = {
+	id = ww3.1
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.1 FROM = [From.GetName]" }
+	hidden = yes
+	fire_only_once = yes
+	#is_triggered_only = yes
+
+	trigger = {
+		OR = {
+			has_global_flag = wwii_fired
+			has_global_flag = wwii_ne_bydet
+		}
+		NOK = { has_war = yes }
+		has_global_flag = NOK_cw_end
+		NOT = { has_global_flag = NOK_cw_start }
+	}
+
+    immediate = {
+        news_event = { id = ww3.2 days = 3 }
+		set_global_flag = ww3_fired
+    }
+}
+
+### WW3 for everyone
+news_event = {
+	id = ww3.2
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.2 FROM = [From.GetName]" }
+	title = ww3.2.t
+	desc = ww3.2.d
+	picture = GFX_cult_loss
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = "Мем смешной, ситуация страшная..."
+		hidden_effect = {
+			set_country_flag = super_event_ww3
+		}
+		
+		trigger = {
+			is_ai = no
+		}
+	}
+}
+
+## Распад Ягодании суперивент
+add_namespace = yag_raspad
+
+### yag_raspad Trigger ###
+news_event = {
+	id = yag_raspad.1
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.1 FROM = [From.GetName]" }
+	hidden = yes
+	fire_only_once = yes
+	#is_triggered_only = yes
+
+	trigger = {
+		has_global_flag = yag_raspad_fired
+	}
+
+    immediate = {
+        news_event = { id = yag_raspad.2 days = 3 }
+    }
+}
+
+### yag_raspad for everyone
+news_event = {
+	id = yag_raspad.2
+	#immediate = { log = "[GetDateText]: [Root.GetName]: event wwii.2 FROM = [From.GetName]" }
+	title = yag_raspad.2.t
+	desc = yag_raspad.2.d
+	picture = GFX_cult_loss
+	is_triggered_only = yes
+
+	major = yes
+
+	option = {
+		name = "Мем смешной, ситуация страшная..."
+		hidden_effect = {
+			set_country_flag = super_event_yag_raspad
+			#set_country_flag = yag_raspad
+		}
+		
+		trigger = {
+			is_ai = no
+		}
+	}
+}

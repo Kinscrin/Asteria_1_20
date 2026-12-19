@@ -1,0 +1,30 @@
+state = {
+	id = 177
+	name = "STATE_177"
+	provinces = {
+		987 1316 1273 1461 2099 2940 2942 2945 2947 2948 2951 2936 2938 2939 2177 2430 2919 2922 1704
+	}
+	history = {
+		owner = NOK
+		add_core_of = NOK
+		victory_points = {
+			2919 10
+		}
+		victory_points = {
+			2430 10
+		}
+		buildings = {
+			infrastructure = 2	
+			industrial_complex = 1
+			2919 = {
+				naval_base = 3
+			}
+		}
+	}
+	manpower = 354000
+	buildings_max_level_factor = 1.000
+	state_category = town
+	resources = {
+        chromium = 6
+    }
+}

@@ -1,0 +1,6 @@
+spriteTypes = {	
+    spriteType = {
+		name = "GFX_trait_shiz"
+		texturefile = "gfx/interface/traits/personal/trait_shiz.dds"
+	}
+}

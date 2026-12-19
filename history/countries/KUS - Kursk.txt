@@ -1,0 +1,264 @@
+capital = 171
+
+OOB = "KUS_1936"
+
+set_research_slots = 2
+
+set_party_name = {
+	ideology = communism
+	long_name = ND_party
+	name = ND_party
+}
+
+set_party_name = {
+	ideology = fascism
+	long_name = ND_party
+	name = ND_party
+}
+
+set_party_name = {
+	ideology = neutrality
+	long_name = KUS_neutrality_party_russian_long
+	name = KUS_neutrality_party_russian
+}
+
+set_party_name = {
+	ideology = democratic
+	long_name = ND_party
+	name = ND_party
+}
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	basic_train = 1
+}
+
+if = {
+	limit = { not = { has_dlc = "Man the Guns" } }
+	set_technology = {
+		early_destroyer = 1
+		basic_submarine = 1
+		early_submarine = 1
+	}
+}
+
+if = {
+	limit = { has_dlc = "Man the Guns" }
+	set_technology = {
+		basic_naval_mines = 1
+		early_ship_hull_light = 1
+		basic_ship_hull_light = 1
+		basic_battery = 1
+		basic_torpedo = 1
+		basic_depth_charges = 1
+	}
+}
+
+set_stability = 0.15
+set_war_support = 0.4
+add_political_power = 15
+
+set_convoys = 15
+add_manpower = 7000
+
+#set_politics = {
+#	ruling_party = communism
+#	last_election = "1934.2.11"
+#	election_frequency = 48
+#	elections_allowed = no
+#}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.2.11"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_popularities = {
+	democratic = 10
+	fascism = 20
+	communism = 40
+	neutrality = 30
+}
+
+
+recruit_character = KUS_Stalker381
+
+
+# Генерация персонажей
+
+generate_character = {
+	token_base = generic_war_industrialist
+	advisor = {
+		slot = political_advisor
+		traits = { war_industrialist }
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_war_industrialist }
+	}
+}
+# generic army chiefs	
+generate_character = {
+	token_base = generic_army_chief_off
+	advisor = {
+		slot = army_chief
+		traits = { army_chief_offensive_1 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_army_chief_off }
+	}
+}
+generate_character = {
+	token_base = generic_army_chief_def
+	advisor = {
+		slot = army_chief
+		traits = { army_chief_defensive_1 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_army_chief_def }
+	}
+}
+# generic navy chiefs
+generate_character = {
+	token_base = generic_navy_chief_decisive_bat
+	advisor = {
+		slot = navy_chief
+		traits = { navy_chief_decisive_battle_2 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_navy_chief_decisive_bat }
+	}
+}
+generate_character = {
+	token_base = generic_navy_anti_submarine
+	advisor = {
+		slot = navy_chief
+		traits = { navy_anti_submarine_2 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_navy_anti_submarine }
+	}
+}
+# generic air chiefs
+generate_character = {
+	token_base = generic_air_close_air_sup
+	advisor = {
+		slot = air_chief
+		traits = { air_close_air_support_2 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_air_close_air_sup }
+	}
+}
+generate_character = {
+	token_base = generic_air_chief_all_weather
+	advisor = {
+		slot = air_chief
+		traits = { air_chief_all_weather_2 }
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_air_chief_all_weather }
+	}
+}
+# generic high command
+generate_character = {
+	token_base = generic_army_art # token will be TAG_token_base
+	advisor = {
+		slot = high_command
+		traits = { army_artillery_1 }
+		ledger = army
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_army_art }
+	}
+}
+generate_character = {
+	token_base = generic_army_log
+	advisor = {
+		slot = high_command
+		traits = { army_logistics_2 }
+		ledger = army
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_army_log }
+	}
+}
+generate_character = {
+	token_base = generic_navy_fleet_log
+	advisor = {
+		slot = high_command
+		traits = { navy_fleet_logistics_1 }
+		ledger = navy
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_navy_fleet_log }
+	}
+}
+generate_character = {
+	token_base = generic_air_air_combat_trainer
+	advisor = {
+		slot = high_command
+		traits = { air_air_combat_training_2 }
+		ledger = air
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_air_air_combat_trainer }
+	}
+}
+# generic theorists
+generate_character = {
+	token_base = generic_military_theorist
+	advisor = {
+		slot = theorist
+		traits = { military_theorist }
+		ledger = army
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_military_theorist }
+	}
+}	
+generate_character = {
+	token_base = generic_naval_theorist
+	advisor = {
+		slot = theorist
+		traits = { naval_theorist }
+		ledger = navy
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_naval_theorist }
+	}
+}
+generate_character = {
+	token_base = generic_air_warfare_theorist
+	advisor = {
+		slot = theorist
+		traits = { air_warfare_theorist }
+		ledger = air
+		cost = 50
+	}
+	portraits = { 
+		army = { small = GFX_idea_generic_air_warfare_theorist }		
+	}
+}

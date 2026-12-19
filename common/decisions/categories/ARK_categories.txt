@@ -1,0 +1,35 @@
+#ARK_bandit_category = {
+#    priority = 9
+#    icon = GFX_category_icon
+#
+#    visible = {
+#        FROM = { tag = ARK }
+#    }
+#}
+
+#ARK_elections_category = {
+#    priority = 10
+#    icon = GFX_elections_icon
+#
+#    visible = {
+#        FROM = { tag = ARK }
+#    }
+#}
+
+#ARK_increase_democracy_in_wertland = {
+#    priority = 11
+#    icon = GFX_category_icon
+#
+#    visible = {
+#        FROM = { tag = ARK }
+#    }
+#}
+
+#ARK_fix_army = {
+#    priority = 11
+#    icon = GFX_category_icon
+#
+#    visible = {
+#        FROM = { tag = ARK }
+#    }
+#}

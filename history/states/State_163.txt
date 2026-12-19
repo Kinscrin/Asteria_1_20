@@ -1,0 +1,33 @@
+
+state={
+	id=163
+	name="STATE_163"
+	history={
+		victory_points = { 10013 10 }
+		victory_points = { 10015 45 }
+		victory_points = { 10011 10 }
+		owner = PIR
+		add_core_of = PIR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			10013 = {
+				naval_base = 5
+			}
+			10011 = {
+				naval_base = 3
+			}
+        }
+	}
+	provinces={
+		10008 10009 10010 10011 10012 10013 10014 10015 10016 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1502000
+	#manpower=199000
+    state_category = large_town
+	resources = {
+        chromium = 50
+    }
+}

@@ -1,0 +1,24 @@
+
+strategic_region={
+	id=60
+	name="strategic_region_60"
+	provinces={
+		4429 4435 5140 5231 5452 5529 5893 6632 7478 7579 7872 8075 8136 8261 8984 9000 9007 9017 
+	}
+	naval_terrain=water_fjords
+	weather={
+		period={
+			between={ 0.0 30.11 }
+			temperature={ -6.0 12.0 }
+			no_phenomenon=0.500
+			rain_light=1.000
+			rain_heavy=0.150
+			snow=0.200
+			blizzard=0.000
+			arctic_water=0.000
+			mud=0.300
+			sandstorm=0.000
+			min_snow_level=0.000
+		}
+	}
+}

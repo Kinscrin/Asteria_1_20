@@ -1,0 +1,106 @@
+characters = {
+
+	KUS_Shiza = {
+		name = "SEA_Shiza"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_sealand_Shiza
+				small = GFX_Portrait_sealand_small_Shiza
+			}
+		}
+		
+		advisor = {
+			slot = high_command
+			idea_token = KUS_Shiza_hc
+			traits = { army_armored_1 }
+			
+			available = {
+				hidden_trigger = {
+					OR = {
+						NOT = { has_government = democratic }
+						NOT = { has_government = neutrality }
+					}
+				}
+			}
+		}
+	}
+	
+	KUS_Stalker381 = {
+		name = "KUS_Stalker381"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_kursk_Stalker381
+				small = GFX_Portrait_leader_unknown
+			}
+		}
+		
+		country_leader = {
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+			desc = "KUS_Stalker381_DESC"
+			traits = { mer_goroda }
+		}
+		
+		#corps_commander = {
+		#	traits = {  }
+		#	skill = 1
+		#	attack_skill = 1
+		#	defense_skill = 1
+		#	planning_skill = 1
+		#	logistics_skill = 1
+		#}
+		
+		navy_leader = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			maneuvering_skill = 1
+			coordination_skill = 1
+			legacy_id = 0
+		}
+		
+		advisor = {
+			slot = political_advisor
+			idea_token = KUS_Stalker381_pa
+			traits = {
+				captain_of_industry
+			}
+			
+			available = {
+				if = {
+					limit = { SEA = { NOT = { has_country_flag = Stalker381_vernylsa } } }
+					hidden_trigger = {
+						NOT = { has_government = communism }
+					}
+				}
+				else = {
+					hidden_trigger = {
+						always = yes
+					}
+				}
+			}
+		}
+		
+		advisor = {
+			slot = high_command
+			idea_token = KUS_Stalker381_hc
+			traits = { army_infantry_1 }
+			
+			available = {
+				if = {
+					limit = { SEA = { NOT = { has_country_flag = Stalker381_vernylsa } } }
+					hidden_trigger = {
+						NOT = { has_government = communism }
+					}
+				}
+				else = {
+					hidden_trigger = {
+						always = yes
+					}
+				}
+			}
+		}
+	}
+}

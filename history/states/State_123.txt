@@ -1,0 +1,45 @@
+
+state={
+	id=123
+	name="STATE_123"
+	resources={
+		steel=8.000
+	}
+
+	history={
+		victory_points = {
+			1250 15 
+		}
+		victory_points = {
+			1289 3 
+		}
+		victory_points = {
+			2452 5 
+		}
+		owner = NOK
+		add_core_of = NOK
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 3
+			air_base = 2
+			1289 = {
+				naval_base = 4
+
+			}
+			1250 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		16 151 286 327 523 586 616 622 672 1042 1099 1142 1157 1248 1250 1289 1571 1890 1978 2029 2117 2211 2233 2332 2360 2440 2452 2911 2912 2920 2926 2930 2934 2953 2956 2959 
+	}
+	manpower=640000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

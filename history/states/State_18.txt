@@ -1,0 +1,27 @@
+
+state={
+	id=18
+	name="STATE_18"
+	history={
+		owner = USR
+		add_core_of = USR
+		buildings = {
+            infrastructure = 5
+            industrial_complex = 2
+            arms_factory = 3
+			air_base = 7
+			2336 = {
+                naval_base = 7
+            }
+        }
+	}
+	provinces={
+		301 854 1359 1520 1719 1922 2186 2214 2260 2325 2334 2336 2370 2598 2619 2638 3689 3690 3693 3695 3697 3700 3703 3704 3705 3713 3720 
+	}
+	buildings_max_level_factor=1.000
+    manpower=2380000
+    state_category = large_town
+	resources = {
+        steel = 10
+    }
+}

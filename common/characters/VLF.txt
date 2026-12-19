@@ -1,0 +1,16 @@
+characters = {
+	VLF_Test = {
+		name = "VLF_Test" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_VLF_Test
+				small = GFX_Portrait_VLF_Test_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_VLF_Test_DESC"
+		}
+	}
+}

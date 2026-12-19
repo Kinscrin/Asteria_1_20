@@ -1,0 +1,243 @@
+ideas = {
+	country = {
+
+		WER_razdroblenost_regionov = {
+			picture = hol_liberation
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				stability_factor = -0.10
+				conscription_factor = -0.05
+				mobilization_speed = -0.10
+				land_reinforce_rate = -0.02
+				production_speed_buildings_factor = -0.05
+				max_fuel_factor = -0.15
+				resistance_damage_to_garrison_on_our_occupied_states = 0.15
+				#resistance_decay_on_our_occupied_states = -0.15
+				resistance_target_on_our_occupied_states = 0.25
+				resistance_growth_on_our_occupied_states = 0.15
+			}
+		}
+		
+	
+		WER_uznii_legion = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			cancel = {
+				has_civil_war = yes
+				has_capitulated = yes
+				NOT = { has_ideology_group = communism }
+			}
+
+			modifier = {
+				conscription_factor = 0.05
+				mobilization_speed = -0.20
+				war_support_factor = -0.10
+				stability_factor = -0.10
+			}
+		}
+
+		WER_army_idea = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				conscription_factor = 0.05
+				mobilization_speed = 0.15
+				war_support_factor = 0.15
+			}
+		}
+		WER_four_week_plan = {
+			picture = ARG_rapid_militarization
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				production_speed_arms_factory_factor = 0.06
+				production_speed_industrial_complex_factor = 0.06
+				production_speed_dockyard_factor = 0.06
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		WER_narost = {
+			picture = WER_kursk
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			modifier = {
+				local_resources_factor = 0.10
+			}
+		}
+		WER_uchenia = {
+			picture = ARG_war_division
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			cancel = {
+				has_government = communism
+			}
+			
+			modifier = {
+				conscription_factor = 0.05
+				army_org_factor = 0.1
+			}
+		}
+		WER_one_front_one_line = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				army_strength_factor = 0.05
+			}
+		}
+		WER_war_soviet = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				army_org_factor = 0.05
+				max_planning_factor = 0.05
+			}
+		}
+		WER_kabinet_shtabov = {
+			picture = german_advisors
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				max_planning_factor = 0.10
+				command_power_gain = 0.05
+			}
+		}
+		WER_nastuplrnie = {
+			picture = WER_kristiania
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		WER_revolution = {
+			picture = ARG_no_gods_no_masters
+
+			allowed_civil_war = {
+				always = no
+			}
+			
+			modifier = {
+				conscription_factor = -0.2
+				offence = -0.2
+				defence = -0.2
+			}
+		}
+		WER_podavlenie = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				conscription_factor = -0.01
+			}
+		}
+		WER_mobilization = {
+			picture = ETH_peacekeeping_forces
+
+			cancel = {
+				NOT = { has_ideology_group = communism }
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				conscription_factor = 0.10
+			}
+		}
+		WER_nastuplrnie_krasnodar = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			targeted_modifier = {
+				tag = YAG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+
+		}
+		WER_podgotovka = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_nuclear_reactor_factor = 0.2
+			}
+		}
+		WER_two_week_plan = {
+			picture = ARG_rapid_militarization
+
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_industrial_complex_factor = 0.05
+				production_speed_infrastructure_factor = 0.1
+			}
+		}
+		WER_dobit_kult = {
+			picture = WER_army
+
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = ERU
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}	
+	}
+}
+

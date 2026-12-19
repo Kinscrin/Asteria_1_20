@@ -1,0 +1,166 @@
+SEA_historical_plan = {
+	name = "SEA historical plan"
+	desc = "Силендский исторический путь"
+
+	allowed = {
+		original_tag = SEA
+	}
+	
+	enable = {
+		original_tag = SEA
+		NOT = {	has_country_flag = Sealand_vtoraia_stranica_fokusov_zagryzena }
+		
+		#OR = {
+		#	AND = {
+		#		is_historical_focus_on = yes                            # Временно
+		#		has_game_rule = {
+		#			rule = SOV_ai_behavior
+		#			option = DEFAULT
+		#		}
+		#	}
+		#	has_country_flag = SOV_AI_RANDOM_COMMUNIST_HISTORICAL      # Потом надо будет связать с настройкой игры
+		#	has_game_rule = {
+		#		rule = SOV_ai_behavior
+		#		option = HISTORICAL
+		#	}
+		#}
+	}
+
+	abort = {
+		is_subject = yes
+		has_country_flag = Sealand_vtoraia_stranica_fokusov_zagryzena
+		OR = {
+            has_government = fascism
+            has_government = democratic
+			has_government = neutrality
+        }
+	}
+
+	ai_national_focuses = {
+		SEA_MiNeTrockisti
+		SEA_PerestanovkiVMinisterstvax
+		SEA_NachaloDiplomatii
+		
+		SEA_SvyaziSKartografom
+		#SEA_PosliVVertland
+		SEA_NachaloEkonomiCheskoiPolitiki
+		
+		SEA_PervayaPyatidnevka
+		SEA_PosliVVertland
+		SEA_SpizdicResiSMaterika
+		
+		SEA_RashiracPodvali
+		SEA_AnimePropaganda
+		
+		SEA_PervieDobrovolci
+		SEA_SozdanieCominforma
+		SEA_PlanivayaCentralizaciya
+		
+		SEA_VintovkaEtoPrazdnik
+		SEA_KrasniyFlot
+		
+		SEA_VtorayaPyatidnevka
+		SEA_DostraivaemPodlodku
+		SEA_UcheniyaSVertlandom
+		
+		SEA_Shashliki
+		SEA_SudNadDoshikom
+		
+		SEA_SealandVOpasnosti
+	}
+
+	research = {
+		industry = 25.0
+	}
+
+	ideas = {
+		ideological_loyalty_spirit = 1000
+	
+		free_trade = -1						# Так надо, потому что ИИ нужно копить на решения, и эти идеи в итоге выдаются
+		export_focus = -1
+		limited_exports = -1
+		closed_economy = -1
+		civilian_economy = -1
+		low_economic_mobilisation = -1
+		partial_economic_mobilisation = -1
+		war_economy = -1
+		tot_economic_mobilisation = -1
+		new_economic_policy = -1
+		idea_group_mobilization_laws = -1
+		disarmed_nation = -1
+		volunteer_only = -1
+		limited_conscription = -1
+		extensive_conscription = -1
+		service_by_requirement = -1
+		all_adults_serve = -1
+		scraping_the_barrel = -1
+	
+		SEA_Briks = 1.5
+		SEA_Hatocat = 1.5
+		SEA_Briks_hc = 1.5
+		SEA_TimVol_hc = 1.5
+		
+		SEA_Doshuk = -1        # На этого советника тратиться лишняя политка
+		SEA_Junglik = -100
+	}
+	
+	traits = {
+		y_p = 100
+		celovek_iz_naroda = -100
+		fortification_engineer = -100
+	}
+	
+	ai_strategy = {             # НЕ строить топливное хранилище
+		type = building_target
+		id = fuel_silo
+		value = -999
+	}
+	
+	ai_strategy = {            # НЕ строить топливное хранилище
+		type = build_building
+		id = fuel_silo
+		target = 3
+		value = -999
+	}
+	
+	ai_strategy = {            # Строить фабрику в Силенде
+		type = build_building
+		id = industrial_complex
+		target = 2
+		value = 250
+	}
+	
+	ai_strategy = {               # Приоритет политки на решения
+		type = pp_spend_priority
+		id = decision
+		value = 135
+	}
+	
+	ai_strategy = {              # Приоритет политки на идеи
+		type = pp_spend_amount
+		id = idea
+		value = 102
+	}
+	
+	ai_strategy = {               # Приоритет политки на что-то ещё
+		type = pp_spend_priority
+		id = relation
+		value = 101
+	}
+	
+	ai_strategy = {               # Приоритет политки на гарантии
+		type = pp_spend_priority
+		id = guarantee
+		value = -100
+	}
+
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

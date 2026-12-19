@@ -1,0 +1,34 @@
+# LIVERPOOL AI
+
+LIV_Zashita_liverpoolya = {
+	
+	allowed = {
+		original_tag = LIV
+	}
+	
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = dont_defend_ally_borders
+		id = HRO
+		value = 10
+	}
+	ai_strategy = {
+		type = dont_defend_ally_borders
+		id = NRL
+		value = 10
+	}
+	ai_strategy = {
+		type = dont_defend_ally_borders
+		id = FRN
+		value = 10
+	}
+	ai_strategy = {
+		type = front_unit_request
+		state = 118
+		value = 100
+	}
+}

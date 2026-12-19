@@ -1,0 +1,28 @@
+
+state={
+	id=149
+	name="STATE_149"
+	history={
+		owner = KOT
+		add_core_of = KOT
+		victory_points = { 3394 15 }
+		buildings = {
+            infrastructure = 2
+            arms_factory = 1
+			air_base = 3
+	    dockyard = 1
+			994 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		307 330 393 594 754 763 898 994 1176 1417 1614 1739 1968 2303 2315 2349 2427 2536 3377 3381 3383 3394 3404 3425 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1306000
+    state_category = town
+	resources = {
+        steel = 19
+    }
+}

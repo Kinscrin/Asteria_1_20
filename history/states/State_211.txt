@@ -1,0 +1,23 @@
+
+state={
+	id=211
+	name="STATE_211"
+
+	history={
+		owner = UNR
+		buildings = {
+			infrastructure = 1
+			10043 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10043
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

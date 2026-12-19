@@ -1,0 +1,66 @@
+add_namespace = YAG
+
+### priglashenia v alyans s kototszmom
+country_event = {
+	id = YAG.1
+	title = YAG.1.t
+	desc = YAG.1.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = "ТОТАЛЬНАЯ ВОЙНА ЫЫЫААААААА!"
+        KOT = { add_to_faction = YAG }
+			ai_chance = {
+				factor = 50
+				modifier = {
+					factor = 1
+					is_historical_focus_on = yes
+				}
+			}
+	}
+    option = {
+		name = "Пожалуй, не следует вступать в эту войну"
+			ai_chance = {
+				factor = 50
+				modifier = {
+					factor = 0
+					is_historical_focus_on = yes
+				}
+			}
+	}
+}
+### Smert Pavuka
+country_event = {
+	id = YAG.2
+	title = YAG.2.t
+	desc = YAG.2.d
+
+	picture = Yo__-1
+	
+	is_triggered_only = yes
+	major = yes
+	
+	option = {
+		name = YAG.2.a
+		add_political_power = 10
+	}
+}
+
+# Mirovoi ivent (peredelai potom)
+### Новый премьер министр Ягодании
+news_event = {
+    id = YAG.3
+    title = YAG.3.t
+    desc = YAG.3.d
+    
+    is_triggered_only = yes
+    major = yes
+    
+    option = {
+        name = YAG.3.a
+    }
+}

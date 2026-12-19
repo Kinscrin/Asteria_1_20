@@ -1,0 +1,35 @@
+
+state={
+	id=76
+	name="STATE_76"
+	history={
+		victory_points = { 29 25 }
+		owner = UNR
+		add_core_of = UNR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+            arms_factory = 1
+			air_base = 3
+			29 = {
+                naval_base = 8
+            }
+			546 = {
+                naval_base = 3
+            }
+			2650 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		29 161 188 235 432 546 703 1061 1189 1587 1892 2242 2333 2645 2650 2988 2991 3016 
+	}
+	buildings_max_level_factor=1.000
+    manpower=2380000
+    state_category = large_town
+	resources = {
+        tungsten = 5
+        steel = 30
+    }
+}

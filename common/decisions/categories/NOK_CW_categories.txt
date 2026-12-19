@@ -1,0 +1,17 @@
+NOK_CW_category = {
+	priority = 10
+	allowed = {
+		OR = {
+			tag = LIV
+			tag = TAL
+			tag = KER
+			tag = HRO
+			tag = SEV
+			tag = NRL
+			tag = STR
+			tag = IVA
+			tag = LIO
+			tag = NOK
+		}
+	}
+}

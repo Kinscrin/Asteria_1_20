@@ -1,0 +1,27 @@
+
+state={
+	id=142
+	name="STATE_142"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = DOO
+		victory_points = {
+			2937 10 
+		}
+		buildings = {
+			infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		34 169 212 322 350 518 526 560 631 891 1080 1637 1806 1895 2050 2228 2925 2937 2952 2960 
+	}
+	manpower=156000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

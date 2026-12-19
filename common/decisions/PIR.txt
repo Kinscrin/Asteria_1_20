@@ -1,0 +1,101 @@
+Bitva_za_Sealand = {
+	
+	bitva_piratov = {
+	
+		activation = {
+			always = no	
+		}
+		
+		available = {
+			hidden_trigger = { SEA = { has_country_flag = neodnoznachoe_polozenie } }
+		}
+		
+		cancel_trigger = {
+			hidden_trigger = { SEA = { has_country_flag = neodnoznachoe_polozenie } }
+		}
+		
+		icon = revolt 
+		fire_only_once = yes
+		is_good = no
+		 
+		days_mission_timeout = 12
+		selectable_mission = no
+		
+		#complete_effect = {
+		#	
+		#}
+		
+		timeout_effect = {
+			goto_province = 1407
+		}
+		
+	}
+	
+	Vertland_vmeshivaetsa_v_bitvy = {
+	
+		activation = {
+			always = no	
+		}
+		
+		available = {
+			hidden_trigger = { SEA = { has_country_flag = neodnoznachoe_polozenie } }
+		}
+		
+		cancel_trigger = {
+			hidden_trigger = { SEA = { has_country_flag = neodnoznachoe_polozenie } }
+		}
+		
+		icon = generic_army_support 
+		fire_only_once = yes
+		is_good = no
+		 
+		days_mission_timeout = 7
+		selectable_mission = no
+		
+		#complete_effect = {
+		#	
+		#}
+		
+		timeout_effect = {
+			
+		}
+		
+	}
+
+}
+
+Sealand_vozvrashaet_metro = {
+	
+	Sealand_vozvrashaet_metro_mission = {
+	
+		activation = {
+			always = no	
+		}
+		
+		available = {
+
+		}
+		
+		cancel_trigger = {
+
+		}
+		
+		icon = generic_reorganize_irregulars 
+		fire_only_once = yes
+		is_good = no
+		 
+		days_mission_timeout = 60
+		selectable_mission = no
+		
+		#complete_effect = {
+		#	
+		#}
+		
+		timeout_effect = {
+		
+		}
+		
+	}
+
+
+}

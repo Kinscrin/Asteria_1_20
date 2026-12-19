@@ -1,0 +1,36 @@
+
+state={
+	id=34
+	name="STATE_34"
+
+	history={
+		victory_points = {
+			1329 17 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = CAL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			1329 = {
+				naval_base = 5
+
+			}
+			1599 = {
+				naval_base = 3
+
+			}
+		}
+
+	}
+
+	provinces={
+		262 1138 1329 1599 1979 2168 2375 2423 2669 3286 3299 3322 3349 
+	}
+	manpower=1040000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

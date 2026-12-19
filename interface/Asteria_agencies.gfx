@@ -1,0 +1,32 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "intelligence_agency_logo_KOT_crid"
+		texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_KOT_crid.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "intelligence_agency_logo_KOT_dem"
+		texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_KOT_dem.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "intelligence_agency_logo_KOT_fsch"
+		texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_KOT_fsch.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "intelligence_agency_logo_KOT_mon"
+		texturefile = "gfx/interface/operatives/agencies/intelligence_agency_logo_KOT_mon.dds"
+		noOfFrames = 2
+	}
+	
+	spriteType = {
+		name = "GFX_intelligence_agency_logo_usa_2"
+		texturefile = "gfx/interface/operatives/agencies/agency_logo_usa_2.png"
+		noOfFrames = 2
+	}
+}

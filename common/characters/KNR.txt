@@ -1,0 +1,69 @@
+characters={
+
+	KNR_Shadow={
+		name="KNR_Shadow"
+		portraits={
+		civilian={
+			large = GFX_Portrait_hnr_shadow
+			small = GFX_Portrait_hnr_small_shadow
+			}
+		}
+			advisor={
+			slot = political_advisor
+			idea_token = KNR_Shadow
+			traits = {
+				lieutenant_of_industry
+			}
+		}
+	}
+	
+	KNR_Sashatrik={
+		name = "KNR_Sashatrik"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_hnr_sashatrik
+				small = GFX_Portrait_hnr_small_sashatrik
+			}
+		}
+		
+		country_leader={
+			ideology=marxism
+			expire="1965.1.1.1"
+			id=-1
+			#desc = ""
+			traits = { }	
+		}
+		
+		corps_commander = {
+		traits = { } 
+		skill = 1
+		attack_skill = 1
+		defense_skill = 1
+		planning_skill = 1
+		logistics_skill = 1
+		}
+		
+		#advisor={
+		#slot = political_advisor
+		#idea_token = KNR_Sashatrik
+		#traits = {  }
+		#
+		#available = {
+		#		hidden_trigger = { has_government = communism }
+		#	}
+		#}
+		
+		advisor={
+			slot = high_command
+			idea_token = KNR_Sashatrik_hc
+			traits = { army_infantry_1 }
+			
+			available = {
+				hidden_trigger = { has_government = communism }
+			}
+		}
+	}
+}
+
+
+

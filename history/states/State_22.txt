@@ -1,0 +1,49 @@
+
+state={
+	id=22
+	name="STATE_22"
+	resources={
+		steel=11
+	}
+
+	history={
+		victory_points = {
+			693 17 
+		}
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = RUS
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+			dockyard = 2
+			air_base = 3
+			693 = {
+				naval_base = 5
+
+			}
+			3469 = {
+				naval_base = 2
+
+			}
+			2602 = {
+				naval_base = 3
+
+			}
+			2590 = {
+				naval_base = 2
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		181 186 503 693 1035 1334 2272 2409 2425 2482 2590 2602 2618 2664 2677 3469 3477 3478 3486 3501 3502 3508 3511 3516 
+	}
+	manpower=1200000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

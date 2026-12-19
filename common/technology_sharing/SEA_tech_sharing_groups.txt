@@ -1,0 +1,27 @@
+technology_sharing_group = {
+
+	id = cominform_technology_sharing_group
+	name = cominform_research_name
+	desc = cominform_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.1
+
+	available = {
+		has_country_flag = kominform_flag_ychasnic
+	}
+}
+
+technology_sharing_group = {
+
+	id = cominform_sev_technology_sharing_group
+	name = cominform_sev_research_name
+	desc = cominform_sev_research_desc
+	picture = GFX_technology_sharing_default
+	research_sharing_per_country_bonus = 0.15
+
+	available = {
+		has_country_flag = kominform_flag_ychasnic
+		has_idea = SEA_Kominform_economic
+	}
+}
+

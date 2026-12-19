@@ -1,0 +1,14 @@
+areas = {
+
+	east = {
+		strategic_regions = {
+			7 # Керкинесс
+			8 # Север СК
+		}
+	}
+	Kristiania = {
+		strategic_regions = {
+			121 # Кристиания
+		}
+	}
+}

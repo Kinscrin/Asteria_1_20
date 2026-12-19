@@ -1,0 +1,77 @@
+capital = 112
+
+recruit_character = HRO_Ratahook
+recruit_character = HRO_Donutcal
+recruit_character = HRO_Andrelevit
+recruit_character = HRO_redtiger
+recruit_character = HRO_Santa
+recruit_character = HRO_RoKss
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	basic_train = 1
+}
+
+set_stability = 0.2
+
+set_war_support = 0.15
+
+#add_political_power = 50
+
+set_convoys = 10
+
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1934.2.11"
+    election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    democratic = 10
+    fascism = 10
+    communism = 10
+    neutrality = 70
+}
+
+set_party_name = {
+	ideology = communism
+	long_name = HRO_communism_party_long
+	name = HRO_communism_party
+}
+
+set_party_name = {
+	ideology = fascism
+	long_name = HRO_fascism_party_long
+	name = HRO_fascism_party
+}
+
+set_party_name = {
+	ideology = neutrality
+	long_name = HRO_neutrality_party_long
+	name = HRO_neutrality_party
+}
+
+set_party_name = {
+	ideology = democratic
+	long_name = HRO_democratic_party_long
+	name = HRO_democratic_party
+}
+
+HRO = {
+	add_opinion_modifier = {
+		target = PIR
+		modifier = horoshie_dip_otnoshenia_10
+	}
+}

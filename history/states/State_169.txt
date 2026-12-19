@@ -1,0 +1,25 @@
+
+state={
+	id=169
+	name="STATE_169"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = TUI
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		217 662 792 806 1240 1373 1501 2184 2400 2416 2610 3357 3371 3374 3387 3396 3403 
+	}
+	manpower=1640000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

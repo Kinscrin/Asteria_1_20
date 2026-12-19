@@ -1,0 +1,20 @@
+
+state={
+	id=129
+	name="STATE_129"
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = RMY
+		buildings = {
+            infrastructure = 1
+            industrial_complex = 1
+        }
+	}
+	provinces={
+		118 127 138 154 321 331 480 621 686 781 954 1109 1239 1241 1351 1380 1402 1698 1727 1903 2286 2359 2411 2497 2684 3038 3046 3053 3060 3077 3103 
+	}
+	buildings_max_level_factor=1.000
+    manpower=978000
+    state_category = town
+}

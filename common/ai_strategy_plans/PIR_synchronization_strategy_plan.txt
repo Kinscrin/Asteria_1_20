@@ -1,0 +1,57 @@
+PIR_synchronization_strategy_plan = {
+	name = "PIR synchronization strategy plan"
+	desc = "Пиратская стартегия сихнхронизации времени выполнения фокусов с Силендом"
+
+	allowed = {
+		original_tag = PIR
+	}
+	
+	enable = {
+		original_tag = PIR
+		
+		SEA = {
+			has_completed_focus = SEA_SozdanieCominforma
+			has_completed_focus = SEA_Shashliki
+			has_completed_focus = SEA_AnimePropaganda
+			has_completed_focus = SEA_PlanivayaCentralizaciya
+			has_completed_focus = SEA_SudNadDoshikom
+			has_completed_focus = SEA_VtorayaPyatidnevka
+		}
+	}
+
+	abort = {
+		is_subject = yes
+		has_government = communism
+	}
+
+	ai_national_focuses = {
+		PIR_chudikisplanetyjopa
+		PIR_razgovorssilendom
+		PIR_chtozasilendsuka
+		PIR_bitvazasilend
+		PIR_eee_kuda
+	}
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+	
+	traits = {
+		
+	}
+	
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		#modifier = {
+		#	factor = 1.1
+		#	is_historical_focus_on = yes
+		#}
+	}
+
+}

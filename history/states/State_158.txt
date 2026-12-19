@@ -1,0 +1,45 @@
+
+state={
+	id=158
+	name="STATE_158"
+	resources={
+		chromium=18.000
+	}
+
+	history={
+		owner = KOT
+		add_core_of = ITL
+		victory_points = {
+			522 20 
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 4
+			522 = {
+				naval_base = 7
+
+			}
+			329 = {
+				naval_base = 4
+
+			}
+			2512 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		130 329 468 522 537 563 581 730 969 1028 1216 1265 1490 1535 1594 1661 1853 2176 2406 2461 2512 2671 3458 3480 3526 
+	}
+	manpower=2840000
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

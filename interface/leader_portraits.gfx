@@ -1,0 +1,14 @@
+spriteTypes = {
+		spriteType = {
+			name = "GFX_Portrait_France_QuietNeit"
+			texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietNeit.dds"
+		}
+		spriteType = {
+			name = "GFX_Portrait_France_QuietFasi"
+			texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietFasi.dds"
+		}
+		spriteType = {
+			name = "GFX_Portrait_France_QuietComm"
+			texturefile = "gfx/leaders/FRN/GFX_Portrait_France_QuietComm.dds"
+		}
+}

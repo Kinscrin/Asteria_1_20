@@ -1,0 +1,21 @@
+#####
+## все суперивенты были позаимствованы (спизжены) из сабмода на Kaiserreich про суперивенты
+#####
+
+sound = {
+	name = "generic_superevent_sound" #name you're using for the sound
+	file = "customsound/generic_superevent_old.wav" ## location of the sound file
+	always_load = no
+}
+
+sound = {
+	name = "wwii_superevent_sound" #name you're using for the sound
+	file = "customsound/ww2_asteria.wav" ## location of the sound file
+	always_load = no
+}
+
+sound = {
+	name = "ww3_superevent_sound" #name you're using for the sound
+	file = "customsound/ww3_asteria.wav" ## location of the sound file
+	always_load = no
+}

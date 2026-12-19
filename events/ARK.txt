@@ -1,0 +1,130 @@
+add_namespace = ARK
+
+country_event = {
+	id = ARK.1
+	title = ARK.1.t
+	desc = ARK.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.1.a
+		ai_will_do = {
+			factor = 0
+		}
+		UNR = {
+			annex = ARK
+		}
+	}
+	option = {
+		name = ARK.1.b
+		ai_will_do = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = ARK.2
+	title = ARK.2.t
+	desc = ARK.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.2.a
+	}
+}
+country_event = {
+	id = ARK.3
+	title = ARK.3.t
+	desc = ARK.3.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.3.a
+	}
+}
+country_event = {
+	id = ARK.4
+	title = ARK.4.t
+	desc = ARK.4.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.4.a
+	}
+}
+country_event = {
+	id = ARK.5
+	title = ARK.5.t
+	desc = ARK.5.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.5.a
+	}
+}
+country_event = {
+	id = ARK.6
+	title = ARK.6.t
+	desc = ARK.6.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.6.a
+	}
+}
+country_event = {
+	id = ARK.7
+	title = ARK.7.t
+	desc = ARK.7.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.7.a
+		add_political_power = -50
+	}
+}
+country_event = {
+	id = ARK.8
+	title = ARK.8.t
+	desc = ARK.8.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.8.a
+	}
+	option = {
+		name = ARK.8.b
+		add_stability = 10
+	}
+}
+country_event = {
+	id = ARK.9
+	title = ARK.9.t
+	desc = ARK.9.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = ARK.9.a
+	}
+	option = {
+		name = ARK.9.b
+	}
+}

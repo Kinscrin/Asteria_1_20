@@ -1,0 +1,21 @@
+state = {
+	id = 182
+	name = "STATE_182"
+	provinces = {
+		766 952 1831 1804 1284 1283
+	}
+	history = {
+		owner = WER
+		add_core_of = WER
+		buildings = {
+			infrastructure = 2
+            arms_factory = 1
+        }
+	}
+	buildings_max_level_factor=1.000
+   	manpower = 431000
+   	state_category = large_town
+	resources = {
+    	tungsten = 2
+   	}
+}

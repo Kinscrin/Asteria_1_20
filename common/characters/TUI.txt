@@ -1,0 +1,37 @@
+characters = {
+
+	TUI_Veldan = {
+		name = TUI_Veldan
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_TUI_Veldan
+				#small = 
+			}
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1965.1.1.1"
+			id=-1
+			desc = POLITICS_THORVALD_VELDAN_DESC
+			traits = {  }
+		}
+	}
+	
+	TUI_Gorbachev = {
+		name = TUI_Gorbachev
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_TUI_Gorbachev
+				#small = 
+			}
+		}
+		country_leader={
+			ideology=marxism
+			expire="1965.1.1.1"
+			id=-1
+			desc = POLITICS_THORVALD_G_DESC
+			traits = {  }
+		}
+	}
+
+}

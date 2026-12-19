@@ -1,0 +1,10 @@
+pir_pick_yag_cw_country_categroy = {
+    allowed = {
+        original_tag = PIR
+    }
+    visible = {
+        has_completed_focus = PIR_vstupitnacheytostorone
+    }
+    available = {
+    }
+}

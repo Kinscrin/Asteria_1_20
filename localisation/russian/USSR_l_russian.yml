@@ -1,0 +1,28 @@
+﻿l_russian:
+  
+ # Партии
+ USR_communism_party:0 "КПАС"
+ USR_communism_party_russian_long:0 "Коммунистическая партия админского СССР"
+ USR_communism_party_russian:0 "КПАС" 
+   
+ # Нац духи
+ USS_NKVD:0 "Админское НКВД"
+
+ # Фокусы
+ USR_pasha_miner:0 "Паша Майнер"
+ USR_svoya_odezda:0 "Своя одежда"
+ USR_3_pyatidnevka:0 "Третья "Пятидневка""
+ USR_zastroite_vsyu_stranu:0 "Застроить всю страну"
+ USR_sholi_sssr:0 "Школы СССР"
+ USR_nuclear_program:0 "Ядерная программа"
+ USR_bombeshka_moskvi_everyday:0 "Ежедневная бомбёжка Москвы"
+ USR_4_pyatidnevka:0 "Четвёртая "Пятидневка""
+ USR_bolshe_vodki:0 "Увеличить производство водки"
+ USR_5_pyatidnevka:0 "Пятая "Пятидневка""
+ USR_nelegalnie_immigranti:0 "Нелегальные иммигранты"
+ USR_osnovanie_nkvd:0 "Основание НКВД"
+ USR_sturm_night_club:0 "Штурм ночного клуба"
+ USR_mobilization:0 "Мобилизация"
+ USR_voennie_ucheniya:0 "Военные учения"
+ USR_nachalo_project_ook:0 "Начало проекта ООК"
+ USR_scholi_sssr:0 "Строить школы"

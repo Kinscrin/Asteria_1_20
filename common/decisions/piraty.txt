@@ -1,0 +1,167 @@
+pir_pick_yag_cw_country_categroy = {
+    contact_BRO = {
+        priority = 1
+        cost = 50
+        available = {
+            country_exists = BRO
+            THIS = {
+                BRO = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 19
+                    }
+                }
+            }
+        }
+        days_remove = 30
+        fire_only_once = yes
+        remove_effect = {
+            add_opinion_modifier = {
+                target = BRO
+                modifier = horoshie_dip_otnoshenia
+            }
+            set_country_flag = decide_support_BRO
+        }
+    }
+    support_BRO_guns = {
+        priority = 1
+        cost = 100
+        visible = {
+            has_country_flag = decide_support_BRO
+        }
+        available = {
+            country_exists = BRO
+            THIS = {
+                BRO = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 39
+                    }
+                }
+            }
+            has_equipment = {
+                infantry_equipment > 999
+            }
+        }
+        days_remove = 90
+        complete_effect = {
+            send_equipment = {
+                equipment = infantry_equipment
+                amount = -1000
+                target = BRO
+            }
+        }
+    }
+    support_BRO_manpower = {
+        priority = 1
+        cost = 100
+        visible = {
+            has_country_flag = decide_support_BRO
+        }
+        available = {
+            country_exists = BRO
+            THIS = {
+                BRO = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 39
+                    }
+                }
+            }
+            has_country_flag = decide_support_BRO
+            has_manpower > 500
+        }
+        days_remove = 90
+        complete_effect = {
+            add_manpower = -500
+            BRO = {
+                add_manpower = 500
+            }
+        }
+    }
+
+
+    
+    
+    
+    contact_NOY = {
+        priority = 1
+        cost = 50
+        available = {
+            country_exists = NOY
+            THIS = {
+                NOY = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 19
+                    }
+                }
+            }
+        }
+        days_remove = 30
+        fire_only_once = yes
+        remove_effect = {
+            add_opinion_modifier = {
+                target = NOY
+                modifier = horoshie_dip_otnoshenia
+            }
+            set_country_flag = decide_support_NOY
+        }
+    }
+    support_NOY_guns = {
+        priority = 1
+        cost = 100
+        visible = {
+            has_country_flag = decide_support_NOY
+        }
+        available = {
+            country_exists = NOY
+            THIS = {
+                NOY = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 39
+                    }
+                }
+            }
+            has_equipment = {
+                infantry_equipment > 999
+            }
+        }
+        days_remove = 90
+        complete_effect = {
+            send_equipment = {
+                equipment = infantry_equipment
+                amount = -1000
+                target = NOY
+            }
+        }
+    }
+    support_NOY_manpower = {
+        priority = 1
+        cost = 100
+        visible = {
+            has_country_flag = decide_support_NOY
+        }
+        available = {
+            country_exists = NOY
+            THIS = {
+                NOY = {
+                    has_opinion = {
+                        target = ROOT
+                        value > 39
+                    }
+                }
+            }
+            has_country_flag = decide_support_NOY
+            has_manpower > 500
+        }
+        days_remove = 90
+        complete_effect = {
+            add_manpower = -500
+            NOY = {
+                add_manpower = 500
+            }
+        }
+    }
+}

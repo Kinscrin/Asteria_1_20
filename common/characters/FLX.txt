@@ -1,0 +1,37 @@
+characters = {
+	FLX_Lusse = {
+		name = "FLX_Lusse"
+		portraits = {
+		civilian = {
+				large = GFX_Portrait_belfast_Lusse
+				small = GFX_Portrait_belfast_small_Lusse
+			}
+		}
+		corps_commander = {
+			traits = {   }
+			skill = 2
+			attack_skill = 1
+			defense_skill = 2 
+			planning_skill = 2
+			logistics_skill = 2		
+		} 
+		advisor = {
+			slot = political_advisor
+			idea_token = FLX_Lusse
+			traits = {
+				mapmaker
+			}
+		}
+		advisor = {
+			slot = high_command
+			idea_token = FLX_Lusse
+			traits = {
+				fortress_buster
+				#army_chief_entrenchment_expert
+			}
+
+		}
+		# desc = "POLITICS_THORVALD_Lusse_DESC"
+	}
+}
+	

@@ -1,0 +1,1915 @@
+focus_tree = {
+	id = HRO_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = HRO
+		}
+	}
+	default = no
+	focus = {
+		id = HRO_Pervii_gorod_severa
+		icon = GFX_focus_GRE_a_land_of_mountains
+		cost = 1.00
+		x = 9
+		y = 0
+		completion_reward = {
+			add_political_power = 150
+			add_stability = 0.1
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = HRO_Sobrat_Komissiu
+		icon = GFX_focus_POL_sanation_right
+		cost = 5.00
+		x = 23
+		y = 0
+		completion_reward = {
+			add_political_power = 50
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = HRO_Korolevskaya_comissiya_dynamic_modifier }
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_political_power_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_political_power_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Voennaia_prom
+		icon = GFX_goal_generic_construct_mil_factory
+		cost = 5.00
+		mutually_exclusive = {
+			focus = HRO_Grajdanskaia_prom
+		}
+		x = 30
+		y = 0
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Grajdanskaia_prom
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 5.00
+		mutually_exclusive = {
+			focus = HRO_Voennaia_prom
+		}
+		x = 34
+		y = 0
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Voorujonnie_sili_Hrodgara
+		icon = GFX_focus_generic_tank_air_support
+		cost = 5.00
+		x = 51
+		y = 0
+		
+		completion_reward = {
+			army_experience = 30
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = HRO_Zarucitsa_podderjkoy_souznikov
+		icon = GFX_goal_molotov_ribbentrop_pact
+		cost = 2.00
+		x = 15
+		y = 0
+		completion_reward = {
+			add_political_power = 50
+			country_event = {
+				
+            }
+		}
+	}
+	focus = {
+		id = HRO_Mobilizirovat_torgovcev
+		icon = GFX_goal_generic_major_war
+		cost = 2.00
+		x = 17
+		y = 0
+		completion_reward = {
+			add_stability = -0.1
+			add_manpower = 55000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 800
+				producer = NOK
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+				producer = NOK
+			}
+			add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 100
+					producer = NOK
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -800
+					producer = NOK
+				}
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -300
+					producer = NOK
+				}
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = -100
+					producer = NOK
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Zov_o_pomoshi
+		icon = GFX_goal_continuous_boost_freedom
+		cost = 2.00
+		x = 19
+		y = 0
+		completion_reward = {
+			add_political_power = -100
+			SEA = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			KNR = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			FIE = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			YAG = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			ARK = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			WER = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			KOT = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			USS = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			UNR = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			UKA = {
+				country_event = { id = hrodgar.3 days = 7 }
+			}
+			
+		}
+	}
+	focus = {
+		id = HRO_Nash_dom_Hrodgar
+		icon = GFX_goal_generic_construct_military
+		cost = 3.00
+		prerequisite = {
+			focus = HRO_Pervii_gorod_severa
+		}
+		x = 5
+		y = 1
+		completion_reward = {
+			army_experience = 15
+				111 = {
+					add_building_construction = {
+					type = bunker
+					province = 708
+					level = 3
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HRO_Konfiskovat_oruzie
+		icon = GFX_focus_generic_annex_country
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Nash_dom_Hrodgar
+		}
+		mutually_exclusive = {
+			focus = HRO_Ykrast_oruzie
+		}
+		x = 3
+		y = 2
+		completion_reward = {
+			add_stability = -0.05
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1500
+				producer = HRO
+			}
+		}
+	}
+	focus = {
+		id = HRO_Uspokoit_narod
+		icon = GFX_focus_generic_court
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Konfiskovat_oruzie
+		}
+		x = 1
+		y = 3
+		completion_reward = {
+			add_political_power = 50
+			add_timed_idea = {
+				idea = HRO_Uspokoenniy_Narod
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = HRO_Ykrast_oruzie
+		icon = GFX_focus_ETH_freedom_at_gunpoint
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Nash_dom_Hrodgar
+		}
+		mutually_exclusive = {
+			focus = HRO_Konfiskovat_oruzie
+		}
+		x = 7
+		y = 2
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = NOK
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 200
+				producer = NOK
+			}
+			add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = 100
+					producer = NOK
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = -1000
+					producer = NOK
+				}
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = -200
+					producer = NOK
+				}
+			}
+			NOK = {
+				add_equipment_to_stockpile = {
+					type = artillery_equipment
+					amount = -100
+					producer = NOK
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Mobilizovat_Erendell
+		icon = GFX_focus_generic_manpower
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Konfiskovat_oruzie
+			focus = HRO_Ykrast_oruzie
+		}
+		x = 5
+		y = 3
+		completion_reward = {
+			division_template = {
+				name = "Маги Хродгара"
+				division_names_group = HRO_MTN_01
+					regiments = {
+						mountaineers = { x = 0 y = 0 }
+						mountaineers = { x = 0 y = 1 }
+						mountaineers = { x = 0 y = 2 }
+						mountaineers = { x = 1 y = 0 }
+						mountaineers = { x = 1 y = 1 }
+						mountaineers = { x = 1 y = 2 }
+					}
+					support = {
+						artillery = { x = 0 y = 0 }
+						engineer = { x = 0 y = 1 }
+					}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"2nd Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"3rd Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"4th Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Zatknut_pacifistov
+		icon = GFX_focus_generic_national_security
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Konfiskovat_oruzie
+		}
+		prerequisite = {
+			focus = HRO_Mobilizovat_Erendell
+		}
+		x = 3
+		y = 4
+		completion_reward = {
+			add_stability = 0.03
+			add_manpower = -500
+		}
+	}
+	focus = {
+		id = HRO_Ukrepit_vlast
+		icon = GFX_goal_continuous_suppression
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Pervii_gorod_severa
+		}
+		x = 9
+		y = 1
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.1
+			country_event = {
+			
+			}
+		}
+	}
+	focus = {
+		id = HRO_Mobolizirovat_Gildiu
+		icon = GFX_focus_generic_little_entente
+		cost = 3.00
+		prerequisite = {
+			focus = HRO_Pervii_gorod_severa
+		}
+		x = 13
+		y = 1
+		completion_reward = {
+            army_experience = 15
+            air_experience = 10
+            division_template = {
+                name = "Гильдийская дивизия"
+                division_names_group = HRO_GIL_01
+                is_locked = no
+
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    infantry = { x = 1 y = 2 }
+					artillery_brigade = { x = 2 y = 0 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+					engineer = { x = 0 y = 1 }
+                }
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"2nd Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"3rd Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"4th Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = HRO_Ataka!
+		icon = GFX_goal_generic_major_war
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Mobolizirovat_Gildiu
+		}
+		mutually_exclusive = {
+			focus = HRO_Zashita!
+		}
+		x = 11
+		y = 2
+		completion_reward = {
+			army_experience = 10
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = cat_superior_firepower
+			}
+			add_ideas = HRO_Ataka_idea
+		}
+	}
+	focus = {
+		id = HRO_Za_Hrodgar!
+		icon = GFX_focus_generic_support_the_left_right
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Ykrast_oruzie
+		}
+		prerequisite = {
+			focus = HRO_Ataka!
+		}
+		x = 9
+		y = 3
+		completion_reward = {
+			add_timed_idea = {
+				idea = HRO_Za_Hrodgar_idea
+				days = 365
+			}
+		}
+	}
+	focus = {
+		id = HRO_Propaganda_protiv_SK
+		icon = GFX_focus_generic_italy_propaganda
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Mobilizovat_Erendell
+			focus = HRO_Za_Hrodgar!
+		}
+		x = 7
+		y = 4
+		completion_reward = {
+			add_timed_idea = {
+				idea = HRO_Propaganda_Protiv_SK_idea
+				days = 365
+			}
+			country_event = {
+			
+			}
+		}
+	}
+	focus = {
+		id = HRO_Pooshrat_geroistvo
+		icon = GFX_focus_SWI_establish_pro_helvetia
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Mobilizovat_Erendell
+			focus = HRO_Propaganda_protiv_SK
+		}
+		x = 5
+		y = 5
+		completion_reward = {
+			country_event = {
+			
+			}
+		}
+	}
+	focus = {
+		id = HRO_Zashita!
+		icon = GFX_goal_generic_defence
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Mobolizirovat_Gildiu
+		}
+		mutually_exclusive = {
+			focus = HRO_Ataka!
+		}	
+		x = 15
+		y = 2
+		completion_reward = {
+			army_experience = 10
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = cat_grand_battle_plan
+			}
+			add_ideas = HRO_Zashita_idea
+		}
+	}
+	focus = {
+		id = HRO_Mobilizovat_derevni
+		icon = GFX_focus_ITA_corpo_volontari_della_liberta
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Zashita!
+			focus = HRO_Ataka!
+		}
+		x = 13
+		y = 3
+		completion_reward = {
+            division_template = {
+				name = "Городской Гарнизон"
+				division_names_group = ENG_INF_01
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+				}
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Town Division\" division_template = \"Городской Гарнизон\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"2nd Town Division\" division_template = \"Городской Гарнизон\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"3rd Town Division\" division_template = \"Городской Гарнизон\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"4th Town Division\" division_template = \"Городской Гарнизон\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Prinat_voennuy_economicu
+		icon = GFX_focus_generic_treaty
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Za_Hrodgar!
+			focus = HRO_Mobilizovat_derevni
+		}
+		x = 11
+		y = 4
+		completion_reward = {
+			add_political_power = -65
+			add_ideas = war_economy
+		}
+	}
+	focus = {
+		id = HRO_Uroki_voin
+		icon = GFX_goal_generic_military_sphere
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Prinat_voennuy_economicu
+			focus = HRO_Mobilizovat_derevni
+		}
+		x = 13
+		y = 5
+		completion_reward = {
+			army_experience = 30
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+	focus = {
+		id = HRO_Ulushit_infrastrukturu
+		icon = GFX_goal_generic_construct_infrastructure
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Mobilizovat_derevni
+		}
+		prerequisite = {
+			focus = HRO_Zashita!
+		}
+		x = 15
+		y = 4
+		completion_reward = {
+			112 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			111 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			111 = {
+				add_building_construction = {
+					type = supply_node
+					province = 708
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Nacionalizirovat_sobstvennost
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Zarucitsa_podderjkoy_souznikov
+		}
+		prerequisite = {
+			focus = HRO_Mobilizirovat_torgovcev
+		}
+		prerequisite = {
+			focus = HRO_Zov_o_pomoshi
+		}
+		x = 17
+		y = 1
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Postroit_voennie_zavodi
+		icon = GFX_focus_SOV_merge_plants
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Zashita!
+		}
+		x = 17
+		y = 3
+		completion_reward = {
+			111 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Proverit_konushni
+		icon = GFX_focus_generic_horse_studs
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Sobrat_Komissiu
+		}
+		x = 21
+		y = 1
+		completion_reward = {
+			division_template = {
+				name = "Королевская Кавалерия"
+				division_names_group = HRO_CAV_01
+
+					regiments = {
+						cavalry = { x = 0 y = 0 }
+						cavalry = { x = 0 y = 1 }
+						cavalry = { x = 0 y = 2 }
+						cavalry = { x = 1 y = 0 }
+						cavalry = { x = 1 y = 1 }
+						cavalry = { x = 1 y = 2 }
+					}
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_stability_factor = 0.03 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_stability_power_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Proverit_Kolhozi
+		icon = GFX_focus_SOV_penal_battalions
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Sobrat_Komissiu
+		}
+		x = 23
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.5
+				uses = 2
+				category = Industry
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_production_speed_buildings_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_production_speed_buildings_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Razvit_gornuy_dobichu
+		icon = GFX_focus_generic_tungsten
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Proverit_konushni
+		}
+		prerequisite = {
+			focus = HRO_Proverit_Kolhozi
+		}
+		x = 22
+		y = 2
+		completion_reward = {
+			112 = {
+				add_resource = {
+					type = chromium
+					amount = 10
+				}
+				add_resource = {
+					type = aluminium
+					amount = 10
+				}
+				add_resource = {
+					type = tungsten
+					amount = 10
+				}
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_production_speed_infrastructure_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_production_speed_infrastructure_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Proverit_Zamok
+		icon = GFX_focus_generic_secret_service_agency
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Sobrat_Komissiu
+		}
+		x = 25
+		y = 1
+		completion_reward = {
+			add_political_power = 50
+			add_to_variable = { HRO_Korolevskaya_comissiya_production_speed_bunker_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_production_speed_bunker_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Prisvoit_fabriki
+		icon = GFX_focus_generic_industry_2
+		cost = 4.00
+		prerequisite = {
+			focus = HRO_Proverit_Zamok
+		}
+		prerequisite = {
+			focus = HRO_Proverit_Kolhozi
+		}
+		x = 24
+		y = 2
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_production_speed_buildings_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_production_speed_buildings_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Ustranit_vreditelei
+		icon = GFX_focus_SOV_behead_the_snake
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Razvit_gornuy_dobichu
+		}
+		prerequisite = {
+			focus = HRO_Prisvoit_fabriki
+		}
+		x = 23
+		y = 3
+		completion_reward = {
+			remove_ideas = HRO_Vrediteli
+			add_to_variable = { HRO_Korolevskaya_comissiya_political_power_factor = 0.05 }
+			add_to_variable = { HRO_Korolevskaya_comissiya_stability_factor = 0.03 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_Ustranit_vreditelei_tt
+		}
+	}
+	focus = {
+		id = HRO_Novaya_vintovka
+		icon = GFX_goal_generic_small_arms
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Voennaia_prom
+		}
+		x = 28
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = infantry_weapons
+			}
+		}
+	}
+	focus = {
+		id = HRO_Postroit_Zavodi
+		icon = GFX_goal_generic_construction
+		cost = 6.00
+		prerequisite = {
+			focus = HRO_Novaya_vintovka
+		}
+		x = 28
+		y = 2
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+				}
+			}
+			111 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Uluchit_zavodi
+		icon = GFX_focus_generic_reorient_production
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Postroit_Zavodi
+		}
+		x = 28
+		y = 3
+		completion_reward = {
+			add_ideas = HRO_Sovremennie_Zavodi
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = industry
+			}
+		}
+	}
+	focus = {
+		id = HRO_Uluchit_Shkoli
+		icon = GFX_focus_research
+		cost = 7.00
+		prerequisite = {
+			focus = HRO_Voennaia_prom
+			focus = HRO_Grajdanskaia_prom
+		}
+		x = 32
+		y = 1
+		completion_reward = {
+			add_ideas = HRO_Guildiya_Proricateley
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = electronics
+			}
+			country_event = {
+			
+			}
+		}
+	}
+	focus = {
+		id = HRO_Privlech_Gildiu
+		icon = GFX_focus_research2
+		cost = 8.00
+		prerequisite = {
+			focus = HRO_Uluchit_Shkoli
+		}
+		x = 32
+		y = 2
+		
+		completion_reward = {
+			create_intelligence_agency = {
+				name = "Гильдия Прорицателей"
+				icon = GFX_intelligence_agency_logo_agency
+			}
+			swap_ideas = {
+				add_idea = HRO_Guildiya_Proricateley_2
+				remove_idea = HRO_Guildiya_Proricateley
+			}
+		}
+	}
+	focus = {
+		id = HRO_Akademia_alhimii
+		icon = GFX_goal_tfv_generic_tech_sharing
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Privlech_Gildiu
+		}
+		x = 32
+		y = 3
+		completion_reward = {
+			add_research_slot = 1
+			country_event = {
+			
+			}
+		}
+	}
+	focus = {
+		id = HRO_Fabrichnie_specialisti
+		icon = GFX_focus_generic_industry_1
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Grajdanskaia_prom
+		}
+		x = 36
+		y = 1
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = industry
+			}
+			111 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		}
+	}
+	focus = {
+		id = HRO_Postroit_fabriki
+		icon = GFX_focus_generic_industry_2
+		cost = 6.00
+		prerequisite = {
+			focus = HRO_Fabrichnie_specialisti
+		}
+		x = 36
+		y = 2
+		completion_reward = {
+			112 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+						type = industrial_complex
+						level = 2
+						instant_build = yes
+				}
+			}
+			111 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+						type = industrial_complex
+						level = 1
+						instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Razvit_fabriki
+		icon = GFX_focus_generic_industry_3
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Postroit_fabriki
+		}
+		x = 36
+		y = 3
+		completion_reward = {
+			add_ideas = HRO_Razvitaya_Promka
+		}
+	}
+	focus = {
+		id = HRO_Reforma_obrazovania
+		icon = GFX_focus_NORDIC_com_capstone_materiel
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Akademia_alhimii
+		}
+		prerequisite = {
+			focus = HRO_Uluchit_zavodi
+			focus = HRO_Razvit_fabriki
+		}
+		x = 32
+		y = 4
+		completion_reward = {
+			remove_ideas = HRO_nexvatka_kadrov
+			add_country_leader_trait = economic_reformer
+		}
+	}
+	focus = {
+		id = HRO_VVS
+		icon = GFX_focus_NORDIC_dem_selector_airforce
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Voorujonnie_sili_Hrodgara
+		}
+		x = 42
+		y = 1
+		available = {
+			has_country_flag = HRO_prod_focus # Потом поменяте, если надо
+		}
+	}
+	focus = {
+		id = HRO_Legie_samoleti
+		icon = GFX_focus_NORDIC_dem_airforce
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_VVS
+		}
+		mutually_exclusive = {
+			focus = HRO_Srednie_samoleti
+		}
+		x = 40
+		y = 2
+
+	}
+	focus = {
+		id = HRO_Novie_razrabotki
+		icon = GFX_goal_continuous_air_production
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Legie_samoleti
+		}
+		x = 40
+		y = 3
+
+	}
+	focus = {
+		id = HRO_Nashi_istrbiteli
+		icon = GFX_focus_generic_copy_plane_designs
+		cost = 3.00
+		prerequisite = {
+			focus = HRO_Novie_razrabotki
+		}
+		mutually_exclusive = {
+			focus = HRO_Nashi_shturmoviki
+		}
+		x = 39
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Nashi_shturmoviki
+		icon = GFX_focus_chi_flying_tigers
+		cost = 3.00
+		prerequisite = {
+			focus = HRO_Novie_razrabotki
+		}
+		mutually_exclusive = {
+			focus = HRO_Nashi_istrbiteli
+		}
+		x = 41
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Razvit_aviaindustriu
+		icon = GFX_goal_generic_build_airforce
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Nashi_istrbiteli
+			focus = HRO_Nashi_shturmoviki
+		}
+		x = 40
+		y = 5
+
+	}
+	focus = {
+		id = HRO_Nashi_letchiki
+		icon = GFX_goal_generic_CAS
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Razvit_aviaindustriu
+		}
+		x = 40
+		y = 6
+
+	}
+	focus = {
+		id = HRO_Srednie_samoleti
+		icon = GFX_focus_NORDIC_dem_capstone_airforce
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_VVS
+		}
+		mutually_exclusive = {
+			focus = HRO_Legie_samoleti
+		}
+		x = 44
+		y = 2
+
+	}
+	focus = {
+		id = HRO_Postroit_aerodromi
+		icon = GFX_goal_generic_construction
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Srednie_samoleti
+		}
+		x = 44
+		y = 3
+
+	}
+	focus = {
+		id = HRO_Novie_chertizi
+		icon = GFX_focus_generic_cas_aircraft
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Postroit_aerodromi
+		}
+		x = 44
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Morskiye_bombardirovshiki
+		icon = GFX_goal_generic_air_naval_bomber
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Novie_chertizi
+		}
+		mutually_exclusive = {
+			focus = HRO_Takticheskiye_bombardirovshiki
+		}
+		x = 43
+		y = 5
+
+	}
+	focus = {
+		id = HRO_Takticheskiye_bombardirovshiki
+		icon = GFX_focus_generic_long_range_aircraft
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Novie_chertizi
+		}
+		mutually_exclusive = {
+			focus = HRO_Morskiye_bombardirovshiki
+		}
+		x = 45
+		y = 5
+
+	}
+	focus = {
+		id = HRO_Programma_podderjki
+		icon = GFX_focus_SWE_marauder_bombers
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Morskiye_bombardirovshiki
+			focus = HRO_Takticheskiye_bombardirovshiki
+		}
+		x = 44
+		y = 6
+
+	}
+	focus = {
+		id = HRO_Korolevskiye_VVS
+		icon = GFX_focus_NORDIC_mon_airforce
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Programma_podderjki
+		}
+		prerequisite = {
+			focus = HRO_Nashi_letchiki
+		}
+		x = 42
+		y = 7
+
+	}
+	focus = {
+		id = HRO_Armia_Hrodgara
+		icon = GFX_focus_generic_full_social_mobilization
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Voorujonnie_sili_Hrodgara
+		}
+		available = { has_completed_focus = HRO_Mobilizovat_Erendell }
+		available = { has_completed_focus = HRO_Proverit_konushni }
+		x = 51
+		y = 1
+		completion_reward = {
+			army_experience = 10
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = infantry_weapons
+			}
+			hidden_effect = {
+				add_dynamic_modifier = { modifier = HRO_Armia_Korolevstva_dynamic_modifier }
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_experience_gain_army = 0.07 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_experience_gain_army_tt
+		}
+	}
+	focus = {
+		id = HRO_Mobilnaya_voina
+		icon = GFX_focus_generic_license_production
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Armia_Hrodgara
+		}
+		mutually_exclusive = {
+			focus = HRO_Po_starinke
+		}
+		x = 49
+		y = 2
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 3
+				category = armor
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_speed_factor = 0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_army_speed_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Novie_taktiki
+		icon = GFX_focus_generic_provoke_border_clashes
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Mobilnaya_voina
+		}
+		x = 48
+		y = 3
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = cat_superior_firepower
+			}
+		}
+	}
+	focus = {
+		id = HRO_Po_starinke
+		icon = GFX_focus_generic_railroad
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Armia_Hrodgara
+		}
+		mutually_exclusive = {
+			focus = HRO_Mobilnaya_voina
+		}
+		x = 53
+		y = 2
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 3
+				category = artillery
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_max_dig_in_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_max_dig_in_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Nashi_gori
+		icon = GFX_goal_continuous_suppression
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Mobilnaya_voina
+			focus = HRO_Po_starinke
+		}
+		x = 51
+		y = 3
+		completion_reward = {
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"5th Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"6th Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"7th Mage Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_special_forces_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_special_forces_defence_factor = 0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Nashi_gori_tt
+		}
+	}
+	focus = {
+		id = HRO_Korolevskaya_strogost
+		icon = GFX_focus_generic_full_social_mobilization
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Nashi_gori!
+		}
+		x = 51
+		y = 4
+		completion_reward = {
+			add_to_variable = { HRO_Armia_Korolevstva_army_org_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_army_morale_factor = 0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Korolevskaya_strogost_tt
+		}
+	}
+	focus = {
+		id = HRO_Problema_rojdaemosti
+		icon = GFX_focus_cze_german_puppet
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Korolevskaya_strogost
+		}
+		x = 51
+		y = 5
+		completion_reward = {
+			swap_ideas = {
+				add_idea = HRO_uzhasnaya_rozhdaemost_2
+				remove_idea = HRO_uzhasnaya_rozhdaemost
+			}
+		}
+	}
+	focus = {
+		id = HRO_Noviy_chelovek
+		icon = GFX_focus_ICE_expanding_the_university_of_reykjavik
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Problema_rojdaemosti
+		}
+		x = 51
+		y = 6
+		completion_reward = {
+			add_stability = 0.05
+			add_to_variable = { HRO_Armia_Korolevstva_acclimatization_cold_climate_gain_factor = 0.25 }
+			add_to_variable = { HRO_Armia_Korolevstva_terrain_penalty_reduction = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_winter_attrition_factor = -0.15 }
+			add_to_variable = { HRO_Armia_Korolevstva_out_of_supply_factor = -0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Noviy_chelovek_tt
+		}
+	}
+	focus = {
+		id = HRO_Zapret_abortov
+		icon = GFX_goal_generic_forceful_treaty
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Problema_rojdaemosti
+		}
+		x = 54
+		y = 6
+		completion_reward = {
+			add_political_power = -100
+			if = {
+				limit = { has_idea = HRO_uzhasnaya_rozhdaemost_3 }
+				remove_ideas = HRO_uzhasnaya_rozhdaemost_3
+			}
+			else = {
+				swap_ideas = {
+						add_idea = HRO_uzhasnaya_rozhdaemost_3
+						remove_idea = HRO_uzhasnaya_rozhdaemost_2
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Pehotinci
+		icon = GFX_focus_SOV_mobilization_plan
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Zapret_abortov
+		}
+		mutually_exclusive = {
+			focus = HRO_Kavaleristi
+			focus = HRO_Tankisti
+			focus = HRO_Artileristi
+		}
+		x = 53
+		y = 7
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = infantry_weapons
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_infantry_attack_factor = 0.05 }
+			add_to_variable = { HRO_Armia_Korolevstva_army_infantry_defence_factor = 0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Pehotinci_tt
+		}
+	}
+	focus = {
+		id = HRO_Vspomnit_vse
+		icon = GFX_focus_FIN_motti_tactics
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Po_starinke
+		}
+		x = 54
+		y = 3
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.35
+				uses = 2
+				category = cat_grand_battle_plan
+			}
+		}
+	}
+	focus = {
+		id = HRO_Korolevskaya_kavaleria
+		icon = GFX_focus_POL_belarus_army
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Vspomnit_vse
+		}
+		x = 54
+		y = 4
+		completion_reward = {
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Cavalry Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"2nd Cavalry Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"3rd Cavalry Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"4th Cavalry Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"5th Cavalry Division\" division_template = \"Маги Хродгара\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_cavalry_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_cavalry_defence_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Kavaleristi_tt
+		}
+	}
+	focus = {
+		id = HRO_Sila_v_edinstve
+		icon = GFX_goal_continuous_increase_nu
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Korolevskaya_kavaleria
+		}
+		x = 54
+		y = 5
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = support_tech
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_max_planning_factor = 0.2 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_max_planning_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Artileristi
+		icon = GFX_goal_generic_army_artillery2
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Zapret_abortov
+		}
+		mutually_exclusive = {
+			focus = HRO_Kavaleristi
+			focus = HRO_Tankisti
+			focus = HRO_Pehotinci
+		}
+		x = 55
+		y = 7
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = artillery
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_artillery_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_army_artillery_defence_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Artileristi_tt
+		}
+	}
+	focus = {
+		id = HRO_VMF
+		icon = GFX_focus_ICE_modernizing_the_coast_guard
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Voorujonnie_sili_Hrodgara
+		}
+		x = 60
+		y = 1
+		available = {
+			has_country_flag = HRO_prod_focus # Потом поменяте, если надо
+		}
+	}
+	focus = {
+		id = HRO_Podvodniy_flot
+		icon = GFX_goal_generic_navy_submarine
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_VMF
+		}
+		mutually_exclusive = {
+			focus = HRO_Nadvodniy_flot
+			focus = HRO_Mnogocelevoy_flot
+		}
+		x = 57
+		y = 2
+
+	}
+	focus = {
+		id = HRO_Podvodnaya_voina
+		icon = GFX_focus_generic_midget_submarines
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Podvodniy_flot
+		}
+		x = 57
+		y = 3
+
+	}
+	focus = {
+		id = HRO_Esminci_novogo_pokoleniya
+		icon = GFX_focus_generic_cryptologic_bomb
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Podvodnaya_voina
+		}
+		x = 57
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Nadvodniy_flot
+		icon = GFX_focus_generic_cruiser2
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_VMF
+		}
+		mutually_exclusive = {
+			focus = HRO_Podvodniy_flot
+			focus = HRO_Mnogocelevoy_flot
+		}
+		x = 60
+		y = 2
+
+	}
+	focus = {
+		id = HRO_Gordost_flota
+		icon = GFX_goal_generic_navy_battleship
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Nadvodniy_flot
+		}
+		x = 60
+		y = 3
+
+	}
+	focus = {
+		id = HRO_Udarniy_flot
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Gordost_flota
+		}
+		x = 60
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Grind_narostov
+		icon = GFX_goal_unknown
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Ustranit_vreditelei
+		}
+		x = 23
+		y = 4
+		completion_reward = {
+			add_political_power = 50
+			111 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_extra_state_shared_building_slots = 2
+			}
+			112 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+					}
+				add_extra_state_shared_building_slots = 2
+			}
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.5
+				uses = 2
+				category = industry
+			}
+			add_to_variable = { HRO_Korolevskaya_comissiya_production_speed_buildings_factor = 0.05 }
+			custom_effect_tooltip = HRO_Korolevskaya_comissiya_production_speed_buildings_factor_tt
+		}
+
+	}
+	focus = {
+		id = HRO_Podgotovka_k_nastupleniu
+		icon = GFX_goal_generic_national_unity
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Propaganda_protiv_SK
+			focus = HRO_Za_Hrodgar!
+			focus = HRO_Prinat_voennuy_economicu
+		}
+		available = { has_completed_focus = HRO_Mobilizovat_Erendell }
+		x = 9
+		y = 5
+		completion_reward = {
+			add_political_power = 50
+			army_experience = 10
+			air_experience = 10
+			navy_experience = 10
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"5th Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"6th Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+				create_unit = { 
+					division = "name = \"7th Guild Division\" division_template = \"Гильдийская дивизия\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = HRO
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Na_Kristianiu
+		icon = GFX_focus_attack_britain
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Pooshrat_geroistvo
+		}
+		prerequisite = {
+			focus = HRO_Podgotovka_k_nastupleniu
+		}
+		prerequisite = {
+			focus = HRO_Uroki_voin
+		}
+		x = 9
+		y = 6
+		completion_reward = {
+			if = {
+				limit = { has_idea = HRO_Ataka_idea }
+				swap_ideas = {
+					remove_idea = HRO_Ataka_idea
+					add_idea = HRO_Ataka_idea_2
+				}
+			}
+			if = {
+				limit = { has_idea = HRO_Zashita_idea }
+				swap_ideas = {
+					remove_idea = HRO_Zashita_idea
+					add_idea = HRO_Zashita_idea_2
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Prinuditelno_mobilizovat
+		icon = GFX_focus_generic_manpower
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Problema_rojdaemosti
+		}
+		x = 48
+		y = 6
+		completion_reward = {
+			if = {
+				limit = { has_idea = HRO_uzhasnaya_rozhdaemost_3 }
+				remove_ideas = HRO_uzhasnaya_rozhdaemost_3
+			}
+			else = {
+				swap_ideas = {
+						add_idea = HRO_uzhasnaya_rozhdaemost_3
+						remove_idea = HRO_uzhasnaya_rozhdaemost_2
+				}
+			}
+		}
+	}
+	focus = {
+		id = HRO_Korolevskie_tanki
+		icon = GFX_focus_NORDIC_mon_materiel
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Novie_taktiki
+		}
+		x = 48
+		y = 4
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.5
+				uses = 3
+				category = armor
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_armor_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_army_armor_defence_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_tankisti_tt
+		}
+	}
+	focus = {
+		id = HRO_Mnogocelevoy_flot
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_VMF
+		}
+		mutually_exclusive = {
+			focus = HRO_Nadvodniy_flot
+			focus = HRO_Podvodniy_flot
+		}
+		x = 63
+		y = 2
+
+	}
+	focus = {
+		id = HRO_Razvitie_avianoscev
+		icon = GFX_goal_poland_goal
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Mnogocelevoy_flot
+		}
+		x = 63
+		y = 3
+
+	}
+	focus = {
+		id = HRO_Flot_soprovojdenia
+		icon = GFX_focus_generic_destroyer
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Razvitie_avianoscev
+		}
+		x = 63
+		y = 4
+
+	}
+	focus = {
+		id = HRO_Severniy_flot
+		icon = GFX_focus_generic_merchant_fleet
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Flot_soprovojdenia
+			focus = HRO_Udarniy_flot
+			focus = HRO_Esminci_novogo_pokoleniya
+		}
+		x = 58
+		y = 5
+	}
+	focus = {
+		id = HRO_Korolevskye_ferfi
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Esminci_novogo_pokoleniya
+			focus = HRO_Udarniy_flot
+			focus = HRO_Flot_soprovojdenia
+		}
+		x = 62
+		y = 5
+	}
+	focus = {
+		id = HRO_Kavaleristi
+		icon = GFX_goal_generic_army_doctrines
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Prinuditelno_mobilizovat
+		}
+		mutually_exclusive = {
+			focus = HRO_Tankisti
+			focus = HRO_Pehotinci
+			focus = HRO_Artileristi
+		}
+		x = 47
+		y = 7
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = support_tech
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_cavalry_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_cavalry_defence_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_Kavaleristi_tt
+		}
+	}
+	focus = {
+		id = HRO_Tankisti
+		icon = GFX_goal_generic_army_tanks
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Prinuditelno_mobilizovat
+		}
+		mutually_exclusive = {
+			focus = HRO_Kavaleristi
+			focus = HRO_Pehotinci
+			focus = HRO_Artileristi
+		}
+		x = 49
+		y = 7
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 2
+				category = armor
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_armor_attack_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_army_armor_defence_factor = 0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_tankisti_tt
+		}
+	}
+	focus = {
+		id = HRO_Sovremennaya_voina
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 5.00
+		prerequisite = {
+			focus = HRO_Korolevskie_tanki
+		}
+		x = 48
+		y = 5
+		completion_reward = {
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 0.35
+				uses = 3
+				category = artillery
+			}
+			add_to_variable = { HRO_Armia_Korolevstva_army_speed_factor = 0.1 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_army_speed_factor_tt
+		}
+	}
+	focus = {
+		id = HRO_Gordost_Admirala
+		icon = GFX_focus_SWE_Vasa_II
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Severniy_flot
+		}
+		prerequisite = {
+			focus = HRO_Korolevskye_ferfi
+		}
+		x = 60
+		y = 6
+	}
+	focus = {
+		id = HRO_Armia_Korolevstva
+		icon = GFX_focus_SOV_restore_cossack_units
+		cost = 10.00
+		prerequisite = {
+			focus = HRO_Kavaleristi
+			focus = HRO_Tankisti
+			focus = HRO_Pehotinci
+			focus = HRO_Artileristi
+		}
+		x = 51
+		y = 8
+		completion_reward = {
+			army_experience = 30
+			add_to_variable = { HRO_Armia_Korolevstva_planning_speed = 0.25 }
+			add_to_variable = { HRO_Armia_Korolevstva_org_loss_when_moving = -0.15 }
+			add_to_variable = { HRO_Armia_Korolevstva_experience_gain_army_factor = 0.1 }
+			add_to_variable = { HRO_Armia_Korolevstva_land_doctrine_cost_factor = -0.15 }
+			custom_effect_tooltip = HRO_Armia_Korolevstva_tt
+	}
+}

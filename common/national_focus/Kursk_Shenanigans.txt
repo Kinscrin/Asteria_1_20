@@ -1,0 +1,883 @@
+focus_tree = {
+	id = Kursk_Shenanigans
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = KUS
+		}
+	}
+
+	default = no
+
+	focus = {
+		id = KUS_KurskSvoboden
+		icon = GFX_focus_generic_the_giant_wakes
+		cost = 1
+		x = 16
+		y = 0
+		
+		available = { is_puppet = no }
+		
+		completion_reward = {
+			country_event = {
+				id = kursk.1
+				days = 12
+			}
+		}
+	}
+	
+	focus = {
+		id = KUS_PrositPomoshUSK
+		icon = GFX_focus_chi_british_cooperation
+		cost = 5
+		prerequisite = {
+			focus = KUS_KurskSvoboden
+		}
+		
+		available = {
+			country_exists = NOK
+		}
+		
+		x = 14
+		y = 1
+		completion_reward = {                 # Тут типо ивент для СК где расписана просьба дать вкусняшек
+			NOK = {
+				country_event = {
+					id = kursk.13
+					days = 1
+				}
+			}
+			custom_effect_tooltip = Kursk_predyprezdenie
+		}
+	}
+	
+	focus = {
+		id = KUS_PodgotovkaKNeizbezhnomu
+		icon = GFX_focus_focus_fra_revolution_upmost
+		cost = 5
+		prerequisite = {
+			focus = KUS_KurskSvoboden
+		}
+		x = 16
+		y = 1
+		completion_reward = {
+			add_ideas = partial_economic_mobilisation
+			random = {
+			chance = 100
+				add_political_power = 10
+			}
+			random = {
+			chance = 50
+				add_political_power = 20
+			}		 
+			add_war_support = 0.05
+			add_manpower = 500
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 35
+				producer = ROOT
+			}
+		}
+	}
+	
+	focus = {
+		id = KUS_SoglasheniaSUNR
+		icon = GFX_goal_generic_improve_relations
+		cost = 5
+		prerequisite = {
+			focus = KUS_KurskSvoboden
+		}
+		
+		available = {
+			country_exists = UNR
+		}
+		
+		x = 18
+		y = 1
+		completion_reward = {				# Тут типо ивент для УНР где расписана просьба дать вкусняшек
+			custom_effect_tooltip = v_prochesse_razrabotki
+			add_opinion_modifier = {
+				target = UNR
+				modifier = horoshie_dip_otnoshenia_10
+			}
+			UNR = { 
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = horoshie_dip_otnoshenia_10
+				}
+			}
+			
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = electronics
+			}
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = industry
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_NasheBudushee
+		icon = GFX_focus_POL_complete_april_constitution
+		cost = 1.5
+		
+		available = { 
+			is_puppet = no
+			NOT = { has_government = communism }
+			#always = no
+			SEA = { NOT = { set_country_flag = vostanie_nachavos } }
+		}
+		
+		prerequisite = {
+			focus = KUS_PrositPomoshUSK
+		}
+		prerequisite = {
+			focus = KUS_PodgotovkaKNeizbezhnomu
+		}
+		prerequisite = {
+			focus = KUS_SoglasheniaSUNR
+		}
+		x = 16
+		y = 2
+		
+		completion_reward = {      # Тут видимо ну типо ивент c выбором пути. Этот фокус выполняется при победе Курских мятежников
+			if = {
+				limit = { SEA = { NOT = { set_country_flag = vostanie_nachavos } } }
+				custom_effect_tooltip = samo_vipolnitsa
+			}
+			add_political_power = 5
+		}
+
+	}
+	
+	focus = {
+		id = KUS_PlanDzhunglika
+		icon = GFX_focus_generic_fascist_propaganda
+		cost = 5
+		
+		available = { 
+			is_puppet = no
+			NOT = { has_government = communism }
+			ROOT = { has_character = SEA_Junglik }
+		}
+		
+		prerequisite = {
+			focus = KUS_NasheBudushee
+		}
+		mutually_exclusive = {
+			focus = KUS_KursMao
+		}
+		x = 13
+		y = 3
+		
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.05
+			}
+			if = {
+				limit = { PREV.PREV = { has_character = SEA_Junglik } }
+				add_country_leader_role = {
+					character = SEA_Junglik
+					promote_leader = yes
+					country_leader = {
+						ideology = nazism 
+						expire = "1965.1.1.1"
+						traits = { eager_collaborator prince_of_terror }
+					}
+				}
+			}
+			set_party_name = {
+				ideology = fascism
+				long_name = KUS_fascism_party_russian_long
+				name = KUS_fascism_party_russian
+			}
+			set_politics = {
+				ruling_party = fascism
+				last_election = "1934.2.11"
+				election_frequency = 48
+				elections_allowed = no
+			}
+			set_cosmetic_tag = KUS_J
+
+		}
+
+	}
+	
+	focus = {
+		id = KUS_Zachistka
+		icon = GFX_focus_ITA_moschettieri_del_duce
+		cost = 5
+		prerequisite = {
+			focus = KUS_PlanDzhunglika
+		}
+		x = 11
+		y = 4
+		
+		completion_reward = {
+			add_command_power = 10
+			add_stability = -0.1
+			171 = { add_manpower = -400 }
+			105 = { add_manpower = -300 }
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = -0.05
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_KursMao
+		icon = GFX_focus_prc_maoism
+		cost = 5
+		
+		available = { 
+			is_puppet = no
+			NOT = { has_government = communism }
+		}
+		
+		prerequisite = {
+			focus = KUS_NasheBudushee
+		}
+		mutually_exclusive = {
+			focus = KUS_PlanDzhunglika
+		}
+		x = 19
+		y = 3
+		
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {					
+				ideology = neutrality
+				popularity = 0.05
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_SealandskoyeVliyanie
+		icon = GFX_focus_BUL_condemn_macedonian_organizations
+		cost = 3
+		prerequisite = {
+			focus = KUS_PlanDzhunglika
+			focus = KUS_KursMao
+		}
+		x = 16
+		y = 4
+		
+		available = {
+			OR = {
+				171 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+				105 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_stability = -0.01
+			country_event = {
+				id = kursk.14
+				days = 12
+			}
+		}
+	}
+	
+	focus = {
+		id = KUS_OblaviNaShtabi
+		icon = GFX_focus_generic_annex_country
+		cost = 5
+		prerequisite = {
+			focus = KUS_SealandskoyeVliyanie
+		}
+		x = 16
+		y = 5
+		
+		available = {
+			OR = {
+				171 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+				105 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_command_power = 10
+			SEA = {	add_command_power = -10 }
+			add_stability = -0.05
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			171 = { add_manpower = -600 }
+			3 = { add_manpower = 600 }
+		} 
+	}
+	
+	focus = {
+		id = KUS_Kontrrazvedka
+		icon = GFX_focus_generic_vatican_agents
+		cost = 5.5
+		prerequisite = {
+			focus = KUS_OblaviNaShtabi
+		}
+		x = 16
+		y = 6
+		completion_reward = {
+			add_command_power = 50
+			add_ideas = KUS_Kontrrazvedka_1
+		}
+	}
+	
+	focus = {
+		id = KUS_KurskBezDiaspor
+		icon = GFX_focus_generic_coastal_fort
+		cost = 5.5
+		prerequisite = {
+			focus = KUS_Kontrrazvedka
+		}
+		x = 16
+		y = 7
+		
+		available = {
+			OR = {
+				171 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+				105 = {
+					has_dynamic_modifier = {
+						modifier = SEA_kontrol_Kurska_modifer 
+					}
+				}
+			}
+		}
+		
+		completion_reward = {
+			171 = { add_manpower = -200 }
+			3 = { add_manpower = 200 }
+			171 = { 
+				remove_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}	
+			105 = { 
+				remove_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer    
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = KUS_NovayaShaurmechnaya
+		icon = GFX_goal_generic_construction2
+		cost = 8.5
+		prerequisite = {
+			focus = KUS_KursMao
+		}
+		x = 19
+		y = 4
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = industry
+			}
+			171 = {
+				add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+			171 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_KurskomuFlotuBit
+		icon = GFX_focus_generic_destroyer
+		cost = 10
+		prerequisite = {
+			focus = KUS_NovayaShaurmechnaya
+		}
+		x = 19
+		y = 5
+		
+		completion_reward = {
+			add_stability = 0.02
+			2219 = {
+				add_building_construction = {
+				type = naval_base 
+				level = 3
+				instant_build = yes
+				}
+			}
+			create_equipment_variant = {
+				name = "Kursk Class"								
+				type = ship_hull_light_1
+				#name_group = FIN_SS_HISTORICAL    # ???
+				role_icon_index = 1
+				modules = {
+					fixed_ship_engine_slot = light_ship_engine_1
+					fixed_ship_battery_slot = ship_light_battery_1
+				}
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Kursk Class"
+				creator = ROOT
+				name = "Эсминец No.2"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Kursk Class"
+				creator = ROOT
+				name = "Эсминец No.3"
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_PostroitHrushevku
+		icon = GFX_focus_POL_warsaw_main_station
+		cost = 9
+		prerequisite = {
+			focus = KUS_KurskomuFlotuBit
+		}
+		x = 19
+		y = 6
+		
+		completion_reward = {
+			171 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_nakopitNaZavod
+		icon = GFX_goal_generic_construct_civ_factory
+		cost = 7.5
+		prerequisite = {
+			focus = KUS_PostroitHrushevku
+		}
+		x = 19
+		y = 7
+		
+		completion_reward = {
+			171 = {
+				add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+			171 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_PorabotitMestnih
+		icon = GFX_focus_cze_german_puppet
+		cost = 10
+		prerequisite = {
+			focus = KUS_PlanDzhunglika
+		}
+		x = 13
+		y = 4
+		
+		completion_reward = {
+			add_stability = -0.15
+			171 = {
+				add_building_construction = {
+				type = arms_factory
+				level = 1
+				instant_build = yes
+				}
+			}
+			105 = {
+				add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+			171 = {
+				add_extra_state_shared_building_slots = 1
+			}
+			105 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_DostroitPort
+		icon = GFX_goal_generic_construct_naval_dockyard
+		cost = 10
+		prerequisite = {
+			focus = KUS_PorabotitMestnih
+		}
+		x = 13
+		y = 5
+		
+		completion_reward = {
+			add_stability = 0.02
+			2219 = {
+				add_building_construction = {
+				type = naval_base 
+				level = 3
+				instant_build = yes
+				}
+			}
+			create_equipment_variant = {
+				name = "Kursk Class"								
+				type = ship_hull_light_1
+				#name_group = FIN_SS_HISTORICAL    # ???
+				role_icon_index = 1
+				modules = {
+					fixed_ship_engine_slot = light_ship_engine_1
+					fixed_ship_battery_slot = ship_light_battery_1
+				}
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Kursk Class"
+				creator = ROOT
+				name = "Эсминец No.2"
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Kursk Class"
+				creator = ROOT
+				name = "Эсминец No.3"
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_OrganizovatShtabAPK
+		icon = GFX_focus_generic_aluminum
+		cost = 5.2
+		prerequisite = {
+			focus = KUS_Zachistka
+		}
+		x = 11
+		y = 5
+		completion_reward = {
+			add_ideas = paramilitarism_focus
+			add_ideas = KUS_StabAPK
+			set_rule = { can_send_volunteers = yes }
+		}
+	}
+	
+	focus = {
+		id = KUS_SS
+		icon = GFX_focus_eng_organise_the_blackshirts
+		cost = 6.55
+		prerequisite = {
+			focus = KUS_OrganizovatShtabAPK
+		}
+		x = 11
+		y = 6
+		
+		completion_reward = {
+			add_ideas = militarism_focus
+			load_oob = "KUS_SS"
+		}
+
+	}
+	focus = {
+		id = KUS_DovestiAerodromDoUma
+		icon = GFX_focus_generic_aircraft_production
+		cost = 9
+		prerequisite = {
+			focus = KUS_DostroitPort
+		}
+		x = 13
+		y = 6
+		
+		completion_reward = {
+			171 = {
+				add_building_construction = {
+					type = air_base  
+					level = 5
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = KUS_IstinniyeMotivi
+		icon = GFX_focus_generic_spread_fascism
+		cost = 6
+		prerequisite = {
+			focus = KUS_NashaCelVoyna
+		}
+		prerequisite = {
+			focus = KUS_CarstvoTerrora
+		}
+		x = 13
+		y = 8
+		
+		completion_reward = {
+			add_state_claim = 3
+			add_state_claim = 76
+			add_state_claim = 103
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = SEA
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = UNR
+			}
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = WER
+			}
+			hidden_effect = {
+				play_song = "war"
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_VseKakVsegda
+		icon = GFX_goal_anschluss
+		cost = 15
+		prerequisite = {
+			focus = KUS_nakopitNaZavod
+		}
+		prerequisite = {
+			focus = KUS_NichegoNeDelat
+		}
+		x = 19
+		y = 8
+		
+		completion_reward = {
+			add_stability = 0.25
+			random = {
+				chance = 100
+				add_political_power = 100
+			}
+			random = {
+				chance = 50
+				add_political_power = 50
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_GarantirovatStabilnost
+		icon = GFX_focus_generic_population_growth
+		cost = 10
+		prerequisite = {
+			focus = KUS_KursMao
+		}
+		x = 21
+		y = 4
+		
+		completion_reward = {
+			add_stability = 0.35
+			add_political_power = 10
+			add_manpower = 2500
+		}
+
+	}
+	
+	focus = {
+		id = KUS_ZaprositGarnizoniUSK
+		icon = GFX_focus_eng_the_sun_never_sets
+		cost = 7
+		prerequisite = {
+			focus = KUS_GarantirovatStabilnost
+		}
+		x = 21
+		y = 5
+		
+		available = {
+			country_exists = NOK
+			has_idea = KUS_economucheskie_svazi_s_SK
+		}
+		
+		bypass = {
+			NOT = { has_idea = has_idea = KUS_economucheskie_svazi_s_SK }
+		}
+		
+		completion_reward = {
+			add_political_power = -15
+			NOK = { add_political_power = 15 }
+			swap_ideas = {
+				remove_idea = KUS_economucheskie_svazi_s_SK
+				add_idea = KUS_integrachia_v_SK
+			}
+			add_manpower = 3500
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 300
+				producer = NOK
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_TorgovlaSUNR
+		icon = GFX_goal_generic_positive_trade_relations
+		cost = 3.2
+		prerequisite = {
+			focus = KUS_ZaprositGarnizoniUSK
+		}
+		x = 21
+		y = 6
+		
+		available = {
+			country_exists = UNR
+		}
+		
+		completion_reward = {
+			add_political_power = 15
+			add_opinion_modifier = {
+				target = UNR
+				modifier = torgovla_norm
+			}
+			UNR = {
+				add_opinion_modifier = {
+					target = ROOT
+					modifier = torgovla_norm 
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 50
+				producer = UNR
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_CarstvoTerrora
+		icon = GFX_focus_generic_strike_at_democracy2
+		cost = 5
+		prerequisite = {
+			focus = KUS_SS
+		}
+		x = 11
+		y = 7
+		
+		completion_reward = {
+			add_stability = -0.15
+			add_war_support = 0.25
+			add_political_power = 15
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 50
+				producer = ROOT
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_NashaCelVoyna
+		icon = GFX_focus_generic_fascist_troops
+		cost = 10
+		prerequisite = {
+			focus = KUS_DovestiAerodromDoUma
+		}
+		x = 13
+		y = 7
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 600
+				producer = ROOT
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.20
+				uses = 1
+				category = land_doctrine
+			}
+			add_state_claim = 163
+			create_wargoal = {
+				type = puppet_wargoal_focus
+				target = PIR
+			}
+			hidden_effect = {
+				play_song = "war"
+			}
+		}
+
+	}
+	
+	focus = {
+		id = KUS_NichegoNeDelat
+		icon = GFX_goal_tfv_smiling_buddha
+		cost = 3
+		prerequisite = {
+			focus = KUS_TorgovlaSUNR
+		}
+		x = 21
+		y = 7
+		
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 5
+		}
+	}
+}

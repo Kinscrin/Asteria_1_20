@@ -1,0 +1,46 @@
+characters = {
+	LES_borsh4ec = {
+		name = "borsh4ec"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_borsh4ec
+				small = GFX_portrait_small_borsh4ec
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1" 
+			traits = {}
+			desc = POLITICS_THORVALD_borsh4ec_DESC
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = high_command
+			idea_token = LES_borsh4ec_hc
+			traits = { army_armored_1 }
+		}
+	}
+	LES_sazeroket = {                     # Вроде как этот советник не работает
+		name = "sazeroket"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_large_sazeroket
+				small = GFX_portrait_small_sazeroket
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = LES_sazeroket
+			traits = { stroitel_zavodov }
+			#desc = POLITICS_THORVALD_sazeroket_DESC
+		}
+	}
+	#Доделать политиков
+}

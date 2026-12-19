@@ -1,0 +1,114 @@
+characters = {
+	YAG_L_Skori = {
+		name = "Скори"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		country_leader = {
+			ideology = marxism
+			expire = "1999.1.1.1"
+		}
+	}
+	YAG_L_Pivo = {
+		name = "Пиво"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		country_leader = {
+			ideology = centrism
+			expire = "1999.1.1.1"
+		}
+	}
+	YAG_L_Kinscrin = {
+		name = "Кинскрин"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		country_leader = {
+			ideology = nazism
+			expire = "1999.1.1.1"
+		}
+	}
+	YAG_L_LilSapi = {
+		name = "Лил Сапи"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		country_leader = {
+			ideology = liberalism
+			expire = "1999.1.1.1"
+		}
+	}
+	YAG_L_Vasya = {
+		name = "Вася"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		country_leader = {
+			ideology = moderatism
+			expire = "1999.1.1.1"
+		}
+	}
+	YAG_A_kinscrin = {
+		name = "Kinscrin"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_kinscrin
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_ministry_open }
+			cost = 100
+			traits = { yag_adv_kinscrin }
+		}
+	}
+	YAG_A_sinister = {
+		name = "Sinister"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_sinister
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_ministry_open }
+			cost = 100
+			traits = { yag_adv_sinister }
+		}
+	}
+	YAG_A_maxplaginov = {
+		name = "maxplaginov"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_maxplaginov
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_ministry_open }
+			cost = 100
+			traits = { yag_adv_maxplaginov }
+		}
+	}
+	YAG_A_famos = {
+		name = "famos"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_famos
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_ministry_open }
+			cost = 100
+			traits = { yag_adv_famos }
+		}
+	}
+	YAG_A_veldan = {
+		name = "Veldan"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_veldan
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_veldan_open }
+			cost = 100
+			traits = { yag_adv_veldan }
+		}
+	}
+	YAG_A_remez06 = {
+		name = "Remez_06"
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds" } }
+		advisor = {
+			slot = political_advisor
+			idea_token = YAG_A_remez06
+			allowed = { original_tag = YAG }
+			visible = { has_country_flag = yag_remez_open }
+			cost = 100
+			traits = { yag_adv_remez06 }
+		}
+	}
+}

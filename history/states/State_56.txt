@@ -1,0 +1,30 @@
+
+state={
+	id=56
+	name="STATE_56"
+
+	history={
+		victory_points = {
+			1051 15 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SOS
+		add_core_of = SOA
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+		}
+
+	}
+
+	provinces={
+		1015 1051 1669 1703 1716 3129 10095 10105 10106 10107 10227 10228 10229 10230 10231 10234 
+	}
+	manpower=2506000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

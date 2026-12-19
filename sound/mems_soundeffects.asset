@@ -1,0 +1,24 @@
+
+soundeffect = {
+	name = dydka_1_se
+	loop = no
+	sounds = {
+		sound = dydka_1
+	}
+	is3d = no
+	max_audible = 1
+	max_audible_behaviour = fail 
+	volume = 3.0
+}
+
+soundeffect = {
+	name = dydka_2_se
+	loop = no
+	sounds = {
+		sound = dydka_2
+	}
+	is3d = no
+	max_audible = 1
+	max_audible_behaviour = fail
+	volume = 3.0
+}

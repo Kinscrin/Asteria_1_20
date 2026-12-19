@@ -1,0 +1,13 @@
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_cult_loss"
+		texturefile = "gfx/event_pictures/news/cult_loss.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_dom_prostocvashino"
+		texturefile = "gfx/event_pictures/62.dds"
+	}
+	
+}

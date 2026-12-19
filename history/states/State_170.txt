@@ -1,0 +1,26 @@
+
+state={
+	id=170
+	name="STATE_170"
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = TUI
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+
+		}
+
+	}
+
+	provinces={
+		478 1207 1473 2634 3418 3435 3438 
+	}
+	manpower=1260002
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

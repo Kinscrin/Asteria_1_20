@@ -1,0 +1,50 @@
+﻿l_russian:
+ SEE_fascism:0 "Силендская Империя"
+ SEE_fascism_DEF:0 "Силендская Империя"
+ SEE_fascism_ADJ:0 "Силендск."
+ 
+ SEA:0 "Силенд"
+ SEA_DEF:0 "Силенд"
+ SEA_ADJ:0 "Силендск."
+ 
+ BEF:0 "Белфаст"
+ BEF_DEF:0 "Белфаст"
+ BEF_ADJ:0 "Белфастск."
+ 
+ BEF_BRO_subject:0 "Бристольский Доминион Белфаст"
+ BEF_BRO_subject_DEF:0 "Бристольский Доминион Белфаст"
+ 
+ BEF_SEA_subject:0 "Белфастская Автономия"
+ BEF_SEA_subject_DEF:0 "Белфастская Автономия"
+ 
+ KUS_J:0 "Орденштадт Курск"
+ KUS_J_DEF:0 "Орденштадт Курск"
+ KUS_J_ADJ:0 "Орденштад."
+ 
+ KUS:0 "Курск"
+ KUS_DEF:0 "Курск"
+ KUS_ADJ:0 "Курск."
+ 
+ KUS_neutrality:0 "Курская область"
+ KUS_neutrality_DEF:0 "Курская область"
+ 
+ KUS_SEA_subject:0 "Курская Автономия"
+ KUS_SEA_subject_DEF:0 "Курская Автономия"
+ 
+ #KUS_SEA_communism_subject:0 "Курская Автономия"
+ 
+ KUS_WER_subject:0 "Курская область"
+ KUS_WER_subject_DEF:0 "Курская область"
+ 
+ NOK_SEA_subject:0 "Шаурмечное королевство"
+ NOK_SEA_subject_DEF:0 "Шаурмечное королевство"
+ 
+ RUM:0 "Румское Царство"
+ RUM_DEF:0 "Румское Царство"
+ RUM_ADJ:0 "Румск."
+ 
+ RUM_SEA_subject:0 "Румская Автономия"
+ RUM_SEA_subject_DEF:0 "Румская Автономия"
+ 
+ RUM_WER_subject:0 "Румское Автономное Царство"
+ RUM_WER_subject_DEF:0 "Румское Автономное Царство"

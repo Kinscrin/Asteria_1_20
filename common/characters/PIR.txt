@@ -1,0 +1,141 @@
+characters = {
+
+	PIR_sanyavarvarian = {
+		name = "PIR_sanyavarvarian"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+			}
+			
+			army = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_small_sanyavarvarian"
+			}
+		}
+	
+		country_leader = {
+			expire = "1965.1.1"
+			ideology = centrism
+			traits = { imperial_connections }
+			desc = SANYAVARVARIAN_DESC_desc
+		}
+		
+		corps_commander = {
+			traits = { media_personality politically_connected aggressive_assaulter naval_invader fortress_buster }
+			skill = 3
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+		
+		navy_leader = {
+			traits = { media_personality naval_invader invader_ii }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			maneuvering_skill = 4
+			coordination_skill = 4
+		}
+	}
+
+	PIR_niktoizvatnikak = {
+		name = "PIR_niktoizvatnikak"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_smalldick_sanyavarvarian"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = niktoizvatnikak
+			traits = { niktoizvatnikak_trait }
+		}
+	}
+
+	PIR_casceu = {
+		name = "Casceu"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_smalldick_sanyavarvarian"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = casceu
+			traits = { popular_figurehead }
+			allowed = {
+				original_tag = PIR
+			}
+			available = {
+				has_completed_focus = PIR_rodnyeneznakomcy
+			}
+		}
+	}
+
+	PIR_nzerod8 = {
+		name = "NzeroD8"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_smalldick_sanyavarvarian"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = nzerod8
+			traits = { silent_workhorse }
+			allowed = {
+				original_tag = PIR
+			}
+			available = {
+				has_completed_focus = PIR_rodnyeneznakomcy
+			}
+		}
+	}
+
+	PIR_nome = {
+		name = "Nome"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_smalldick_sanyavarvarian"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = nome
+			traits = { prince_of_terror }
+			allowed = {
+				original_tag = PIR
+			}
+			available = {
+				has_completed_focus = PIR_rodnyeneznakomcy
+			}
+		}
+	}
+
+	PIR_manfrint = {
+		name = "manfrint"
+		portraits = {
+			civilian = {
+				large = "GFX_portrait_pir_sanyavarvarian"
+				small = "GFX_portrait_pir_smalldick_sanyavarvarian"
+			}
+		}
+		advisor = {
+			slot = theorist
+			idea_token = manfrint
+			ledger = navy
+			traits = { manfrint_trait }
+			allowed = {
+				original_tag = PIR
+			}
+			available = {
+				has_completed_focus = PIR_rodnyeneznakomcy
+			}
+		}
+	}
+}

@@ -1,0 +1,8 @@
+yag_zaporozhye_boom = {
+	icon = GFX_modifiers_generic_construction
+	production_speed_buildings_factor = 0.10
+}
+yag_city_checked = {
+	icon = GFX_modifiers_generic_construction
+	state_production_speed_buildings_factor = 0.10
+}

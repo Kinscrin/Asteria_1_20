@@ -1,0 +1,30 @@
+
+state={
+	id=143
+	name="STATE_143"
+	resources={
+		steel=12.000
+	}
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = DOO
+		victory_points = {
+			2215 5 
+		}
+		buildings = {
+			infrastructure = 0
+
+		}
+
+	}
+
+	provinces={
+		24 80 98 195 437 501 509 879 940 966 1038 1161 1213 1219 1281 1694 1794 1836 1875 2069 2255 2492 2537 2581 2974 2976 2990 
+	}
+	manpower=150000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

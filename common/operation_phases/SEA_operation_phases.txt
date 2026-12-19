@@ -1,0 +1,7 @@
+pohitit_shayrmy = {
+	name = dvyhmetrovaia_shayrma_infiltration
+	desc = dvyhmetrovaia_shayrma_infiltration_desc
+	outcome = dvyhmetrovaia_shayrma_infiltration_outcome
+	icon = "GFX_phase_capture_cyphers_smuggle_small" 
+	picture = "GFX_phase_capture_cyphers_smuggle"
+}

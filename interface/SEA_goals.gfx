@@ -1,0 +1,164 @@
+spriteTypes = {	
+
+	# Sealand
+	
+	SpriteType = {
+		name = "GFX_focus_SEA_lagera"
+		texturefile = "gfx/interface/goals/focus_SEA_lagera.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_shizaaktion"
+		texturefile = "gfx/interface/goals/focus_SEA_shizaaktion.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_pirati"
+		texturefile = "gfx/interface/goals/focus_SEA_pirati.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_great_trial"
+		texturefile = "gfx/interface/goals/focus_SEA_great_trial.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_economic_pomoch_vertlandu"
+		texturefile = "gfx/interface/goals/focus_SEA_economic_pomoch_vertlandu.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_formation_of_cominform"
+		texturefile = "gfx/interface/goals/focus_SEA_formation_of_cominform.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_kartograf"
+		texturefile = "gfx/interface/goals/focus_SEA_kartograf.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_military_pomoch_verlandu"
+		texturefile = "gfx/interface/goals/focus_SEA_military_pomoch_verlandu.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_mobilisation"
+		texturefile = "gfx/interface/goals/focus_SEA_mobilisation.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_red_flagi"
+		texturefile = "gfx/interface/goals/focus_SEA_red_flagi.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_shaurma"
+		texturefile = "gfx/interface/goals/focus_SEA_shaurma.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_vertland_ucheniya"
+		texturefile = "gfx/interface/goals/focus_SEA_vertland_ucheniya.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_war_sc"
+		texturefile = "gfx/interface/goals/focus_SEA_war_sc.dds" 
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_cominform_1"
+		texturefile = "gfx/interface/goals/focus_SEA_cominform_1.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_ychenia_na_paltforme"
+		texturefile = "gfx/interface/goals/focus_SEA_ychenia_na_paltforme.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_posol_v_vertland"
+		texturefile = "gfx/interface/goals/focus_SEA_posol_v_vertland.dds"
+	}
+	
+	SpriteType = { 
+		name = "GFX_focus_SEA_anime"
+		texturefile = "gfx/interface/goals/focus_SEA_anime.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Sealand_autonomy_icon"
+		textureFile = "gfx/interface/autonomy/autonomy_SEA_icon.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_Sealand_autonomy_town_icon"
+		textureFile = "gfx/interface/autonomy/autonomy_SEA_gorod_icon.dds"
+	}
+	
+	spriteType = {															# Иконка взята из мода Докрейх
+		name = "GFX_focus_vse_bydet_v_relize"
+		textureFile = "gfx/interface/goals/No_way.dds"
+	}
+
+	spriteType = {															
+		name = "GFX_focus_belfast"
+		textureFile = "gfx/interface/goals/SEA_belfast.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_chechia"
+		textureFile = "gfx/interface/goals/SEA_chechnia.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_contract_ita"
+		textureFile = "gfx/interface/goals/SEA_contract_ita.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_jesus_diaspora"
+		textureFile = "gfx/interface/goals/SEA_jesus_diaspora.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_metro"
+		textureFile = "gfx/interface/goals/SEA_metro.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_new_sea_granicy"
+		textureFile = "gfx/interface/goals/SEA_new_sea_granicy.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_trade_ita_sea"
+		textureFile = "gfx/interface/goals/SEA_trade_ita_sea.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_union_sea_ita"
+		textureFile = "gfx/interface/goals/SEA_union_sea_ita.dss"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_union_state_chechen"
+		textureFile = "gfx/interface/goals/SEA_union_state_chechen.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_usa"
+		textureFile = "gfx/interface/goals/SEA_usa.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_vavilon"
+		textureFile = "gfx/interface/goals/SEA_vavilon.dds"
+	}
+	
+	spriteType = {															
+		name = "GFX_focus_venecia"
+		textureFile = "gfx/interface/goals/SEA_venecia.dds"
+	}
+}

@@ -1,0 +1,30 @@
+
+state={
+	id=164
+	name="STATE_164"
+	history={
+		victory_points = { 10006 3 }
+		owner = PIR
+		add_core_of = PIR
+		buildings = {
+            infrastructure = 1
+            #industrial_complex = 1
+            #arms_factory = 1
+			10006 = {
+				naval_base = 1
+			}
+			10007 = {
+				naval_base = 1
+			}
+        }
+	}
+	provinces={
+		10006 10007 
+	}
+	buildings_max_level_factor=1.000
+	manpower=4400
+    state_category = tiny_island
+	resources = {
+        steel = 2
+    }
+}

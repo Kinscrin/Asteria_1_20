@@ -1,0 +1,69 @@
+ideas = {
+
+	country = {
+		
+		SEV_Promishlennost_Severa_Idea_1 = {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				consumer_goods_factor = -0.1
+            }
+		}
+		
+		SEV_Promishlennost_Severa_Idea_2 = {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.1
+				consumer_goods_factor = -0.1
+            }
+		}
+		
+		SEV_Promishlennost_Severa_Idea_3 = {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_arms_factory_factor = 0.2
+				consumer_goods_factor = -0.1
+            }
+		}
+		
+		SEV_Promishlennost_Severa_Idea_4 = {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.1
+				production_speed_arms_factory_factor = 0.2
+				consumer_goods_factor = -0.1
+            }
+		}
+		
+		SEV_Promishlennost_Severa_Idea_5= {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_industrial_complex_factor = 0.15
+				production_speed_infrastructure_factor = 0.1
+				production_speed_arms_factory_factor = 0.2
+				consumer_goods_factor = -0.1
+				industrial_capacity_factory = 0.15
+				line_change_production_efficiency_factor = 0.2
+            }
+		}
+		
+		SEV_Prinatie_konstiyucii_Idea_1= {		
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				
+            }
+		}
+	}
+}

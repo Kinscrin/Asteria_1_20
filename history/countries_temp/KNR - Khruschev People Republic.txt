@@ -1,0 +1,51 @@
+capital = 59
+
+OOB = "KNR_1936"
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	basic_train = 1
+}
+
+set_stability = 0.57
+
+set_war_support = 0.1
+
+add_political_power = 50
+
+set_convoys = 200
+
+set_popularities = {
+	democratic = 0
+	fascism = 0
+	communism = 65
+	neutrality = 35
+}
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1934.2.11"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+set_party_name = {
+	ideology = communism
+	long_name = KNR_communism_party_russian_long
+	name = KNR_communism_party_russian
+}
+
+add_ideas = {
+	neutrality_idea
+}

@@ -1,0 +1,35 @@
+state={
+	id=11
+	name="STATE_11"
+	history={
+		owner = FIE
+		add_core_of = FIE
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            #arms_factory = 1
+			2781 = {
+                naval_base = 3
+            }
+			694 = {
+                naval_base = 2
+            }
+			2763 = {
+                naval_base = 1
+            }
+			2347 = {
+                naval_base = 1
+            }
+        }
+	}
+	provinces={
+		390 694 699 1204 1648 2174 2183 2231 2236 2347 2369 2687 2758 2759 2760 2763 2765 2766 2767 2768 2770 2775 2777 2778 2779 2780 2781 2784 
+	}
+	buildings_max_level_factor=1.000
+    manpower=65800
+    state_category = town
+	state_category = town
+	resources = {
+        steel = 11
+    }
+}

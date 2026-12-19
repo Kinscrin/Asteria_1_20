@@ -1,0 +1,16 @@
+characters = {
+	SWZ_AstorRichter = {
+		name = "SWZ_AstorRichter" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_Switzerland_AstorRichter
+				small = GFX_Portrait_Switzerland_AstorRichter_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_SWZ_AstorRichter_DESC"
+		}
+	}
+}

@@ -1,0 +1,109 @@
+ideas = {
+
+	country = {
+		
+		LIV_usilit_armiyu_idea = {		
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.05
+            }
+		}
+        LIV_splochennost_idea = {		
+			picture = LIV_
+			
+			modifier = {
+				production_speed_bunker_factor = 0.05
+            }
+		}
+		LIV_upornaartu = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.05
+            }
+		}
+		LIV_upornaartu_2 = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.05
+				production_speed_arms_factory_factor = 0.1
+            }
+		}
+		LIV_upornaartu_3 = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+            }
+		}
+		LIV_upornaartu_4 = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.15
+				production_speed_arms_factory_factor = 0.1
+            }
+		}
+		LIV_upornapvo = {
+			picture = LIV_
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_anti_air_building_factor = 0.5 
+            }
+		}
+		LIV_upornapvo_2 = {
+			picture = LIV_
+			
+			modifier = {
+				production_speed_buildings_factor = 0.1
+				production_speed_anti_air_building_factor = 0.5 
+				production_speed_arms_factory_factor = 0.1
+            }
+		}
+		LIV_upornapvo_3 = {
+			picture = LIV_
+			
+			modifier = {
+				army_defence_factor = 0.1
+				production_speed_buildings_factor = 0.1
+				production_speed_anti_air_building_factor = 0.5 
+				production_speed_arms_factory_factor = 0.1
+            }
+		}
+		LIV_upornapvo_4 = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.15
+				production_speed_buildings_factor = 0.1
+				production_speed_anti_air_building_factor = 0.5 
+				production_speed_arms_factory_factor = 0.1
+				army_attack_factor = 0.05
+				army_defence_factor = 0.15
+            }
+		}
+		LIV_posledniy_zaezd = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = 0.2
+				army_speed_factor = 0.2
+            }
+        }
+		LIV_posledniy_zaezd_2 = {
+			picture = LIV_
+			
+			modifier = {
+				army_attack_factor = -0.3
+				army_speed_factor = -0.15
+            }
+        }
+	}
+}

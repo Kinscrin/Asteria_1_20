@@ -1,0 +1,23 @@
+
+state={
+	id=214
+	name="STATE_214"
+
+	history={
+		owner = ERU
+		buildings = {
+			infrastructure = 1
+			10046 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10046
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

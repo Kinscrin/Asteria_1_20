@@ -1,0 +1,39 @@
+
+state={
+	id=30
+	name="STATE_30"
+	resources={
+		rubber=43
+	}
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = SIR
+		buildings = {
+			infrastructure = 2
+			dockyard = 2
+			2070 = {
+				naval_base = 2
+
+			}
+			3244 = {
+				naval_base = 3
+
+			}
+			780 = {
+				naval_base = 5
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		13 241 265 498 528 577 780 1503 1559 1577 1757 2070 2195 2348 2390 2519 3234 3244 3264 3271 3283 3285 3293 3297 3311 3317 3327 3332 
+	}
+	manpower=1360000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

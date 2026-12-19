@@ -1,0 +1,66 @@
+characters = {
+	FRN_QuietNeit = {
+		name = "FRN_QuietNeit" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_France_QuietNeit
+				small = GFX_Portrait_France_QuietNeit_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_FRN_QuietNeit_DESC"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = FRN_QuietNeit
+			traits = {
+				inexperienced_monarch
+			}
+		}
+	}
+	FRN_QuietFasi = {
+		name = "FRN_QuietFasi" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_France_QuietFasi
+				small = GFX_Portrait_France_QuietFasi_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_FRN_QuietFasi_DESC"
+		}
+	}
+	FRN_QuietComm = {
+		name = "FRN_QuietComm" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_France_QuietComm
+				small = GFX_Portrait_France_QuietComm_small
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_FRN_QuietComm_DESC"
+		}
+	}
+	
+	FRN_Comm = {
+		name = "FRN_Comm" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_France_Comm
+				small = GFX_Portrait_France_Comm_small
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_FRN_Comm_DESC"
+		}
+	}
+}

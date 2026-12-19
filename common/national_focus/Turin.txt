@@ -1,0 +1,906 @@
+focus_tree = {
+	id = Turin
+	continuous_focus_position = { x = 150 y = 920 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = TUI
+		}
+	}
+	#Социализм - гной общества
+	focus = {
+		id = TUI_socializmgnoyobshchestva
+		icon = GFX_focus_eng_crush_the_dream
+		x = 16
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_novyychelovekzalogsvezhestivstrane  }
+		completion_reward = {
+			# Будет получена идея "Долой социализм" (стабильность: -10, поддержка войны: +10%, скорость мобилизации: -5%)
+			add_ideas = doloy_socialism
+		}
+	}
+
+	#Конец ожиданий
+	focus = {
+		id = TUI_konecozhidaniy
+		icon = GFX_focus_ger_reichskommisariats
+		x = 16
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_diktatureuramaksovizmunet  }
+		completion_reward = {
+			# Будет получена идея "Правительство диктатуры" (стабильность: +5%, подержка войны:+ 5%, фактор военн. обя. нас.: +3%)
+			swap_ideas = { 
+                remove_idea = vnutrepoliticheskiye_voprosy
+                add_idea = pravytelstvo_dictatury
+            }
+		}
+	}
+
+	#Развитие сельхоза
+	focus = {
+		id = TUI_razvitieselhoza
+		icon = GFX_goal_continuous_increase_nu
+		x = 13
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_dobychalavy  }
+		completion_reward = {
+			# Будет получено вне карты: +1 инфраструктура, # Будет изменена идея "голод "(стабильность: -7%, 7, эффективность увеличения ресурсов: -10%, темпы исследований: - 10%)
+			add_offsite_building = {
+			type = industrial_complex
+			level = 1
+			}
+			swap_ideas = { 
+                remove_idea = golod
+                add_idea = golod2
+            }
+		}
+	}
+
+	#Развитие фискальной политики
+	focus = {
+		id = TUI_razvitiefiskalnoypolitiki
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		x = 9
+		y = 7
+		cost = 20
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_vvedenieobrokadlyagorodov  }
+		completion_reward = {
+			# Будет получен нац. дух "Фискальная политика" (эффективность увеличения ресурсов: +5%, рост эффективности производства: +5% )
+			add_ideas = fiskalnaya_politika
+		}
+	}
+
+	#Оппозиция демократов
+	focus = {
+		id = TUI_oppoziciyademokratov
+		icon = GFX_focus_eng_move_to_secure_the_dominions
+		x = 16
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_socializmgnoyobshchestva  }
+		completion_reward = {
+			# Будет получена идея "Да задавите их уже!" (поддержка национализма: +0,3, поддержка войны: +50%)
+			add_ideas = zadavite_ih_uze
+		}
+	}
+
+	#Диктатуре - Ура! Максовизму - нет!
+	focus = {
+		id = TUI_diktatureuramaksovizmunet
+		icon = GFX_focus_eng_special_air_service
+		x = 16
+		y = 8
+		cost = 11
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_oppoziciyademokratov  }
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+			    ideology = fascism 
+			    popularity = 0.05
+			}
+		}
+	}
+
+	#Мы так долго этого ждали...
+	focus = {
+		id = TUI_mytakdolgoetogozhdali
+		icon = GFX_focus_BUL_support_macedonian_organizations
+		x = 15
+		y = 1
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.15
+			add_political_power = 100
+		}
+		select_effect = {
+country_event = turin.1
+}
+	}
+
+	#Новое начало
+	focus = {
+		id = TUI_novoenachalo
+		icon = GFX_focus_BUL_condemn_macedonian_organizations
+		x = 15
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_turinestturin  }
+		completion_reward = {
+			# Будет добавлена идея "Временное правительство" (стаб -20%, поддержка войны -10%, стоимости pp -50%)
+			add_ideas = vremennoe_pravytelstvo
+		}
+	}
+
+	#Достройте же завод!
+	focus = {
+		id = TUI_dostroytezhezavod
+		icon = GFX_focus_generic_industry_1
+		x = 13
+		y = 5
+		cost = 18
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = TUI_politikagorbachyovizma  } prerequisite = { focus = TUI_ekonomikastabilizacionnyyvopros  }
+		mutually_exclusive = { focus = TUI_zakupkaoruzhiyaizkotocizma  }
+		completion_reward = {
+	    # Будет получена идея "Проект Нова" (скорость строительства фабрик и заводов + 10%). # Будет получено 3 военных завода в столичном регионе.
+		TUI = {
+			capital_scope = {
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = {
+                    type = arms_factory
+                    level = 3
+                    instant_build = yes
+                }
+            }
+		}
+		add_ideas = proekt_nova
+    }
+}
+
+	#Внутренние дела - решаемы
+	focus = {
+		id = TUI_vnutrenniedelareshaemy
+		icon = GFX_goal_generic_demand_territory
+		x = 19
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_novoenachalo  }
+		completion_reward = {
+			add_ideas = vnutrepoliticheskiye_voprosy
+		}
+	}
+
+	#Турин - есть Турин!
+	focus = {
+		id = TUI_turinestturin
+		icon = GFX_goal_generic_wolf_pack
+		x = 15
+		y = 2
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_mytakdolgoetogozhdali  }
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			add_political_power = 25
+		}
+	}
+
+	#Введение оброка для городов
+	focus = {
+		id = TUI_vvedenieobrokadlyagorodov
+		icon = GFX_focus_fra_devalue_the_franc
+		x = 9
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_zakupkaoruzhiyaizkotocizma  }
+		completion_reward = {
+			# Будет получена идея "Оброк для городов" (прирост PP +0.3, стабильность -5%). Можно назначить полит советника "Кирпич" (сторонник налогов и национализма - еженедельная поддержка национализма + 0.2, рост эффективности производства +3%)
+			add_ideas = obrok_dlya_gorodov
+		}
+	}
+
+	#Добыча лавы
+	focus = {
+		id = TUI_dobychalavy
+		icon = GFX_focus_generic_tungsten
+		x = 13
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_dostroytezhezavod  }
+		completion_reward = {
+			# Будет получена идея "Лавовые руки" (эффективность увеличения ресурсов: +15%), можно назначит полит советника "Анро Труби" (первооткрыватель: эффективность увеличения ресурсов: +5%, рост эффективности производства: +5%)
+			add_ideas = lavovye_ruki
+		}
+	}
+
+	#Закупка оружия из Котоцизма
+	focus = {
+		id = TUI_zakupkaoruzhiyaizkotocizma
+		icon = GFX_focus_por_portuguese_legion
+		x = 9
+		y = 5
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = TUI_novyychelovekzalogsvezhestivstrane  } prerequisite = { focus = TUI_ekonomikastabilizacionnyyvopros  }
+		mutually_exclusive = { focus = TUI_dostroytezhezavod  }
+		completion_reward = {
+			# 1000 винтовок от Котоцизма за 100 пп (могут не продать)
+			if = {
+                limit = {
+                    country_exists = KOT
+                    NOT = { has_war_with = KOT }
+                }
+			KOT = {
+                country_event = {
+                    days = 7
+                    id = turin.5
+                }
+            }
+		}
+		}
+	}
+
+	#Политика "Горбачёвизма"
+	focus = {
+		id = TUI_politikagorbachyovizma
+		icon = GFX_focus_spr_masters_of_our_own_fate
+		x = 22
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_vnutrenniedelareshaemy  }
+		mutually_exclusive = { focus = TUI_novyychelovekzalogsvezhestivstrane  }
+		completion_reward = {
+			# Добавится идея "Программа Горбачёвизма" (прирост pp +10%, ежедневная поддержка коммунизма +0.3, эффективность производства +5%)
+			add_ideas = programa_gorbacheva
+		}
+		select_effect = {
+# пРОИЗОЙДЁТ СОБЫТИЕ "Горбачёв у власти!"
+# Текст "Горбачёв - надежный человек. Туринец... Макс ему доверяет, к тому же - он восстановил страну из пекла: организовал армию, помог добавить Турин на карту мира. Человек, политка которого направлена на социализацию. Человек с большой буквы! Путь его - к демократизации и социализации общества! Закалённый боями и политиканами, живая Легенда!"
+country_event = turin.3
+}
+	}
+
+	#Новый человек - залог свежести в стране!
+	focus = {
+		id = TUI_novyychelovekzalogsvezhestivstrane
+		icon = GFX_focus_BUL_plot_against_boris
+		x = 16
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_vnutrenniedelareshaemy  }
+		mutually_exclusive = { focus = TUI_politikagorbachyovizma  }
+		completion_reward = {
+			# Добавится идея "Программа Велдана" (поддержка войны +10%, ежедневная поддержка фашизма +0.3, сохранение эффективности производства +5%)
+			add_ideas = programa_veldana
+		}
+		select_effect = {
+# Произойдёт событие "Велдан - стражник Турина!"
+# Текст: "Велдан - человек неизвестный, Макс его поставил на пост главы государства видимо не за просто так. В прошлом он помог отстроить две больших подземных фермы, но после этого он не появлялся, пока не предложил свой проект "Ренессанса" Максу. Какие же он тайны хранит?"
+country_event = turin.2
+}
+	}
+
+	#Введение в "Историю Турина"
+	focus = {
+		id = TUI_vvedenievistoriyuturina
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		x = 22
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_politikagorbachyovizma  }
+		completion_reward = {
+			# Будет получена идея "Знаем историю на 5 из 5" (Темпы исследований +10%, эффективность уведичения ресурсов +5%)
+			add_ideas = znaem_istoriyu
+		}
+	}
+
+	#Старые друзья - новые братья!
+	focus = {
+		id = TUI_staryedruzyanovyebratya
+		icon = GFX_focus_BUL_destroy_the_zveno
+		x = 22
+		y = 10
+		cost = 4
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_okonchatelnoeustanovlenie  }
+		completion_reward = {
+		custom_effect_tooltip = turin_anneksia_dzabachusimu
+		}
+	}
+
+	#Граджанские мысли
+	focus = {
+		id = TUI_gradzhanskiemysli
+		icon = GFX_TUI_gradzhanskiemysli
+		x = 22
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_vvedenievistoriyuturina  }
+		completion_reward = {
+			# Будет получена идея "Идеи граждан" (стабильность: +10%, рост эфф-ти произ-ва: +5%, темпы исслед-й: +5%)
+			add_ideas = idei_grazdan
+		}
+	}
+
+	#Формы Гос. аппарата
+	focus = {
+		id = TUI_formygosapparata
+		icon = GFX_TUI_formygosapparata
+		x = 22
+		y = 8
+		cost = 11
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_gradzhanskiemysli  }
+		completion_reward = {
+			# Будет получена идея "Централизованное управление" (Коммунизм: +15%, стабильность: +5%, можно назначить полит советника: ОФТ-7 (прирост полит. власти: +0,3, поддержка коммунизма еженедельно: +0,5, фабрики на гражд. нужды: -3%))
+			add_stability = 0.05
+			add_popularity = {
+			    ideology = communism
+			    popularity = 0.15
+			}
+		}
+	}
+
+	#"Окончательное установление"
+	focus = {
+		id = TUI_okonchatelnoeustanovlenie
+		icon = GFX_TUI_okonchatelnoeustanovlenie
+		x = 22
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_formygosapparata  }
+		completion_reward = {
+			# Будет получена идея "Социализм - как основа стабильного народного государства" (стабильность: +10%, военно обяз. нас.: +3%, Эффективность производства: +5%)
+			swap_ideas = { 
+                remove_idea = vnutrepoliticheskiye_voprosy
+                add_idea = socialism_kak_osnova
+            }
+		}
+	}
+
+	#Время инфраструктуры
+	focus = {
+		id = TUI_vremyainfrastruktury
+		icon = GFX_focus_spa_save_the_alcazar
+		x = 13
+		y = 9
+		cost = 15
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = TUI_zakanchivaytesgolodom  }
+		completion_reward = {
+			# Будет получено 2 инфраструктуры + 3 фабрики в столичный регион. + идея "Залог инфраструктуры" (скорость строительства: +10%, скорость строительства фабрик: +10%)
+			TUI = {
+			    capital_scope = {
+                    add_extra_state_shared_building_slots = 3
+                    add_building_construction = {
+                        type = industrial_complex
+                        level = 3
+                        instant_build = yes
+                    }
+			    	add_building_construction = {
+                        type = infrastructure
+                        level = 2
+                        instant_build = yes
+                    }
+                }
+		    }
+			add_ideas = zalog_infrastructury
+		}
+	}
+
+	#Покончим с голодом!
+	focus = {
+		id = TUI_pokonchimsgolodom
+		icon = GFX_TUI_pokonchimsgolodom
+		x = 9
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_razvitiefiskalnoypolitiki  }
+		completion_reward = {
+			# Будет заменена идея "ГОЛОД" (стабильность: -5%, эффективность увеличения ресурсов: -7%, темпы исследований: - 7%).
+			# Будет добавлена идея "Айнзац-команды" (стабильность: -5%, прирост политической власти: +0.3, поддежка войны: +5%)
+			# Будет создано 4 дивизии "Айнзац-команды"
+			swap_ideas = { 
+                remove_idea = golod
+                add_idea = golod2
+            }
+			add_ideas = ainzac_komandy
+		}
+	}
+
+	#Мы закончили!
+	focus = {
+		id = TUI_myzakonchili
+		icon = GFX_goal_generic_consumer_goods
+		x = 11
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { 
+		    OR = {
+		        focus = TUI_vremyainfrastruktury
+                focus = TUI_sderzhivanieporyadka
+			}
+		completion_reward = {
+			# Стабильность: +10%, # Будет убрана идея "Голод"
+			add_stability = 0.1
+	        remove_ideas = golod3
+        }
+    }
+
+	#Кризис продовольствия
+	focus = {
+		id = TUI_krizisprodovolstviya
+		icon = GFX_TUI_krizisprodovolstviya
+		x = 9
+		y = 9
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_pokonchimsgolodom  }
+		completion_reward = {
+			# Стабильность: -10%, поддержка войны: -10%, скорость строительства: +15%
+			add_timed_idea = {
+                idea = krizis_prodovolstviya
+                days = 180
+            }
+		}
+	}
+
+	#Сдерживание порядка
+	focus = {
+		id = TUI_sderzhivanieporyadka
+		icon = GFX_goal_continuous_def_against_influence
+		x = 9
+		y = 10
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_krizisprodovolstviya  }
+		completion_reward = {
+			# Будет изменена идея "Айнзац-команды" (стабильность: -10%, прирост политической власти: +0.5, поддежка войны: +10%)
+			# Будет создано 4 дивизии "Айнзац-команды"
+			swap_ideas = { 
+                remove_idea = golod2
+                add_idea = golod3
+            }
+			swap_ideas = { 
+                remove_idea = ainzac_komandy
+                add_idea = ainzac_komandy2
+            }
+		}
+	}
+
+	#Заканчивайте с голодом
+	focus = {
+		id = TUI_zakanchivaytesgolodom
+		icon = GFX_TUI_zakanchivaytesgolodom
+		x = 13
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = TUI_razvitieselhoza  }
+		completion_reward = {
+			# "голод "(стабильность: -3%, , эффективность увеличения ресурсов: -3%, темпы исследований: -3%)
+			swap_ideas = { 
+                remove_idea = golod2
+                add_idea = golod3
+            }
+		}
+	}
+
+	#Ягодания - снова едина!
+	focus = {
+		id = TUI_yagodaniyasnovaedina
+		icon = GFX_focus_por_workers_of_iberia
+		x = 22
+		y = 12
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_krasnyepartizanyaktoeto  } prerequisite = { focus = TUI_provestireferendumvrespublikebobrov  } prerequisite = { focus = TUI_barselonskayadiaspora  }
+		completion_reward = {
+			# Если отказали в мирном воссоединении: Цель войны на все пост-ягоданские государства и государства интервентов (если есть)
+			# После объединения Центральных земель можно # Будет прожать "Создание Центральной Федерации Турина" (Туринская Федерация # Будет называться Центральная Федерация Турина).
+			# После объединения всех земель ягодании прожать "Создание Союза Ягоданских Социалистических Республик " (Центральная Федерация Турина называться Союз Ягоданских Социалистических Республик).
+		custom_effect_tooltip = turin_yagodania_edina
+		hidden_effect = {
+			every_country = {
+	            limit = {
+				    OR = {
+	                    owns_state = 170
+						owns_state = 169
+						owns_state = 168
+						owns_state = 167
+						owns_state = 166
+						owns_state = 37
+						owns_state = 36
+						owns_state = 35
+						owns_state = 34
+						owns_state = 33
+						owns_state = 32
+						owns_state = 31
+						owns_state = 30
+						owns_state = 29
+						owns_state = 28
+						owns_state = 27
+						owns_state = 26
+					}
+					NOT = {
+					    original_tag = TUI
+						is_subject_of = TUI
+					}
+	            }
+	            country_event = {
+                    days = 7
+                    id = turin.8
+                }
+            }
+			add_state_claim = 170
+			add_state_claim = 169
+			add_state_claim = 168
+			add_state_claim = 167
+			add_state_claim = 166
+			add_state_claim = 37
+			add_state_claim = 36
+			add_state_claim = 35
+			add_state_claim = 34
+			add_state_claim = 33
+			add_state_claim = 32
+			add_state_claim = 31
+			add_state_claim = 30
+			add_state_claim = 29
+			add_state_claim = 28
+			add_state_claim = 27
+			add_state_claim = 26
+		}
+	    }
+	}
+
+	#Красные партизаны? А кто это...
+	focus = {
+		id = TUI_krasnyepartizanyaktoeto
+		icon = GFX_focus_generic_soviet_politics
+		x = 24
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_staryedruzyanovyebratya  }
+		completion_reward = {
+			# Если отказали: Цель войны против партизан
+			if = {
+                limit = {
+                    country_exists = REP
+                    NOT = { has_war_with = REP }
+                }
+			REP = {
+                country_event = {
+                    days = 7
+                    id = turin.4
+                }
+            }
+		}
+	}
+}
+	#Турин = Новая Империя!
+	focus = {
+		id = TUI_turinnovayaimperiya
+		icon = GFX_focus_spr_torchbearers_of_tomorrow
+		x = 16
+		y = 12
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_oporochitkrasnyhpartizan  } prerequisite = { focus = TUI_sokrushitkommunu  } prerequisite = { focus = TUI_bobry  }
+		completion_reward = {
+		    # После объединения Центральных земель можно # Будет прожать "Создание Центральной Империи Турина" (Туринское государство # Будет называться Центральная Империя Турина).
+			# После объединения всех земель ягодании прожать "Создание Туринской Империи " (Центральная Империя Турина называться Туринская Империя).
+			# Цели войны на все пост-ягоданские государства и государства интервентов (если есть)
+		custom_effect_tooltip = turin_novaya_imperiya
+		hidden_effect = {
+	        every_country = {
+	            limit = {
+				    OR = {
+	                    owns_state = 170
+						owns_state = 169
+						owns_state = 168
+						owns_state = 167
+						owns_state = 166
+						owns_state = 37
+						owns_state = 36
+						owns_state = 35
+						owns_state = 34
+						owns_state = 33
+						owns_state = 32
+						owns_state = 31
+						owns_state = 30
+						owns_state = 29
+						owns_state = 28
+						owns_state = 27
+						owns_state = 26
+					}
+					NOT = {
+					    original_tag = TUI
+						is_subject_of = TUI
+					}
+	            }
+	            TUI = {
+		            create_wargoal = {
+		            type = annex_everything
+		            target = PREV
+	                }
+                }
+            }
+			add_state_claim = 170
+			add_state_claim = 169
+			add_state_claim = 168
+			add_state_claim = 167
+			add_state_claim = 166
+			add_state_claim = 37
+			add_state_claim = 36
+			add_state_claim = 35
+			add_state_claim = 34
+			add_state_claim = 33
+			add_state_claim = 32
+			add_state_claim = 31
+			add_state_claim = 30
+			add_state_claim = 29
+			add_state_claim = 28
+			add_state_claim = 27
+			add_state_claim = 26
+        }
+		}
+	}
+
+	#Время вершить правосудие!
+	focus = {
+		id = TUI_vremyavershitpravosudie
+		icon = GFX_focus_GRE_reviving_the_double_headed_eagle
+		x = 16
+		y = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_konecozhidaniy  }
+		completion_reward = {
+		custom_effect_tooltip = turin_anneksia_dzabachusimu
+		}
+	}
+
+	#Опорочить красных партизан
+	focus = {
+		id = TUI_oporochitkrasnyhpartizan
+		icon = GFX_TUI_oporochitkrasnyhpartizan
+		x = 16
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_vremyavershitpravosudie  }
+		completion_reward = {
+			# Цель войны против Партизан
+			if = {
+                limit = {
+                    country_exists = REP
+                    NOT = { REP = { is_in_faction_with = TUI } }
+                }
+                create_wargoal = {
+                    type = take_state_focus
+                    target = REP
+                    expire = 0
+                    generator = { 6 }
+                }
+            }
+		}
+	}
+
+	#Сокрушить Коммуну!
+	focus = {
+		id = TUI_sokrushitkommunu
+		icon = GFX_focus_ger_bulwark_against_bolshevism
+		x = 14
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_vremyavershitpravosudie  }
+		completion_reward = {
+			# Цель войны против Барселоны
+			if = {
+                limit = {
+                    country_exists = CAL
+                    NOT = { CAL = { is_in_faction_with = TUI } }
+                }
+                create_wargoal = {
+                    type = take_state_focus
+                    target = CAL
+                    expire = 0
+                    generator = { 6 }
+                }
+            }
+		}
+	}
+
+	#Бобры???
+	focus = {
+		id = TUI_bobry
+		icon = GFX_goal_unknown
+		x = 18
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = TUI_vremyavershitpravosudie  }
+		completion_reward = {
+			# Цель войны против Бобров
+			if = {
+                limit = {
+                    country_exists = BOB
+                    NOT = { BOB = { is_in_faction_with = TUI } }
+                }
+                create_wargoal = {
+                    type = take_state_focus
+                    target = BOB
+                    expire = 0
+                    generator = { 6 }
+                }
+            }
+        }
+	}
+
+	#Провести референдум в Республике Бобров
+	focus = {
+		id = TUI_provestireferendumvrespublikebobrov
+		icon = GFX_TUI_provestireferendumvrespublikebobrov
+		x = 22
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_staryedruzyanovyebratya  }
+		completion_reward = {
+			# Если отказали: Цель войны против Бобров
+			if = {
+                limit = {
+                    country_exists = BOB
+                    NOT = { has_war_with = BOB }
+                }
+			BOB = {
+                country_event = {
+                    days = 7
+                    id = turin.4
+                }
+            }
+		}
+	}
+}
+
+	#Барселонская диаспора
+	focus = {
+		id = TUI_barselonskayadiaspora
+		icon = GFX_focus_prc_maoism
+		x = 20
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = TUI_staryedruzyanovyebratya  }
+		completion_reward = {
+			# Если отказали: Цель войны против Барсы
+			if = {
+                limit = {
+                    country_exists = CAL
+                    NOT = { has_war_with = CAL }
+                }
+			CAL = {
+                country_event = {
+                    days = 7
+                    id = turin.4
+                }
+            }
+		}
+	}
+}
+
+	#Экономика стабилизационный вопрос
+	focus = {
+		id = TUI_ekonomikastabilizacionnyyvopros
+		icon = GFX_focus_mex_privatisation
+		x = 10
+		y = 4
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = TUI_novoenachalo  }
+		completion_reward = {
+			# Будет получена идея "ГОЛОД" (стаб.: -20%, поддержка воны: -15%, фактор воен. обяз. нас.: -10%, скорость мобилизации: -10%)
+			add_ideas = golod
+		}
+	}
+
+}

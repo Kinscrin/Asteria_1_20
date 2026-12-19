@@ -1,0 +1,26 @@
+state = {
+	id = 176
+	name = "STATE_176"
+	provinces = {
+		989 1418 44 314 2903 2906 2909 2915 2923 1040 2113 2374 2932 2308 2908 1834 1416
+	}
+	history = {
+		owner = NOK
+		add_core_of = NOK
+		victory_points = {
+			2903 5
+		}
+		victory_points = {
+			2932 5
+		}
+		buildings = {
+			infrastructure = 2	
+			2903 = {
+				naval_base = 2
+			}
+		}
+	}
+	manpower = 44000
+	buildings_max_level_factor = 1.000
+	state_category = town
+}

@@ -1,0 +1,56 @@
+add_namespace = northernkingdom
+
+# Признание Силенда
+country_event = {
+	id = northernkingdom.1000
+	title = northernkingdom.1000.t
+	desc = northernkingdom.1000.d
+	picture = GFX_2_metra
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = northernkingdom.1000.a
+		
+		hidden_effect = {
+		
+			add_to_variable = {
+				var = recognition_var
+				value = 30
+			}
+			
+			clamp_temp_variable = {
+				var = recognition_var
+				min = 100
+				max = 100
+			}
+		}
+		
+		ai_chance = {
+			base = 0
+			modifier = { 
+				is_historical_focus_on = no
+				add = 1 
+			}
+		}
+	}
+	
+	option = {
+		name = northernkingdom.1000.b
+		custom_effect_tooltip = NOK_MobaLega_variant
+		
+		hidden_effect = {
+			SEA = { 
+				set_country_flag = SEA_MobaLega_ne_nashel_Sealand_na_karte
+				add_opinion_modifier = {
+					target = NOK
+					modifier = ne_priznali
+				}
+			}
+		}
+		
+		ai_chance = {
+			base = 1
+		}
+	}
+}

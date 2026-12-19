@@ -1,0 +1,66 @@
+HRO_historical_plan = {
+	name = "HRO alternate plan"
+	desc = "Альтернативный путь Хродгара"
+
+	allowed = {
+		original_tag = HRO
+	}
+	
+	enable = {
+		original_tag = HRO
+		is_historical_focus_on = no 
+		#OR = {
+		#	AND = {
+		#		is_historical_focus_on = yes                            # Временно
+		#		has_game_rule = {
+		#			rule = SOV_ai_behavior
+		#			option = DEFAULT
+		#		}
+		#	}
+		#	has_country_flag = SOV_AI_RANDOM_COMMUNIST_HISTORICAL      # Потом надо будет связать с настройкой игры
+		#	has_game_rule = {
+		#		rule = SOV_ai_behavior
+		#		option = HISTORICAL
+		#	}
+		#}
+	}
+
+	abort = {
+		is_subject = yes
+	}
+
+	ai_national_focuses = {
+		HRO_Pervii_gorod_severa
+		HRO_Mobolizirovat_Gildiu
+		
+		HRO_Ataka!
+		HRO_Mobilizovat_derevni
+		
+		HRO_Zov_o_pomoshi
+		HRO_Mobilizirovat_torgovcev
+		HRO_Zarucitsa_podderjkoy_souznikov
+		HRO_Nacionalizirovat_sobstvennost
+	}
+
+	research = {
+		
+	}
+
+	ideas = {
+		
+	}
+	
+	traits = {
+
+	}
+	
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

@@ -1,0 +1,41 @@
+characters = {
+	FIE_ShaaaaD = {
+		name = "ShaaaaD" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_shaaaad_large
+				small = GFX_portrait_fie_shaaaad_small
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1999.1.1.1"
+		}
+	}
+	FIE_LothalCat = {
+		name = "TheLothalCat" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_lothalcat_large
+				small = GFX_portrait_fie_lothalcat_small
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = lothal_cat
+			ledger = civilian
+			allowed = {
+			}
+			available = {
+			}
+			traits = {
+				silent_workhorse
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1.0
+			}
+		}
+	}	
+}
+	

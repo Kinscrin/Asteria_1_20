@@ -1,0 +1,28 @@
+
+state={
+	id=31
+	name="STATE_31"
+	resources={
+		tungsten=35.000
+	}
+
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = SIR
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			#arms_factory = 1
+		}
+
+	}
+
+	provinces={
+		119 439 1628 1770 1776 2553 3268 3303 
+	}
+	manpower=800600
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

@@ -1,0 +1,5 @@
+NOK_international_volunteers = {
+	send_volunteers_tension = -0.5
+	send_volunteer_divisions_required = -0.75
+	send_volunteer_factor = 0.25
+}

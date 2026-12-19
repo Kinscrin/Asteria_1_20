@@ -1,0 +1,55 @@
+USS_congress = {
+	icon = usa_congress
+	visible = { NOT =  { has_government = communism } }
+	allowed = {
+		original_tag = USS
+	}
+	scripted_gui = USS_congress_decision_ui
+	priority = 10
+}
+USS_riot = {
+	icon = border_conflicts
+	visible = {
+		has_country_flag = Riot_FortLux
+	}
+	available = {
+		
+	}
+	allowed = {
+		original_tag = USS
+	}
+	priority = 35
+}
+USS_YagWar = {
+	icon = border_conflicts
+	visible = {
+		has_country_flag = FortLux_Normalise
+	}
+	allowed = {
+		original_tag = USS
+		
+	}
+	activation = {
+		
+	}
+	priority = 30
+}
+Des_WW2 = {
+	icon = border_conflicts
+	visible = {
+		has_global_flag = RequestVolfbyrg
+	}
+	available = {
+		#NOT = { has_global_flag = RequestVolfbyrgEnd }
+	}
+	allowed = {
+		OR = {
+			original_tag = USS
+			original_tag = WER
+			original_tag = YAG
+			original_tag = UKA
+			original_tag = KOT
+		}
+	}
+	priority = 34
+}

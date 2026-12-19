@@ -1,0 +1,235 @@
+characters = {
+	KOT_Niggers = {
+		name = "KOT_Niggers" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_KOT_Niggers
+				small = GFX_portrait_KOT_Niggers_small
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1999.1.1.1"
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = KOT_Niggers
+			traits = {
+				inexperienced_monarch
+			}
+		}
+	}
+	KOT_BasakUhito = {
+		name = "KOT_BasakUhito"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_KOT_BasakUhito
+				small = GFX_Portrait_KOT_BasakUhito_small
+			}
+			army = {
+				large = GFX_Portrait_KOT_BasakUhito
+				small = GFX_Portrait_KOT_BasakUhito_small
+			}
+		}
+		country_leader = {
+			expire = "1936.01.01"
+			ideology = stalinism
+			traits = {
+				communist_revolutionary
+				emergency_powers
+				international_revolutionary
+			}
+		}
+		field_marshal = {
+			traits = { trickster old_guard war_hero }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 1
+		}
+	}
+
+	KOT_GanterON = {
+		name = "KOT_GanterON"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_KOT_GanterON
+				small = GFX_Portrait_KOT_GanterON_small
+			}
+			army = {
+				large = GFX_Portrait_KOT_GanterON
+				small = GFX_Portrait_KOT_GanterON_small
+			}
+		}
+		country_leader = {
+			expire = "1936.01.01"
+			ideology = conservatism
+			traits = { dictator anti_fascist_agent }
+		}
+		corps_commander = {
+			traits = {
+				inspirational_leader
+				organisational_leader
+				war_hero old_guard
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 1
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+#Create country leader - Паранормальный Енот
+	KOT_ParanormalEnot = {
+		name = "KOT_ParanormalEnot"
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_KOT_ParanormalEnot
+				small = GFX_Portrait_KOT_ParanormalEnot_small
+			}
+			army = {
+				large = GFX_Portrait_KOT_ParanormalEnot
+				small = GFX_Portrait_KOT_ParanormalEnot_small
+			}
+		}
+		country_leader = {
+			expire = "1936.01.01"
+			ideology = rexism
+			traits = {
+				supreme_representative_of_god_on_earth
+				warmonger
+				celebrity_junta_leader
+			}
+		}
+		field_marshal = {
+			traits = {
+				aggressive_assaulter
+				old_guard war_hero
+			}
+			skill = 3
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	KOT_SovetRegentov = {
+		name = KOT_SovetRegentov
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_KOT_SovetRegentov
+				small = GFX_Portrait_KOT_SovetRegentov_small
+			}
+		}
+		country_leader = {
+			expire = "1936.01.01"
+			ideology = oligarchism
+			traits = {  underage_monarch legitimate_heir collaborator_king unpopular_monarch elected_regency_council }
+		}
+	}
+
+	KOT_Maxccf = {
+		name = "KOT_Maxccf"
+		portraits = {
+			army = {
+				large = GFX_Portrait_KOT_
+				small = GFX_Portrait_KOT__small
+			}
+		}
+		corps_commander = {
+			traits = {
+				trait_reckless
+				jungle_rat
+				old_guard
+			}
+			skill = 3
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+		}
+		advisor = {
+			slot = theorist
+			ledger = army
+			idea_token = KOT_Maxccf
+			allowed = {
+				original_tag = KOT
+			}
+			traits = {
+				mobile_warfare_expert
+				
+				communist_revolutionary
+				
+				liberal_democratic_paragon
+				professional_crisis_solver
+				
+				fascist_militia_leader
+				feminist_ultranationalist
+			}
+		}
+	}
+
+	KOT_M1kat0 = {
+		name = "KOT_M1kat0"
+		portraits = {
+			army = {
+				#Custom images for M1kat0
+				large = GFX_Portrait_KOT_M1kat0
+				small = GFX_Portrait_KOT_M1kat0_small
+			}
+		}
+		corps_commander = {
+			traits = {
+				trait_SPA_nationalist_sympathies
+				infantry_expert old_guard war_hero
+			}
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 1
+		}
+	}
+
+	KOT_BobrDobr = {
+		name = "KOT_BobrDobr"
+		portraits = {
+			army = {
+				large = GFX_Portrait_KOT_BobrDobr
+				small = GFX_Portrait_KOT_BobrDobr_small
+			}
+		}
+		corps_commander = {
+			traits = {
+				ranger old_guard
+			}
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 1
+			logistics_skill = 2
+		}
+	}
+
+	KOT_RadioGraf = {
+		name = "KOT_RadioGraf"
+		portraits = {
+			army = {
+				large = GFX_Portrait_KOT_RadioGraf
+				small = GFX_Portrait_KOT_RadioGraf_small
+			}
+		}
+		navy_leader = {
+			traits = { aviation_enthusiast seawolf old_guard }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 2
+			maneuvering_skill = 2
+			coordination_skill = 4
+		}
+	}
+
+}

@@ -1,0 +1,21 @@
+state={
+	id=146
+	name="STATE_146"
+	history={
+		owner = KOT
+		add_core_of = KOT
+		victory_points = { 133 15 }
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 1
+            arms_factory = 1
+			air_base = 3
+        }
+	}
+	provinces={
+		117 133 134 152 270 333 847 908 967 1643 2153 2464 2498 2683 3148 3166 3179 3204 
+	}
+	buildings_max_level_factor=1.000
+    manpower=978000
+    state_category = town
+}

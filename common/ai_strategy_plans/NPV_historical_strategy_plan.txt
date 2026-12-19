@@ -1,0 +1,76 @@
+HRO_historical_plan = {
+	name = "NPV historical plan"
+	desc = "Исторический путь Повстанцев"
+
+	allowed = {
+		OR = {
+			original_tag = KER
+			original_tag = NRL
+			original_tag = TAL
+			original_tag = SWZ
+			original_tag = FRN
+		}
+	}
+	
+	enable = {
+		OR = {
+			original_tag = KER
+			original_tag = NRL
+			original_tag = TAL
+			original_tag = SWZ
+			original_tag = FRN
+		}
+		#OR = {
+		#	AND = {
+		#		is_historical_focus_on = yes                            # Временно
+		#		has_game_rule = {
+		#			rule = SOV_ai_behavior
+		#			option = DEFAULT
+		#		}
+		#	}
+		#	has_country_flag = SOV_AI_RANDOM_COMMUNIST_HISTORICAL      # Потом надо будет связать с настройкой игры
+		#	has_game_rule = {
+		#		rule = SOV_ai_behavior
+		#		option = HISTORICAL
+		#	}
+		#}
+	}
+
+	abort = {
+		is_subject = yes
+	}
+
+	ai_national_focuses = {
+		NPV_Politika
+		NPV_Nasha_armiya
+		NPV_Divizii_povstancev
+		NPV_Skladi_SK
+	}
+	
+	focus_factors = {
+		NPV_industrializaciya = 5
+		NPV_Armiya = 10
+	}
+
+	research = {
+		
+	}
+
+	ideas = {
+		# Доделать
+	}
+	
+	traits = {
+
+	}
+	
+	# Keep small, as it is used as a factor for some things (such as research needs)
+	# Recommended around 1.0. Useful for relation between plans
+	weight = {
+		factor = 1.0
+		modifier = {
+			factor = 1.0
+		}
+	}
+
+}

@@ -1,0 +1,32 @@
+
+state={
+	id=59
+	name="STATE_59"
+	history={
+		owner = KNR
+		add_core_of = KNR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			3688 = {
+                naval_base = 2
+            }
+			2207 = {
+                naval_base = 3
+            }
+			2221 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		149 252 449 568 601 689 1122 1652 2009 2120 2201 2207 2221 2426 2446 2554 2593 2640 3617 3638 3649 3650 3658 3659 3660 3662 3663 3666 3668 3671 3672 3674 3675 3678 3679 3680 3682 3685 3687 3688 3692 3698 
+	}
+	buildings_max_level_factor=1.000
+    manpower=500000
+    state_category = town
+	resources = {
+        tungsten = 30
+    }
+}

@@ -1,0 +1,99 @@
+ideas = {
+	country = {
+		REBELS_Raketnichi_Rori = {		
+			picture = Raketnichi_Rori
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				army_attack_factor = 0.3
+				army_defence_factor = 0.1
+			}	
+		}
+		
+		REBELS_srachi = {		
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				army_speed_factor = -0.05
+				stability_factor = -0.05
+			}	
+		}
+		
+		REBELS_Zatyanutaya_voina = {
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				stability_weekly = -0.01
+				war_support_weekly = -0.01
+				surrender_limit = -0.30
+				army_attack_factor = 0.3
+				army_defence_factor = -0.3
+			}
+		}
+		
+		REBELS_Industrialization = {
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.2
+			}
+		}
+		
+		REBELS_Souzi_molodezi = {
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_buildings_factor = 0.1
+				political_power_factor = 0.1
+			}
+		}
+		
+		REBELS_Plan_Razvitiya = {
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				consumer_goods_factor = -0.15
+				production_speed_buildings_factor = 0.15
+				political_power_factor = 0.1
+			}
+		}
+		
+		REBELS_Sila_V_Edinstve = {
+			picture = prc_low_popular_support2
+			
+			allowed_civil_war = {
+				always = yes
+			}
+		
+			modifier = {
+				army_core_attack_factor = 0.2
+				army_core_defence_factor = 0.2
+			}
+		}
+	}
+}

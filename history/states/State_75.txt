@@ -1,0 +1,23 @@
+
+state={
+	id=75
+	name="STATE_75"
+	history={
+		owner = ARK
+		add_core_of = ARK
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+            arms_factory = 1
+        }
+	}
+	provinces={
+		234 506 1031 2175 3373 
+	}
+	buildings_max_level_factor=1.000
+    manpower=240000
+    state_category = town
+	resources = {
+        aluminium = 20
+    }
+}

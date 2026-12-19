@@ -1,0 +1,23 @@
+
+state={
+	id=152
+	name="STATE_152"
+
+	history={
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 1
+
+		}
+
+	}
+
+	provinces={
+		334 440 570 578 632 634 665 745 808 920 996 1041 1052 1076 1184 1337 1474 1507 1525 1553 1843 1947 2118 2394 3266 3288 3289 3304 
+	}
+	manpower=134000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

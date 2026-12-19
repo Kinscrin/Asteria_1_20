@@ -1,0 +1,74 @@
+add_namespace = LIV
+
+### Пламя разгорается
+country_event = {
+	id = LIV.1
+	title = LIV.1.t
+	desc = LIV.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = LIV.1.a
+        add_stability = 0.05
+	}
+}
+
+### Реструктуризация воинских частей
+country_event = {
+	id = LIV.2
+	title = LIV.2.t
+	desc = LIV.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = LIV.2.a
+        set_country_flag = LIV_upornaskorost_flag
+	}
+    option = {
+		name = LIV.2.b
+        set_country_flag = LIV_upornatehniku_flag
+	}
+    option = {
+		name = LIV.2.c
+        random_list = {
+            50 = { set_country_flag = LIV_upornaskorost_flag }
+            50 = { set_country_flag = LIV_upornatehniku_flag }
+        }
+	}
+}
+
+### Развед. данные
+country_event = {
+	id = LIV.3
+	title = LIV.3.t
+	desc = LIV.3.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = LIV.3.a
+        add_stability = 0.01
+	}
+}
+### Последний Заезд
+country_event = {
+	id = LIV.4
+	title = LIV.4.t
+	desc = LIV.4.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = LIV.4.a
+			add_timed_idea = {
+			idea = LIV_posledniy_zaezd_2
+			days = 15
+		}
+	}
+}

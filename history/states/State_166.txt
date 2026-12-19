@@ -1,0 +1,23 @@
+
+state={
+	id=166
+	name="STATE_166"
+	history={
+		owner = YAG
+		add_core_of = YAG
+		add_core_of = REP
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            arms_factory = 1
+        }
+	}
+	provinces={
+		871 1011 1262 1585 1767 3466 
+	}
+	buildings_max_level_factor=1.000
+    manpower=171800
+    state_category = town
+	resources = {
+    }
+}

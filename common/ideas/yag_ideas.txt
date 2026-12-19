@@ -1,0 +1,427 @@
+ideas = {
+	country = {
+		yag_problema_undergrounda = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.10
+				industrial_capacity_factory = -0.20
+			}
+		}
+		yag_dve_nacii = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.03
+			}
+		}
+		yag_tri_nacii = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+			}
+		}
+		yag_pobediteli_bristol = {
+			picture = generic_victors_of_ww1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_factor = -0.05
+			}
+		}
+		yag_holodnaya_voyna = {
+			picture = generic_fortify_the_borders
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			rule = {
+				can_join_factions = no
+				can_create_factions = no
+			}
+		}
+		yag_revolyutsiya_pavuka = {
+			picture = generic_oppression
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+		}
+		yag_otryad_ozon = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+		}
+		yag_otryad_ozon_2 = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+			}
+		}
+		yag_otryad_ozon_3 = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				army_attack_factor = 0.10
+				army_defence_factor = 0.05
+			}
+		}
+		yag_vopros_bristolem = {
+			picture = generic_foreign_capital
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+		}
+		yag_nachataya_reforma = {
+			picture = generic_central_management
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = -0.25
+				stability_factor = 0.05
+				war_support_factor = -0.10
+				consumer_goods_factor = 0.10
+			}
+		}
+		yag_drug_piratov = {
+			picture = generic_flexible_foreign_policy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				war_support_factor = 0.05
+				send_volunteer_size = 8
+			}
+		}
+		yag_mirovaya_voyna = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+				industrial_capacity_factory = 0.10
+				war_support_factor = 0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		yag_mirovaya_voyna_2 = {
+			picture = generic_war_preparation
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.10
+				industrial_capacity_factory = 0.10
+				war_support_factor = -0.05
+				stability_factor = -0.05
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+		yag_posledstviya_voyny = {
+			picture = generic_oppression
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.30
+				war_support_factor = -0.25
+				consumer_goods_factor = 0.25
+			}
+		}
+		yag_pobeditel_voyny = {
+			picture = generic_victors_of_ww1
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.30
+				consumer_goods_factor = -0.20
+				war_support_factor = 0.25
+				conscription_factor = 0.03
+			}
+		}
+		yag_ten_revolyutsii = {
+			picture = generic_secret_police
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.50
+				war_support_factor = -0.30
+			}
+		}
+		yag_agitprop = {
+			picture = generic_air_payment
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.05
+				political_power_gain = 0.10
+			}
+		}
+		yag_velike_budivnictvo = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+		yag_velikaya_reforma = {
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				consumer_goods_factor = -0.03
+			}
+		}
+		yag_reforma_armii = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+			}
+		}
+		yag_reforma_armii_nabor = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+			}
+		}
+		yag_reforma_armii_3 = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.08
+				conscription_factor = 0.05
+				land_reinforce_rate = 0.05
+			}
+		}
+		yag_uvor_zemlya = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+		yag_uvor_vozdukh_flot = {
+			picture = generic_sea_focused_navy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+		yag_verfi = {
+			picture = generic_coastal_navy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+		yag_obmundirovanie = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.05
+				supply_consumption_factor = -0.05
+			}
+		}
+		yag_linkor_yagodka = {
+			picture = generic_sea_focused_navy
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_max_range_factor = 0.10
+			}
+		}
+		yag_novyy_minoborony = {
+			picture = generic_army_war_college
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.03
+				planning_speed = 0.10
+			}
+		}
+		yag_pvp_uvor = {
+			picture = generic_communist_army
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = -0.03
+			}
+		}
+		yag_pve_uvor = {
+			picture = generic_fortify_the_borders
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+				land_reinforce_rate = 0.05
+			}
+		}
+		yag_novyy_otryad = {
+			picture = generic_reserve_divisions
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+		yag_traktora_sochi = {
+			picture = generic_agrarian_society
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		yag_fermy_narosta = {
+			picture = generic_agrarian_reform
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				consumer_goods_factor = -0.03
+				stability_factor = 0.03
+			}
+		}
+		yag_yadernaya_popytka = {
+			picture = generic_air_research
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.07
+			}
+		}
+		yag_zhd_plan = {
+			picture = generic_build_infrastructure
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.20
+				supply_consumption_factor = -0.05
+			}
+		}
+		yag_ug_1 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+			}
+		}
+		yag_ug_2 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.10
+			}
+		}
+		yag_ug_3 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.10
+			}
+		}
+		yag_ug_4 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = -0.20
+			}
+		}
+		yag_ug_5 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				industrial_capacity_factory = -0.20
+			}
+		}
+		yag_ug_6 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = -0.10
+				industrial_capacity_factory = -0.20
+			}
+		}
+		yag_ug_7 = {
+			picture = generic_disjointed_gov
+			allowed = { always = no }
+			allowed_civil_war = { always = yes }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.10
+				industrial_capacity_factory = -0.20
+			}
+		}
+	}
+}

@@ -1,0 +1,1190 @@
+focus_tree = {
+	id = uka
+	continuous_focus_position = { x = -40 y = 1700 } 
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = UKA
+		}
+	}
+	#General_rework
+	focus = {
+		id = UKA_general_rework
+		icon = GFX_UKA_general_rework-262079
+		x = 9
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_the_has_come  }
+	}
+
+	#First_elections
+	focus = {
+		id = UKA_first_elections
+		icon = GFX_goal_generic_national_unity
+		x = 9
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_general_rework  }
+	}
+
+	#Foreign_Secretary
+	focus = {
+		id = UKA_foreign_secretary
+		icon = GFX_goal_generic_improve_relations
+		x = 2
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_president_of_the_republic  }
+	}
+
+	#Eternal_Ruler
+	focus = {
+		id = UKA_eternal_ruler
+		icon = GFX_focus_generic_monarchy_2
+		x = 12
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_our_choice_borsh4ec  }
+		mutually_exclusive = { focus = UKA_president_of_the_republic  }
+	}
+
+	#Our_choice_Borsh4ec
+	focus = {
+		id = UKA_our_choice_borsh4ec
+		icon = GFX_goal_unknown
+		x = 9
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_first_elections  }
+		mutually_exclusive = { focus = UKA_our_choice_slauik  }
+	}
+
+	#Our_choice_Slauik
+	focus = {
+		id = UKA_our_choice_slauik
+		icon = GFX_goal_unknown
+		x = 17
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_first_elections  }
+		mutually_exclusive = { focus = UKA_our_choice_borsh4ec  }
+	}
+
+	#President_of_the_Republic
+	focus = {
+		id = UKA_president_of_the_republic
+		icon = GFX_UKA_president_of_the_republic-427
+		x = 6
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_our_choice_borsh4ec }
+		mutually_exclusive = { focus = UKA_eternal_ruler }
+	}
+
+	#Niech_Polska_będzie_Polską
+	focus = {
+		id = UKA_niechpolskabedziepolska
+		icon = GFX_focus_generic_polish_deal
+		x = 26
+		y = 3
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_the_has_come  }
+		mutually_exclusive = { focus = UKA_general_rework  }
+	}
+
+	#Execute_Astor_Richter
+	focus = {
+		id = UKA_execute_astor_richter
+		icon = GFX_goal_unknown
+		x = 25
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_niechpolskabedziepolska  }
+	}
+
+	#Good_Kind_Bandera_Supporters
+	focus = {
+		id = UKA_good_kind_bandera_supporters
+		icon = GFX_goal_unknown
+		x = 17
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_big_reforms  }
+	}
+
+	#Banish_Astor_Richter
+	focus = {
+		id = UKA_banish_astor_richter
+		icon = GFX_goal_unknown
+		x = 27
+		y = 4
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_niechpolskabedziepolska  }
+		mutually_exclusive = { focus = UKA_execute_astor_richter  }
+	}
+
+	#The_restoration_of_Poland
+	focus = {
+		id = UKA_the_restoration_of_poland
+		icon = GFX_UKA_the_restoration_of_poland-646226
+		x = 26
+		y = 5
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_execute_astor_richter  focus = UKA_banish_astor_richter  }
+	}
+
+	#Relations_with_the_NK
+	focus = {
+		id = UKA_relations_with_the_nk
+		icon = GFX_goal_unknown
+		x = 0
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_foreign_secretary  }
+	}
+
+	#Eastern_Co-Prosperity_Sphere
+	focus = {
+		id = UKA_eastern_coprosperity_sphere
+		icon = GFX_goal_unknown
+		x = 2
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_foreign_secretary  }
+	}
+
+	#Relations_with_the_USA
+	focus = {
+		id = UKA_relations_with_the_usa
+		icon = GFX_goal_unknown
+		x = 4
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_foreign_secretary  }
+	}
+
+	#Battle_for_Fort_Lux
+	focus = {
+		id = UKA_battle_for_fort_lux
+		icon = GFX_focus_generic_provoke_border_clashes
+		x = 9
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_president_of_the_republic  }
+	}
+
+	#Declare_war_on_the_USA
+	focus = {
+		id = UKA_declare_war_on_the_usa
+		icon = GFX_goal_unknown
+		x = 10
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_battle_for_fort_lux  }
+		mutually_exclusive = { focus = UKA_will_improve_relations_with_the_usa  }
+	}
+
+	#Will_improve_relations_with_the USA
+	focus = {
+		id = UKA_will_improve_relations_with_the_usa
+		icon = GFX_goal_generic_dangerous_deal
+		x = 8
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_battle_for_fort_lux  }
+		mutually_exclusive = { focus = UKA_declare_war_on_the_usa  }
+	}
+
+	#Establish_national_holidays
+	focus = {
+		id = UKA_establish_national_holidays
+		icon = GFX_focus_generic_treaty
+		x = 7
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = UKA_president_of_the_republic  }
+	}
+
+	#Stimulate_small_business
+	focus = {
+		id = UKA_stimulate_small_business
+		icon = GFX_focus_generic_industry_1
+		x = 5
+		y = 7
+		cost = 7
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_president_of_the_republic  }
+	}
+
+	#Preparing_for_the_great_campaign
+	focus = {
+		id = UKA_preparing_for_the_great_campaign
+		icon = GFX_goal_unknown
+		x = 12
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_eternal_ruler  }
+	}
+
+	#Army_Formation
+	focus = {
+		id = UKA_army_formation
+		icon = GFX_goal_unknown
+		x = 38
+		y = 0
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+	}
+
+	#New_law_on_conscription
+	focus = {
+		id = UKA_new_law_on_conscription
+		icon = GFX_goal_unknown
+		x = 35
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_army_formation  }
+	}
+
+	#Form_special_units
+	focus = {
+		id = UKA_form_special_units
+		icon = GFX_goal_unknown
+		x = 37
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_army_formation  }
+		mutually_exclusive = { focus = UKA_new_law_on_conscription  }
+	}
+
+	#Get_busy_BBC
+	focus = {
+		id = UKA_get_busy_bbc
+		icon = GFX_goal_unknown
+		x = 39
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_army_formation  }
+	}
+
+	#Build_airfields
+	focus = {
+		id = UKA_build_airfields
+		icon = GFX_goal_unknown
+		x = 39
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_get_busy_bbc  }
+	}
+
+	#Own_fighters
+	focus = {
+		id = UKA_own_fighters
+		icon = GFX_goal_unknown
+		x = 39
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_build_airfields  }
+	}
+
+	#Coast_security
+	focus = {
+		id = UKA_coast_security
+		icon = GFX_goal_unknown
+		x = 41
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_army_formation  }
+	}
+
+	#Marine_bases
+	focus = {
+		id = UKA_marine_bases
+		icon = GFX_goal_unknown
+		x = 41
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_coast_security  }
+	}
+
+	#Coastguard_ships
+	focus = {
+		id = UKA_coastguard_ships
+		icon = GFX_goal_unknown
+		x = 41
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_marine_bases  }
+	}
+
+	#Weapon_Donuta
+	focus = {
+		id = UKA_weapon_donuta
+		icon = GFX_goal_unknown
+		x = 36
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_new_law_on_conscription  focus = UKA_form_special_units  }
+	}
+
+	#Marshal_on_a_white_horse
+	focus = {
+		id = UKA_marshal_on_a_white_horse
+		icon = GFX_goal_unknown
+		x = 35
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_weapon_donuta  }
+	}
+
+	#Swiss_Guard
+	focus = {
+		id = UKA_swiss_guard
+		icon = GFX_goal_unknown
+		x = 37
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_weapon_donuta  }
+	}
+
+	#Modern_army
+	focus = {
+		id = UKA_modern_army
+		icon = GFX_goal_unknown
+		x = 38
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_own_fighters  } prerequisite = { focus = UKA_coastguard_ships  } prerequisite = { focus = UKA_swiss_guard  focus = UKA_marshal_on_a_white_horse  }
+	}
+
+	#State_stability
+	focus = {
+		id = UKA_state_stability
+		icon = GFX_goal_unknown
+		x = 6
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = UKA_stimulate_small_business  focus = UKA_establish_national_holidays  }
+	}
+
+	#Stronghold_of_freedom
+	focus = {
+		id = UKA_stronghold_of_freedom
+		icon = GFX_goal_unknown
+		x = 6
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_state_stability  }
+	}
+
+	#Hike_to_USA
+	focus = {
+		id = UKA_hike_to_usa
+		icon = GFX_goal_unknown
+		x = 12
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_preparing_for_the_great_campaign  }
+	}
+
+	#Bristol_separatism
+	focus = {
+		id = UKA_bristol_separatism
+		icon = GFX_goal_unknown
+		x = 14
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_preparing_for_the_great_campaign  }
+	}
+
+	#Destiny_Bristol
+	focus = {
+		id = UKA_destiny_bristol
+		icon = GFX_goal_unknown
+		x = 14
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_bristol_separatism  }
+	}
+
+	#Yagodansky_hike
+	focus = {
+		id = UKA_yagodansky_hike
+		icon = GFX_goal_unknown
+		x = 12
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_hike_to_usa  }
+	}
+
+	#FIS_ultimatum
+	focus = {
+		id = UKA_fis_ultimatum
+		icon = GFX_goal_unknown
+		x = 10
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_yagodansky_hike  }
+	}
+
+	#Last_throw
+	focus = {
+		id = UKA_last_throw
+		icon = GFX_goal_unknown
+		x = 12
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_yagodansky_hike  }
+	}
+
+	#Emperor_of_Asteria
+	focus = {
+		id = UKA_emperor_of_asteria
+		icon = GFX_goal_unknown
+		x = 12
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_destiny_bristol  } prerequisite = { focus = UKA_fis_ultimatum  } prerequisite = { focus = UKA_last_throw  }
+	}
+
+	#Industrialization
+	focus = {
+		id = UKA_industrialization
+		icon = GFX_goal_unknown
+		x = 44
+		y = 0
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+	}
+
+	#Big_reforms
+	focus = {
+		id = UKA_big_reforms
+		icon = GFX_goal_unknown
+		x = 17
+		y = 6
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_our_choice_slauik  }
+	}
+
+	#Build_meat-processing_plant
+	focus = {
+		id = UKA_build_meatprocessing_plant
+		icon = GFX_goal_unknown
+		x = 45
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_industrialization  }
+	}
+
+	#Build_military_factory
+	focus = {
+		id = UKA_build_military_factory
+		icon = GFX_goal_unknown
+		x = 43
+		y = 1
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_industrialization  }
+	}
+
+	#Build_bakery
+	focus = {
+		id = UKA_build_bakery
+		icon = GFX_goal_unknown
+		x = 45
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_build_meatprocessing_plant  }
+	}
+
+	#Investments_Donut_in_military-industrial complex
+	focus = {
+		id = UKA_investments_donut_in_militaryindustrial_complex
+		icon = GFX_goal_unknown
+		x = 43
+		y = 2
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_build_military_factory  }
+	}
+
+	#Complete_industrialization
+	focus = {
+		id = UKA_complete_industrialization
+		icon = GFX_goal_unknown
+		x = 44
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_build_bakery  } prerequisite = { focus = UKA_investments_donut_in_militaryindustrial_complex  }
+	}
+
+	#Relations_with_UPR
+	focus = {
+		id = UKA_relations_with_upr
+		icon = GFX_goal_unknown
+		x = 2
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_eastern_coprosperity_sphere  }
+	}
+
+	#Hard_times
+	focus = {
+		id = UKA_hard_times
+		icon = GFX_goal_unknown
+		x = 14
+		y = 0
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Polish_civil_war
+	focus = {
+		id = UKA_polish_civil_war
+		icon = GFX_goal_unknown
+		x = 14
+		y = 1
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_hard_times  }
+	}
+
+	#The_has_come
+	focus = {
+		id = UKA_the_has_come
+		icon = GFX_goal_unknown
+		x = 14
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_polish_civil_war  }
+	}
+
+	#Alliance_with_the_UPR
+	focus = {
+		id = UKA_alliance_with_the_upr
+		icon = GFX_goal_unknown
+		x = 16
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_good_kind_bandera_supporters  }
+	}
+
+	#Separate_from_the_UPR
+	focus = {
+		id = UKA_separate_from_the_upr
+		icon = GFX_goal_unknown
+		x = 18
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_good_kind_bandera_supporters  }
+		mutually_exclusive = { focus = UKA_alliance_with_the_upr  }
+	}
+
+	#Our_place_in_the_world
+	focus = {
+		id = UKA_our_place_in_the_world
+		icon = GFX_goal_unknown
+		x = 9
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_declare_war_on_the_usa  focus = UKA_will_improve_relations_with_the_usa  }
+	}
+
+	#A_storm_is_coming
+	focus = {
+		id = UKA_a_storm_is_coming
+		icon = GFX_goal_unknown
+		x = 6
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_stronghold_of_freedom  } prerequisite = { focus = UKA_relations_with_upr  } prerequisite = { focus = UKA_our_place_in_the_world  }
+	}
+
+	#Last_appeal...
+	focus = {
+		id = UKA_lastappeal
+		icon = GFX_goal_unknown
+		x = 6
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_a_storm_is_coming  }
+	}
+
+	#Attract_business
+	focus = {
+		id = UKA_attract_business
+		icon = GFX_goal_unknown
+		x = 16
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_alliance_with_the_upr  focus = UKA_separate_from_the_upr  }
+	}
+
+	#Development_of_natural_resources
+	focus = {
+		id = UKA_development_of_natural_resources
+		icon = GFX_goal_unknown
+		x = 18
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_alliance_with_the_upr  focus = UKA_separate_from_the_upr  }
+	}
+
+	#Build_nether_warts_farms
+	focus = {
+		id = UKA_build_nether_warts_farms
+		icon = GFX_goal_unknown
+		x = 16
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_attract_business  }
+	}
+
+	#Dig_a_mine_under_the_house
+	focus = {
+		id = UKA_dig_a_mine_under_the_house
+		icon = GFX_goal_unknown
+		x = 18
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_development_of_natural_resources  }
+	}
+
+	#Economic_boom
+	focus = {
+		id = UKA_economic_boom
+		icon = GFX_goal_unknown
+		x = 17
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_build_nether_warts_farms  } prerequisite = { focus = UKA_dig_a_mine_under_the_house  }
+	}
+
+	#Return_to_Gelendzhik
+	focus = {
+		id = UKA_return_to_gelendzhik
+		icon = GFX_goal_unknown
+		x = 20
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_good_kind_bandera_supporters  }
+	}
+
+	#Krakow_to_Gelendzhik
+	focus = {
+		id = UKA_krakow_to_gelendzhik
+		icon = GFX_goal_unknown
+		x = 22
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_good_kind_bandera_supporters  }
+	}
+
+	#The_Bristol_Question
+	focus = {
+		id = UKA_the_bristol_question
+		icon = GFX_goal_unknown
+		x = 21
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_return_to_gelendzhik  } prerequisite = { focus = UKA_krakow_to_gelendzhik  }
+	}
+
+	#Batko_nash_SLAUIK
+	focus = {
+		id = UKA_batko_nash_slauik
+		icon = GFX_goal_unknown
+		x = 19
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_economic_boom  } prerequisite = { focus = UKA_our_expansion  }
+	}
+
+	#Puppet
+	focus = {
+		id = UKA_puppet
+		icon = GFX_goal_unknown
+		x = 20
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_the_bristol_question  }
+	}
+
+	#Our_new_territory
+	focus = {
+		id = UKA_our_new_territory
+		icon = GFX_goal_unknown
+		x = 22
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_the_bristol_question  }
+		mutually_exclusive = { focus = UKA_puppet  }
+	}
+
+	#Our_expansion
+	focus = {
+		id = UKA_our_expansion
+		icon = GFX_goal_unknown
+		x = 21
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_our_new_territory  focus = UKA_puppet  }
+	}
+
+	#Restore_banners
+	focus = {
+		id = UKA_restore_banners
+		icon = GFX_UKA_restore_banners-645604
+		x = 24
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_the_restoration_of_poland  }
+	}
+
+	#Restore_symbols
+	focus = {
+		id = UKA_restore_symbols
+		icon = GFX_UKA_restore_symbols-646208
+		x = 26
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_the_restoration_of_poland  }
+	}
+
+	#Restore_army_ideals
+	focus = {
+		id = UKA_restore_army_ideals
+		icon = GFX_UKA_restore_army_ideals-262050
+		x = 28
+		y = 6
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_the_restoration_of_poland  }
+	}
+
+	#Relations_with_Yagodania
+	focus = {
+		id = UKA_relations_with_yagodania
+		icon = GFX_goal_unknown
+		x = 27
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_restore_symbols  focus = UKA_restore_army_ideals  }
+	}
+
+	#Attract_Donut
+	focus = {
+		id = UKA_attract_donut
+		icon = GFX_goal_unknown
+		x = 25
+		y = 7
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_restore_banners  focus = UKA_restore_symbols  }
+	}
+
+	#Start_preparing_for_war
+	focus = {
+		id = UKA_start_preparing_for_war
+		icon = GFX_goal_unknown
+		x = 29
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_restore_army_ideals  }
+	}
+
+	#Liberate_Krakow
+	focus = {
+		id = UKA_liberate_krakow
+		icon = GFX_goal_unknown
+		x = 28
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_start_preparing_for_war  focus = UKA_relations_with_yagodania  }
+	}
+
+	#Attract_the_Poles_to_your_side
+	focus = {
+		id = UKA_attract_the_poles_to_your_side
+		icon = GFX_goal_unknown
+		x = 23
+		y = 7
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = UKA_restore_banners  }
+	}
+
+	#Polish_arms_industry
+	focus = {
+		id = UKA_polish_arms_industry
+		icon = GFX_UKA_polish_arms_industry-262080
+		x = 26
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_restore_symbols  } prerequisite = { focus = UKA_attract_donut  focus = UKA_relations_with_yagodania  } prerequisite = { focus = UKA_restore_symbols  }
+	}
+
+	#Resolve_the_jurisdiction_issue
+	focus = {
+		id = UKA_resolve_the_jurisdiction_issue
+		icon = GFX_goal_unknown
+		x = 24
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = UKA_attract_the_poles_to_your_side  focus = UKA_attract_donut  }
+	}
+
+	#Liberate_Gelindzhik
+	focus = {
+		id = UKA_liberate_gelindzhik
+		icon = GFX_goal_unknown
+		x = 30
+		y = 8
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_ANNEXATION
+		}
+		prerequisite = { focus = UKA_start_preparing_for_war  }
+	}
+
+	#Dawn_of_Poland
+	focus = {
+		id = UKA_dawn_of_poland
+		icon = GFX_goal_unknown
+		x = 29
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = UKA_liberate_gelindzhik  focus = UKA_liberate_krakow  }
+	}
+
+	#Recovering_Polish_Economy
+	focus = {
+		id = UKA_recovering_polish_economy
+		icon = GFX_goal_unknown
+		x = 25
+		y = 9
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = UKA_polish_arms_industry  focus = UKA_resolve_the_jurisdiction_issue  }
+	}
+
+	#Jeszcze_polska_nie_zginęła
+	focus = {
+		id = UKA_jeszczepolskaniezginela
+		icon = GFX_goal_unknown
+		x = 27
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_dawn_of_poland  } prerequisite = { focus = UKA_recovering_polish_economy  }
+	}
+
+	#Niech_żyje_Polska
+	focus = {
+		id = UKA_niechzyjepolska
+		icon = GFX_goal_unknown
+		x = 27
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_jeszczepolskaniezginela  }
+	}
+
+	#Integration_with_Yagodania
+	focus = {
+		id = UKA_integration_with_yagodania
+		icon = GFX_goal_unknown
+		x = 32
+		y = 3
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_the_has_come  }
+	}
+
+	#Full_integration
+	focus = {
+		id = UKA_full_integration
+		icon = GFX_goal_unknown
+		x = 33
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_integration_with_yagodania  }
+	}
+
+	#Partial_integration
+	focus = {
+		id = UKA_partial_integration
+		icon = GFX_goal_unknown
+		x = 31
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		prerequisite = { focus = UKA_integration_with_yagodania  }
+		mutually_exclusive = { focus = UKA_full_integration  }
+	}
+
+	#Yagodkommisariat_Poland
+	focus = {
+		id = UKA_yagodkommisariat_poland
+		icon = GFX_goal_unknown
+		x = 32
+		y = 5
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = UKA_full_integration  focus = UKA_partial_integration  }
+	}
+
+}

@@ -1,0 +1,72 @@
+capital = 125
+
+OOB = "NOK_1936"
+
+recruit_character = NOK_AluDark
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+	basic_train = 1
+}
+
+set_stability = 0.5
+
+set_war_support = 0.1
+
+add_political_power = 50
+
+set_convoys = 200
+
+set_popularities = {
+	democratic = 15
+	fascism = 12
+	communism = 13
+	neutrality = 60
+}
+
+set_party_name = {
+	ideology = communism
+	long_name = NOK_communism_party_russian_long
+	name = NOK_communism_party_russian
+}
+
+set_party_name = {
+	ideology = fascism
+	long_name = NOK_fascism_party_russian_long
+	name = NOK_fascism_party_russian
+}
+
+set_party_name = {
+	ideology = neutrality
+	long_name = NOK_neutrality_party_russian_long
+	name = NOK_neutrality_party_russian
+}
+
+set_party_name = {
+	ideology = democratic
+	long_name = NOK_democratic_party_russian_long
+	name = NOK_democratic_party_russian
+}
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.2.11"
+	election_frequency = 48
+	elections_allowed = no
+}
+
+add_ideas = {
+	NOK_korypchia_1
+	NOK_Kachanov_idea
+}

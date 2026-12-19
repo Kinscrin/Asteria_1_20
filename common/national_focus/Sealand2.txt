@@ -1,0 +1,2297 @@
+focus_tree = {
+	id = Sealand2
+	country = {
+		factor = 0
+		modifier = {
+			add = 0
+			tag = SEA
+		}
+	}
+	
+	default = no
+	
+	focus = {
+		id = SEA_OtstavkaBriksa
+		icon = GFX_focus_ITA_moschettieri_del_duce
+		cost = 10.00
+		x = 13
+		y = 1
+		available = { always = no }
+		completion_reward = {
+			custom_effect_tooltip = samo_vipolnitsa
+			retire_ideology_leader = communism
+			SEA_styl_osnovnoi = { promote_leader = yes }
+		}
+	}
+	focus = {
+		id = SEA_RasprostronenieDiaspori
+		icon = GFX_focus_SOV_proclaim_soviet_hegemony
+		cost = 1.00
+		x = 37
+		y = 1
+		available = { has_country_flag = SEA_referendum }
+		completion_reward = {
+			add_stability = 0.01
+			if = {
+				limit = { has_government = communism }
+				add_popularity = {
+					ideology = communism
+					popularity = 0.05
+				}
+				swap_ideas = {
+					remove_idea = SEA_NKVD_1
+					add_idea = SEA_NKVD_2
+				}
+			}
+			hidden_effect = {
+				country_event = {
+					id = kursk.2
+					days = 10
+					random_hours = 12
+				}
+				country_event = {
+					id = sealand.14
+					days = 30
+					random_days = 5
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_PosolstvaV_U_S_A
+		icon = GFX_focus_chi_mission_to_the_us
+		cost = 10.00
+		x = 48
+		y = 1
+		
+		available = {
+			has_completed_focus = SEA_NechegoTerac
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+		
+		completion_reward = {
+			news_event = {
+				id = sealandnews.5
+				days = 9
+				random_hours = 12
+				random_days = 0
+			}
+			53 = { 
+				add_dynamic_modifier = {
+					scope = SEA
+					modifier = SEA_posolstvo_modifer
+				}
+			}
+			
+			hidden_effect = {
+				add_opinion_modifier = {
+					target = USS
+					modifier = horoshie_dip_otnoshenia_10
+				}
+				USS = { 
+					add_opinion_modifier = {
+						target = SEA
+						modifier = horoshie_dip_otnoshenia_10
+					}
+				}
+			}
+			custom_effect_tooltip = SEA_recognition
+			USS = {
+				add_to_variable = {
+					var = recognition_var
+					value = 30
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_SealendskoePredlojenie
+		icon = GFX_focus_contract_ita
+		cost = 10.00
+		x = 54
+		y = 1
+		
+		available = {
+			has_country_flag = Italia_soglasna # Добавить зависимость от существования Италии, её состояния итд
+
+			has_completed_focus = SEA_NechegoTerac
+			has_completed_focus = SEA_RasprostronenieDiaspori
+		}
+		
+									   
+
+	}
+	focus = {
+		id = SEA_XuntaZaxvativaetVlast
+		icon = GFX_focus_BUL_support_macedonian_organizations
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_OtstavkaBriksa
+		}
+		mutually_exclusive = {
+			focus = SEA_ShizaAktion
+		}
+		x = 16
+		y = 3
+		available = { 
+			hidden_trigger = { 
+				has_country_flag = hynta_active 
+				has_country_flag = hynta_pobeda
+			} 
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			add_stability = -0.25
+			hidden_effect = { 
+				sound_effect = "dydka_1_se"
+				SEA_Vavetrov = { remove_unit_leader_role = yes }        # Возможно временно
+				SEA_Hatocat = { remove_unit_leader_role = yes }
+				SEA_Voroshilov = { remove_unit_leader_role = yes }
+			} 
+		}
+
+	}
+	focus = {
+		id = SEA_WorkInProgress
+		icon = GFX_focus_vse_bydet_v_relize
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_XuntaZaxvativaetVlast
+		}
+		x = 16
+		y = 4
+
+	}
+	focus = {
+		id = SEA_ShizaAktion
+		icon = GFX_focus_SEA_shizaaktion
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_OtstavkaBriksa
+		}
+		mutually_exclusive = {
+			focus = SEA_XuntaZaxvativaetVlast
+		}
+		x = 10
+		y = 3
+		available = { 
+			hidden_trigger = { 
+				has_country_flag = sbo_podeda
+				NOT = {	has_country_flag = hynta_active }
+			} 
+		}
+		completion_reward = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			}
+			add_stability = -0.25
+			hidden_effect = {
+				SEA_Vavetrov = { remove_unit_leader_role = yes }        # Возможно временно
+				SEA_Hatocat = { remove_unit_leader_role = yes }
+				SEA_Voroshilov = { remove_unit_leader_role = yes }
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_ChastichnayaPrivatizaciya
+		icon = GFX_focus_generic_annex_country
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ShizaAktion
+		}
+		x = 8
+		y = 4
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = -0.05
+		}
+
+	}
+	focus = {
+		id = SEA_NochDlinnixXuyov
+		icon = GFX_focus_generic_conspiracy
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ShizaAktion
+		}
+		x = 10
+		y = 4
+		completion_reward = {
+			country_event = {
+				id = sealand.1003
+				days = 1
+				random_days = 5
+			}
+			add_trait = {
+				character = SEA_Shiza
+				ideology = falangism
+				trait = prince_of_terror
+			}
+			add_stability = -0.05
+		}
+
+	}
+	focus = {
+		id = SEA_PokupkaOrujie
+		icon = GFX_focus_SWI_issue_war_bonds
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ShizaAktion
+		}
+		x = 12
+		y = 4
+		completion_reward = {
+			custom_effect_tooltip = orujie
+		}
+
+	}
+	focus = {
+		id = SEA_ReformiVArmii
+		icon = GFX_focus_generic_military_academy
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_PokupkaOrujie
+		}
+		x = 12
+		y = 5
+		completion_reward = {
+			SEA_Shiza = {
+				promote_leader = yes
+			}
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.3
+				uses = 1
+				category = land_doctrine
+			}
+			add_ideas = militarism_focus
+			set_rule = { can_send_volunteers = yes }
+		}
+
+	}
+	focus = {
+		id = SEA_KrajaSamolotov
+		icon = GFX_focus_generic_copy_plane_designs
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ReformiVArmii
+		}
+		x = 12
+		y = 6
+		completion_reward = {                # Их нужно вроде изучить сначала или поменять producer
+			NOK = {
+				create_production_license = {
+					target = SEA
+					equipment = {
+						type = fighter_equipment_0            # Тест отправки лицензии (работает)
+						version = 1
+					}
+				cost_factor = 0
+				}
+			}
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_1
+				amount = 5
+				producer = WER
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_TOTALNAYAMOBILIZACIA
+		icon = GFX_focus_ITA_corpo_volontari_della_liberta
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_KrajaSamolotov
+		}
+		x = 12
+		y = 7
+		completion_reward = {
+			add_ideas = extensive_conscription
+			add_war_support = 0.15
+		}
+
+	}
+	focus = {
+		id = SEA_VoinaZdesISeichas
+		icon = GFX_goal_generic_secret_weapon
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_TOTALNAYAMOBILIZACIA
+		}
+		x = 12
+		y = 8
+		completion_reward = {
+			add_war_support = 0.1
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
+		}
+
+	}
+	focus = {
+		id = SEA_NechegoTerac
+		icon = GFX_focus_GRE_a_land_of_mountains
+		cost = 5.00
+		x = 24
+		y = 1
+		completion_reward = {
+			add_manpower = 1500
+			add_ideas = { SEA_NechegoTerat }
+			hidden_effect = { set_country_flag = neodnoznachoe_polozenie }
+		}
+
+	}
+	focus = {
+		id = SEA_PomoshVertlandu
+		icon = GFX_focus_SEA_military_pomoch_verlandu
+		cost = 8.00
+		prerequisite = {
+			focus = SEA_NechegoTerac
+		}
+		
+		available = { 
+			has_country_flag = ychenia_bili
+			country_exists = WER
+			if = {
+				limit = { ROOT = { has_government = fascism } }
+				WER = {
+					OR = {
+						has_government = fascism
+						has_government = neutrality
+						has_government = democratic
+					}
+				}
+			}
+			if = {
+				limit = { ROOT = { has_government = communism } }
+				WER = {
+					OR = {
+						has_government = communism
+						has_government = neutrality
+						has_government = democratic
+					}
+				}
+			}
+		}
+		
+		bypass = {
+			NOT = { country_exists = WER }
+		}
+		
+		x = 20
+		y = 3
+		completion_reward = {
+			WER = {
+				add_manpower = 300
+				add_ideas = { WER_Sealand_attache }
+			}
+			add_political_power = 50
+		}
+
+	}
+	focus = {
+		id = SEA_EvakuaciyaVVertland
+		icon = GFX_focus_SEA_economic_pomoch_vertlandu
+		cost = 8.00
+		prerequisite = {
+			focus = SEA_NechegoTerac
+		}
+		
+		available = { 
+			country_exists = WER
+		}
+		
+		bypass = {
+			NOT = { country_exists = WER }
+		}
+		
+		x = 22
+		y = 3
+		completion_reward = {
+			3 = { add_manpower = -1500 }
+			171 = { add_manpower = 1500 }
+			add_stability = -0.02
+			hidden_effect = {
+				country_event = {
+					id = sealand.2001
+					days = 5
+					random_days = 2
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_VelikiySud
+		icon = GFX_focus_SEA_great_trial
+		cost = 9.00
+		prerequisite = {
+			focus = SEA_NechegoTerac
+		}
+		x = 24
+		y = 3
+		completion_reward = {
+			country_event = {
+				id = sealand.3008
+				days = 2
+				random_hours = 12
+				random_days = 1
+			}
+			hidden_effect = {
+				country_event = {
+					id = sealand.15
+					days = 150
+					random_hours = 12
+					random_days = 5
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_NachaloPartizanskoiVoini
+		icon = GFX_focus_BUL_condemn_macedonian_organizations
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_VelikiySud
+		}
+		x = 24
+		y = 4
+		completion_reward = {
+			hidden_effect = {
+				country_event = {
+					id = sealand.3003
+					days = 5
+					random_hours = 12
+					random_days = 0
+				}
+				country_event = {
+					id = sealand.1001
+					days = 15
+					random_days = 2
+					random_hours = 12
+				}
+			}
+			custom_effect_tooltip = orujie
+			add_ideas = SEA_partizani
+		}
+
+	}
+	focus = {
+		id = SEA_IgriVDemokratiyu
+		icon = GFX_goal_generic_neutrality_focus
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NachaloPartizanskoiVoini
+		}
+		x = 24
+		y = 5
+		completion_reward = {
+			custom_effect_tooltip = posledstvia_1984
+			country_event = {
+				id = sealand.2012
+				days = 2
+				random_hours = 12
+				random_days = 1
+			}
+		}
+	}
+	focus = {
+		id = SEA_ZaxvatShaurmi
+		icon = GFX_focus_SEA_shaurma
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_IgriVDemokratiyu
+		}
+		x = 24
+		y = 6
+		completion_reward = {
+			custom_effect_tooltip = shayrma_effect
+		}
+
+	}
+	focus = {
+		id = SEA_PeresmotrPlana
+		icon = GFX_focus_eng_crush_the_dream
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NechegoTerac
+		}
+		x = 28
+		y = 3
+		completion_reward = {
+			add_stability = -0.05
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 2
+				category = infantry_weapons
+			}
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 1
+				category = artillery
+			}
+			add_tech_bonus = {
+				bonus = 0.10
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_ProektVVP
+		icon = GFX_focus_mex_privatisation
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_PeresmotrPlana
+		}
+		x = 27
+		y = 4
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+			add_political_power = 70
+			add_stability = 0.05
+			3 = {
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+			3 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RaskulachicVskuzi
+		icon = GFX_focus_SOV_the_last_purge
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ProektVVP
+		}
+		x = 27
+		y = 5
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+				producer = SEA
+			}
+			add_political_power = 50
+			add_tech_bonus = {
+				bonus = 0.15
+				uses = 1
+				category = electronics
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RashirenieFerm
+		icon = GFX_focus_generic_coffee
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_DerevnyaBigKozyavki
+		}
+		x = 29
+		y = 5
+		completion_reward = {
+		3 = {
+			add_building_construction = {
+				type = infrastructure
+				level = 2
+				instant_build = yes
+			}
+		}
+		3 = {
+			add_extra_state_shared_building_slots = 1
+		}
+		}
+
+	}
+	focus = {
+		id = SEA_Industrializacia
+		icon = GFX_focus_SOV_organize_wreckers
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RashirenieFerm
+		}
+		prerequisite = {
+			focus = SEA_RaskulachicVskuzi
+		}
+		x = 28
+		y = 6
+		completion_reward = {
+		3 = {
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+				}
+			}
+		3 = {
+			add_building_construction = {
+				type = arms_factory
+				level = 2
+				instant_build = yes
+				}
+			}
+		3 = {
+				add_extra_state_shared_building_slots = 3
+			}
+		add_tech_bonus = {
+			bonus = 0.50
+			uses = 2
+			category = industry
+		}
+		}
+	}
+	focus = {
+		id = SEA_KontrolNadKurskom
+		icon = GFX_focus_jesus_diaspora
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RasprostronenieDiaspori
+		}
+		x = 34
+		y = 2
+		
+		available = {
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+				}
+				KUS = {
+					is_puppet_of = SEA
+				}
+			}
+			hidden_trigger = { NOT = { has_country_flag = sbo_porazenie } }         # Временно !!!
+		}
+		
+		completion_reward = {			# Короче тут проверка на существование Курска, если он существет, то дублируем ивенты ему - хз
+			country_event = {
+				id = kursk.3
+				days = 1
+				random_hours = 12
+				random_days = 1
+			}
+			
+			#add_offsite_building = { type = arms_factory level = 1 }
+			add_offsite_building = { type = industrial_complex level = 1 }
+			
+			171 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+			
+			105 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Kurska_modifer
+				}
+			}
+			
+			if = {
+				limit = { country_exists = KUS }
+				give_market_access = KUS
+			}
+			
+			if = {
+				limit = { has_government = communism }
+				KUS = {
+					set_party_name = {
+						ideology = communism
+						long_name = KUS_Sealand_communism_party_russian_long
+						name = KUS_Sealand_communism_party
+					}
+				}
+			}
+			
+			if = {
+				limit = { has_government = fascism }
+				KUS = {
+					set_party_name = {
+						ideology = fascism
+						long_name = KUS_Sealand_fascism_party_russian_long
+						name = KUS_Sealand_fascism_party
+					}
+				}
+			}
+			
+			hidden_effect = {
+				news_event = {
+					id = sealandnews.4
+					days = 9
+					random_hours = 12
+					random_days = 0
+				}
+				country_event = {
+					id = kursk.4
+					days = 7
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEA_NacionalizaciaSkladov
+		icon = GFX_focus_generic_tankette
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_KontrolNadKurskom
+		}
+		x = 34
+		y = 3
+		
+		available = {
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+				}
+				KUS = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 200
+				producer = KUS
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 100
+				producer = WER
+			}
+			add_resource = {
+				type = steel
+				amount = 12
+				state = 171
+			}
+			custom_effect_tooltip = sopritivlenie_narastaet_tolltip	# Сюда ивент ???
+			
+			hidden_effect = {
+				171 = { 
+					add_dynamic_modifier = {
+						modifier = KUS_soprotivlenie
+					}
+				}
+			
+				105 = { 
+					add_dynamic_modifier = {
+						modifier = KUS_soprotivlenie   
+					}
+				}
+				add_timed_idea = {
+					idea = SEA_kostil_chtobi_vse_rabotalo
+					days = 140
+				}
+				KUS = {
+					add_to_variable = {
+						var = sila_soprotivlenia_var
+						value = 40
+					}
+					random = {
+						chance = 50
+						KUS = {
+							add_to_variable = {
+								var = sila_soprotivlenia_var
+								value = 10
+							}
+						}
+					}
+					add_to_variable = {
+						var = sila_silendskoi_administrachii_var
+						value = 50
+					}
+					random = {
+						chance = 50
+						KUS = {
+							add_to_variable = {
+								var = sila_silendskoi_administrachii_var
+								value = 20
+							}
+						}
+					}
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_PodavlenieSeparatisma
+		icon = GFX_goal_generic_political_pressure
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NacionalizaciaSkladov
+		}
+		x = 34
+		y = 4
+		
+		available = {
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+				}
+				KUS = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		completion_reward = {
+			if = {
+				limit = { has_dlc = "La Resistance" }
+				hidden_effect = {
+					play_song = "a_storm_coming"
+				}
+			}
+			activate_mission = soprotivlenie_narastaet
+			if = {
+				limit = { country_exists = KUS }
+				KUS = {	activate_mission = soprotivlenie_narastaet }
+			}
+			activate_mission = soprotivlenie_delaet_svoi_hod
+			set_country_flag = vostanie_nachavos
+			country_event = {
+				id = kursk.6
+				days = 1
+				random_hours = 17
+				random_days = 0
+			}
+			hidden_effect = {
+				if = { 												
+					limit = {
+						NOT = { has_idea = SEA_kostil_chtobi_vse_rabotalo }
+					}
+					KUS = {
+						add_to_variable = {
+							var = sila_soprotivlenia_var
+							value = 100
+						}
+					}
+					remove_ideas = SEA_kostil_chtobi_vse_rabotalo
+				}
+			}
+		
+		}
+	}
+	focus = {
+		id = SEA_NacionalizaciaVerfei
+		icon = GFX_focus_generic_refit_civilian_ships
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_PodavlenieSeparatisma
+		}
+		x = 34
+		y = 5
+		
+	
+		available = {
+			KUS = {
+				OR = {
+					has_country_flag = silendskaia_administrachia_pobedila
+					NOT = { has_country_flag = bebra_pobedila }
+				}
+			}
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = SEA
+					controls_state = 171
+					controls_state = 105
+				}
+			}
+		}
+		completion_reward = {
+			add_offsite_building = { type = dockyard level = 1 }
+			country_event = {
+				id = kursk.5
+				days = 1
+			}
+			create_equipment_variant = {
+				name = "Kursk Class"								
+				type = ship_hull_light_1
+				#name_group = FIN_SS_HISTORICAL    # ???
+				role_icon_index = 1
+				modules = {
+					fixed_ship_engine_slot = light_ship_engine_1
+					fixed_ship_battery_slot = ship_light_battery_1
+				}
+			}
+			create_ship = {
+				type = ship_hull_light_1
+				equipment_variant = "Kursk Class"
+				creator = SEA
+				name = "Эсминец No.1"
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RashirenieMetro
+		icon = GFX_focus_metro
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NacionalizaciaVerfei
+		}
+		x = 33
+		y = 6
+		
+		modifier = {
+			civilian_factory_use = 1
+		}
+		
+		available = {
+			KUS = {
+				OR = {
+					has_country_flag = silendskaia_administrachia_pobedila
+					NOT = { has_country_flag = bebra_pobedila }
+				}
+			}
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = SEA
+					controls_state = 171
+					controls_state = 105
+				}
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+			171 = {
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RashireniePolei
+		icon = GFX_focus_ITA_grande_rivolta_rurale
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NacionalizaciaVerfei
+		}
+		x = 35
+		y = 6
+		available = {
+			KUS = {
+				OR = {
+					has_country_flag = silendskaia_administrachia_pobedila
+					NOT = { has_country_flag = bebra_pobedila }
+				}
+			}
+			OR = {
+				WER = {
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = WER
+					controls_state = 171
+					controls_state = 105
+				}
+				KUS = {
+					is_puppet_of = SEA
+					controls_state = 171
+					controls_state = 105
+				}
+			}
+		}
+		completion_reward = {
+			171 = { set_state_category = large_town }
+			171 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			105 = {
+				add_extra_state_shared_building_slots = 2
+			}
+			105 = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_KontrolNadBelfastom
+		icon = GFX_focus_belfast
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_RasprostronenieDiaspori
+		}
+		x = 36
+		y = 2
+		
+		available = {
+			has_government = communism
+			OR = {
+				BRO = {
+					controls_state = 1
+					controls_state = 2
+				}
+				BEF = {
+					is_puppet_of = BRO
+				}
+				BEF = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		completion_reward = {
+			#add_offsite_building = { type = arms_factory level = 1 }
+			add_offsite_building = { type = industrial_complex level = 1 }
+			
+			1 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Belfasta_modifer
+				}
+			}
+			
+			2 = { 
+				add_dynamic_modifier = {
+					modifier = SEA_kontrol_Belfasta_modifer
+				}
+			}
+			
+			if = {
+				limit = { country_exists = BEF }
+				give_market_access = BEF
+			}
+			
+			if = {
+				limit = { has_government = communism }
+				BEF = {
+					set_party_name = {
+						ideology = communism
+						long_name = BEF_communism_party_russian_long
+						name = BEF_communism_party_russian
+					}
+				}
+			}
+			
+			hidden_effect = {
+				if = {
+					limit = { country_exists = BEF }
+					BEF = {
+						set_politics = {
+							ruling_party = communism
+							last_election = "1934.2.11"
+							election_frequency = 48
+							elections_allowed = no
+						}
+						add_equipment_to_stockpile = {
+							type = infantry_equipment
+							amount = 15
+							producer = SEA
+						}
+						add_manpower = 2100
+						add_timed_idea = {
+							idea = socialist_education
+							days = 125
+						}
+						country_event = {                    # Возможно временно
+							id = belfast.1
+							days = 5
+						}
+					}
+				}
+			}
+			
+			country_event = {
+				id = belfast.1
+				days = 5
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_NacionalizaciaSkladov1
+		icon = GFX_focus_generic_tankette
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_KontrolNadBelfastom
+		}
+		x = 36
+		y = 3
+		
+		available = {
+			has_government = communism
+			OR = {
+				BRO = {
+					controls_state = 1
+					controls_state = 2
+				}
+				BEF = {
+					is_puppet_of = BRO
+				}
+				BEF = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 200
+				producer = BEF
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 300
+				producer = BRO
+			}
+			add_equipment_to_stockpile = {
+				type = infantry_weapons2
+				amount = 10
+				producer = BRO
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RazvedkaMetro
+		icon = GFX_focus_ETH_boarding_the_train
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NacionalizaciaSkladov1
+		}
+		x = 36
+		y = 4
+		
+		available = {
+			has_government = communism
+			OR = {
+				BRO = {
+					controls_state = 1
+					controls_state = 2
+				}
+				BEF = {
+					is_puppet_of = BRO
+				}
+				BEF = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+		
+	}
+	focus = {
+		id = SEA_RashirenieMetro00
+		icon = GFX_focus_metro
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RazvedkaMetro
+		}
+		x = 36
+		y = 5
+		
+		available = {
+			has_government = communism
+			OR = {
+				BRO = {
+					controls_state = 1
+					controls_state = 2
+				}
+				BEF = {
+					is_puppet_of = BRO
+				}
+				BEF = {
+					is_puppet_of = SEA
+				}
+			}
+		}
+		
+		modifier = {
+			civilian_factory_use = 1
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_DerevnyaBigKozyavki
+		icon = GFX_goal_unknown
+		cost = 4.50
+		prerequisite = {
+			focus = SEA_PeresmotrPlana
+		}
+		x = 29
+		y = 4
+		completion_reward = {
+			country_event = {
+				id = sealand.2
+				hours = 3
+			}
+			add_stability = 0.05
+			add_tech_bonus = {
+				bonus = 0.35
+				uses = 1
+				category = industry
+			}
+		}
+
+	}
+	focus = {
+        id = SEA_Stargorod
+        icon = GFX_focus_vavilon
+        cost = 2.00
+        prerequisite = {
+            focus = SEA_RasprostronenieDiaspori
+        }
+        x = 38
+        y = 2
+		available = {
+			has_completed_focus = SEA_ArendaBura
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+		completion_reward = {
+			# Ивент про запрос Юсе о предедачи города
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+    }
+    focus = {
+        id = SEA_OsmotrecStargorod
+        icon = GFX_focus_vavilon
+        cost = 5.00
+        prerequisite = {
+            focus = SEA_Stargorod
+        }
+        x = 38
+        y = 3
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+        completion_reward = {
+            custom_effect_tooltip = v_prochesse_razrabotki # Ивент с описанием города
+            add_equipment_to_stockpile = {
+                type = infantry_equipment
+                amount = 300
+				producer = USS
+            }
+            add_building_construction = {
+                type = bunker
+                level = 1
+                instant_build = yes
+                province = 1170
+            }
+            add_building_construction = {
+                type = bunker
+                level = 1
+                instant_build = yes
+                province = 3045
+            }
+        }
+
+    }
+	focus = {
+        id = SEA_StargorodMetro
+        icon = GFX_focus_metro
+        cost = 5.00
+        prerequisite = {
+            focus = SEA_OsmotrecStargorod
+        }
+        x = 38
+        y = 4
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+        completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+            add_building_construction = {
+                    type = bunker
+                    level = 1
+                    instant_build = yes
+                    province = 483
+            }
+            add_building_construction = {
+                    type = bunker
+                    level = 1
+                    instant_build = yes
+                    province = 192
+            }
+            52 = {
+                add_building_construction = {
+                    type = infrastructure
+                    level = 1
+                    instant_build = yes
+                }
+            }
+            #SEA = {
+            #    add_building_construction = {
+            #        type = industrial_complex
+            #        level = 1
+            #        instant_build = yes
+            #    }
+            #}
+        }
+
+    }
+    focus = {
+        id = SEA_StargorodResi
+        icon = GFX_focus_vavilon
+        cost = 5.95
+        prerequisite = {
+            focus = SEA_StargorodMetro
+        }
+        x = 38
+        y = 5
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+        completion_reward = {
+            give_resource_rights = { receiver = SEA state = 52 }
+        }
+    } 
+	focus = {
+        id = SEA_Venecia
+        icon = GFX_focus_venecia
+        cost = 2.00
+        prerequisite = {
+            focus = SEA_RasprostronenieDiaspori  # Только если, контролишь остров. Даёт инфраструктуру, фабрики и ячеки. Потом по ивенту (про удаление Венеции Пашей Майнером) большинство этого удаляют.
+        }
+		available = {
+			OR = {
+				AND = {
+					has_completed_focus = SEA_PobedaNadPiratami
+					controls_state = 164
+				}
+				owns_state = 164
+			}
+		}
+        x = 40
+        y = 2
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki # Ивент про Венецию ??
+		}
+    }
+    focus = {
+        id = SEA_KazakiStroika
+        icon = GFX_goal_unknown
+        cost = 7.00
+        prerequisite = {
+            focus = SEA_Venecia
+        }
+        x = 40
+        y = 3
+		available = {
+			controls_state = 164
+			num_of_controlled_factories > 2
+		}
+		modifier = {
+			civilian_factory_use = 2
+			production_speed_buildings_factor = 0.15
+		}
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+    }
+    focus = {
+        id = SEA_KazakiPerenos
+        icon = GFX_goal_unknown
+        cost = 7.00
+        prerequisite = {
+            focus = SEA_KazakiStroika
+        }
+        x = 40
+        y = 4
+		available = {
+			controls_state = 164
+			num_of_controlled_factories > 1
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+    }
+    focus = {
+        id = SEA_VeneciaMetro
+        icon = GFX_focus_metro
+        cost = 12.00
+        prerequisite = {
+            focus = SEA_KazakiPerenos
+        }
+        x = 40
+        y = 5
+		available = {
+			controls_state = 164
+		}
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+    }
+    focus = {
+        id = SEA_VeneciaRaketi 
+        icon = GFX_goal_unknown
+        cost = 8.00
+        prerequisite = {
+            focus = SEA_VeneciaMetro
+        }
+        x = 40
+        y = 6
+		available = {
+			controls_state = 164
+			num_of_controlled_factories > 1
+			has_tech = experimental_rockets
+		}
+		modifier = {
+			civilian_factory_use = 1
+		}
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+    }
+	focus = {
+		id = SEA_SvyaziSoShtatomSibir
+		icon = GFX_focus_usa
+		cost = 8.00
+		prerequisite = {
+			focus = SEA_PosolstvaV_U_S_A
+		}
+		x = 48
+		y = 2
+		
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+		
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			custom_effect_tooltip = SEA_recognition
+			USS = {
+				add_to_variable = {
+					var = recognition_var
+					value = 20
+				}
+			}
+			hidden_effect = {
+				remove_opinion_modifier = {
+					target = USS
+					modifier = horoshie_dip_otnoshenia_10
+				}
+				USS = {
+					remove_opinion_modifier = {
+						target = SEA
+						modifier = horoshie_dip_otnoshenia_10
+					}
+				}
+				add_opinion_modifier = {
+					target = USS
+					modifier = horoshie_dip_otnoshenia 
+				}
+				USS = { 
+					add_opinion_modifier = {
+						target = SEA
+						modifier = horoshie_dip_otnoshenia
+					}
+				}
+			}
+			give_market_access = USS
+			USS = {	USS_Bloodydog = { set_nationality = SEA } }
+			hidden_effect = {
+				country_event = {
+					id = sealand.2015
+					days = 125
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RashireniePosolstva
+		icon = GFX_focus_generic_diplomatic_treaty
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SvyaziSoShtatomSibir
+		}
+		x = 48
+		y = 3
+		
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }
+		}
+		
+		completion_reward = {
+			add_political_power = 20
+			
+			53 = { 
+				remove_dynamic_modifier = {
+					modifier = SEA_posolstvo_modifer
+				}
+			}
+			53 = { 
+				add_dynamic_modifier = {
+					scope = SEA
+					modifier = SEA_posolstvo_modifer_2
+				}
+			}
+			custom_effect_tooltip = SEA_recognition
+			USS = {
+				add_to_variable = {
+					var = recognition_var
+					value = 20
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_ArendaBura
+		icon = GFX_goal_generic_construct_civilian
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RashireniePosolstva
+		}
+		x = 48
+		y = 4
+		
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }             # Нужен отдельный тригер на отдел. штат
+		}
+		
+		completion_reward = {
+			country_event = {
+				id = sealand.2014
+				days = 3
+			}
+			add_timed_idea = {
+				idea = SEA_america_bur
+				days = 365
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_YadernieIsledovaniya
+		icon = GFX_goal_generic_secret_weapon
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ArendaBura
+		}
+		x = 47
+		y = 5
+		
+		available = {
+			has_country_flag = Vskuzi_nashel_uran
+		}
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.65
+				uses = 2
+				category = nuclear
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_RaketnieIsledovaniya
+		icon = GFX_focus_rocketry
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ArendaBura
+		}
+		x = 49
+		y = 5
+		
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 0.90
+				uses = 1
+				category = rocketry
+			}
+			add_tech_bonus = {
+				bonus = 0.45
+				uses = 1
+				category = rocketry
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_SvyaziSoShtatomChechnya
+		icon = GFX_focus_chechia
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_PosolstvaV_U_S_A
+		}
+		x = 46
+		y = 2
+		
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }             # Нужен отдельный тригер на отдел. штат
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki              # Мб ивент ??
+			custom_effect_tooltip = SEA_recognition
+			#set_temp_variable = { temp_var = ROOT.ideology }
+			USS = {
+				add_popularity = {
+					ideology = communism
+					popularity = 0.05
+				}
+			}
+			USS = {
+				add_to_variable = {
+					var = recognition_var
+					value = 10
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_ChechenskieShtatiAmeriki
+		icon = GFX_focus_union_state_chechen
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SvyaziSoShtatomChechnya
+		}
+		x = 46
+		y = 3
+		
+		available = {
+			country_exists = USS
+			NOT = {	USS = { has_war_with = SEA } }          # ???
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_EkskursiaVFortLuks
+		icon = GFX_goal_generic_construct_military
+		cost = 6.55
+		prerequisite = {
+			focus = SEA_PosolstvaV_U_S_A
+		}
+		x = 50
+		y = 2
+		
+		completion_reward = {
+			add_command_power = 25
+			add_stability = -0.05
+			country_event = {
+				id = sealand.19
+				days = 7
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_NovieMorskieGranici
+		icon = GFX_focus_new_sea_granicy
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_EkskursiaVFortLuks
+		}
+		x = 50
+		y = 3
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+			add_political_power = 85
+			add_stability = 0.05
+		}
+
+	}
+	focus = {
+		id = SEA_InvesticiiIzVertlanda
+		icon = GFX_goal_unknown
+		cost = 10.00 
+		prerequisite = {
+			focus = SEA_ChastichnayaPrivatizaciya
+		}
+		x = 8
+		y = 5
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 2000
+			}
+			add_political_power = 50
+		}
+
+	}
+	focus = {
+		id = SEA_KurskoeEkonomicheskoeChudo
+		icon = GFX_focus_generic_catholic_dominion
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_InvesticiiIzVertlanda
+		}
+		x = 8
+		y = 6
+		completion_reward = {
+			3 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+
+	}
+	focus = {
+		id = SEA_NovayaEkonomikaSealanda
+		icon = GFX_focus_usa_guarantee_the_american_dream
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_KurskoeEkonomicheskoeChudo
+		}
+		x = 8
+		y = 7
+		completion_reward = {
+		3 = {
+			add_building_level = {
+			type = arms_factory
+			level = 3
+			instant_build = yes
+			}
+		}
+		add_ideas = closed_economy
+		add_war_support = 0.1
+		}
+
+	}
+	focus = {
+		id = SEA_KurskieLageraPerevospitaniya
+		icon = GFX_focus_SEA_lagera
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NochDlinnixXuyov
+		}
+		x = 10
+		y = 5
+		completion_reward = {
+			country_event = {
+				id = sealand.1004
+				days = 15
+				random_days = 5
+			}
+			add_stability = 0.15
+		}
+
+	}
+	focus = {
+		id = SEA_SoyuzSVNE
+		icon = GFX_goal_unknown
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_KurskieLageraPerevospitaniya
+		}
+		x = 10
+		y = 6
+		completion_reward = {
+			add_ideas = paramilitarism_focus
+		}
+
+	}
+	focus = {
+		id = SEA_ImperskieAmbicii
+		icon = GFX_goal_generic_political_pressure
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SoyuzSVNE
+		}
+		x = 10
+		y = 7
+		completion_reward = {
+			custom_effect_tooltip = sealand_empire
+			add_stability = 0.05
+		}
+
+	}
+	focus = {
+		id = SEA_VelikayaImperiya
+		icon = GFX_focus_rom_royal_dictatorship
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_ImperskieAmbicii
+		}
+		prerequisite = {
+			focus = SEA_VoinaZdesISeichas
+		}
+		x = 10
+		y = 9
+
+	}
+	focus = {
+		id = SEA_RashirenieCominforma
+		icon = GFX_focus_SOV_proclaim_soviet_hegemony
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_EvakuaciyaVVertland
+		}
+		x = 22
+		y = 4
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_SvyaziSKlikami
+		icon = GFX_goal_unknown
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RashirenieCominforma
+		}
+		x = 20
+		y = 5
+		available = {
+			has_global_flag = yag_raspad_fired
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_SborSnarajeniya
+		icon = GFX_focus_SWI_issue_war_bonds
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_RashirenieCominforma
+		}
+		x = 22
+		y = 5
+		
+		completion_reward = {
+			country_event = {
+				id = sealand.12
+				days = 1
+			}
+			add_ideas = { SEA_sbor_resursov }
+		}
+	}
+	focus = {
+		id = SEA_SozdanieRotiSobak
+		icon = GFX_focus_SWI_spirit_of_saint_bernard
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SborSnarajeniya
+		}
+		x = 22
+		y = 6
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_AliansYuta
+		icon = GFX_goal_unknown
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SozdanieRotiSobak
+		}
+		prerequisite = {
+			focus = SEA_PomoshVertlandu
+		}
+		prerequisite = {
+			focus = SEA_ZaxvatShaurmi
+		}
+		x = 22
+		y = 9
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_PobedaNadPiratami
+		icon = GFX_focus_SEA_pirati
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_AliansYuta
+			focus = SEA_VelikayaImperiya
+		}
+		x = 16
+		y = 10
+		available = {
+			OR = {
+				NOT = { country_exists = PIR }
+				PIR = { has_capitulated = yes }
+			}
+		}
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_NeravniiDogovor
+		icon = GFX_focus_union_sea_ita
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_SealendskoePredlojenie
+		}
+		x = 54
+		y = 2
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_IntegraciaTerritorii
+		icon = GFX_focus_trade_ita_sea
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_NeravniiDogovor
+		}
+		x = 54
+		y = 3
+		
+		completion_reward = {
+			custom_effect_tooltip = v_prochesse_razrabotki
+		}
+
+	}
+	focus = {
+		id = SEA_rednavy
+		icon = GFX_focus_ITA_il_sol_dell_avvenire
+		cost = 5.00
+		x = 37
+		y = 9
+		available = { 
+			has_completed_focus = SEA_NechegoTerac
+			has_government = communism
+		}
+		completion_reward ={
+			add_ideas = { 
+				SEA_rednavy_idea
+			}
+			navy_experience = 5
+		}
+	}
+	focus = {
+		id = SEA_novyeverfi
+		icon = GFX_focus_generic_refit_civilian_ships
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_rednavy	
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 32
+		y = 10
+		completion_reward ={
+			3 = {
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = SEA_inostrannye
+		icon = GFX_goal_continuous_research
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_rednavy
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 34
+		y = 10
+		completion_reward = {
+		add_tech_bonus = {
+			bonus = 0.5
+			uses = 1
+			category = ss_tech 
+			}
+		}
+		
+	}
+	focus = {
+		id = SEA_vtoraipodlodka
+		icon = GFX_goal_generic_navy_submarine
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_inostrannye
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 34
+		y = 11
+		completion_reward = {
+			hidden_effect = {
+			create_equipment_variant = {    # Возможно стоит добавить вариант создания не ДЛС подлодки
+				name = "Атлантик"								
+				type = ship_hull_submarine_2
+				name_group = SEA_SS_SHCHUKA
+				parent_version = 0
+				allow_without_tech = yes
+				modules = {
+                        fixed_ship_engine_slot = sub_ship_engine_3
+						fixed_ship_torpedo_slot = ship_torpedo_sub_3
+						rear_1_custom_slot = ship_mine_layer_sub
+						rear_2_custom_slot = ship_torpedo_sub
+				}
+				obsolete = yes
+			}
+			}
+			create_ship = {
+				type = ship_hull_submarine_2
+				equipment_variant = "Атлантик"
+				creator = SEA
+				name = "Атлантик"
+			}
+		}
+		
+	}
+	focus = {
+		id = SEA_yroki
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 5.00
+		convoy_raiding_efficiency_factor = 0.5
+		prerequisite = {
+			focus = SEA_rednavy
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 41
+		y = 10
+		completion_reward ={
+			add_ideas = { 
+				SEA_yroki_idea
+			}
+		}
+	}
+	focus = {
+		id = SEA_sodeystvie
+		icon = GFX_goal_generic_navy_carrier
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_yroki
+		}
+		mutually_exclusive = {
+			focus = SEA_BIGflot
+			focus = SEA_littleFlot
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 39
+		y = 11
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 1
+				category = cl_tech 
+				category = cv_tech 
+				}
+		}
+	}
+	focus = {
+		id = SEA_BIGflot
+		icon = GFX_focus_generic_navy_battleship2
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_yroki
+		}
+		mutually_exclusive = {
+			focus = SEA_littleFlot
+			focus = SEA_sodeystvie
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 41
+		y = 11
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 1
+				category = bb_tech 
+			}
+		}
+	}
+	focus = {
+		id = SEA_littleFlot
+		icon = GFX_goal_generic_navy_anti_submarine
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_yroki
+		}
+		mutually_exclusive = {
+			focus = SEA_BIGflot
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 43
+		y = 11
+		completion_reward = {
+			add_tech_bonus = {
+				bonus = 1.0
+				uses = 1
+				category = ss_tech 
+				}
+		}
+	}
+	focus = {
+		id = SEA_minirovanie
+		icon = GFX_focus_generic_mine_warfare
+		cost = 5.00
+		prerequisite = {
+			focus = SEA_sodeystvie
+			focus = SEA_BIGflot
+			focus = SEA_littleFlot
+		}
+		available = { 
+			has_government = communism
+		}		
+		x = 41
+		y = 12
+		completion_reward = {
+			add_ideas = SOV_mine_warfare_ns
+
+			add_tech_bonus = {
+				name = SOV_mine_warfare
+				bonus = 1.0
+				uses = 2
+				category = naval_mines
+			}
+		}
+	}
+	focus = {
+		id = SEA_admiral
+		icon = GFX_focus_generic_military_dictatorship
+		cost = 5.00
+		navy_experience = 50
+		prerequisite = {
+			focus = SEA_vtoraipodlodka
+		}
+		prerequisite = {
+			focus = SEA_stroikaverfi
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 34
+		y = 12
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+	focus = {
+		id = SEA_newNAvy
+		icon = GFX_focus_ITA_the_italian_republic
+		cost = 10.00
+		prerequisite = {
+			focus = SEA_admiral
+		}
+		prerequisite = {
+			focus = SEA_minirovanie
+		}
+		available = { 
+			has_government = communism
+		}
+		x = 37
+		y = 13
+		completion_reward = {
+			country_event = {
+				id = sealand.18
+				days = 5
+			}
+			navy_experience = 35
+			swap_ideas = {
+				remove_idea = SEA_rednavy_idea
+				add_idea = SEA_new_red_navy_idea
+			}
+		}
+	}
+}

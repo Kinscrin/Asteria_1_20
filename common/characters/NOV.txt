@@ -1,0 +1,58 @@
+characters = {
+	NOV_Buyaric = {
+		name = "Buyaric" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_lothalcat_large
+				small = GFX_portrait_fie_lothalcat_small
+			}
+		}
+		 country_leader = {
+            ideology = Centrism
+            traits = { }
+        }
+	}
+	
+	NOV_Kumis = {
+		name = "Kumis" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_lothalcat_large
+				small = GFX_portrait_fie_lothalcat_small
+			}
+		}
+		 country_leader = {
+            ideology = Liberalism
+            traits = { }
+        }
+	}
+	
+	NOV_Maks_Demon = {
+		name = "Maks_Demon" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_lothalcat_large
+				small = GFX_portrait_fie_lothalcat_small
+			}
+		}
+		 country_leader = {
+            ideology = Leninism
+            traits = { }
+        }
+	}
+	
+	NOV_Patriarh_Yuriy = {
+		name = "Patriarh Yuriy" 
+		portraits = {
+			civilian = {
+				large = GFX_portrait_fie_lothalcat_large
+				small = GFX_portrait_fie_lothalcat_small
+			}
+		}
+		 country_leader = {
+            ideology = Falangism
+            traits = { }
+        }
+	}
+}
+	

@@ -1,0 +1,1024 @@
+focus_tree = {
+	id = KOT
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = KOT
+		}
+	}
+	
+#Эскалация
+	focus = {
+		id = KOT_eskalaciya
+		icon = GFX_goal_unknown
+		x = 22
+		y = 0
+		cost = 8
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		completion_reward = {
+            add_stability = -0.05
+			add_war_support = 0.15
+		}
+	}
+	
+	focus = {
+		id = KOT_podgotovit_armiyu
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10
+		x = 20
+		y = 1
+		prerequisite = { focus = KOT_eskalaciya  }
+		completion_reward = {
+            army_experience = 100
+            air_experience = 50
+            division_template = {
+                name = "kototist_bomzh_division"
+                division_names_group = PIR_INF_01
+                is_locked = no
+
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    infantry = { x = 1 y = 2 }
+                    infantry = { x = 2 y = 0 }
+                    infantry = { x = 2 y = 1 }
+                    infantry = { x = 2 y = 2 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+                }
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Kotovitse Division\" division_template = \"kototist_bomzh_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2st Kotovitse Division\" division_template = \"kototist_bomzh_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3st Kotovitse Division\" division_template = \"kototist_bomzh_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4st Kotovitse Division\" division_template = \"kototist_bomzh_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"5st Kotovitse Division\" division_template = \"kototist_bomzh_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = KOT_zakupit_snaryagi_u_ato
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 5
+        prerequisite = { focus = KOT_podgotovit_armiyu }
+		x = 20
+		y = 2
+		completion_reward = {
+            add_timed_idea = {
+                idea = snaryga_ot_ato
+                days = 180
+            }
+		}
+	}
+
+    focus = {
+		id = KOT_military_fabriki
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10
+        prerequisite = { focus = KOT_zakupit_snaryagi_u_ato }
+		x = 19
+		y = 3
+		completion_reward = {
+            149 = {
+                add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+            }
+            156 = {
+                add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+    focus = {
+		id = KOT_civilian_fabriki
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10
+        prerequisite = { focus = KOT_zakupit_snaryagi_u_ato }
+		x = 21
+		y = 3
+		completion_reward = {
+            147 = {
+                add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+
+	#Незерит на заводы
+	focus = {
+		id = KOT_nezeritnazavody
+		icon = GFX_goal_unknown
+		x = 20
+		y = 4
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_civilian_fabriki }
+		prerequisite = { focus = KOT_military_fabriki }
+		completion_reward = {
+            add_stability = -0.2
+			random_owned_controlled_state = {
+                add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = industrial_complex
+					level = 5
+					instant_build = yes
+				}
+            }
+			random_owned_controlled_state = {
+                add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = arms_factory
+					level = 5
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+	#Мирный договор с СК
+	focus = {
+		id = KOT_mirnyydogovorssk
+		icon = GFX_goal_unknown
+		x = 24
+		y = 2
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_eskalaciya }
+		completion_reward = {
+			diplomatic_relation = {
+				country = NOK
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+	
+	#Запросить поддержку Ягодании
+	focus = {
+		id = KOT_vosstanovittroystvennyypakt
+		icon = GFX_goal_unknown
+		x = 24	
+		y = 3
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_STABILITY
+		}
+		available = {
+			date > 1939.01.01
+		}
+		prerequisite = { focus = KOT_mirnyydogovorssk }
+		ai_will_do = { factor = 200 }
+		completion_reward = {
+            #create_faction = "Сторона Котоцистов"
+            YAG = {
+                country_event = { id = WW2.1 days = 3 }
+            }
+		}
+	}
+	
+    focus = {
+		id = KOT_volfburg_or_war
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10
+        prerequisite = { focus = KOT_nezeritnazavody }
+		prerequisite = { focus = KOT_vosstanovittroystvennyypakt }
+		ai_will_do = { factor = 200 }
+		x = 22
+		y = 5
+		completion_reward = {
+            USS = {
+                country_event = { id = WW2.5 days = 3 }
+            }
+			add_named_threat = {
+				threat = 5
+				name = "Вольфбург или война"
+			}
+		}
+	}
+	
+
+	#######################################################################################################
+	#######################################################################################################
+	
+	#												Новые фокусы
+	
+	#######################################################################################################
+	#######################################################################################################
+
+
+	
+	#За пять минут до полуночи...
+	focus = {
+		id = KOT_zapyatminutdopolunochi
+		icon = GFX_focus_eng_god_save_the_king
+		x = 22
+		y = 8
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Распустить совет герцогов
+	focus = {
+		id = KOT_raspustitsovetgercogov
+		icon = GFX_focus_rom_parties_end
+		x = 18
+		y = 9
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_zapyatminutdopolunochi  }
+		completion_reward = {
+			add_stability = -0.15
+		}
+	}
+
+	#Конец Люксембурга
+	focus = {
+		id = KOT_koneclyuksemburga
+		icon = GFX_focus_mex_triumph_over_the_cristeros
+		x = 18
+		y = 12
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_podgotovkakudaru  }
+		completion_reward = {
+			add_popularity = {
+			    ideology = neutrality
+			    popularity = 10
+			}
+			start_civil_war = {
+			    ruling_party = communism
+			    ideology = ROOT
+			    size = 0.8
+			    only_own_territory = no
+			    capital = 282
+			    states = { 
+			        282 533 536 555 529 530 528 
+			    }
+			    keep_unit_leaders = {
+			        750 751 752
+			    }
+			    keep_political_leader = yes
+			    keep_political_party_members = yes
+			}
+		}
+	}
+
+	#План Енота
+	focus = {
+		id = KOT_planenota
+		icon = GFX_focus_befriend_italy
+		x = 7
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planrestavracii  }
+	}
+
+	#Ход на миллион
+	focus = {
+		id = KOT_hodnamillion
+		icon = GFX_focus_generic_diplomatic_treaty
+		x = 35
+		y = 11
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Запрет политических партий
+	focus = {
+		id = KOT_zapretpoliticheskihpartiy
+		icon = GFX_KOT_zapretpoliticheskihpartiy-59
+		x = 18
+		y = 13
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_koneclyuksemburga  }
+	}
+
+	#Волчья смерть
+	focus = {
+		id = KOT_volchyasmert
+		icon = GFX_KOT_volchyasmert-262043
+		x = 36
+		y = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Положительные репрессии
+	focus = {
+		id = KOT_polozhitelnyerepressii
+		icon = GFX_focus_hun_assassinate_horthy
+		x = 21
+		y = 14
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_zapretpoliticheskihpartiy  }
+		mutually_exclusive = { focus = KOT_poslednyayatrapeza  }
+	}
+
+	#Оружие демократии
+	focus = {
+		id = KOT_oruzhiedemokratii
+		icon = GFX_focus_generic_combined_arms
+		x = 17
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_raspustitsovetgercogov  }
+		mutually_exclusive = { focus = KOT_volchiyles  }
+	}
+
+	#Возвышение короля
+	focus = {
+		id = KOT_vozvysheniekorolya
+		icon = GFX_focus_eng_the_kings_party
+		x = 35
+		y = 14
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+	}
+
+	#Похищение паломников
+	focus = {
+		id = KOT_pohishcheniepalomnikov
+		icon = GFX_goal_generic_propaganda
+		x = 34
+		y = 10
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+	}
+
+	#Методы влияния
+	focus = {
+		id = KOT_metodyvliyaniya
+		icon = GFX_KOT_metodyvliyaniya-485077
+		x = 15
+		y = 15
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = {
+			focus = KOT_poslednyayatrapeza
+			focus = KOT_polozhitelnyerepressii
+		}
+	}
+
+	#Волчий лес
+	focus = {
+		id = KOT_volchiyles
+		icon = GFX_KOT_volchiyles-262044
+		x = 19
+		y = 10
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_raspustitsovetgercogov  }
+		mutually_exclusive = { focus = KOT_oruzhiedemokratii  }
+	}
+
+	#Последняя трапеза
+	focus = {
+		id = KOT_poslednyayatrapeza
+		icon = GFX_KOT_poslednyayatrapeza-412
+		x = 15
+		y = 14
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_zapretpoliticheskihpartiy  }
+		mutually_exclusive = { focus = KOT_polozhitelnyerepressii  }
+	}
+
+	#Подготовка к удару
+	focus = {
+		id = KOT_podgotovkakudaru
+		icon = GFX_KOT_podgotovkakudaru-262111
+		x = 18
+		y = 11
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_volchiyles  } prerequisite = { focus = KOT_oruzhiedemokratii  }
+	}
+
+	#Конституция 36` года
+	focus = {
+		id = KOT_konstituciya36goda
+		icon = GFX_KOT_konstituciya36goda-262055
+		x = 12
+		y = 16
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = {
+			focus = KOT_metodyvliyaniya
+		}
+		mutually_exclusive = {
+			focus = KOT_hodmongolskimkonyom
+			focus = KOT_darhamskayahunta
+		}
+	}
+
+	#План реставрации
+	focus = {
+		id = KOT_planrestavracii
+		icon = GFX_KOT_planrestavracii-262097
+		x = 12
+		y = 17
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_konstituciya36goda  }
+	}
+
+	#Ход монгольским конём
+	focus = {
+		id = KOT_hodmongolskimkonyom
+		icon = GFX_focus_eng_concessions_to_the_trade_unions
+		x = 18
+		y = 16
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = {
+			focus = KOT_poslednyayatrapeza
+			focus = KOT_metodyvliyaniya
+			focus = KOT_formirovaniegrazhdanskihkomitetov
+			focus = KOT_polozhitelnyerepressii
+		}
+		mutually_exclusive = { focus = KOT_konstituciya36goda  } mutually_exclusive = { focus = KOT_darhamskayahunta  }
+	}
+
+	#Дархамская Хунта
+	focus = {
+		id = KOT_darhamskayahunta
+		icon = GFX_KOT_darhamskayahunta-262118
+		x = 24
+		y = 16
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_formirovaniegrazhdanskihkomitetov  }
+		mutually_exclusive = { focus = KOT_hodmongolskimkonyom  } mutually_exclusive = { focus = KOT_konstituciya36goda  }
+	}
+
+	#Формирование гражданских комитетов
+	focus = {
+		id = KOT_formirovaniegrazhdanskihkomitetov
+		icon = GFX_KOT_formirovaniegrazhdanskihkomitetov-262050
+		x = 21
+		y = 15
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = {
+			focus = KOT_polozhitelnyerepressii
+			focus = KOT_poslednyayatrapeza
+		}
+	}
+
+	#Плановая интеграция
+	focus = {
+		id = KOT_planovayaintegraciya
+		icon = GFX_focus_focus_fra_liberte_egalite_solidarite
+		x = 7
+		y = 19
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planenota  }
+	}
+
+	#План Баска
+	focus = {
+		id = KOT_planbaska
+		icon = GFX_focus_usa_reestablish_the_gold_standard
+		x = 12
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planrestavracii  }
+		mutually_exclusive = { focus = KOT_planenota  }
+	}
+
+	#Граница на замке
+	focus = {
+		id = KOT_granicanazamke
+		icon = GFX_focus_generic_provoke_border_clashes
+		x = 13
+		y = 19
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_planbaska  }
+		mutually_exclusive = { focus = KOT_kompromisssitaliey  } mutually_exclusive = { focus = KOT_yuzhnayakonfederaciya  }
+	}
+
+	#План Гантера
+	focus = {
+		id = KOT_plangantera
+		icon = GFX_goal_generic_propaganda
+		x = 18
+		y = 18
+		cost = 5
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planrestavracii  } prerequisite = { focus = KOT_hodmongolskimkonyom  }
+		mutually_exclusive = { focus = KOT_planenota  } mutually_exclusive = { focus = KOT_planbaska  }
+	}
+
+	#Интеграция экономики
+	focus = {
+		id = KOT_integraciyaekonomiki
+		icon = GFX_goal_unknown
+		x = 15
+		y = 20
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_yuzhnayakonfederaciya  }
+	}
+
+	#Перемирие
+	focus = {
+		id = KOT_peremirie
+		icon = GFX_goal_unknown
+		x = 15
+		y = 21
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_integraciyaekonomiki  }
+	}
+
+	#Первый авиакорпус
+	focus = {
+		id = KOT_pervyyaviakorpus
+		icon = GFX_goal_unknown
+		x = 10
+		y = 25
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = KOT_kopirovanieinostrannogooruzhiya  }
+	}
+
+	#Логистика будущей войны
+	focus = {
+		id = KOT_logistikabudushcheyvoyny
+		icon = GFX_goal_unknown
+		x = 8
+		y = 25
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_kotocistskayavoennayashkola  focus = KOT_instruktoraizssha  }
+	}
+
+	#Тёмный лес пробуждается
+	focus = {
+		id = KOT_tyomnyylesprobuzhdaetsya
+		icon = GFX_goal_unknown
+		x = 11
+		y = 28
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_edinyygenshtab  } prerequisite = { focus = KOT_podgotovitsyakudaru  }
+	}
+
+	#Подготовиться к удару
+	focus = {
+		id = KOT_podgotovitsyakudaru
+		icon = GFX_goal_unknown
+		x = 12
+		y = 27
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_yagodanskiekredity  }
+	}
+
+	#Тайное перевооружение
+	focus = {
+		id = KOT_taynoeperevooruzhenie
+		icon = GFX_goal_unknown
+		x = 12
+		y = 20
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_granicanazamke  }
+	}
+
+	#Котоцистский ОЗОН
+	focus = {
+		id = KOT_kotocistskiyozon
+		icon = GFX_goal_unknown
+		x = 13
+		y = 22
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_troystvennyypakt  } prerequisite = { focus = KOT_taynoeperevooruzhenie  } prerequisite = { focus = KOT_konsolidaciyavlastey  }
+		mutually_exclusive = { focus = KOT_yagodanskiyspecnaz  }
+	}
+
+	#Тройственный пакт
+	focus = {
+		id = KOT_troystvennyypakt
+		icon = GFX_goal_unknown
+		x = 10
+		y = 20
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planenota  } prerequisite = { focus = KOT_planbaska  } prerequisite = { focus = KOT_planovayaintegraciya  } prerequisite = { focus = KOT_granicanazamke  }
+	}
+
+	#Новый курс
+	focus = {
+		id = KOT_novyykurs
+		icon = GFX_goal_unknown
+		x = 4
+		y = 23
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_italyanskiekarabinery  }
+	}
+
+	#Адские запасы
+	focus = {
+		id = KOT_adskiezapasy
+		icon = GFX_goal_unknown
+		x = 5
+		y = 26
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_novyykurs  }
+	}
+
+	#Время на исходе
+	focus = {
+		id = KOT_vremyanaishode
+		icon = GFX_goal_unknown
+		x = 4
+		y = 27
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_adskiezapasy  }
+	}
+
+	#Возрождение НАТО
+	focus = {
+		id = KOT_vozrozhdenienato
+		icon = GFX_goal_unknown
+		x = 5
+		y = 20
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planenota  } prerequisite = { focus = KOT_planovayaintegraciya  } prerequisite = { focus = KOT_oruzhiedemokratii  }
+		mutually_exclusive = { focus = KOT_troystvennyypakt  }
+	}
+
+	#Кооперация с Италией
+	focus = {
+		id = KOT_kooperaciyasitaliey
+		icon = GFX_goal_unknown
+		x = 7
+		y = 21
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_planovayaintegraciya  }
+	}
+
+	#Ягоданский спецназ
+	focus = {
+		id = KOT_yagodanskiyspecnaz
+		icon = GFX_goal_unknown
+		x = 10
+		y = 22
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_troystvennyypakt  focus = KOT_kooperaciyasitaliey  } prerequisite = { focus = KOT_konsolidaciyavlastey  }
+		mutually_exclusive = { focus = KOT_kotocistskiyozon  }
+	}
+
+	#Итальянские карабинеры
+	focus = {
+		id = KOT_italyanskiekarabinery
+		icon = GFX_goal_unknown
+		x = 5
+		y = 22
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_kooperaciyasitaliey  } prerequisite = { focus = KOT_vozrozhdenienato  }
+		mutually_exclusive = { focus = KOT_yagodanskiyspecnaz  }
+	}
+
+	#Подготовка ополчения
+	focus = {
+		id = KOT_podgotovkaopolcheniya
+		icon = GFX_goal_unknown
+		x = 6
+		y = 27
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_adskiezapasy  } prerequisite = { focus = KOT_dobrovolcyizssha  } prerequisite = { focus = KOT_logistikabudushcheyvoyny  }
+	}
+
+	#Новая реальность
+	focus = {
+		id = KOT_novayarealnost
+		icon = GFX_goal_unknown
+		x = 5
+		y = 28
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_vremyanaishode  } prerequisite = { focus = KOT_podgotovkaopolcheniya  }
+	}
+
+	#Ягоданские кредиты
+	focus = {
+		id = KOT_yagodanskiekredity
+		icon = GFX_goal_unknown
+		x = 11
+		y = 26
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_vozrozhdenienacii  }
+	}
+
+	#Единый генштаб
+	focus = {
+		id = KOT_edinyygenshtab
+		icon = GFX_goal_unknown
+		x = 10
+		y = 27
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_MANPOWER
+		}
+		prerequisite = { focus = KOT_pervyyaviakorpus  } prerequisite = { focus = KOT_logistikabudushcheyvoyny  }
+	}
+
+	#Консолидация властей
+	focus = {
+		id = KOT_konsolidaciyavlastey
+		icon = GFX_goal_unknown
+		x = 11
+		y = 21
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_troystvennyypakt  } prerequisite = { focus = KOT_taynoeperevooruzhenie  }
+		mutually_exclusive = { focus = KOT_kooperaciyasitaliey  }
+	}
+
+	#Возрождение нации
+	focus = {
+		id = KOT_vozrozhdenienacii
+		icon = GFX_goal_unknown
+		x = 13
+		y = 23
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_yagodanskiyspecnaz  } prerequisite = { focus = KOT_kotocistskiyozon  }
+	}
+
+	#Восстановление КБ им.Пива
+	focus = {
+		id = KOT_vosstanovleniekbimpiva
+		icon = GFX_goal_generic_scientific_exchange
+		x = 11
+		y = 19
+		cost = 10
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = KOT_planenota  } prerequisite = { focus = KOT_planbaska  }
+	}
+
+	#Котоцистская военная школа
+	focus = {
+		id = KOT_kotocistskayavoennayashkola
+		icon = GFX_goal_unknown
+		x = 11
+		y = 23
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_kotocistskiyozon  focus = KOT_yagodanskiyspecnaz  }
+	}
+
+	#Копирование иностранного оружия
+	focus = {
+		id = KOT_kopirovanieinostrannogooruzhiya
+		icon = GFX_goal_unknown
+		x = 10
+		y = 24
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_RESEARCH
+		}
+		prerequisite = { focus = KOT_kotocistskayavoennayashkola  }
+	}
+
+	#Инструктора из США
+	focus = {
+		id = KOT_instruktoraizssha
+		icon = GFX_goal_unknown
+		x = 6
+		y = 23
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_italyanskiekarabinery  }
+	}
+
+	#Юсовские карабины
+	focus = {
+		id = KOT_yusovskiekarabiny
+		icon = GFX_goal_unknown
+		x = 6
+		y = 24
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_INDUSTRY
+		}
+		prerequisite = { focus = KOT_instruktoraizssha  }
+	}
+
+	#Добровольцы из США
+	focus = {
+		id = KOT_dobrovolcyizssha
+		icon = GFX_goal_unknown
+		x = 6
+		y = 25
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_WAR_SUPPORT
+		}
+		prerequisite = { focus = KOT_yusovskiekarabiny  }
+	}
+
+	#Компромисс с Италией
+	focus = {
+		id = KOT_kompromisssitaliey
+		icon = GFX_goal_unknown
+		x = 18
+		y = 19
+		cost = 2
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_plangantera  }
+		mutually_exclusive = { focus = KOT_granicanazamke  } mutually_exclusive = { focus = KOT_yuzhnayakonfederaciya  }
+	}
+
+	#Союзное государство
+	focus = {
+		id = KOT_soyuznoegosudarstvo
+		icon = GFX_goal_unknown
+		x = 18
+		y = 20
+		cost = 3
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_kompromisssitaliey  }
+	}
+
+	#Южная Конфедерация
+	focus = {
+		id = KOT_yuzhnayakonfederaciya
+		icon = GFX_goal_unknown
+		x = 15
+		y = 19
+
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_planbaska  } prerequisite = { focus = KOT_plangantera  }
+		mutually_exclusive = { focus = KOT_granicanazamke  } mutually_exclusive = { focus = KOT_kompromisssitaliey  }
+	}
+
+	#Династический брак
+	focus = {
+		id = KOT_dinasticheskiybrak
+		icon = GFX_goal_unknown
+		x = 15
+		y = 23
+		cost = 1
+		search_filters = {
+			FOCUS_FILTER_POLITICAL
+		}
+		prerequisite = { focus = KOT_peremirie  } prerequisite = { focus = KOT_kotocistskiyozon  }
+	}
+
+}

@@ -1,0 +1,4 @@
+FRN_orujie_category = {
+	icon = generic_civil_support
+	priority = 10
+}

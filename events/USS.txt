@@ -1,0 +1,2289 @@
+add_namespace = USS
+
+# На старте Юме после первых выборов, на вторых он побеждает во время ЦВ в СК и на третих побеждает Ванд
+
+# Представительный ивент
+country_event = {
+	id = USS.1
+	title = USS.1.t # 
+	desc = USS.1.d # 
+	picture = GFX_report_event_ast_transfer_singapore
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.1.a #
+	}
+}
+
+country_event = {
+	id = USS.2
+	title = USS.2.t # К ознакомлениюо полит обстановке
+	desc = USS.2.d # 
+	picture = GFX_report_event_japanese_chinese_surrender
+	
+	is_triggered_only = yes 
+	option = {
+		name = USS.2.a # Ну, мы должны что-то делать!
+	}
+}
+
+country_event = {
+	id = USS.3
+	title = USS.3.t # Недовольство выбранным курсом
+	desc = USS.3.d # 
+	picture = GFX_report_event_communist_leader
+	
+	is_triggered_only = yes
+	option = {
+		name = USS.3.a # Пообещать, что всё будет хорошо
+		ai_chance = {
+			factor = 33
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.01
+		}
+		add_political_power = 10
+		add_stability = 0.01
+		USS_senate_small_opposition = yes
+	}
+	option = {
+		name = USS.3.b # Игнорировать их
+		ai_chance = {
+			factor = 33
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.04
+		}
+		add_stability = -0.01
+		USS_senate_medium_opposition = yes
+		USS_house_medium_opposition = yes
+	}
+	option = {
+		name = USS.3.c # Тут я в корне с вами не согласен!
+		ai_chance = {
+			factor = 33
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.01
+		}
+		add_political_power = -50
+		add_stability = -0.02
+		USS_house_small_support = yes
+	}
+}
+country_event = {
+	id = USS.4
+	title = USS.4.t # Возможный сепаратизм
+	desc = USS.4.d # 
+	picture = GFX_report_event_communist_leader
+	
+	is_triggered_only = yes 
+	option = {
+		name = USS.4.a # Дайте Ванду отговориться
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.01
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.03
+		}
+	}
+	option = {
+		name = USS.4.b # ТОПИТЕ ЕГО!!!
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = -0.06
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.03
+		}
+		USS_senate_small_support = yes
+		USS_house_small_support = yes
+	}
+}
+country_event = {
+	id = USS.5
+	title = USS.5.t # Вопли в сенате
+	desc = USS.5.d # 
+	picture = GFX_report_event_communist_leader
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.5.a # Ничего нового, старый опять за своё...
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.001
+		}
+		add_political_power = 15
+	}
+	option = {
+		name = USS.5.b # Знаете, может он и не такой псих...
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.04
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.03
+		}
+		add_political_power = -25
+		add_stability = -0.03
+		USS_senate_medium_opposition = yes
+		USS_house_medium_opposition = yes
+		country_event = USS.10
+	}
+}
+country_event = {
+	id = USS.6
+	title = USS.6.t # Подготовка к выборам
+	desc = USS.6.d # 
+	picture = GFX_report_event_imperial_conference
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.6.a # Да будет "демократия"!
+	}
+}
+country_event = {
+	id = USS.7
+	title = USS.7.t # Предвыборная Юме
+	desc = USS.7.d # 
+	picture = GFX_report_event_king_speech
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.7.a # Вопросов больше нет
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.05
+		}
+	}
+	option = {
+		name = USS.7.b # Может оно и так, но вот Ванд!
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.03
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.05
+		}
+		add_political_power = -25
+	}
+	option = {
+		name = USS.7.c # Устроить погромы возле Капитолия
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = -0.01
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.05
+		}
+		add_political_power = -50
+		add_stability = -0.03
+		add_manpower = -27
+	}
+}
+country_event = {
+	id = USS.8
+	title = USS.8.t # Предвыборная Ванда
+	desc = USS.8.d # 
+	picture = GFX_report_event_tur_ataturk_impassioned_speech
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.8.a # А это действительно интересная кампания
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.05
+		}
+	}
+	option = {
+		name = USS.8.b # Что если оружие никому не будет нужно?
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = -0.05
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.02
+		}
+	}
+	option = {
+		name = USS.8.c # Напомните, бойцы какой национальности пару лет назад брали Капитолий?
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = -0.02
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.05
+		}
+		add_political_power = -25
+		add_stability = -0.02
+	}
+}
+country_event = {
+	id = USS.9
+	title = USS.9.t # В предверии выборов
+	desc = USS.9.d # 
+	picture = GFX_report_event_SWE_summer_government
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.9.a # Ура
+		add_stability = 0.01
+	}
+}
+country_event = {
+	id = USS.10
+	title = USS.10.t # Нет времени на панику
+	desc = USS.10.d # 
+	picture = GFX_report_event_generic_handshake
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.10.a # И все-таки выступать за такое для своей политической карьеры себе дороже...
+		add_political_power = 15
+		add_stability = 0.02
+		USS_senate_medium_support = yes
+		USS_house_medium_support = yes
+	}
+}
+country_event = {
+	id = USS.11
+	title = USS.11.t # ПРедложение мира для Ягод
+	desc = USS.11.d # 
+	picture = GFX_report_event_generic_sign_treaty2
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.11.a # 
+		ai_chance = {factor = 60}
+		add_political_power = 15
+		USS = {
+			annex_country = {
+				target = YAG
+				transfer_troops = yes
+			}
+		}
+		USS = {
+			country_event = USS.12
+		}
+	}
+	option = {
+		name = USS.11.b # 
+		ai_chance = {factor = 40}
+		add_political_power = -250
+		USS = {
+			transfer_state = 40
+			transfer_state = 196
+			transfer_state = 198
+			white_peace = {
+				tag = YAG
+				message = white_peace_USS_YAG_tt
+			}
+		}
+		USS = {
+			country_event = USS.13
+		}
+	}
+	option = {
+		name = USS.11.c # 
+		ai_chance = {factor = 0}
+		add_political_power = 50
+		USS = {
+			country_event = USS.14
+		}
+	}
+}
+country_event = {
+	id = USS.12
+	title = USS.12.t # Передача терок
+	desc = USS.12.d # 
+	picture = GFX_report_event_generic_sign_treaty1
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.12.a # 
+		ai_chance = {factor = 100}
+		trigger = { country_exists = SAN }
+		trigger = { country_exists = BRO }
+		SAN = {
+			transfer_state = 40
+		}
+		BRO = {
+			transfer_state = 200
+			transfer_state = 202
+			transfer_state = 203
+			transfer_state = 205
+		}
+	}
+	option = {
+		name = USS.12.b # 
+		ai_chance = {factor = 0}
+		trigger = { NOT = { country_exists = SAN } }
+		trigger = { country_exists = BRO }
+		BRO = {
+			transfer_state = 200
+			transfer_state = 202
+			transfer_state = 203
+			transfer_state = 205
+		}
+	}
+	option = {
+		name = USS.12.c # 
+		ai_chance = {factor = 0}
+		trigger = { country_exists = SAN }
+		trigger = { NOT = { country_exists = BRO } }
+		SAN = {
+			transfer_state = 40
+		}
+	}
+	option = {
+		name = USS.12.e # 
+		ai_chance = {factor = 0}
+		trigger = { NOT = { country_exists = SAN } }
+		trigger = { NOT = { country_exists = BRO } }
+	}
+	option = {
+		name = USS.12.f # 
+		ai_chance = {factor = 0}
+		trigger = { OR = { country_exists = SAN country_exists = BRO } }
+	}
+}
+country_event = {
+	id = USS.13
+	title = USS.13.t # 
+	desc = USS.13.d # 
+	picture = GFX_report_event_hol_polderen
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.13.a # 
+		ai_chance = {factor = 100}
+	}
+}
+country_event = {
+	id = USS.14
+	title = USS.14.t # 
+	desc = USS.14.d # 
+	picture = GFX_report_event_hol_polderen
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.14.a # 
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		set_capital = {
+		  state = 49
+		  remember_old_capital = yes
+		}
+	}
+	option = {
+		name = USS.14.b # 
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		set_capital = {
+		  state = 53
+		  remember_old_capital = yes
+		}
+	}
+	option = {
+		name = USS.14.c # 
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}
+
+
+
+
+# US congress elections - outcome
+country_event = {
+	id = USS.30
+	title = USS.30.t
+	desc = USS.30.desc
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes
+
+	option = {
+		name = USS.30.a
+		clear_variable = USS_sen_loc
+		clear_variable = USS_ror_loc
+		clear_variable = USS_senators_for_reelection
+		clear_variable = USS_representatives_for_reelection
+	}
+
+}
+# elections - new president, opposition/support switch roles
+country_event = {
+	id = USS.31
+	title = USS.31.t
+	desc = USS.31.desc
+	picture = GFX_report_event_USS_election_generic
+
+	is_triggered_only = yes
+
+	option = {
+		name = USS.31.a
+		clear_variable = USS_sen_loc
+		clear_variable = USS_ror_loc
+		clear_variable = USS_senators_for_reelection
+		clear_variable = USS_representatives_for_reelection
+	}
+
+}
+# elections in the US - player has a majority guaranteed
+country_event = {
+	id = USS.32
+	title = USS.32.t
+	desc = USS.32.desc
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes
+	trigger = {
+		OR = {
+			has_completed_focus = USS_voter_registration_act
+			has_completed_focus = USS_union_representation_act
+		}
+	}
+
+	option = {
+		name = USS.32.a
+		USS_return_majority = yes
+	}
+
+}
+
+#midterm elections
+country_event = {
+	id = USS.35
+	title = USS.35.t
+	desc = USS.35.desc
+	picture = GFX_report_event_election_vote
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = {
+					OR = {
+						has_completed_focus = USS_voter_registration_act
+						has_completed_focus = USS_union_representation_act
+					}
+				}
+			}
+			random_list = {
+				50 = {
+					set_variable = { election_factor = random }
+					add_to_variable = { election_factor = -0.6 }
+					USS_election_senate = yes
+					USS_election_house = yes
+					country_event = USS.30
+				}
+				50 = {
+					set_variable = { election_factor = random }
+					add_to_variable = { election_factor = -0.3 }
+					USS_election_senate = yes
+					USS_election_house = yes
+					country_event = USS.30
+				}
+			}
+		}
+		else = {
+			country_event = USS.32
+		}
+	}
+
+	option = {
+		name = USS.35.a
+		
+	}
+
+}
+
+#small support event - senate
+country_event = {
+	id = USS.40
+	title = USS.40.t
+	desc = USS.40.desc
+	picture = GFX_report_event_FDR_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.40.a
+		USS_senate_small_support = yes
+		hidden_effect = {
+			country_event = { id = USS.50 days = 70 random_days = 10 }
+		}
+	}
+
+}
+# small support event - house
+country_event = {
+	id = USS.41
+	title = USS.41.t
+	desc = USS.41.desc
+	picture = GFX_report_event_FDR_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.41.a
+		USS_house_small_support = yes
+		hidden_effect = {
+			country_event = { id = USS.51 days = 70 random_days = 10 }
+		}
+	}
+
+}
+
+#small opposition event - senate
+country_event = {
+	id = USS.42
+	title = USS.42.t
+	desc = USS.42.desc
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.42.a
+		USS_senate_small_opposition = yes
+		hidden_effect = {
+			country_event = { id = USS.50 days = 70 random_days = 10 }
+		}
+	}
+
+}
+# small opposition event - house
+country_event = {
+	id = USS.43
+	title = USS.43.t
+	desc = USS.43.desc
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.43.a
+		USS_house_small_opposition = yes
+		hidden_effect = {
+			country_event = { id = USS.51 days = 70 random_days = 10 }
+		}
+	}
+
+}
+
+#medium support event - senate
+country_event = {
+	id = USS.44
+	title = USS.44.t
+	desc = USS.44.desc
+	picture = GFX_report_event_FDR_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.44.a
+		USS_senate_medium_support = yes
+		hidden_effect = {
+			country_event = { id = USS.50 days = 70 random_days = 20 }
+		}
+	}
+
+}
+# medium support event - house
+country_event = {
+	id = USS.45
+	title = USS.45.t
+	desc = USS.45.desc
+	picture = GFX_report_event_FDR_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.45.a
+		USS_house_medium_support = yes
+		hidden_effect = {
+			country_event = { id = USS.51 days = 70 random_days = 10 }
+		}
+	}
+
+}
+
+#medium opposition event - senate
+country_event = {
+	id = USS.46
+	title = USS.46.t
+	desc = USS.46.desc
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.46.a
+		USS_senate_medium_opposition = yes
+		hidden_effect = {
+			country_event = { id = USS.50 days = 70 random_days = 20 }
+		}
+	}
+
+}
+# medium opposition event - house
+country_event = {
+	id = USS.47
+	title = USS.47.t
+	desc = USS.47.desc
+	picture = GFX_report_event_journalists_speech
+
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	option = {
+		name = USS.47.a
+		USS_house_medium_opposition = yes
+		hidden_effect = {
+			country_event = { id = USS.51 days = 70 random_days = 10 }
+		}
+	}
+
+}
+
+# dispatcher event - senate
+country_event = {
+	id = USS.50
+	Hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	immediate = {
+		random_list = {
+			20 = { 
+				modifier = {
+					not = { congress_medium_support_trigger = yes }
+					factor = 1.25
+				}
+				modifier = {
+					not = { congress_low_support_trigger = yes }
+					factor = 2
+				}
+				country_event = { id = USS.40 days = 15 random_days = 6 } #small support
+			} 
+			20 = { 
+				modifier = {
+					check_variable = { var = senators_support value = quorum_high compare = greater_than_or_equals }
+					factor = 3
+				}
+				modifier = {
+					has_idea_with_trait = fascist_demagogue
+					factor = 2
+				}
+				modifier = {
+					has_idea_with_trait = communist_revolutionary
+					factor = 2
+				}
+				country_event = { id = USS.42 days = 20 random_days = 6 } #small opposition 
+			} 
+			15 = { 
+				modifier = {
+					not = { congress_medium_support_trigger = yes }
+					factor = 1.25
+				}
+				modifier = {
+					not = { congress_low_support_trigger = yes }
+					factor = 2
+				}
+				country_event = { id = USS.44 days = 20 random_days = 10 } #medium support
+			} 
+			15 = { 
+				modifier = {
+					check_variable = { var = senators_support value = quorum_high compare = greater_than_or_equals }
+					factor = 3
+				}
+				modifier = {
+					has_idea_with_trait = fascist_demagogue
+					factor = 2
+				}
+				modifier = {
+					has_idea_with_trait = communist_revolutionary
+					factor = 2
+				}
+				country_event = { id = USS.46 days = 20 random_days = 10 }  #medium opposition
+			}
+			30 = { #investment opportunity
+				modifier = {
+					has_country_flag = USS_congress_investment
+					factor = 0
+				}
+				modifier = {
+					has_completed_focus = USS_wpa
+					factor = 1.5
+				} 
+				country_event = { id = USS.60 days = 1 random_days = 1 } 
+			} 
+		}
+	}
+}
+
+# dispatcher event - house
+country_event = {
+	id = USS.51
+	Hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	immediate = {
+		random_list = {
+			35 = { 
+				modifier = {
+					check_variable = { representatives_support < 218 }
+					factor = 1.5
+				}
+				modifier = {
+					check_variable = { representatives_support < 180 }
+					factor = 3
+				}
+				country_event = { id = USS.41 days = 15 random_days = 6 } #small support
+			}
+			25 = {
+				modifier = {
+					check_variable = { representatives_support > 260 }
+					factor = 2
+				}
+				modifier = {
+					check_variable = { representatives_support < 180 }
+					factor = 0.5
+				}
+				modifier = {
+					has_idea_with_trait = fascist_demagogue
+					factor = 2
+				}
+				modifier = {
+					has_idea_with_trait = communist_revolutionary
+					factor = 2
+				} 
+				country_event = { id = USS.43 days = 20 random_days = 6 } #small opposition
+			}
+			25 = { 
+				modifier = {
+					check_variable = { representatives_support < 180 }
+					factor = 1.5
+				}
+				modifier = {
+					check_variable = { representatives_support < 100 }
+					factor = 10
+				}
+				country_event = { id = USS.45 days = 25 random_days = 10 } #medium support
+			} 
+			15 = { 
+				modifier = {
+					check_variable = { representatives_support > 260 }
+					factor = 2
+				}
+				modifier = {
+					check_variable = { representatives_support > 400 }
+					factor = 10
+				}
+				modifier = {
+					check_variable = { representatives_support < 180 }
+					factor = 0.5
+				}
+				modifier = {
+					check_variable = { representatives_support < 100 }
+					factor = 0
+				}
+				modifier = {
+					has_idea_with_trait = fascist_demagogue
+					factor = 2
+				}
+				modifier = {
+					has_idea_with_trait = communist_revolutionary
+					factor = 2
+				}
+				country_event = { id = USS.47 days = 1 random_days = 1 } #medium opposition
+			} 
+		}
+	}
+}
+# senator wants investment in their state - hidden dispatch event
+country_event = {
+	id = USS.60
+	hidden = yes
+	is_triggered_only = yes
+	trigger = {
+		tag = USS
+		NOT = {
+			OR = {
+				has_completed_focus = USS_voter_registration_act
+				has_completed_focus = USS_union_representation_act
+			}
+		}
+	}
+
+	immediate = {
+		set_country_flag = USS_congress_investment
+		if = {
+			limit = { has_event_target = USS_congress_investment_state }
+			clear_global_event_target = USS_congress_investment_state
+		}
+		random_list = {
+			25 = {
+				modifier = {
+					NOT = {
+						any_owned_state = {
+							is_core_of = ROOT
+							is_controlled_by = ROOT
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = no
+							}
+						}
+					}
+					factor = 0
+				}
+				random_owned_state = {
+					limit = {
+						is_core_of = ROOT
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = no
+						}
+					}
+					
+					save_global_event_target_as = USS_congress_investment_state
+					state_event = { id = USS.61 trigger_for = controller }
+				}
+			}
+			25 = {
+				modifier = {
+					NOT = {
+						any_owned_state = {
+							is_core_of = ROOT
+							is_controlled_by = ROOT
+							free_building_slots = {
+								building = arms_factory
+								size > 0
+								include_locked = no
+							}
+						}
+					}
+					factor = 0
+				}
+				modifier = {
+					has_completed_focus = USS_military_construction
+					factor = 2
+				}
+				random_owned_state = {
+					limit = {
+						is_core_of = ROOT
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = arms_factory
+							size > 0
+							include_locked = no
+						}
+					}
+					save_global_event_target_as = USS_congress_investment_state
+					state_event = { id = USS.62 trigger_for = controller }
+				}
+			}
+			25 = { 
+				modifier = {
+					NOT = {
+						any_owned_state = {
+							is_core_of = ROOT
+							is_controlled_by = ROOT
+							is_coastal = yes
+							free_building_slots = {
+								building = dockyard
+								size > 0
+								include_locked = no
+							}
+						}
+					}
+					factor = 0
+				}
+				random_owned_state = {
+					limit = {
+						is_core_of = ROOT
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = dockyard
+							size > 0
+							include_locked = no
+						}
+					}
+					save_global_event_target_as = USS_congress_investment_state
+					state_event = { id = USS.64 trigger_for = controller }
+				}
+			}
+			25 = {
+				modifier = {
+					NOT = {
+						any_owned_state = {
+							is_core_of = ROOT
+							free_building_slots = {
+								building = infrastructure
+								size > 0
+								include_locked = no
+							}
+						}
+					}
+					factor = 0
+				}
+				modifier = {
+					has_completed_focus = USS_USSCE_projects
+					factor = 2
+				}
+				random_owned_state = {
+					limit = {
+						is_core_of = ROOT
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = infrastructure
+							size > 0
+							include_locked = no
+						}
+					}
+					save_global_event_target_as = USS_congress_investment_state
+					state_event = { id = USS.63 trigger_for = controller }
+				}
+			}
+		}
+		hidden_effect = {
+			country_event = { id = USS.50 days = 1 random_days = 1 }
+		}
+	}
+}
+# senator wants investment in civilian factory
+country_event = {
+	id = USS.61
+	title = USS.61.t
+	desc = USS.61.desc
+	picture = GFX_report_event_generic_sign_treaty3
+	
+	is_triggered_only = yes
+	
+
+	option = {
+		name = USS.61.a #accept
+		ai_chance = {
+			factor = 0
+		}
+		unlock_decision_tooltip = { decision = USS_invest_in_state_factory show_effect_tooltip = yes }
+		event_target:USS_congress_investment_state = {
+			set_state_flag = USS_congress_build_factory
+			set_variable = { factory_goal = industrial_complex_level }
+			add_to_variable = { factory_goal = 1 }
+		}
+	}
+	option = {
+		name = USS.61.b #refuse
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { clr_country_flag = USS_congress_investment }
+		clear_global_event_target = USS_congress_investment_state
+	}
+}
+
+# senator wants investment in military factory
+country_event = {
+	id = USS.62
+	title = USS.61.t
+	desc = USS.62.desc
+	picture = GFX_report_event_tank_factory
+	
+	is_triggered_only = yes
+	
+
+	option = {
+		name = USS.62.a #accept
+		ai_chance = {
+			factor = 0
+		}
+		unlock_decision_tooltip = { decision = USS_invest_in_state_arms_factory show_effect_tooltip = yes }
+		event_target:USS_congress_investment_state = {
+			set_state_flag = USS_congress_build_arms_factory
+			set_variable = { arms_factory_goal = arms_factory_level }
+			add_to_variable = { arms_factory_goal = 1 }
+		}
+	}
+	option = {
+		name = USS.62.b #refuse
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { clr_country_flag = USS_congress_investment }
+		clear_global_event_target = USS_congress_investment_state
+	}
+}
+# senator wants investment in infrastructure
+country_event = {
+	id = USS.63
+	title = USS.63.t
+	desc = USS.63.desc
+	picture = GFX_report_event_generic_train
+	
+	is_triggered_only = yes
+	
+
+	option = {
+		name = USS.63.a #accept
+		ai_chance = {
+			factor = 0
+		}
+		unlock_decision_tooltip = { decision = USS_invest_in_state_infrastructure show_effect_tooltip = yes }
+		event_target:USS_congress_investment_state = {
+			set_state_flag = USS_congress_build_infrastructure
+			set_variable = { infrastructure_goal = infrastructure_level }
+			add_to_variable = { infrastructure_goal = 1 }
+		}
+	}
+	option = {
+		name = USS.63.b #refuse
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { clr_country_flag = USS_congress_investment }
+		clear_global_event_target = USS_congress_investment_state
+	}
+}
+# senator wants investment in dockyards
+country_event = {
+	id = USS.64
+	title = USS.64.t
+	desc = USS.64.desc
+	picture = GFX_report_event_ast_navy
+	
+	is_triggered_only = yes
+	
+
+	option = {
+		name = USS.64.a #accept
+		ai_chance = {
+			factor = 0
+		}
+		unlock_decision_tooltip = { decision = USS_invest_in_state_dockyard show_effect_tooltip = yes }
+		event_target:USS_congress_investment_state = {
+			set_state_flag = USS_congress_build_dockyard
+			set_variable = { dockyard_goal = building_level@dockyard }
+			add_to_variable = { dockyard_goal = 1 }
+		}
+	}
+	option = {
+		name = USS.64.b #refuse
+		ai_chance = {
+			factor = 100
+		}
+		ROOT = { clr_country_flag = USS_congress_investment }
+		clear_global_event_target = USS_congress_investment_state
+	}
+}
+
+
+
+
+
+# Выборы 1937
+country_event = {
+	id = USS.116
+	title = USS.116.t
+	desc = USS.116.d
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = USS
+		#democratic > 0.4
+		#date > 1936.1.2
+		#date < 1936.2.3
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					OR = {
+						has_completed_focus = USS_voter_registration_act
+						has_completed_focus = USS_union_representation_act
+					}
+				}
+				country_event = { id = USS.32 days = 730 } # midterms
+			}
+			else = {
+				country_event = { id = USS.35 days = 730 } # midterms
+			}
+		}
+	}
+	
+	option = { # Юме ещё 3 года! (Истрический)
+		name = USS.116.y
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		}
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_party_long
+				name = USS_democratic_party
+			}
+		}
+		promote_character = USS_Yume
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_YUME_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Рори
+		name = USS.116.e
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		} 
+		
+		hidden_effect = {
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyR_long
+				name = USS_democratic_partyR
+			}
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Rori
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Rori_DESC
+		custom_effect_tooltip = UsPropusk
+
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { #Клаус
+		name = USS.116.f
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		} 
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyC_long
+				name = USS_democratic_partyC
+			}
+		}
+		promote_character = USS_Klaus
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Klaus_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Ванд
+		name = USS.116.b
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Vand
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Vand_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.029
+		}
+		add_political_power = 99
+	}
+	
+	option = { # USS_Mentalist
+		name = USS.116.m
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Mentalist
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Mentalist_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	option = { # Гусь
+		name = USS.116.g
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Goose
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Goose_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	
+	option = { # Петр
+		name = USS.116.c
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			fascism > party_popularity@communism
+			fascism > party_popularity@neutrality
+			fascism > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Peter1
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Peter1_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.8 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.007
+		}
+		add_political_power = 99
+	}
+}
+
+# Выборы 1940
+country_event = {
+	id = USS.117
+	title = USS.117.t
+	desc = USS.117.d
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = USS
+		#democratic > 0.4
+		#date > 1936.1.2
+		#date < 1936.2.3
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					OR = {
+						has_completed_focus = USS_voter_registration_act
+						has_completed_focus = USS_union_representation_act
+					}
+				}
+				country_event = { id = USS.32 days = 730 } # midterms
+			}
+			else = {
+				country_event = { id = USS.35 days = 730 } # midterms
+			}
+		}
+	}
+	
+	option = { # Юме ещё 3 года! (Истрический)
+		name = USS.117.y
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		}
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_party_long
+				name = USS_democratic_party
+			}
+		}
+		promote_character = USS_Yume
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_YUME_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Рори
+		name = USS.117.e
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		}
+		
+		hidden_effect = {
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyR_long
+				name = USS_democratic_partyR
+			}
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Rori
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Rori_DESC
+		custom_effect_tooltip = UsPropusk
+
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { #Клаус
+		name = USS.117.f
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		} 
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyC_long
+				name = USS_democratic_partyC
+			}
+		}
+		promote_character = USS_Klaus
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Klaus_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Ванд
+		name = USS.117.b
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 100
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			If = {
+				is_ai = yes
+				is_historical_focus_on = yes
+			}
+			Else = {
+				neutrality > party_popularity@communism
+				neutrality > party_popularity@fascism
+				neutrality > party_popularity@democratic
+			}
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Vand
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Vand_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.029
+		}
+		add_political_power = 99
+	}
+	
+	option = { # USS_Mentalist
+		name = USS.117.m
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Mentalist
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Mentalist_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	option = { # Гусь
+		name = USS.117.g
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Goose
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Goose_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	
+	option = { # Петр
+		name = USS.117.c
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			fascism > party_popularity@communism
+			fascism > party_popularity@neutrality
+			fascism > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Peter1
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Peter1_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.8 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.007
+		}
+		add_political_power = 99
+	}
+}
+
+# Выборы 1943
+country_event = {
+	id = USS.118
+	title = USS.118.t
+	desc = USS.118.d
+	picture = GFX_report_event_election_vote
+
+	is_triggered_only = yes
+	
+	trigger = {
+		tag = USS
+		#democratic > 0.4
+		#date > 1936.1.2
+		#date < 1936.2.3
+	}
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					OR = {
+						has_completed_focus = USS_voter_registration_act
+						has_completed_focus = USS_union_representation_act
+					}
+				}
+				country_event = { id = USS.32 days = 730 } # midterms
+			}
+			else = {
+				country_event = { id = USS.35 days = 730 } # midterms
+			}
+		}
+	}
+	
+	option = { # Юме ещё 3 года! (Истрический)
+		name = USS.118.y
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		}
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_party_long
+				name = USS_democratic_party
+			}
+		}
+		promote_character = USS_Yume
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_YUME_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Рори
+		name = USS.118.e
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		} 
+		
+		hidden_effect = {
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyR_long
+				name = USS_democratic_partyR
+			}
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Rori
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Rori_DESC
+		custom_effect_tooltip = UsPropusk
+
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { #Клаус
+		name = USS.118.f
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			democratic > party_popularity@communism
+			democratic > party_popularity@fascism
+			democratic > party_popularity@neutrality
+		} 
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = democratic
+				long_name = USS_democratic_partyC_long
+				name = USS_democratic_partyC
+			}
+		}
+		promote_character = USS_Klaus
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Klaus_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.7 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		country_event = USS.30
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+	}
+	
+	option = { # Ванд
+		name = USS.118.b
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Vand
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Vand_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.029
+		}
+		add_political_power = 99
+	}
+	
+	option = { # USS_Mentalist
+		name = USS.118.m
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Mentalist
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Mentalist_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	option = { # Гусь
+		name = USS.118.g
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			neutrality > party_popularity@communism
+			neutrality > party_popularity@fascism
+			neutrality > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = yes
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = USS_neutrality_partyM_long
+				name = USS_neutrality_partyM
+			}
+		}
+		promote_character = USS_Goose
+		custom_effect_tooltip = UsPropusk
+		#custom_effect_tooltip = POLITICS_Goose_DESC
+		#custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.6 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_good
+		custom_effect_tooltip = UsPropusk
+		add_political_power = 19
+	}
+	
+	option = { # Петр
+		name = USS.118.c
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		trigger = {
+			fascism > party_popularity@communism
+			fascism > party_popularity@neutrality
+			fascism > party_popularity@democratic
+		}
+		
+		hidden_effect = {
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = yes
+			}
+		}
+		promote_character = USS_Peter1
+		custom_effect_tooltip = UsPropusk
+		custom_effect_tooltip = POLITICS_Peter1_DESC
+		custom_effect_tooltip = UsPropusk
+		
+		country_event = USS.31
+		set_variable = { election_factor = random }
+		add_to_variable = { election_factor = -0.8 }
+		USS_election_senate = yes
+		USS_election_house = yes
+		USS_flip_support = yes
+		custom_effect_tooltip = USS_congress_elections_tt_bad
+		custom_effect_tooltip = UsPropusk
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.007
+		}
+		add_political_power = 99
+	}
+}
+
+# Roosevelt Dies
+country_event = {
+	id = USS.1113
+	title = USS.1113.t
+	desc = USS.1113.d
+	picture = GFX_report_event_USS_funeral
+
+	trigger = {
+		tag = USS
+		date > 1945.3.29
+		has_idea = new_deal
+		has_government = democratic
+	}
+
+	fire_only_once = yes
+
+	mean_time_to_happen = {
+		days = 365
+	}
+	
+	option = {
+		name = USS.1113.a
+		add_political_power = -40
+		kill_country_leader = yes
+		create_country_leader = {
+			name = "Harry S. Truman"
+			desc = "POLITICS_HARRY_TRUMAN_DESC"
+			picture = GFX_portrait_Harry_S_Truman
+			expire = "1965.1.1"
+			ideology = liberalism
+			traits = {
+				
+			}
+		}
+	}
+}
+
+# Чистка Говна
+country_event = {
+	id = USS.2000
+	title = USS.2000.t 
+	desc = USS.2000.d 
+	picture = GFX_report_event_ast_transfer_singapore
+
+	is_triggered_only = yes 
+	option = {
+		name = USS.2000.a
+		USS_senate_medium_support = yes
+		USS_house_medium_support = yes
+		add_stability = -0.2
+	}
+}

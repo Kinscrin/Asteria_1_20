@@ -1,0 +1,32 @@
+state={
+	id=122
+	name="STATE_122"
+	history={
+		victory_points = { 382 20 }
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = LIO
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 2
+            arms_factory = 1
+			air_base = 3
+			382 = {
+				naval_base = 5
+				bunker = 3
+				}
+			1077 = {
+				naval_base = 3
+			}
+        }
+	}
+	provinces={
+		5 109 239 284 373 382 770 1077 1112 1156 1382 1557 1809 1811 1851 1857 1954 2010 2063 2192 2327 2408 2484 2540 2979 2985 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1840000
+    state_category = large_town
+	resources = {
+        tungsten = 5
+    }
+}

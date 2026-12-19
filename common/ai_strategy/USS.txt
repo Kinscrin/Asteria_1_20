@@ -1,0 +1,652 @@
+build_patrol_bombers = {
+	allowed = {
+		tag = USS
+	}
+	enable = {
+		has_dlc = "By Blood Alone"
+		has_navy_size = {
+			size > 1
+		}
+		tag = USS
+		date > 1940.6.6
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = maritime_patrol_plane
+		value = 5
+	}
+}
+
+USS_template_design_1 = {
+	allowed = { original_tag = USS }
+	enable = {
+		date < 1940.1.1
+	}
+	abort = {
+		date > 1940.1.1
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = motorized
+		value = 10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = -10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = paratroopers
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 60
+	}
+}
+
+USS_template_design_2 = {
+	allowed = { original_tag = USS }
+	enable = {
+		date > 1940.1.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = template_prio
+		id = mechanized
+		value = -20
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = cavalry
+		value = -100
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = light_armor
+		value = 10
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = medium_armor
+		value = 80
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = modern_armor
+		value = 40
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = heavy_armor
+		value = -20
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = paratroopers
+		value = -50
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = infantry
+		value = 100
+	}
+
+	ai_strategy = {
+		type = template_prio
+		id = marines
+		value = 20 
+	}
+}
+
+USS_garrison_production = {
+	allowed = { original_tag = USS }
+	enable = {
+		ai_wants_divisions >  12 #Massively decreasing the amount of paratroopers the AI wants
+	}
+	abort = {
+		ai_wants_divisions < 13 #Massively decreasing the amount of paratroopers the AI wants
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = garrison
+		value = 3
+	}
+}
+
+# This will prompt USS to try and support countries who are fighting against extremist elements.
+# Should improve alt-history situations like democratic Germany fighting the USSR etc.
+USS_protect_against_extremism = { # Reverse strategy
+	reversed = yes
+
+	enable_reverse = {
+		USS = {
+			has_government = democratic
+		}
+	}
+
+	enable = {
+		NOT = { tag = USS }
+		NOT = { has_government = communism }
+		NOT = { has_government = fascism }
+		any_of_scopes = {
+			array = enemies
+			NOT = { tag = USS }
+			OR = {
+				has_government = communism
+				has_government = fascism
+			}
+		}
+	}
+
+	abort = {
+		OR = {
+			has_war = no
+			OR = {
+				has_government = communism
+				has_government = fascism
+			}
+			USS = {
+				OR = {
+					NOT = {	has_government = democratic }
+					has_war_with = ROOT
+				}
+			}
+		}
+	}
+
+	ai_strategy = {
+		type = support
+		id = "USS"
+		value = 100
+	}
+}
+
+USS_naval_role_ratios_historical = {
+	allowed = {
+		has_dlc = "Man the Guns"
+		original_tag = USS
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = 10
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bc
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_carrier
+		value = 25
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_submarine
+		value = 25
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = 130
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 65
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 40
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = 5
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_sweeper
+		value = 15
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_mine_layer
+		value = 10
+	}
+
+	ai_strategy = {
+		type = unit_ratio
+		id = capital_ship
+		value = 1		 #1 to 2
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = screen_ship
+		value = 100		 #1 to 2
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = carrier
+		value = 20		 #1 to 2
+	}
+}
+
+USS_naval_role_ratios_anti_submarine = {
+	allowed = {
+		has_dlc = "Man the Guns"
+		original_tag = USS
+	}
+	enable = {
+		anti_submarine_strategy_required_trigger = yes
+	}
+
+	abort = {
+		not = { anti_submarine_strategy_required_trigger = yes }
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_capital_bb
+		value = 0
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_screen
+		value = -20
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_escort
+		value = 50
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_light
+		value = 40
+	}
+
+	ai_strategy = {
+		type = role_ratio
+		id = naval_cruiser_heavy
+		value = -15
+	}
+}
+
+USS_semper_fi = {
+	allowed = { original_tag = USS }
+	enable = {
+		has_war_with = YAG
+	}
+	abort = {
+		YAG = {
+			has_capitulated = yes
+		}
+	}
+	ai_strategy = {
+		type = unit_ratio
+		id = marines
+		value = 5
+	}
+	ai_strategy = {
+		type = template_prio
+		id = marines
+		value = 100
+	}
+}
+
+USS_home_land_is_safe = {
+	allowed = { original_tag = USS }
+	enable = {
+		NOT = {
+			OR = {
+				has_civil_war = yes
+				has_war_with = KOT
+				has_war_with = UKA
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+
+
+	ai_strategy = {
+		type = garrison
+		value = -60
+	}
+}
+
+USS_convoy_hungry = {
+	enable = {
+		date > 1940.1.1
+		has_equipment = {
+  			convoy < 600
+  		}
+		convoy_threat < 0.2 # there are other strategies for this, so we dont want to double up
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = convoy
+		value = 35
+	}
+}
+
+USS_produce_floating_harbors = {
+	allowed = {	original_tag = USS }
+	enable = {
+		is_historical_focus_on = yes
+		date > 1941.1.1
+		has_war = yes
+		num_of_naval_factories > 25
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = unit_ratio
+		id = floating_harbor # for floating harbors, 'unit_ratio' is actually not a ratio but an absolute desired number
+		value = 10
+	}
+}
+
+USS_lets_do_a_navy = {
+	allowed = { original_tag = USS }
+	enable = {
+		has_government = democratic
+		has_war = no
+		date > 1937.10.1
+		dockyard < 75 # If we have this many we can probably stop
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = build_building
+		id = dockyard
+		value = 2
+	}
+}
+
+USS_srsly_mils_now = {
+	allowed = {
+		original_tag = USS
+	}
+	enable = {
+		date > 1941.1.1
+		has_war = yes
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = building_target
+		id = arms_factory
+		value = 200
+	}
+}
+
+USS_now_we_shall_strike = {
+	allowed = {
+		original_tag = YAG
+	}
+	enable = {
+		country_exists = YAG
+
+	}
+
+	abort = {
+		OR = {
+			has_war_with = USS
+			NOT = {
+				country_exists = USS
+			}
+		}
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "USS"
+		value = 75
+	}
+}
+
+USS_think_about_retaliation = {
+	allowed = {
+		original_tag = USS
+	}
+	enable = {
+		has_war_with = YAG
+		date > 1943.1.1
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = naval_invasion_supremacy_weight
+		value = 30
+	}
+
+}
+
+USS_go_time = {
+	allowed = {
+		OR = {
+			original_tag = USS
+		}
+		is_historical_focus_on = yes
+	}
+	enable = {
+		has_war_with = YAG
+		date > 1940.6.1
+		surrender_progress < 0.20
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = invade
+		id = "YAG"
+		value = 50
+	}
+
+	ai_strategy = {
+		type = consider_weak
+		id = "YAG"
+		value = 75
+	}
+	
+	ai_strategy = {
+		type = naval_invasion_supremacy_weight
+		value = 40
+	}
+
+}
+
+USS_truck_export = { #GM
+	allowed = {
+		original_tag = USS
+	}
+	enable = {
+		has_dlc = "Arms Against Tyranny"
+		date > 1938.1.1
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = motorized
+		value = 1
+	}
+	ai_strategy = {
+		type = equipment_production_factor
+		id = motorized
+		value = 40
+	}
+	ai_strategy = {
+		type = equipment_market_for_sale_factor
+		id = motorized
+		value = 100
+	}
+}
+
+USS_fighter_export = { #GM
+	allowed = {
+		original_tag = USS
+	}
+	enable = {
+		has_dlc = "Arms Against Tyranny"
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 15
+	}
+	ai_strategy = {
+		type = equipment_production_min_factories
+		id = fighter
+		value = 1
+	}
+	ai_strategy = {
+		type = equipment_market_for_sale_factor
+		id = fighter
+		value = 300 #We mostly use CV fighters
+	}
+	
+	ai_strategy = {
+		type = equipment_market_for_sale_threshold
+		id = fighter
+		value = -60
+	}
+}
+
+USS_sugar_daddy_for_FRN = {
+	allowed = { original_tag = USS }
+	enable = {
+		NOT = { has_war_with = FRN }
+		has_government = democratic
+		FRN = {
+			has_war = yes
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = FRN
+		value = 500
+	}
+}
+
+USS_sugar_daddy_for_LIV = {
+	allowed = { original_tag = USS }
+	enable = {
+		NOT = { has_war_with = LIV }
+		has_government = democratic
+		LIV = {
+			has_war = yes
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = LIV
+		value = 500
+	}
+}
+USS_sugar_daddy_for_HRO = {
+	allowed = { original_tag = USS }
+	enable = {
+		NOT = { has_war_with = HRO }
+		has_government = democratic
+		HRO = {
+			has_war = yes
+		}
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = send_lend_lease_desire
+		id = HRO
+		value = 500
+	}
+}
+
+USS_tank_production = {
+	
+	allowed = {
+		original_tag = USS
+	}
+	enable = {
+		always = yes
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = equipment_production_factor
+		id = armor
+		value = 500
+	}
+	ai_strategy = {
+		type = role_ratio
+		id = armor
+		value = 4
+	}
+	ai_strategy = {
+		type = garrison
+		value = -500
+	}
+}
+

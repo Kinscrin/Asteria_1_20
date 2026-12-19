@@ -1,0 +1,43 @@
+
+
+###### SeaLand Medals #######
+
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_COL_medal_1"
+		texturefile = "gfx/interface/medals/COL_medal_1.dds"
+	}
+	
+    spriteType = {
+		name = "GFX_COL_medal_2"
+		texturefile = "gfx/interface/medals/COL_medal_2.dds"
+	}
+    	
+    spriteType = {
+		name = "GFX_COL_medal_3"
+		texturefile = "gfx/interface/medals/COL_medal_3.dds"
+	}
+    	
+    spriteType = {
+		name = "GFX_COL_medal_4"
+		texturefile = "gfx/interface/medals/COL_medal_4.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_COL_medal_5"
+		texturefile = "gfx/interface/medals/COL_medal_5.dds"
+	}
+	
+	spriteType = {
+		name = "GFX_medal_icon_col"
+		texturefile = "gfx/interface/medals/COL_medal_strip.dds"
+		noOfFrames = 5
+    }
+	
+	spriteType = {
+		name = "GFX_medal_icon_col_large"
+		texturefile = "gfx/interface/medals/COL_medal_strip_large.dds"
+		noOfFrames = 5
+    }
+}

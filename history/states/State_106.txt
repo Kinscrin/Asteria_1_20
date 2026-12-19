@@ -1,0 +1,24 @@
+
+state={
+	id=106
+	name="STATE_106"
+	history={
+		owner = WER
+		add_core_of = WER
+		victory_points = { 1555 5 }
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+			arms_factory = 1
+        }
+	}
+	provinces={
+		28 187 534 653 716 719 803 934 1386 1542 1555 1605 1842 2134 2154 2202 2222 2278 2546 2624 3190 3194 3211 3218 3220 3224 3229 3249 
+	}
+	buildings_max_level_factor=1.000
+    manpower=1460000
+    state_category = town
+	resources = {
+        aluminium = 10
+    }
+}

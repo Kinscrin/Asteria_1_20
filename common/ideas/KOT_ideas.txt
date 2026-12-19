@@ -1,0 +1,113 @@
+ideas = {
+	mobilization_laws = {
+}
+	economy = {
+}
+	political_advisor = {
+		maxccf = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { fascist_militia_leader feminist_ultranationalist}
+			picture = "hcsXxalU-483275"
+		}
+		maxccf = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { liberal_democratic_paragon professional_crisis_solver}
+			picture = "jitWdebf-483269"
+		}
+		maxccf = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { communist_revolutionary}
+			picture = "uLAWnXiR-484113"
+		}
+		triadaregentov = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { monarchist_media_mogul council_of_theorists}
+			picture = "IVwytWNj-483268"
+		}
+}
+	tank_manufacturer = {
+		ketuoweicijiyanjiusuobeifangfenbushiyanshi = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { medium_tank_manufacturer}
+			picture = "YKxdaGNi-611531"
+		}
+}
+	naval_manufacturer = {
+		nanfanggongyeguanzhu = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { pacific_fleet_naval_manufacturer}
+			picture = "jmOUqHFb-611556"
+		}
+}
+	aircraft_manufacturer = {
+		basikeguojiahangkongyanjiusuo = {
+			allowed = {
+				tag = KOT
+			}
+			traits = {medium_aircraft_manufacturer }
+			picture = "sfeWuYiE-611514"
+		}
+}
+	materiel_manufacturer = {
+		ketuoweicijiweiduituanzongbujunshixueyuan = {
+			allowed = {
+				tag = KOT
+			}
+			traits = {infantry_equipment_manufacturer }
+			picture = "DIEgRBqX-611513"
+		}
+		ketuoweicijiguojiayanjiusuobeifangfenyuanshiyanshibuzhongguoshihuajituan = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { artillery_manufacturer}
+			picture = "xiFZflGE-611545"
+		}
+}
+	industrial_concern = {
+		heisenlinfangshewuliju = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { nuclear_scientist nuclear_enthusiast}
+			picture = "eVzCqgfO-611523"
+		}
+		sinopec_group = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { refinery_concern}
+			picture = "XntaOoed-611525"
+		}
+}
+	theorist = {
+		maxccf = {
+			allowed = {
+				tag = KOT
+			}
+			traits = { mobile_warfare_expert}
+			ledger = army
+			picture = "HQTNJwEO-484111"
+		}
+}
+	army_chief = {
+}
+	navy_chief = {
+}
+	air_chief = {
+}
+	high_command = {
+}
+}

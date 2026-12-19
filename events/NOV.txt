@@ -1,0 +1,29 @@
+add_namespace = novgorod
+
+# История Новгорода
+country_event = {
+	id = novgorod.1
+	title = novgorod.1.t
+	desc = novgorod.1.d
+	picture = usa_election_generic
+	
+	fire_only_once = yes
+	
+	option = {
+		name = novgorod.1.a
+	}
+}
+
+# Конец
+country_event = {
+	id = novgorod.2
+	title = novgorod.2.t
+	desc = novgorod.2.d
+	picture = usa_election_generic
+	
+	fire_only_once = yes
+	
+	option = {
+		name = novgorod.2.a
+	}
+}

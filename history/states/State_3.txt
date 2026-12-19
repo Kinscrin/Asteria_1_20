@@ -1,0 +1,36 @@
+state={
+	id=3
+	name="STATE_3"
+	history={
+	
+		add_dynamic_modifier = {
+			modifier = SEA_Sealand_modifer
+			scope = SEA
+		}
+		
+		owner = SEA
+		add_core_of = SEA
+		victory_points = { 1407 50 }
+		buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+            #arms_factory = 1
+			1407 = {
+                naval_base = 10
+            }
+			2793 = { 
+                naval_base = 10
+            }
+        }
+	}
+	provinces={
+		1407 2793 
+	}
+	buildings_max_level_factor=1.000
+    manpower=180000
+    state_category = town
+	resources = {
+        oil = 35
+        steel = 20
+    }
+}

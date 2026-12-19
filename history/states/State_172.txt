@@ -1,0 +1,33 @@
+state={
+	id=172
+	name="STATE_172"
+	provinces={
+		19 111 273 491 706 720 885 901 1186 1534 2072 2412 2968 
+	}
+	history={
+		victory_points = {
+			2072 10
+		}
+		victory_points = {
+			111 2
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			111 = {
+				naval_base = 1
+			}
+			2072 = {
+				naval_base = 2
+			}
+		}
+	}
+	manpower=715420
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

@@ -1,0 +1,70 @@
+﻿l_russian:
+ # ДАННЫЕ УДАЛЕНЫ
+ ND_party:0 "§tДАННЫЕ УДАЛЕНЫ§!"
+ ND_party_russian_long:0 "§tДАННЫЕ УДАЛЕНЫ§!"
+ ND_party_russian:0 "§tДАННЫЕ УДАЛЕНЫ§!"
+
+ # Силенд
+ SEA_communism_party:0 "КПСССР"
+ SEA_communism_party_russian_long:0 "Коммунистическая партия Силендской Советской Социалистической Республики"
+ SEA_communism_party_russian:0 "КПСССР"
+ 
+ SEA_fascism_party:0 "СБО"
+ SEA_fascism_party_russian_long:0 "Силендская боевая организация"
+ SEA_fascism_party_russian:0 "СБО"
+ 
+ SEA_neutrality_party:0 "Военная хунта"
+ SEA_neutrality_party_russian_long:0 "Авторитарная военная хунта, установленная малой частью генералитета."
+ SEA_neutrality_party_russian:0 "Военная хунта"
+ 
+ # Белфаст
+ BEF_democratic_party:0 "СДПБ"
+ BEF_democratic_party_russian_long:0 "Социал-демократическая партия Белфаста"
+ BEF_democratic_party_russian:0 "СДПБ"
+ BEF_communism_party:0 "СА"
+ BEF_communism_party_russian_long:0 "Силендская Администрация"
+ BEF_communism_party_russian:0 "СА"
+ BEF_neutrality_party:0 "БА"
+ BEF_neutrality_party_russian_long:0 "Бристольская Администрация"
+ BEF_neutrality_party_russian:0 "БА"
+ 
+ # СССР Паши Майнера
+ USR_communism_party:0 "КПАС"
+ USR_communism_party_russian_long:0 "Коммунистическая партия админского СССР"
+ USR_communism_party_russian:0 "КПАС"
+ 
+ # ХНР
+ KNR_communism_party:0 "НП"
+ KNR_communism_party_russian_long:0 "Народная партия"
+ KNR_communism_party_russian:0 "НП"
+ 
+ # Курск
+ KUS_Sealand_communism_party:0 "СА"
+ KUS_Sealand_communism_party_russian_long:0 "Силендская Администрация"
+ KUS_Sealand_communism_party_russian:0 "СА"
+ 
+ KUS_Sealand_fascism_party:0 "СА"
+ KUS_Sealand_fascism_party_russian_long:0 "Силендская Администрация" # возможно стоит поменять ???
+ KUS_Sealand_fascism_party_russian:0 "СА"
+ 
+ KUS_Sealand_fascism_party_2:0 "СПИ"
+ KUS_Sealand_fascism_party_russian_long_2:0 "Силендское Правительство в Изгнании" 
+ KUS_Sealand_fascism_party_russian_2:0 "СПИ"
+ 
+ KUS_fascism_party:0 "АПК"
+ KUS_fascism_party_russian_long:0 "Анти-Пиратская Коалиция" 
+ KUS_fascism_party_russian:0 "АПК"
+ 
+ KUS_neutrality_party:0 "КА"
+ KUS_neutrality_party_russian_long:0 "Курская Администрация Мао Цзэдуна"
+ KUS_neutrality_party_russian:0 "КА"
+ 
+ # Вертланд
+ WER_Sealand_communism_party:0 "Социалистическая Партия Силенда"
+ WER_Sealand_communism_party_russian_long:0 "Социалистическая Партия Силенда"
+ WER_Sealand_communism_party_russian:0 "Социалистическая Партия Силенда"
+ 
+ # Рум
+ RUM_fascism_party:0 "Черносотенцы"
+ RUM_fascism_party_russian_long:0 "Черносотенцы" 
+ RUM_fascism_party_russian:0 "Черносотенцы"

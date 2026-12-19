@@ -1,0 +1,27 @@
+
+state={
+	id=124
+	name="STATE_124"
+	history={
+		victory_points = { 549 20 }
+		victory_points = {
+			516 5
+		}
+		victory_points = {
+			1403 5
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NOV
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+       		}
+	}
+	provinces={
+		146 256 516 531 549 612 971 1007 1030 1072 1256 1372 1403 1412 1439 1546 1807 1820 2015 2078 2119 2212 2570 2958 2964 2970 
+	}
+	buildings_max_level_factor=1.000
+    manpower=2280000
+    state_category = large_town
+}

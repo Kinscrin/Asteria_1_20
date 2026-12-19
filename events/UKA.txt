@@ -1,0 +1,79 @@
+add_namespace = UKA
+
+country_event = {
+	id = UKA.1
+	title = UKA.1.t
+	desc = UKA.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = UKA.1.a
+		ai_chance = {
+			factor = 10
+		}
+		UNR = {
+			annex = UKA
+		}
+	}
+	option = {
+		name = UKA.1.b
+		ai_chance = {
+			factor = 40
+		}
+		UNR = {
+			puppet = UKA
+		}
+	}
+	option = {
+		name = UKA.1.c
+		ai_chance = {
+			factor = 50
+		}
+  		UNR = {
+			create_wargoal = {
+  			 	target = UKA
+           		type = take_state_focus
+            	generator = { 123 }
+        	}
+		}
+	}
+}
+
+### priglashenie v alyans s kototszmom
+country_event = {
+	id = UKA.2
+	title = UKA.2.t
+	desc = UKA.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "ОЛДЫ ТУТ? МОЖЕМ ПОВТОРИТЬ! ТОТАЛЬНАЯ ВОЙНА АААААААА"
+		KOT = { add_to_faction = UKA }
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 1
+				is_historical_focus_on = yes
+			}
+		}
+		add_ai_strategy = {
+			type = alliance
+			id = KOT
+			value = 500
+		}
+	}
+	option = {
+		name = "Мы не готовы рисковать."
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}

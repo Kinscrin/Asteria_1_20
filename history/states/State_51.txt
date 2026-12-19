@@ -1,0 +1,29 @@
+
+state={
+	id=51
+	name="STATE_51"
+
+	history={
+		victory_points = {
+			2082 10 
+		}
+		owner = USS
+		add_core_of = USS
+		add_core_of = SWH
+		add_core_of = VLF
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			air_base = 3
+		}
+
+	}
+
+	provinces={
+		59 100 163 383 454 502 723 950 1088 1188 1410 1465 1493 1597 1667 1929 1983 2082 2341 3216 3227 10124 10125 10181 10183 10186 10187 10189 10190 10192 10193 10194 10196 10198 10199 10203 10204 10205 10206 10208 10241 10242 
+	}
+	manpower=700000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

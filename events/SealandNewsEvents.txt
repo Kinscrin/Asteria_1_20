@@ -1,0 +1,202 @@
+add_namespace = sealandnews
+
+#news_event = {
+#	id = sealandnews.1
+#	title = sealand.3000.t
+#	desc = sealand.3000.d
+#	#picture = GFX_news_event_hol_polderen
+#	picture = GFX_bitva_za_Sealand_news
+#	
+#
+#	major = yes
+#
+#	is_triggered_only = yes
+#	
+#
+#	option = {
+#		name = sealand.3000.a
+#		trigger = { NOT = { tag = PIR } }
+#		hidden_effect = {
+#		country_event = {
+#				id = sealandnews.2
+#				days = 0
+#				random_hours = 3
+#			}
+#		}
+#	}
+#	option = {
+#		name = sealand.3000.b
+#		trigger = { tag = PIR } # Добавить ещё страны ?? Если да, то нужно не забыть про sealandnews.2
+#		hidden_effect = {
+#		country_event = {
+#				id = sealandnews.2
+#				days = 0
+#				random_hours = 3
+#			}
+#		}
+#	}
+#}
+
+#news_event = { 
+#	id = sealandnews.2
+#	title = sealand.3000.1.t
+#	desc = sealand.3000.1.d
+#	#picture = GFX_news_event_hol_polderen
+#	picture = GFX_bitva_za_Sealand_news
+#	
+#	is_triggered_only = yes
+#	#major = yes
+#
+#	
+#	option = {
+#		name = sealand.3000.1.a
+#		trigger = { NOT = { tag = PIR } }
+#	}
+#	option = {
+#		name = sealand.3000.1.b
+#		trigger = { tag = PIR }
+#	}
+#}
+
+news_event = { # Первая битва за Силенд
+	id = sealandnews.1
+	title = sealand.3000.1.t
+	desc = sealand.3000.1.d
+	#picture = GFX_news_event_hol_polderen
+	picture = GFX_bitva_za_Sealand_news
+	
+	is_triggered_only = yes
+	
+	major = yes
+	
+	option = {
+		name = sealand.3000.1.a
+		trigger = { NOT = { tag = PIR tag = KNR tag = NOK tag = WER tag = SEA } }
+	}
+	option = {
+		name = sealand.3000.1.b
+		trigger = { tag = KNR }
+	}
+	option = {
+		name = sealand.3000.1.c
+		trigger = { tag = PIR }
+	}
+	option = {
+		name = sealand.3000.1.d
+		trigger = { tag = NOK }
+	}
+	option = {
+		name = sealand.3000.1.s
+		trigger = { tag = SEA }
+	}
+	option = {
+		name = sealand.3000.1.e1
+		trigger = { 
+			tag = WER
+			SEA = { NOT = { has_country_flag = pomosh_bydet } }
+		}
+	}
+	option = {
+		name = sealand.3000.1.e2
+		trigger = { 
+			tag = WER
+			SEA = { has_country_flag = pomosh_bydet }
+		}
+	}
+}
+
+news_event = { # Посол Силенда
+	id = sealandnews.3
+	title = sealand.7.t
+	desc = sealand.7.d
+	picture = GFX_posol_v_Vertland_news
+	
+
+	major = yes
+
+	is_triggered_only = yes
+	
+
+	option = {
+		name = sealand.7.dopolnitelnoe.a
+		trigger = {
+			NOT = { tag = SEA } 
+			NOT = { tag = WER }
+		}
+	}
+	
+	option = {
+		name = sealand.7.dopolnitelnoe_vertland.a
+		trigger = {
+			tag = WER
+		} 
+		}
+	
+	option = {
+		name = sealand.7.a
+		trigger = {
+			tag = SEA
+		}
+		WER = {
+				add_to_variable = {
+					var = recognition_var
+					value = 90
+				}
+			}
+		}
+}
+
+
+news_event = { # Силенд в Курске
+	id = sealandnews.4
+	title = sealand.10.t
+	desc = sealand.10.d
+	picture = GFX_Sealand_v_Kyrske_news
+	
+
+	major = yes
+
+	is_triggered_only = yes
+	
+
+	option = {
+		name = sealand.10.dopolnitelnoe.a
+		trigger = { 
+				NOT = { tag = SEA } 
+				NOT = { tag = WER } 
+			}
+	}
+	
+	option = {
+		name = sealand.10.vertland.a
+		trigger = { 
+			tag = WER
+		} 
+	}
+	
+	option = {
+		name = sealand.10.a
+		trigger = { 
+			tag = SEA 
+		} 
+	}
+}
+
+
+news_event = { # Посольство в США ??
+	id = sealandnews.5
+	title = sealand.11.t
+	desc = sealand.11.d
+	picture = GFX_posol_v_Vertland_news
+	
+
+	major = yes
+
+	is_triggered_only = yes
+	
+
+	option = {
+		name = sealand.11.a
+	}
+
+}

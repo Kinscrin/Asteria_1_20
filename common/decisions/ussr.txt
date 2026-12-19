@@ -1,0 +1,23 @@
+ussr_category = {
+    unite_HSE = {
+	
+        fire_only_once = yes
+		cost = 100
+		
+        allowed = {
+            tag = USR        # Убрал комментирование, так как это решение видели все страны
+        }
+		
+        visible = {
+            #country_exists = ARK
+            #country_exists = WER
+        }
+		
+        available = {  
+        }
+		
+        complete_effect = {
+            add_stability = 0.5
+        }		
+    }
+}

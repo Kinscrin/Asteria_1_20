@@ -1,0 +1,84 @@
+STR_skpuppet = {
+	color = rgb { 175 39 61 }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+# ===== Ягодания: косметические теги (партии) и Комиссариаты — цвет как у Ягодании =====
+YAG_COMMUNE = {
+	color = rgb { 97 85 149 }
+}
+YAG_JUNTA = {
+	color = rgb { 97 85 149 }
+}
+YAG_REICH = {
+	color = rgb { 97 85 149 }
+}
+YAG_FED = {
+	color = rgb { 97 85 149 }
+}
+YAG_HOLY_EMPIRE = {
+	color = rgb { 97 85 149 }
+}
+YAG_SIRAKAWA = {
+	color = rgb { 97 85 149 }
+}
+BRO_KOM = {
+	color = rgb { 97 85 149 }
+}
+BEF_KOM = {
+	color = rgb { 97 85 149 }
+}
+UKA_KOM = {
+	color = rgb { 97 85 149 }
+}
+
+# ===== Sealand Asteria Mod: косметические теги =====
+SEE = {
+	color = rgb { 204 102 0 }
+	color_ui = rgb { 204 102 0 }
+}
+
+KUS = {
+	color = rgb { 74 0 0 }
+	color_ui = rgb { 74 0 0 }
+}
+
+KUS_Sealand = {
+	color = rgb { 74 0 0 }
+	color_ui = rgb { 74 0 0 }
+}
+
+KUS_staraia_administrachia = {
+	color = rgb { 0 51 102 }
+	color_ui = rgb { 0 51 102 }
+}
+
+KUS_J = {
+	color = rgb { 76 46 76 }
+	color_ui = rgb { 76 46 76 }
+}
+
+SEA_2 = {
+	color = rgb { 255 0 0 }
+	color_ui = rgb { 255 0 0 }
+}
+
+# ===== УНР: косметические теги (документ Fire G) =====
+UNR_FSYUR = {
+	color = rgb { 190 30 30 }
+	color_ui = rgb { 190 30 30 }
+}
+UNR_GETMANATE = {
+	color = rgb { 30 70 160 }
+	color_ui = rgb { 30 70 160 }
+}

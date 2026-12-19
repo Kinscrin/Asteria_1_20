@@ -1,0 +1,30 @@
+
+state={
+	id=45
+	name="STATE_45"
+	history={
+		owner = KNR
+		add_core_of = KNR
+		buildings = {
+            infrastructure = 3
+            industrial_complex = 1
+            arms_factory = 1
+			air_base = 5
+			3711 = {
+                naval_base = 5
+            }
+			3714 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		236 1508 1854 2371 2476 2489 3711 3712 3714 3719 3722 3726 3730 
+	}
+	buildings_max_level_factor=1.000
+    manpower=114000
+    state_category = town
+	resources = {
+        steel = 15
+    }
+}

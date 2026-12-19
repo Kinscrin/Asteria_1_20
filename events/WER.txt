@@ -1,0 +1,106 @@
+add_namespace = WER
+
+# Pact
+country_event = {
+	id = WER.1
+	title = WER.1.t
+	desc = WER.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WER.1.a
+		ai_chance = {
+			factor = 35
+		}
+		give_guarantee = UNR
+		UNR = {
+			give_guarantee = WER
+		}
+		diplomatic_relation = {
+			country = UNR
+			relation = non_aggression_pact
+			active = no
+		}
+		UNR = {
+			diplomatic_relation = {
+				country = UNR
+				relation = non_aggression_pact
+				active = no
+			}
+		}
+	}
+	option = {
+		name = WER.1.b
+		ai_chance = {
+			factor = 65
+		}
+	}
+}
+country_event = {
+	id = WER.2
+	title = WER.2.t
+	desc = WER.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WER.2.a
+		ai_chance = {
+			factor = 0
+		}
+		UNR = {
+			annex = WER
+			set_cosmetic_tag = CON
+		}
+	}
+	option = {
+		name = WER.2.b
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = WER.3
+	title = WER.3.t
+	desc = WER.3.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WER.3.a
+		ai_chance = {
+			factor = 100
+		}
+		WER = {
+			create_faction = WER123
+			WER = { add_to_faction = USS}
+			WER = { add_to_faction = ARK}
+			create_wargoal = {
+			type = puppet_wargoal_focus
+			target = ROOT
+			}
+			}
+		}
+}
+country_event = {
+	id = WER.4
+	title = WER.4.t
+	desc = WER.4.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = WER.4.a
+		ai_chance = {
+			factor = 100
+		}
+		UNR = { 
+			transfer_state = 89
+			}
+}

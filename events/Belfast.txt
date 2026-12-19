@@ -1,0 +1,84 @@
+add_namespace = belfast
+
+country_event = {
+	id = belfast.1
+	title = belfast.1.t
+	desc = belfast.1.d
+	picture = GFX_my_reaction_to_that_information
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = belfast.1.a
+		country_event = { id = belfast.2  days = 2 }
+	}
+}
+
+
+country_event = {
+	id = belfast.2
+	title = belfast.2.t
+	desc = belfast.2.d
+	picture = GFX_belfast
+	
+	is_triggered_only = yes
+	
+	option = { 
+		name = belfast.2.a # +15 полит власти + 5% стабильности
+		add_political_power = 15
+		add_stability = 0.05
+	}
+}
+
+
+country_event = {
+	id = belfast.3
+	title = belfast.3.t
+	desc = belfast.3.d
+	picture = GFX_lodki_v_belfaste
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = belfast.3.a
+		add_equipment_to_stockpile = {
+			type = convoy
+			amount = 15
+			producer = ROOT
+		}
+	}
+}
+
+country_event = {
+	id = belfast.4
+	title = belfast.4.t
+	desc = belfast.4.d
+	picture = GFX_inventar
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = belfast.4.a # + 100 полит власти, +1000 винтовок, +15 доп останщения
+		add_political_power = 100
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 500
+			producer = BEL
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 150
+			producer = USS
+		}
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 350
+			producer = BRO
+		}
+		add_equipment_to_stockpile = {
+			type = support_equipment
+			amount = 15
+			producer = BEL
+		}
+	}
+}

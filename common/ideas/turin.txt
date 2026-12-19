@@ -1,0 +1,189 @@
+ideas = {
+
+	country = {
+		vremennoe_pravytelstvo = {
+			picture = BUL_condemn_macedonian_organizations
+			
+			modifier = {
+				stability_factor = -0.2
+				war_support_factor = -0.1
+				political_power_factor = -0.5
+			}
+		}
+		proekt_nova = {
+			picture = generic_industry_1
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+			}
+		}
+		vnutrepoliticheskiye_voprosy = {
+			picture = goal_generic_demand_territory
+			
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = -0.1
+				political_power_factor = -0.5
+			}
+		}
+		programa_veldana = {
+			picture = BUL_plot_against_boris
+			
+			modifier = {
+				stability_factor = 0.1
+				fascism_drift = 0.1
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		programa_gorbacheva = {
+			picture = spr_masters_of_our_own_fate
+			
+			modifier = {
+				political_power_factor = 0.1
+				communism_drift = 0.1
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		doloy_socialism = {
+			picture = eng_crush_the_dream
+			
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = 0.1
+				mobilization_speed = -0.05
+				communism_drift = -0.1
+			}
+		}
+		znaem_istoriyu = {
+			picture = eng_concessions_to_the_trade_unions
+			
+			modifier = {
+			    research_speed_factor = 0.1
+				local_resources_factor = 0.05
+			}
+		}
+		zadavite_ih_uze = {
+			picture = eng_move_to_secure_the_dominions
+			
+			modifier = {
+				war_support_factor = 0.15
+				democratic_drift = -0.1
+			}
+		}
+		idei_grazdan = {
+			picture = eng_concessions_to_the_trade_unions
+			
+			modifier = {
+			    research_speed_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.1
+			}
+		}
+		pravytelstvo_dictatury = {
+			picture = ger_reichskommisariats
+			
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = 0.05
+				conscription_factor = 0.05
+			}
+		}
+		socialism_kak_osnova = {
+			picture = okonchatelnoeustanovlenie-384954
+			
+			modifier = {
+				stability_factor = 0.1
+				conscription_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		lavovye_ruki = {
+			picture = focus_generic_tungsten
+			
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		obrok_dlya_gorodov = {
+			picture = focus_fra_devalue_the_franc
+			
+			modifier = {
+				local_resources_factor = 0.15
+			}
+		}
+		golod = {
+			picture = mex_privatisation
+			
+			modifier = {
+				stability_factor = -0.2
+				war_support_factor = -0.15
+				mobilization_speed = -0.1
+				conscription_factor = -0.1
+			}
+		}
+		golod2 = {
+			picture = mex_privatisation
+			
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.10
+				mobilization_speed = -0.05
+				conscription_factor = -0.05
+			}
+		}
+		golod3 = {
+			picture = mex_privatisation
+			
+			modifier = {
+				stability_factor = -0.10
+				war_support_factor = -0.05
+				mobilization_speed = -0.025
+				conscription_factor = -0.03
+			}
+		}
+		ainzac_komandy = {
+			picture = mex_privatisation
+			
+			modifier = {
+				stability_factor = -0.05
+				war_support_factor = 0.05
+				political_power_gain = 0.3
+			}
+		}
+		ainzac_komandy2 = {
+			picture = mex_privatisation
+			
+			modifier = {
+				stability_factor = -0.1
+				war_support_factor = 0.1
+				political_power_gain = 0.5
+			}
+		}
+		zalog_infrastructury = {
+			picture = mex_privatisation
+			
+			modifier = {
+                production_speed_buildings_factor = 0.1
+				production_speed_infrastructure_factor = 0.15
+			}
+		}
+		fiskalnaya_politika = {
+			picture = mex_privatisation
+			
+			modifier = {
+                local_resources_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.05
+			}
+		}
+		krizis_prodovolstviya = {
+			picture = mex_privatisation
+			
+			modifier = {
+                stability_factor = -0.1
+				war_support_factor = -0.1
+				production_speed_buildings_factor = 0.15
+			}
+		}
+	}
+}

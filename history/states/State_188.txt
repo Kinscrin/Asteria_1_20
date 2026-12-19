@@ -1,0 +1,24 @@
+
+state={
+	id=188
+	name="STATE_188"
+
+	history={
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = NRL
+		buildings = {
+			infrastructure = 1
+			air_base = 3
+		}
+
+	}
+
+	provinces={
+		144 288 306 347 435 718 784 865 1276 1499 1549 1607 2547 2950 
+	}
+	manpower=90000
+	buildings_max_level_factor=1.000
+	state_category=rural
+	local_supplies=0.000
+}

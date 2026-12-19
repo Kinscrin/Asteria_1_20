@@ -1,0 +1,63 @@
+﻿l_russian:
+ # Партии
+ KOT_democratic_party:0 "ПР"
+ KOT_democratic_party_long:0 "Партия Регионов"
+ KOT_democratic_party_DESC:0 "Сторонники идеи равноправного правления между регентами и герцогами"
+ 
+ KOT_fascism_party:0 "РПК"
+ KOT_fascism_party_long:0 "Реваншистская партия Котоцизма"
+ KOT_fascism_party_DESC:0 "Союз правых сил в лице Енота и членов национальных меньшинств"
+ 
+ KOT_communism_party:0 "КПК"
+ KOT_communism_party_long:0 "Коммунистическая партия Котоцизма"
+ KOT_communism_party_DESC:0 "Союз умеренных левых сил, поддерживающих идею полного объединения страны"
+ 
+ KOT_neutrality_party:0 "СР"
+ KOT_neutrality_party_long:0 "Совет Регентов"
+ KOT_neutrality_party_DESC:0 "Объединение трёх самых влиятельных герцогов, которые управляют страной от имени короля"
+ 
+ KOT_neutrality2_party:0 "Культ"
+ KOT_neutrality2_party_long:0 "Люксембургский Союз Дуткистов"
+ KOT_neutrality2_party_DESC:0 ""
+ 
+ # Лидеры
+ KOT_Maxccf:0 "Максимильян Схоф"
+ KOT_M1kat0:0 "Малкат"
+ KOT_BobrDobr:0 "Бобр Добров"
+ KOT_BasakUhito:0 "Баск Ухитто"
+ KOT_ParanormalEnot:0 "Паранормальный Енот"
+ KOT_GanterON:0 "Гантер"
+ KOT_RadioGraf:0 "Радио-Граф"
+ 
+ # Вариации названий страны
+ KOT_democratic:5 "Соединенные Южно-Астерийские Штаты"
+ KOT_democratic_DEF:5 "Соединенные Южно-Астерийские Штаты"
+ KOT_democratic_ADJ:5 "Котоцист"
+ 
+ KOT_fascism:5 "Церковные владения Дутки на Земле"
+ KOT_fascism_DEF:5 "Церковные владения Дутки на Земле"
+ KOT_fascism_ADJ:5 "Котоцист"
+ 
+ KOT_communism:5 "КНР"
+ KOT_communism_DEF:5 "Котоцистская Народная Республика"
+ KOT_communism_ADJ:5 "Котоцист"
+ 
+ KOT_neutrality:5 "Королевство Котоцизм"
+ KOT_neutrality_DEF:5 "Королевство Котоцизм"
+ KOT_neutrality_ADJ:5 "Котоцист"
+ 
+ # Концерн
+ sinopec_group:0 "Sinopec Group"
+ 
+ # Идеи
+ KOT_idea__:0 "Дремлющее царство"
+
+ 
+ # ЧЕ НАХУЙ??
+ triadaregentov:0 "Триада Регентов"
+ ketuoweicijiyanjiusuobeifangfenbushiyanshi:0 "科托維茨基研究所北方分部實驗室"
+ nanfanggongyeguanzhu:0 "南方工業關注"
+ basikeguojiahangkongyanjiusuo:0 "巴斯克國家航空研究所"
+ ketuoweicijiweiduituanzongbujunshixueyuan:0 "科托維茨基衛隊團總部軍事學院"
+ ketuoweicijiguojiayanjiusuobeifangfenyuanshiyanshibuzhongguoshihuajituan:0 "科托維茨基國家研究所北方分院實驗室部（中國石化集團）"
+ heisenlinfangshewuliju:0 "黑森林放射物理局"

@@ -1,0 +1,44 @@
+
+state={
+	id=132
+	name="STATE_132"
+	resources={
+		chromium=5.000
+	}
+
+	history={
+		victory_points = {
+			759 15 
+		}
+		victory_points = {
+			3018 6 
+		}
+		victory_points = {
+			1622 7 
+		}
+		victory_points = {
+			3065 3 
+		}
+		owner = NOK
+		add_core_of = NOK
+		add_core_of = CEN
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 1
+			759 = {
+				naval_base = 2
+			}
+
+		}
+
+	}
+
+	provinces={
+		316 380 384 587 590 707 759 888 905 912 1060 1068 1103 1197 1231 1296 1519 1622 1658 1659 1731 1955 1970 2062 2215 2309 2506 3002 3014 3018 3026 3061 3065 
+	}
+	manpower=806000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

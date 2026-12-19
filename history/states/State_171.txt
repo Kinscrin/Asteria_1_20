@@ -1,0 +1,29 @@
+state={
+	id=171
+	name="STATE_171"
+	provinces={
+		913 1447 1837 2219 2444 2457 
+	}
+	history={
+		owner = WER
+		add_core_of = WER
+		add_core_of = KUS
+		#add_claim_by = SEA # Это должно быть по фокусам
+		victory_points = {
+			2219 20 
+		}
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 1
+			dockyard = 1
+			2219 = {
+				naval_base = 3
+			}
+		}
+	}
+	manpower=945362
+	state_category = town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

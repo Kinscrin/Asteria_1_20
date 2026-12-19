@@ -1,0 +1,228 @@
+ideas = {
+
+	country = {
+		
+		HRO_zamok_Hrodgar = {
+		
+			picture = HRO_Zamochek
+			
+			allowed_civil_war = {
+				always = no
+			} 
+			
+			cancel = {
+				NOT = { controls_province = 708 }
+			}
+			
+			modifier = {
+				stability_factor = 0.015
+				production_speed_bunker_factor = 0.05
+				acclimatization_cold_climate_gain_factor = 0.05
+				#repair_speed_bunker_factor = 0.5
+			}
+		}
+		
+		HRO_Ataka_idea = {	
+			picture = chi_army_corruption3
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.1
+			}
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.01
+			}
+		}
+		
+		HRO_Ataka_idea_2 = {	
+			picture = chi_army_corruption3
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.2
+			}
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.01
+			}
+		}
+		
+		HRO_Zashita_idea = {	
+			picture = chi_army_corruption3
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = NOK
+				defense_bonus_against = 0.1
+			}
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.01
+			}
+		}
+		
+		HRO_Zashita_idea_2 = {	
+			picture = chi_army_corruption3
+			allowed_civil_war = {
+				always = yes
+			}
+			targeted_modifier = {
+				tag = NOK
+				defense_bonus_against = 0.2
+			}
+			modifier = {
+				conscription_factor = 0.1
+				army_morale_factor = 0.01
+			}
+		}
+		
+		HRO_Vrediteli = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = -0.15
+				production_speed_buildings_factor = -0.2
+			}
+		}
+		
+		HRO_nexvatka_kadrov = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				research_speed_factor = -0.15
+				production_speed_buildings_factor = -0.1
+			}
+		}
+		
+		HRO_uzhasnaya_rozhdaemost = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				conscription_factor = -0.2
+				MONTHLY_POPULATION = -0.1
+			}
+		}
+		
+		HRO_uzhasnaya_rozhdaemost_2 = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				conscription_factor = -0.2
+			}
+		}
+		
+		HRO_uzhasnaya_rozhdaemost_3 = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				conscription_factor = -0.1
+			}
+		}
+		
+		HRO_Uspokoenniy_Narod = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				stability_factor = 0.1
+				political_power_factor = 0.15
+				consumer_goods_factor = -0.15
+			}
+		}
+		
+		HRO_Za_Hrodgar_idea = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.15
+				army_speed_factor = 0.1
+			}
+		}
+		
+		HRO_Propaganda_Protiv_SK_idea = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				weekly_manpower = 750
+				army_org_factor = 0.1
+				army_morale_factor = 0.15
+			}
+			targeted_modifier = {
+				tag = NOK
+				attack_bonus_against = 0.1
+				defense_bonus_against = 0.1
+			}
+		}
+		
+		HRO_Sovremennie_Zavodi = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				production_speed_arms_factory_factor = 0.125
+			}
+		}
+		
+		HRO_Guildiya_Proricateley = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				research_speed_factor = 0.15
+			}
+		}
+		
+		HRO_Guildiya_Proricateley_2 = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				research_speed_factor = 0.15
+				crypto_strength = 1
+				decryption_power_factor = 0.3
+				agency_upgrade_time = -0.15
+				civilian_intel_to_others = -0.15
+				enemy_operative_capture_chance_factor = 0.15
+				enemy_operative_detection_chance_factor = 0.25
+				resistance_growth_on_our_occupied_states = 0.15
+				operative_slot = 1
+			}
+		}
+		
+		HRO_Razvitaya_Promka = {
+			picture = cze_planning_bonus
+			allowed_civil_war = {
+				always = yes
+			}
+			modifier = {
+				consumer_goods_factor = -0.1
+				production_speed_industrial_complex_factor = 0.1
+			}
+		}
+	}
+}

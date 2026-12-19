@@ -1,0 +1,26 @@
+
+state={
+	id=100
+	name="STATE_100"
+	history={
+		owner = WER
+		add_core_of = WER
+		victory_points = { 3351 5 }
+		buildings = {
+            infrastructure = 2
+			industrial_complex = 1
+			1830 = {
+                naval_base = 5
+            }
+			2087 = {
+                naval_base = 1
+            }
+        }
+	}
+	provinces={
+		199 756 831 890 1119 1353 1440 1712 1789 1830 1835 1882 1907 1943 2045 2087 2206 2262 2268 2399 2420 2443 3237 3258 3279 3290 3291 3310 3324 3330 3337 3351 3367 
+	}
+	buildings_max_level_factor=1.000
+    manpower=390000
+    state_category = rural
+}

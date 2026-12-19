@@ -1,0 +1,46 @@
+
+state={
+	id=154
+	name="STATE_154"
+	resources={
+		chromium=25
+	}
+
+	history={
+		owner = KOT
+		add_core_of = KOT
+		victory_points = {
+			92 15 
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			92 = {
+				naval_base = 5
+
+			}
+			1654 = {
+				naval_base = 4
+
+			}
+			12 = {
+				naval_base = 3
+
+			}
+			2145 = {
+				naval_base = 3
+
+			}
+
+		}
+
+	}
+
+	provinces={
+		12 32 52 92 237 277 462 629 903 1335 1346 1364 1510 1567 1654 1819 1844 1931 1987 2145 2158 2383 2460 3370 3405 3407 3429 3444 3448 3453 
+	}
+	manpower=779000
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

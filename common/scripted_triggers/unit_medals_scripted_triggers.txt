@@ -1,0 +1,160 @@
+#scripted triggers for Division Medals feature
+
+should_have_german_medals_trigger = {
+	OR = {
+		original_tag = GER
+		# Астерия
+		original_tag = WER
+	}
+}
+
+should_have_usa_medals_trigger = {
+	OR = {
+		original_tag = USA
+		# Астерия
+		original_tag = USS
+		original_tag = SWH
+		original_tag = SOS
+		original_tag = SCH
+		original_tag = SOA
+		original_tag = OMS
+	}
+}
+
+should_have_soviet_medals_trigger = {
+	OR = {
+		original_tag = SOV
+		# Астерия
+		original_tag = USR
+		original_tag = KNR
+	}
+}
+
+should_have_english_medals_trigger = {
+	OR = {
+		OR = {
+			original_tag = ENG
+			AND = {
+				OR = {
+					original_tag = CAN
+					original_tag = AST
+					original_tag = NZL
+					original_tag = SAF
+					original_tag = RAJ
+				}
+				NOT = { has_war_with = ENG }
+			}
+		}
+		# Астерия
+		original_tag = NOK
+		original_tag = BRO
+	}
+}
+
+should_have_french_medals_trigger = {
+	OR = {
+		original_tag = FRA
+		# Астерия
+		original_tag = FRN
+	}
+}
+
+should_have_italian_medals_trigger = {
+	OR = {
+		original_tag = ITA
+		# Астерия
+		original_tag = ITL
+		original_tag = TUI
+	}
+}
+
+should_have_japanese_medals_trigger = {
+	OR = {
+		original_tag = JAP
+		# Астерия
+		original_tag = KOT
+	}
+}
+
+should_have_ethiopian_medals_trigger = {
+	original_tag = ETH
+}
+
+should_have_finnish_medals_trigger = {
+	OR = {
+		original_tag = FIN
+		# Астерия
+		original_tag = FIE
+	}
+}
+
+should_have_norwegian_medals_trigger = {
+	OR = {
+		original_tag = NOR
+		# Астерия
+		original_tag = NRL
+		original_tag = SEV
+	}
+}
+
+should_have_danish_medals_trigger = {
+	original_tag = DEN
+}
+
+should_have_chilean_medals_trigger = {
+	original_tag = CHL
+}
+
+should_have_austrian_medals_trigger = {
+	original_tag = AUS
+}
+
+should_have_hungarian_medals_trigger = {
+	OR = {
+		original_tag = HUN
+		# Астерия
+		original_tag = YAG
+	}
+}
+
+should_have_czechoslovak_medals_trigger = {
+	OR = {
+		original_tag = CZE
+		# Астерия
+		original_tag = UKA
+		original_tag = UNR
+	}
+}
+
+should_have_romanian_medals_trigger = {
+	OR = {
+		original_tag = ROM
+		# Астерия
+		original_tag = RUM
+	}
+}
+
+should_have_any_unique_medals_trigger = {
+	OR = {
+		should_have_sealand_medals_trigger = yes
+		should_have_german_medals_trigger = yes
+		should_have_usa_medals_trigger = yes
+		should_have_soviet_medals_trigger = yes
+		should_have_english_medals_trigger = yes
+		should_have_french_medals_trigger = yes
+		should_have_italian_medals_trigger = yes
+		should_have_japanese_medals_trigger = yes
+		should_have_ethiopian_medals_trigger = yes
+		should_have_finnish_medals_trigger = yes
+		should_have_norwegian_medals_trigger = yes 
+		should_have_chilean_medals_trigger = yes 
+		should_have_danish_medals_trigger = yes
+		should_have_hungarian_medals_trigger = yes
+		should_have_czechoslovak_medals_trigger = yes
+		should_have_romanian_medals_trigger = yes
+	}
+}
+
+should_have_sealand_medals_trigger = {
+	original_tag = SEA
+}

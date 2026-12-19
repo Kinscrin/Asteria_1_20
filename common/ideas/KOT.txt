@@ -1,0 +1,21 @@
+ideas = {
+	country = {
+		snaryga_ot_ato = {
+			picture = goal_usa_depression_3
+			
+			modifier = {
+                production_factory_max_efficiency_factor = 0.1
+                production_factory_efficiency_gain_factor = 0.1
+                consumer_goods_factor = 0.05
+			}
+		}
+
+        reparations_from_usa = {
+			picture = goal_usa_depression_3
+			
+			modifier = {
+                consumer_goods_factor = -0.1
+			}
+		}
+    }
+}

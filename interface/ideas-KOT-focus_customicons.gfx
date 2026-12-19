@@ -1,0 +1,9 @@
+spriteTypes = { 
+	##Icon For: Дремлющее царство
+	SpriteType = { 
+		name = "GFX_idea_KOT_idea__-1099"
+		texturefile = "gfx/interface/ideas/kot-focus-ideas/KOT_idea__-1099.dds"
+	}
+
+ 
+ }

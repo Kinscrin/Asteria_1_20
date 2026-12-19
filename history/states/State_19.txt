@@ -1,0 +1,27 @@
+state={
+	id=19
+	name="STATE_19"
+	history={
+		victory_points = { 2449 10 }
+		owner = USR
+		add_core_of = USR
+		buildings = {
+            infrastructure = 4
+            
+            arms_factory = 1
+			3708 = {
+                naval_base = 3
+            }
+        }
+	}
+	provinces={
+		2112 2449 3707 3708 3709 3715 3716 3723 
+	}
+	buildings_max_level_factor=1.000
+    manpower=140200
+    state_category = town
+	state_category = town
+	resources = {
+        chromium = 10
+    }
+}

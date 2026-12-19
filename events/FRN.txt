@@ -1,0 +1,359 @@
+add_namespace = France
+add_namespace = NorthernKingdom
+add_namespace = Vertland
+
+# Сколько лет сколько зим...
+country_event = {
+	id = France.1
+	title = France.1.t # Сколько лет сколько зим...
+	desc = France.1.d # Король вернулся спустя столько времени от нашей оккупации... Рабочие и крестьяне уже натерпелись выходок СК, а дворяне возлагают большие надежды на короля, проблема лишь в том что единства среди них нет. Однако никто не знает, что от вас ожидать, милорд. Вероятно в скором времени вам предстоит избрать свой путь и повести за собой одну из групп.
+	picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.1.a # Первая строчка
+		ai_chance = {factor = 100} # Шанс выбора ИИ
+		add_political_power = 50 # Модификатор
+		add_stability = 0.1 # Модификатор
+	}
+}
+
+country_event = {
+	id = France.2
+	title = France.2.t # Критическое положение
+	desc = France.2.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.2.a # Ну и славно
+		ai_chance = {factor = 60}
+		add_political_power = 10
+		add_stability = -0.05
+	}
+	option = {
+		name = France.2.b # Так погодите, давайте больше!
+		ai_chance = {factor = 40}
+		add_political_power = -50
+		add_stability = -0.15
+		capital_scope = {
+			create_unit = {
+				division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = FRN
+			}
+			create_unit = {
+				division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = FRN
+			}
+			create_unit = {
+				division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = FRN 
+			}
+			create_unit = {
+				division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.05 start_equipment_factor = 0.95" owner = FRN
+			}
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.05
+		}
+	}
+}
+
+country_event = {
+	id = France.3
+	title = France.3.t # Знаменательный день
+	desc = France.3.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.3.a # Коммунизм
+		ai_chance = {factor = 30} # Шанс выбора ИИ
+		add_political_power = 50 # Модификатор
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+			long_name = FRN_communism_party_russian_long
+			name = FRN_communism_party_russian
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.1
+		}
+		add_political_power = 100
+	}
+	option = {
+		name = France.3.b # Нейтралитет
+		ai_chance = {factor = 50} # Шанс выбора ИИ
+		add_political_power = 50 # Модификатор
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+			long_name = FRN_neutrality_party_russian_long
+			name = FRN_neutrality_party_russian
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.1
+		}
+		add_stability = 0.1
+	}
+	option = {
+		name = France.3.c # Фашизм
+		ai_chance = {factor = 20} # Шанс выбора ИИ
+		add_political_power = 50 # Модификатор
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+			long_name = FRN_fascism_party_russian_long
+			name = FRN_fascism_party_russian
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.15
+		}
+		add_political_power = -50
+		add_stability = -0.05
+	}
+}
+
+country_event = {
+	id = France.4
+	title = France.4.t ### Идём на компромис?
+	desc = France.4.d # 
+	# picture = GFX_report_event_french_resistance_01
+	is_triggered_only = yes
+	
+	option = {
+		name = France.4.a ### Ответ Комми
+		ai_chance = {factor = 50} # Шанс выбора ИИ
+		trigger = {
+			has_government = communism
+		}
+		add_stability = 0.05
+		NOK = {
+			country_event = France.2001
+		}
+	}
+	option = {
+		name = France.4.b ### Ответ Нейтралов
+		ai_chance = {factor = 50} # Шанс выбора ИИ
+		trigger = {
+			has_government = neutrality
+		}
+		add_political_power = -50
+		add_stability = 0.10
+		give_resource_rights = {
+			receiver = NOK
+			state = 113
+		}
+		give_resource_rights = {
+			receiver = NOK
+			state = 61
+		}
+		white_peace = {
+			tag = NOK
+			message = FRA_NOK_peace_tt
+		}
+	}
+	option = {
+		name = France.4.c ### Ответ Фаши
+		ai_chance = {factor = 50} # Шанс выбора ИИ
+		trigger = {
+			has_government = fascism
+		}
+		add_political_power = 250
+		declare_war_on = {
+			target = NOK
+			type = annex_everything
+		}
+	}
+	option = {
+		name = France.4.e ### Никаких договоров!
+		ai_chance = {factor = 50} # Шанс выбора ИИ
+		declare_war_on = {
+			target = NOK
+			type = annex_everything
+		}
+	}
+}
+
+country_event = {
+	id = France.5
+	title = France.5.t # Отомстить за унижения!
+	desc = France.5.d #
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes
+	option = {
+		name = France.5.a # 
+		ai_chance = {factor = 100}
+		add_political_power = 50
+		capital_scope = {
+			create_unit = { 
+				division = "name = \"Ополченцы из г. Харстад\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+			create_unit = { 
+				division = "name = \"Ополченцы из г. Хаймибург\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+			create_unit = { 
+				division = "name = \"Ополченцы из г. Ренн\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+			create_unit = { 
+				division = "name = \"Ополченцы из порта Ледяной\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+			create_unit = { 
+				division = "name = \"Ополченцы из г. Норд-Ебеньград\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+			create_unit = { 
+				division = "name = \"Ополченцы из Замка Бомбореза\" division_template = \"Французское Боевое Ополчение\" start_experience_factor = 0.6 start_equipment_factor = 1.0" owner = FRN
+			}
+		}
+	}
+}
+
+country_event = {
+	id = France.6
+	title = France.6.t # Забыть старые обиды
+	desc = France.6.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes
+	option = {
+		name = France.6.a # Да будет дружба!
+		ai_chance = {factor = 50}
+		add_political_power = 50
+		add_manpower = 150000
+	}
+	option = {
+		name = France.6.b # Нихуя мы не забыли, сука!
+		ai_chance = {factor = 50}
+		add_political_power = -50
+		add_manpower = 250000
+		retire_ideology_leader = communism
+		set_party_name = {
+			ideology = communism
+			long_name = FRN_communism_partyB_long
+			name = FRN_communism_partyB
+		}
+		promote_character = FRN_Comm
+		add_popularity = {
+			ideology = communism
+			popularity = 0.05
+		}
+	}
+}
+
+country_event = {
+	id = France.7
+	title = France.7.t # Принять своё положение
+	desc = France.7.d # Мы более не скованы войной и теперь мы можем начать восстанавливать силы
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.7.a # Ну и славно
+		ai_chance = {factor = 100}
+		add_political_power = 150
+		add_stability = 0.15
+	}
+}
+
+country_event = {
+	id = France.8
+	title = France.8.t # 
+	desc = France.8.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.8.a
+		ai_chance = {factor = 100}
+	}
+}
+
+country_event = {
+	id = France.9
+	title = France.9.t # 
+	desc = France.9.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.9.a
+		ai_chance = {factor = 100}
+	}
+}
+
+country_event = {
+	id = France.10
+	title = France.10.t # 
+	desc = France.10.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.10.a
+		ai_chance = {factor = 100}
+	}
+}
+
+country_event = {
+	id = France.11
+	title = France.11.t # Запросить поддержку Вертланда
+	desc = France.11.d # Узнайте что они думают
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes 
+	option = {
+		name = France.11.a
+		ai_chance = {factor = 70}
+		WER = {
+			country_event = France.2000
+		}
+		add_opinion_modifier = {
+			target = NOK
+			modifier = obidilis_opinion
+		}
+	}
+	option = {
+		name = France.11.b
+		ai_chance = {factor = 30}
+		add_opinion_modifier = {
+			target = NOK
+			modifier = horoshie_dip_otnoshenia
+		}
+	}
+}
+
+country_event = {
+	id = France.2000
+	title = France.2000.t # 
+	desc = France.2000.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes
+	option = {
+		name = France.2000.a
+		ai_chance = {factor = 70}
+	}
+	option = {
+		name = France.2000.b
+		ai_chance = {factor = 30}
+	}
+}
+
+country_event = {
+	id = France.2001
+	title = France.2001.t # 
+	desc = France.2001.d # 
+	# picture = GFX_report_event_french_resistance_01
+
+	is_triggered_only = yes
+	option = {
+		name = France.2001.a
+		ai_chance = {factor = 70}
+	}
+	option = {
+		name = France.2001.b
+		ai_chance = {factor = 30}
+	}
+}

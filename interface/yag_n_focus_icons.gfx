@@ -1,0 +1,470 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_yag_n_r0"
+		texturefile = "gfx/interface/goals/yag_n_r0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k0"
+		texturefile = "gfx/interface/goals/yag_n_k0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k1"
+		texturefile = "gfx/interface/goals/yag_n_k1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k2"
+		texturefile = "gfx/interface/goals/yag_n_k2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k3"
+		texturefile = "gfx/interface/goals/yag_n_k3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k4"
+		texturefile = "gfx/interface/goals/yag_n_k4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k5"
+		texturefile = "gfx/interface/goals/yag_n_k5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_k4a"
+		texturefile = "gfx/interface/goals/yag_n_k4a.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f1"
+		texturefile = "gfx/interface/goals/yag_n_f1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f2"
+		texturefile = "gfx/interface/goals/yag_n_f2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f3"
+		texturefile = "gfx/interface/goals/yag_n_f3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f4"
+		texturefile = "gfx/interface/goals/yag_n_f4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f5"
+		texturefile = "gfx/interface/goals/yag_n_f5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f6"
+		texturefile = "gfx/interface/goals/yag_n_f6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f7"
+		texturefile = "gfx/interface/goals/yag_n_f7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_f8"
+		texturefile = "gfx/interface/goals/yag_n_f8.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e1"
+		texturefile = "gfx/interface/goals/yag_n_e1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e2"
+		texturefile = "gfx/interface/goals/yag_n_e2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e3"
+		texturefile = "gfx/interface/goals/yag_n_e3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e4"
+		texturefile = "gfx/interface/goals/yag_n_e4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e5"
+		texturefile = "gfx/interface/goals/yag_n_e5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e6"
+		texturefile = "gfx/interface/goals/yag_n_e6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_e7"
+		texturefile = "gfx/interface/goals/yag_n_e7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_g1"
+		texturefile = "gfx/interface/goals/yag_n_g1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_g2"
+		texturefile = "gfx/interface/goals/yag_n_g2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_g3"
+		texturefile = "gfx/interface/goals/yag_n_g3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_g4"
+		texturefile = "gfx/interface/goals/yag_n_g4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p0"
+		texturefile = "gfx/interface/goals/yag_n_p0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p1"
+		texturefile = "gfx/interface/goals/yag_n_p1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p2"
+		texturefile = "gfx/interface/goals/yag_n_p2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p3"
+		texturefile = "gfx/interface/goals/yag_n_p3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p4"
+		texturefile = "gfx/interface/goals/yag_n_p4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p5"
+		texturefile = "gfx/interface/goals/yag_n_p5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p6"
+		texturefile = "gfx/interface/goals/yag_n_p6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p7"
+		texturefile = "gfx/interface/goals/yag_n_p7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p8"
+		texturefile = "gfx/interface/goals/yag_n_p8.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p9"
+		texturefile = "gfx/interface/goals/yag_n_p9.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p10"
+		texturefile = "gfx/interface/goals/yag_n_p10.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p11"
+		texturefile = "gfx/interface/goals/yag_n_p11.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p12"
+		texturefile = "gfx/interface/goals/yag_n_p12.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p13"
+		texturefile = "gfx/interface/goals/yag_n_p13.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p14"
+		texturefile = "gfx/interface/goals/yag_n_p14.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p15"
+		texturefile = "gfx/interface/goals/yag_n_p15.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p16"
+		texturefile = "gfx/interface/goals/yag_n_p16.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p17"
+		texturefile = "gfx/interface/goals/yag_n_p17.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p18"
+		texturefile = "gfx/interface/goals/yag_n_p18.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p19"
+		texturefile = "gfx/interface/goals/yag_n_p19.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p20"
+		texturefile = "gfx/interface/goals/yag_n_p20.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p21"
+		texturefile = "gfx/interface/goals/yag_n_p21.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p22"
+		texturefile = "gfx/interface/goals/yag_n_p22.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p23"
+		texturefile = "gfx/interface/goals/yag_n_p23.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p24"
+		texturefile = "gfx/interface/goals/yag_n_p24.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p25"
+		texturefile = "gfx/interface/goals/yag_n_p25.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p26"
+		texturefile = "gfx/interface/goals/yag_n_p26.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p27"
+		texturefile = "gfx/interface/goals/yag_n_p27.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p28"
+		texturefile = "gfx/interface/goals/yag_n_p28.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p29"
+		texturefile = "gfx/interface/goals/yag_n_p29.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p30"
+		texturefile = "gfx/interface/goals/yag_n_p30.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_p31"
+		texturefile = "gfx/interface/goals/yag_n_p31.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s0"
+		texturefile = "gfx/interface/goals/yag_n_s0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s1"
+		texturefile = "gfx/interface/goals/yag_n_s1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s2"
+		texturefile = "gfx/interface/goals/yag_n_s2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s3"
+		texturefile = "gfx/interface/goals/yag_n_s3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s4"
+		texturefile = "gfx/interface/goals/yag_n_s4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s5"
+		texturefile = "gfx/interface/goals/yag_n_s5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s6"
+		texturefile = "gfx/interface/goals/yag_n_s6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s7"
+		texturefile = "gfx/interface/goals/yag_n_s7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s8"
+		texturefile = "gfx/interface/goals/yag_n_s8.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s9"
+		texturefile = "gfx/interface/goals/yag_n_s9.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s10"
+		texturefile = "gfx/interface/goals/yag_n_s10.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s11"
+		texturefile = "gfx/interface/goals/yag_n_s11.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s12"
+		texturefile = "gfx/interface/goals/yag_n_s12.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s13"
+		texturefile = "gfx/interface/goals/yag_n_s13.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s14"
+		texturefile = "gfx/interface/goals/yag_n_s14.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s15"
+		texturefile = "gfx/interface/goals/yag_n_s15.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s16"
+		texturefile = "gfx/interface/goals/yag_n_s16.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s17"
+		texturefile = "gfx/interface/goals/yag_n_s17.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s18"
+		texturefile = "gfx/interface/goals/yag_n_s18.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s19"
+		texturefile = "gfx/interface/goals/yag_n_s19.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_s20"
+		texturefile = "gfx/interface/goals/yag_n_s20.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y0"
+		texturefile = "gfx/interface/goals/yag_n_y0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y1"
+		texturefile = "gfx/interface/goals/yag_n_y1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y2"
+		texturefile = "gfx/interface/goals/yag_n_y2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y3"
+		texturefile = "gfx/interface/goals/yag_n_y3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y4"
+		texturefile = "gfx/interface/goals/yag_n_y4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y5"
+		texturefile = "gfx/interface/goals/yag_n_y5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y6"
+		texturefile = "gfx/interface/goals/yag_n_y6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y7"
+		texturefile = "gfx/interface/goals/yag_n_y7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y8"
+		texturefile = "gfx/interface/goals/yag_n_y8.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y9"
+		texturefile = "gfx/interface/goals/yag_n_y9.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y10"
+		texturefile = "gfx/interface/goals/yag_n_y10.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y11"
+		texturefile = "gfx/interface/goals/yag_n_y11.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y12"
+		texturefile = "gfx/interface/goals/yag_n_y12.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y13"
+		texturefile = "gfx/interface/goals/yag_n_y13.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y14"
+		texturefile = "gfx/interface/goals/yag_n_y14.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y15"
+		texturefile = "gfx/interface/goals/yag_n_y15.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y16"
+		texturefile = "gfx/interface/goals/yag_n_y16.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y17"
+		texturefile = "gfx/interface/goals/yag_n_y17.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y18"
+		texturefile = "gfx/interface/goals/yag_n_y18.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y19"
+		texturefile = "gfx/interface/goals/yag_n_y19.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y20"
+		texturefile = "gfx/interface/goals/yag_n_y20.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y21"
+		texturefile = "gfx/interface/goals/yag_n_y21.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y22"
+		texturefile = "gfx/interface/goals/yag_n_y22.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y23"
+		texturefile = "gfx/interface/goals/yag_n_y23.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y24"
+		texturefile = "gfx/interface/goals/yag_n_y24.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y25"
+		texturefile = "gfx/interface/goals/yag_n_y25.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_y26"
+		texturefile = "gfx/interface/goals/yag_n_y26.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i0"
+		texturefile = "gfx/interface/goals/yag_n_i0.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i1"
+		texturefile = "gfx/interface/goals/yag_n_i1.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i2"
+		texturefile = "gfx/interface/goals/yag_n_i2.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i3"
+		texturefile = "gfx/interface/goals/yag_n_i3.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i4"
+		texturefile = "gfx/interface/goals/yag_n_i4.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i5"
+		texturefile = "gfx/interface/goals/yag_n_i5.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i6"
+		texturefile = "gfx/interface/goals/yag_n_i6.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i7"
+		texturefile = "gfx/interface/goals/yag_n_i7.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i8"
+		texturefile = "gfx/interface/goals/yag_n_i8.dds"
+	}
+	SpriteType = {
+		name = "GFX_goal_yag_n_i9"
+		texturefile = "gfx/interface/goals/yag_n_i9.dds"
+	}
+}

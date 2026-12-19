@@ -1,0 +1,176 @@
+add_namespace = asteria_tk
+
+country_event = {
+	id = asteria_tk.1
+	title = asteria_tk.1.t
+	desc = asteria_tk.1.d
+	picture = GFX_report_event_soldiers_marching
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.1.a
+		add_war_support = 0.05
+		army_experience = 5
+	}
+}
+
+country_event = {
+	id = asteria_tk.2
+	title = asteria_tk.2.t
+	desc = asteria_tk.2.d
+	picture = GFX_report_event_soldiers_marching
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.2.a
+		add_stability = -0.03
+		army_experience = 3
+	}
+}
+
+country_event = {
+	id = asteria_tk.10
+	title = asteria_tk.10.t
+	desc = asteria_tk.10.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.10.a
+		add_manpower = 80000
+		country_event = { id = asteria_tk.11 days = 30 random_days = 15 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.11
+	title = asteria_tk.11.t
+	desc = asteria_tk.11.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.11.a
+		add_offsite_building = { type = industrial_complex level = -1 }
+		country_event = { id = asteria_tk.12 days = 20 }
+	}
+	option = {
+		name = asteria_tk.11.b
+		add_offsite_building = { type = industrial_complex level = 1 }
+		country_event = { id = asteria_tk.12 days = 20 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.12
+	title = asteria_tk.12.t
+	desc = asteria_tk.12.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.12.a
+		country_event = { id = asteria_tk.13 days = 7 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.13
+	title = asteria_tk.13.t
+	desc = asteria_tk.13.d
+	picture = GFX_report_event_soldiers_marching
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.13.a
+		add_stability = -0.03
+		country_event = { id = asteria_tk.14 days = 7 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.14
+	title = asteria_tk.14.t
+	desc = asteria_tk.14.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.14.a
+		add_offsite_building = { type = industrial_complex level = -2 }
+		add_manpower = -80000
+		if = { limit = { country_exists = NOK } NOK = { country_event = { id = asteria_tk.15 days = 15 } } }
+	}
+}
+
+country_event = {
+	id = asteria_tk.15
+	title = asteria_tk.15.t
+	desc = asteria_tk.15.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.15.a
+		add_offsite_building = { type = industrial_complex level = 2 }
+		add_manpower = 80000
+		country_event = { id = asteria_tk.16 days = 45 random_days = 20 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.16
+	title = asteria_tk.16.t
+	desc = asteria_tk.16.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.16.a
+		country_event = { id = asteria_tk.17 days = 10 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.17
+	title = asteria_tk.17.t
+	desc = asteria_tk.17.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.17.a
+		country_event = { id = asteria_tk.18 days = 15 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.18
+	title = asteria_tk.18.t
+	desc = asteria_tk.18.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.18.a
+		add_manpower = -120000
+		add_war_support = 0.03
+		set_country_flag = TK_imperians_near_capital
+		country_event = { id = asteria_tk.19 days = 40 random_days = 20 }
+	}
+}
+
+country_event = {
+	id = asteria_tk.19
+	title = asteria_tk.19.t
+	desc = asteria_tk.19.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.19.a
+		capital_scope = { damage_building = { type = infrastructure damage = 1 } }
+		if = { limit = { country_exists = KOT } KOT = { country_event = { id = asteria_tk.20 days = 20 } } }
+	}
+}
+
+country_event = {
+	id = asteria_tk.20
+	title = asteria_tk.20.t
+	desc = asteria_tk.20.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = asteria_tk.20.a
+		set_country_flag = TK_imperians_arrived
+		add_manpower = 20000
+	}
+}

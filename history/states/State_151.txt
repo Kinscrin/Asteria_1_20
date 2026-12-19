@@ -1,0 +1,27 @@
+
+state={
+	id=151
+	name="STATE_151"
+	resources={
+		tungsten=19.000
+	}
+
+	history={
+		owner = KOT
+		add_core_of = KOT
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+
+		}
+
+	}
+
+	provinces={
+		101 147 148 228 293 320 748 844 1268 1405 1459 1790 1876 1927 1971 2169 2320 2514 3173 3195 3206 3225 
+	}
+	manpower=664000
+	buildings_max_level_factor=1.000
+	state_category=large_town
+	local_supplies=0.000
+}

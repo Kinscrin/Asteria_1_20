@@ -1,0 +1,60 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			if = {
+				limit = { country_exists = YAG }
+				YAG = {
+					add_ideas = {
+						yag_problema_undergrounda
+						yag_pobediteli_bristol
+						yag_holodnaya_voyna
+						yag_revolyutsiya_pavuka
+						yag_otryad_ozon
+						yag_vopros_bristolem
+					}
+					# территории будущих восстаний — демилитаризованные зоны
+					yag_dmz_bristol_on = yes
+					yag_dmz_underground_on = yes
+					yag_dmz_pavuk_on = yes
+					# 100-дневные таймеры (видны в решениях)
+					activate_mission = yag_mission_bristol
+					activate_mission = yag_mission_underground
+					activate_mission = yag_mission_pavuk
+					yag_setup_parties = yes
+				}
+			}
+		}
+	}	on_daily = {
+		effect = {
+			if = {
+				limit = { tag = YAG }
+				yag_update_look = yes
+				# мировой ивент «Эскалация в Краснодаре» — 1 мая 1939
+				if = {
+					limit = { date > 1939.4.30 NOT = { has_global_flag = yag_krasnodar_fired } }
+					set_global_flag = yag_krasnodar_fired
+					news_event = { id = yag_ev.4 }
+				}
+				# конец войны с Русиньской Федерацией: дух снимается; успех = Русиньск уничтожен или стал нашим субъектом
+				if = {
+					limit = {
+						has_country_flag = yag_pavuk_war_started
+						NOT = { has_country_flag = yag_pavuk_war_over }
+						NOT = { has_war_with = RUS }
+					}
+					set_country_flag = yag_pavuk_war_over
+					remove_ideas = yag_revolyutsiya_pavuka
+					if = {
+						limit = {
+							OR = {
+								NOT = { country_exists = RUS }
+								AND = { country_exists = RUS RUS = { is_subject_of = YAG } }
+							}
+						}
+						set_country_flag = yag_pavuk_war_won
+					}
+				}
+			}
+		}
+	}
+}

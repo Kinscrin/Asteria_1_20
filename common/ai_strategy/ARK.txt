@@ -1,0 +1,38 @@
+# Arakinn AI
+
+ARK_dryzba_s_Kalitoy = {
+	
+	allowed = {
+		original_tag = ARK
+	}
+	
+	enable = {
+		WER = {
+			has_country_leader = {
+				character = Wer_Kalita
+				ruling_only = yes
+			}
+		}
+		
+		ARK = {
+			has_country_leader = {
+				character = ARK_Sofiysky
+				ruling_only = yes
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	
+	ai_strategy = {
+		type = befriend
+		id = WER
+		value = 1
+	}
+	
+	ai_strategy = {
+		type = diplo_action_acceptance # Принимать дипломатические меры
+		id = WER
+		value = 55
+		target = join_allies
+	}
+}

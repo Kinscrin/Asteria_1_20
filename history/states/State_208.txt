@@ -1,0 +1,25 @@
+
+state={
+	id=208
+	name="STATE_208"
+
+	history={
+		owner = NOK
+		add_core_of = BRO
+		add_core_of = BLF
+		buildings = {
+			infrastructure = 1
+			10040 = {
+                naval_base = 1
+            }
+		}
+	}
+
+	provinces={
+		10040
+	}
+	manpower=15
+	buildings_max_level_factor=1.000
+	state_category=tiny_island
+	local_supplies=0.000
+}

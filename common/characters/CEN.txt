@@ -1,0 +1,30 @@
+characters = {
+	CEN_ProvisionalWorkersCouncil = {
+		name = "CEN_ProvisionalWorkersCouncil" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_RepublicCenter_ProvisionalWorkersCouncil
+				small = GFX_Portrait_RepublicCenter_ProvisionalWorkersCouncil_small
+			}
+		}
+		country_leader = {
+			ideology = centrism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_CEN_ProvisionalWorkersCouncil_DESC"
+		}
+	}
+	CEN_SilendskiyApparat = {
+		name = "CEN_SilendskiyApparat" 
+		portraits = {
+			civilian = {
+				large = GFX_Portrait_RepublicCenter_SilendskiyApparat
+				small = GFX_Portrait_RepublicCenter_SilendskiyApparat_small
+			}
+		}
+		country_leader = {
+			ideology = leninism
+			expire = "1999.1.1.1"
+			desc = "POLITICS_THORVALD_CEN_SilendskiyApparat_DESC"
+		}
+	}
+}

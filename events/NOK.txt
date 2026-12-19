@@ -1,0 +1,265 @@
+add_namespace = NOK
+
+### Ивент до фокусов
+country_event = {
+	id = NOK.1
+	title = NOK.1.t
+	desc = NOK.1.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Порой нам нужно принять решение, от которого будет зависеть наша судьба... И не только наша."
+        add_stability = -0.025
+	}
+}
+
+### Север
+country_event = {
+	id = NOK.2
+	title = NOK.2.t
+	desc = NOK.2.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Надо усмирить их пыл, пока есть время..."
+	}
+}
+
+### Центр
+country_event = {
+	id = NOK.3
+	title = NOK.3.t
+	desc = NOK.3.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Так инвестируем в будущее!"
+	}
+}
+
+### Запад
+country_event = {
+	id = NOK.4
+	title = NOK.4.t
+	desc = NOK.4.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Пригласите их в столицу."
+	}
+}
+
+### Увеличение налогов
+country_event = {
+	id = NOK.5
+	title = NOK.5.t
+	desc = NOK.5.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Указ от 12.04.22 \"О вводе повышенного налога для городов\""
+        hidden_effect = {
+            country_event = {
+                id = NOK.6
+                days = 10
+            }
+        }
+	}
+}
+
+### Бунт городов
+country_event = {
+	id = NOK.6
+	title = NOK.6.t
+	desc = NOK.6.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Чёртовы гнилозубые крестьяне!"
+        hidden_effect = {
+            set_country_flag = NOK_OTMENA
+        }
+	}
+}
+
+################## Во время гражданки
+
+### Набраться терпения
+country_event = {
+	id = NOK.7
+	title = NOK.7.t
+	desc = NOK.7.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Терпение, нужно терпение, приятель!"
+        add_stability = 0.025
+	}
+}
+
+### Казачество
+country_event = {
+	id = NOK.8
+	title = NOK.8.t
+	desc = NOK.8.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Боже храни казачество"
+		add_war_support = 0.05
+        add_timed_idea = {
+				idea = NOK_kazaki
+				days = 180
+		}
+		puppet = IVA
+	}
+}
+
+### Проклятый старый форт
+country_event = {
+	id = NOK.9
+	title = NOK.9.t
+	desc = NOK.9.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Храни вас Бог!"
+        add_war_support = 0.05
+		add_timed_idea = {
+			idea = NOK_fort_liberio
+			days = 180
+		}
+		puppet = LIO
+	}
+}
+
+### Строберрийский Инцидент
+country_event = {
+	id = NOK.10
+	title = NOK.10.t
+	desc = NOK.10.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Восстание неминуемо падет"
+        add_political_power = 100
+        add_stability = 0.05
+		add_war_support = 0.1
+		puppet = STR
+		STR = {
+			set_cosmetic_tag = STR_skpuppet
+		}
+        hidden_effect = {
+            LIV = { country_event = { id = NPV.1 } }
+        }
+	}
+}
+
+### Убедить страны
+country_event = {
+	id = NOK.11
+	title = NOK.11.t
+	desc = NOK.11.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Боже, храни дипломатию!"
+	}
+}
+
+### Сумасшедший церковник
+country_event = {
+	id = NOK.12
+	title = NOK.12.t
+	desc = NOK.12.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Все схвачено!"
+	}
+}
+
+### Обсудить условия
+country_event = {
+	id = NOK.13
+	title = NOK.13.t
+	desc = NOK.13.d
+	picture = GFX_report_event_french_resistance_01
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Победа!"
+        add_political_power = -300
+        add_war_support = 0.1
+		YAG = {
+			add_relation_modifier = {
+				target = NOK
+				modifier = NOK_international_volunteers
+			}
+			add_relation_rule_override = {
+				target = NOK
+				can_send_volunteers = yes
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = NOK
+				value = 500
+			}
+		}
+		USS = {
+			add_relation_modifier = {
+				target = NOK
+				modifier = NOK_international_volunteers
+			}
+			add_relation_rule_override = {
+				target = NOK
+				can_send_volunteers = yes
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = NOK
+				value = 500
+			}
+		}
+		ERU = {
+			add_relation_modifier = {
+				target = NOK
+				modifier = NOK_international_volunteers
+			}
+			add_relation_rule_override = {
+				target = NOK
+				can_send_volunteers = yes
+			}
+			add_ai_strategy = {
+				type = send_volunteers_desire
+				id = NOK
+				value = 500
+			}
+		}
+	}
+}

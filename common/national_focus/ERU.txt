@@ -1,0 +1,678 @@
+focus_tree = {
+	id = erudia
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = ERU
+		}
+	}
+	default = no
+	continuous_focus_position = {x = 50 y = 1000}
+
+	focus = {
+		id = ERU_porazhenie
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 1.00
+		x = 6
+		y = 0
+		completion_reward = {
+            add_ideas = church_judgement
+		}
+	}
+
+    focus = {
+		id = ERU_industrialization
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_porazhenie }
+		x = 3
+		y = 1
+		completion_reward = {
+            add_tech_bonus = {
+				bonus = 1
+				uses = 2
+				category = industry
+			}
+            add_timed_idea = {
+                idea = industrialization_eru
+                days = 180
+            }
+		}
+	}
+
+    focus = {
+		id = ERU_bolshe_fabrik
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_industrialization }
+		x = 1
+		y = 2
+		completion_reward = {
+            14 = {
+                add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+    focus = {
+		id = ERU_noviy_dvorets
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_bolshe_fabrik }
+		x = 1
+		y = 3
+		completion_reward = {
+            14 = {
+                add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+            }
+            add_stability = -0.15
+		}
+	}
+
+    focus = {
+		id = ERU_ukrast_mertvetsov
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_industrialization }
+		x = 3
+		y = 2
+		completion_reward = {
+            add_manpower = 10000
+            add_stability = -0.05
+		}
+	}
+
+    focus = {
+		id = ERU_unite_the_cultists
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_ukrast_mertvetsov }
+		x = 3
+		y = 3
+		completion_reward = {
+            add_manpower = 5000
+            add_popularity = { ideology = fascism popularity = 0.15 }
+            add_popularity = { ideology = communism popularity = 0.15 }
+            add_popularity = { ideology = democratic popularity = -0.30 }
+            add_stability = -0.1
+		}
+	}
+
+    focus = {
+		id = ERU_start_guns_production
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_industrialization }
+		x = 5
+		y = 2
+		completion_reward = {
+            add_tech_bonus = { 
+				bonus = 1 
+				uses = 1
+				category = infantry_weapons 
+			}
+            add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 10000
+			}
+		}
+	}
+
+    focus = {
+		id = ERU_poluchit_voennie_fabriki
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_start_guns_production }
+		x = 5
+		y = 3
+		completion_reward = {
+            14 = {
+                add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+    focus = {
+		id = ERU_mirnaya_erudia
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_porazhenie }
+		cost = 10.00
+		x = 9
+		y = 1
+		completion_reward = {
+            add_war_support = -0.15
+            add_stability = 0.3
+            add_political_power = 100
+		}
+	}
+
+    focus = {
+		id = ERU_torgoviy_souz_s_NOK
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_mirnaya_erudia }
+		cost = 10.00
+		x = 8
+		y = 2
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_torgoviy_souz_s_YAG
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_mirnaya_erudia }
+		cost = 10.00
+		x = 10
+		y = 2
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_mirovoe_priznanie
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_torgoviy_souz_s_NOK }
+        prerequisite = { focus = ERU_torgoviy_souz_s_YAG }
+		cost = 10.00
+		x = 9
+		y = 3
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_erudian_crisis
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_noviy_dvorets }
+        prerequisite = { focus = ERU_unite_the_cultists }
+        prerequisite = { focus = ERU_poluchit_voennie_fabriki }
+        prerequisite = { focus = ERU_mirovoe_priznanie }
+		x = 6
+		y = 4
+		completion_reward = {
+            add_stability = -0.2
+			mark_focus_tree_layout_dirty = yes
+            # country_event
+		}
+        available = {
+            has_global_flag = wwii_fired
+        }
+	}
+
+    focus = {
+		id = ERU_evolution_moment
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_erudian_crisis }
+        mutually_exclusive = { focus = ERU_neutral_erudia }
+        mutually_exclusive = { focus = ERU_cringe_moment }
+		x = 6
+		y = 5
+		completion_reward = {
+            set_politics = {
+                ruling_party = fascism
+                elections_allowed = no
+                long_name = "Evolution moment"
+                name = "Evolution moment"
+            }
+			mark_focus_tree_layout_dirty = yes
+		}
+		available = {
+			has_completed_focus = ERU_erudian_crisis
+		}
+	}
+
+    focus = {
+		id = ERU_neutral_erudia
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_erudian_crisis }
+        mutually_exclusive = { focus = ERU_evolution_moment }
+        mutually_exclusive = { focus = ERU_cringe_moment }
+		x = 2
+		y = 5
+		completion_reward = {
+		}
+		available = {
+			has_completed_focus = ERU_erudian_crisis
+		}
+	}
+
+    focus = {
+		id = ERU_cringe_moment
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 10.00
+        prerequisite = { focus = ERU_erudian_crisis }
+        mutually_exclusive = { focus = ERU_evolution_moment }
+        mutually_exclusive = { focus = ERU_neutral_erudia }
+		x = 10
+		y = 5
+		completion_reward = {
+		}
+		available = {
+			has_completed_focus = ERU_erudian_crisis
+		}
+	}
+
+	focus = {
+		id = ERU_evolution_moment_start
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 1.00
+
+		x = 6
+		y = 6
+		completion_reward = {
+            add_popularity = { ideology = fascism popularity = 0.1 }
+		}
+		available = {
+			has_completed_focus = ERU_evolution_moment
+		}
+	}
+    
+    focus = {
+		id = ERU_pobeda_nad_erudiey
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_evolution_moment_start }
+		cost = 5.00
+		x = 6
+		y = 7
+		completion_reward = {
+            add_stability = 0.1
+            add_war_support = 0.1
+            add_manpower = 3000
+            add_popularity = { ideology = fascism popularity = 0.5 }
+		}
+	}
+
+    focus = {
+		id = ERU_total_mobilization
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_pobeda_nad_erudiey }
+		cost = 5.00
+		x = 3
+		y = 8
+		completion_reward = {
+            add_war_support = 0.1
+            add_manpower = 5000
+            division_template = {
+                name = "cultist_division"
+                division_names_group = PIR_INF_01
+                is_locked = no
+
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    infantry = { x = 1 y = 2 }
+                    infantry = { x = 2 y = 0 }
+                    infantry = { x = 2 y = 1 }
+                    infantry = { x = 2 y = 2 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+                }
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Cult Division\" division_template = \"cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2st Cult Division\" division_template = \"cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3st Cult Division\" division_template = \"cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4st Cult Division\" division_template = \"cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"5st Cult Division\" division_template = \"cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ERU_everyone_should_fight
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_total_mobilization }
+		cost = 5.00
+		x = 3
+		y = 9
+		completion_reward = {
+            add_stability = -0.1
+            division_template = {
+                name = "elite_cultist_division"
+                division_names_group = PIR_INF_01
+                is_locked = no
+
+                regiments = {
+                    infantry = { x = 0 y = 0 }
+                    infantry = { x = 0 y = 1 }
+                    infantry = { x = 0 y = 2 }
+                    infantry = { x = 1 y = 0 }
+                    infantry = { x = 1 y = 1 }
+                    artillery = { x = 1 y = 2 }
+                    infantry = { x = 2 y = 0 }
+                    infantry = { x = 2 y = 1 }
+                    artillery = { x = 2 y = 2 }
+                }
+                support = {
+                    artillery = { x = 0 y = 0 }
+                }
+			}
+			capital_scope = {
+				create_unit = { 
+					division = "name = \"1st Nether Division\" division_template = \"elite_cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"2st Nether Division\" division_template = \"elite_cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"3st Nether Division\" division_template = \"elite_cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"4st Nether Division\" division_template = \"elite_cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+				create_unit = { 
+					division = "name = \"5st Nether Division\" division_template = \"elite_cultist_division\" start_experience_factor = 0.3 start_equipment_factor = 1.0" owner = ROOT
+				}
+			}
+		}
+	}
+
+    focus = {
+		id = ERU_military_industry
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_pobeda_nad_erudiey }
+		cost = 5.00
+		x = 9
+		y = 8
+		completion_reward = {
+            14 = {
+                add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+            }
+		}
+	}
+
+    focus = {
+		id = ERU_war_machine
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_military_industry }
+		cost = 5.00
+		x = 9
+		y = 9
+		completion_reward = {
+            add_ideas = war_machine
+		}
+	}
+
+    focus = {
+		id = ERU_ultimatum_to_italy
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_pobeda_nad_erudiey }
+		cost = 5.00
+		x = 6
+		y = 8
+		completion_reward = {
+            14 = {
+                add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+            }
+		}
+        available = {
+            has_completed_focus = ERU_military_industry
+            has_completed_focus = ERU_everyone_should_fight
+        }
+	}
+
+    focus = {
+		id = ERU_war_with_italy
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_ultimatum_to_italy }
+        mutually_exclusive = { focus = ERU_italy_compromiss }
+		cost = 5.00
+		x = 5
+		y = 9
+		completion_reward = {
+		}
+        available = {
+            has_country_flag = ERU_SVO_ITALY
+        }
+	}
+
+    focus = {
+		id = ERU_ultimatum_to_kototsizm
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_war_with_italy }
+		cost = 5.00
+		x = 5
+		y = 10
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_war_with_knr_and_kot
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_ultimatum_to_kototsizm }
+		cost = 5.00
+		x = 5
+		y = 11
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_italy_compromiss
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_ultimatum_to_italy }
+        mutually_exclusive = { focus = ERU_war_with_italy }
+		cost = 5.00
+		x = 7
+		y = 9
+		completion_reward = {
+		}
+        available = {
+            has_country_flag = ERU_COMPROMISS_ITALY
+        }
+	}
+
+    focus = {
+		id = ERU_ultimatum_to_arakinn
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_italy_compromiss }
+		cost = 5.00
+		x = 7
+		y = 10
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_war_with_unr_and_ark
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = { focus = ERU_ultimatum_to_arakinn }
+		cost = 5.00
+		x = 7
+		y = 11
+		completion_reward = {
+		}
+	}
+
+    focus = {
+		id = ERU_new_virus_recron
+		icon = GFX_focus_generic_improve_the_administration
+        prerequisite = {
+            focus = ERU_war_with_knr_and_kot
+            focus = ERU_war_with_unr_and_ark
+        }
+		cost = 5.00
+		x = 6
+		y = 12
+		completion_reward = {
+            add_ideas = bio_weapons
+		}
+	}
+
+    focus = {
+		id = ERU_ww3
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 0.00
+		x = 14
+		y = 0
+		completion_reward = {
+            mark_focus_tree_layout_dirty = yes
+		}
+        bypass = {
+            has_global_flag = ww3_fired
+        }
+        available = {
+            has_global_flag = ww3_fired
+        }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+    focus = {
+		id = ERU_ato_invest_in_nuclear_program
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 4.00
+        prerequisite = { focus = ERU_ww3 }
+		x = 14
+		y = 1
+		completion_reward = {
+            add_offsite_building = { type = industrial_complex level = 5 }
+            add_ideas = ato_investments
+            add_nuclear_bombs = 100
+		}
+		available = {
+			has_completed_focus = ERU_ww3
+		}
+	}
+
+    focus = {
+		id = ERU_test_nuclear_bomb
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 3.00
+        prerequisite = { focus = ERU_ato_invest_in_nuclear_program }
+		x = 14
+		y = 2
+		completion_reward = {
+            # country_event
+            launch_nuke = {
+                province = 3364
+            }
+            82 = { set_demilitarized_zone = yes }
+            90 = { set_demilitarized_zone = yes }
+            109 = { set_demilitarized_zone = yes }
+		}
+	}
+
+    focus = {
+		id = ERU_overthrow_nok_goverment
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 2.00
+        prerequisite = { focus = ERU_test_nuclear_bomb }
+		x = 14
+		y = 3
+		completion_reward = {
+            swap_ideas = {
+                remove_idea = church_judgement
+                add_idea = church_judgement_final
+            }
+		}
+	}
+
+    focus = {
+		id = ERU_proclaim_northern_empire
+		icon = GFX_focus_generic_improve_the_administration
+		cost = 1.00
+        prerequisite = { focus = ERU_overthrow_nok_goverment }
+		x = 14
+		y = 4
+		completion_reward = {
+            # country_event
+		}
+	}
+	# >>>TK-ERU-BEGIN
+	focus = {
+		id = TK_ERU_officer_revolt
+		icon = GFX_goal_generic_political_pressure
+		cost = 5.00
+		x = 17
+		y = 0
+		completion_reward = {
+			add_stability = -0.10
+			add_popularity = { ideology = fascism popularity = 0.35 }
+			set_politics = { ruling_party = fascism elections_allowed = no }
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = TK_ERU_junta_focus
+		icon = GFX_goal_generic_army_doctrines
+		cost = 5.00
+		x = 17
+		y = 1
+		prerequisite = { focus = TK_ERU_officer_revolt }
+		completion_reward = {
+			add_ideas = TK_ERU_junta
+			add_war_support = 0.10
+		}
+	}
+	focus = {
+		id = TK_ERU_claims_usr
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		cost = 10.00
+		x = 17
+		y = 2
+		prerequisite = { focus = TK_ERU_junta_focus }
+		completion_reward = {
+			if = { limit = { country_exists = USR } USR = { every_owned_state = { add_claim_by = ERU } } }
+			if = { limit = { country_exists = USR } create_wargoal = { type = annex_everything target = USR } }
+		}
+	}
+	focus = {
+		id = TK_ERU_landing_knr
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		cost = 10.00
+		x = 17
+		y = 3
+		prerequisite = { focus = TK_ERU_claims_usr }
+		completion_reward = {
+			add_ideas = TK_ERU_landing
+			if = { limit = { country_exists = KNR } create_wargoal = { type = annex_everything target = KNR } }
+		}
+	}
+	# <<<TK-ERU-END
+}

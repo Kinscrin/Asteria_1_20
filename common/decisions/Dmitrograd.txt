@@ -1,0 +1,44 @@
+political_actions = {
+
+	pereim_v_miroslavsk = {
+	
+		icon = eng_trade_unions_support
+		
+		visible = {
+			owns_state = 89
+			has_government = communism
+			NOT = { has_global_flag = DMI_Dmitrograd_pereimenovan } 
+		}
+		
+		available = {
+			has_government = communism
+			controls_state = 89
+			#NOT = { has_global_flag = DMI_Dmitrograd_pereimenovan } 
+		}
+	
+		days_remove = 15
+		cost = 25
+		fire_only_once = yes
+		
+		
+		ai_will_do = {
+			base = 15
+		}
+		
+		highlight_states = {
+			highlight_states_trigger = { state = 89 }
+		}
+		
+		on_map_mode = map_and_decisions_view 
+		
+		remove_effect = {
+			set_province_name = {
+				id = 1434
+				name = "Трудославск"
+			}
+			hidden_effect = { set_global_flag = DMI_Dmitrograd_pereimenovan }
+		}
+		
+	}
+
+}
