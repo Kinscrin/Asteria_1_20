@@ -22,6 +22,10 @@ set_autonomy = {
 
 
 
+
+
+
+
 recruit_character = YAG_Adiler
 recruit_character = YAG_L_Skori
 recruit_character = YAG_L_Pivo

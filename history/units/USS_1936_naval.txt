@@ -2,10 +2,10 @@
 
 	fleet = {
 		name = "Оканический кулак США"			
-		naval_base = 3113 # Геленджик
+		naval_base = 687 # Геленджик
 		task_force = {
 			name = "Гордость США"
-			location = 3113 # Геленджик
+			location = 687 # Геленджик
 			ship = { name = "USS Киров" pride_of_the_fleet = yes definition = battleship equipment = { battleship_1 = { amount = 1 owner = USS version_name = "Pennsylvania Class" } } }				
 			# Авианосец ship = { name = "USS Форт Люкс" definition = carrier equipment = { carrier_2 = { amount = 1 owner = USS } } }
 		}
@@ -32,10 +32,10 @@
 	
 	fleet = {
 		name = "Океаническое охранение"			
-		naval_base = 3113 # Геленджик
+		naval_base = 687 # Геленджик
 		task_force = {					
 			name = "Селёдка-1"			
-			location = 3113 # Геленджик
+			location = 687 # Геленджик
 			ship = { name = "USS Восток" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS version_name = "Barracuda Class" } } }
 			ship = { name = "USS S-1" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
 			ship = { name = "USS S-18" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
@@ -43,7 +43,7 @@
 		}
 		task_force = {					
 			name = "Рыба меч-2"			
-			location = 3113 # Геленджик
+			location = 687 # Геленджик
 			ship = { name = "USS S-27" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
 			ship = { name = "USS S-28" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }
 			ship = { name = "USS S-34" definition = submarine equipment = { submarine_1 = { amount = 1 owner = USS } } }

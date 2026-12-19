@@ -194,6 +194,26 @@ bookmarks = {
 			}
 		}
 		
+		"BEF"={
+			minor = yes
+			history = yag_bm_BEF_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		"BRO"={
+			minor = yes
+			history = yag_bm_BRO_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
@@ -393,6 +413,26 @@ bookmarks = {
 			}
 		}
 		
+		"BEF"={
+			minor = yes
+			history = yag_bm_BEF_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
+		"BRO"={
+			minor = yes
+			history = yag_bm_BRO_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }

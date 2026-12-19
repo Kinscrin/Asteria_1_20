@@ -113,12 +113,15 @@ yag_dmz_underground_on = { 30 = { set_demilitarized_zone = yes } 31 = { set_demi
 yag_dmz_underground_off = { 30 = { set_demilitarized_zone = no } 31 = { set_demilitarized_zone = no } }
 yag_dmz_pavuk_on = { 22 = { set_demilitarized_zone = yes } 23 = { set_demilitarized_zone = yes } }
 yag_dmz_pavuk_off = { 22 = { set_demilitarized_zone = no } 23 = { set_demilitarized_zone = no } }
-yag_rebel_BRO = {
+yag_rebel_BRO = {   # YAG-KOM-REVOLT
+	YAG = {
+		if = { limit = { BRO = { is_subject_of = YAG } } end_puppet = BRO }
+		if = { limit = { BEF = { is_subject_of = YAG } } end_puppet = BEF }
+	}
+	BRO = { remove_ideas = yag_puppet_spirit }
+	BEF = { remove_ideas = yag_puppet_spirit }
 	BRO = {
 		transfer_state = 13
-		transfer_state = 207
-		transfer_state = 1
-		transfer_state = 2
 		set_capital = { state = 13 }
 		division_template = {
 			name = "Повстанческая пехота"
@@ -147,6 +150,7 @@ yag_rebel_BRO = {
 		capital_scope = { create_unit = { division = "name = \"Бристольские повстанцы\" division_template = \"Повстанческая пехота\" start_experience_factor = 0.5 start_equipment_factor = 0.8" owner = BRO } }
 	}
 	BRO = { declare_war_on = { target = YAG type = annex_everything } }
+	if = { limit = { country_exists = BEF } BEF = { add_to_war = { targeted_alliance = BRO enemy = YAG } } }
 }
 yag_rebel_SIR = {
 	SIR = {
@@ -231,7 +235,13 @@ yag_underground_after = {
 	set_country_flag = yag_underground_talks_open
 }
 # ядра на территории острова (фокус «Воссоединение острова»)
-yag_bristol_cores = {
+yag_bristol_cores = {   # YAG-KOM-REUNITE
+	if = { limit = { country_exists = BRO BRO = { is_subject_of = YAG } } annex_country = { target = BRO transfer_troops = yes } }
+	if = { limit = { country_exists = BEF BEF = { is_subject_of = YAG } } annex_country = { target = BEF transfer_troops = yes } }
+	every_state = {
+		limit = { OR = { state = 13 state = 207 state = 1 state = 2 } is_controlled_by = YAG NOT = { is_owned_by = YAG } }
+		YAG = { transfer_state = PREV }
+	}
 	13 = { add_core_of = YAG }
 	207 = { add_core_of = YAG }
 	1 = { add_core_of = YAG }

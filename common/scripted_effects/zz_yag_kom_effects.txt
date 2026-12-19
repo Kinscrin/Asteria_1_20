@@ -3,8 +3,16 @@ yag_kom_enforce = {
 		limit = { country_exists = YAG }
 		YAG = {
 			every_subject_country = {
-				limit = { NOT = { has_autonomy_state = autonomy_yag_commissariat } }
-				YAG = { set_autonomy = { target = PREV autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 end_wars = no end_civil_wars = no keep_subjects = yes } }
+				if = {
+					limit = { NOT = { has_autonomy_state = autonomy_yag_commissariat } }
+					YAG = { set_autonomy = { target = PREV autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 end_wars = no end_civil_wars = no keep_subjects = yes } }
+				}
+				if = { limit = { NOT = { has_idea = yag_puppet_spirit } } add_ideas = yag_puppet_spirit }
+				if = {
+					limit = { NOT = { is_in_faction_with = YAG } PREV = { is_faction_leader = yes } }
+					if = { limit = { is_in_faction = yes } leave_faction = yes }
+					YAG = { add_to_faction = PREV }
+				}
 			}
 		}
 	}

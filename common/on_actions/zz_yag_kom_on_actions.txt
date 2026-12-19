@@ -1,12 +1,20 @@
 on_actions = {
 	on_startup = {
 		effect = {
+			if = {
+				limit = { country_exists = YAG }
+				YAG = {
+					if = { limit = { is_in_faction = no } create_faction = yag_sphere }
+				}
+			}
 			yag_kom_enforce = yes
-			every_country = { news_event = { id = yag_world.1 } }
+			# мировой ивент — один раз (major: его видят все страны)
+			if = { limit = { country_exists = YAG } YAG = { news_event = { id = yag_world.1 } } }
 		}
 	}
 	on_weekly_YAG = { effect = { yag_kom_enforce = yes } }
 	on_puppet = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
 	on_release_as_puppet = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
+	on_subject_free = { effect = { if = { limit = { has_idea = yag_puppet_spirit } remove_ideas = yag_puppet_spirit } } }
 	on_subject_autonomy_level_change = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
 }

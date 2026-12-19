@@ -41,6 +41,3 @@ set_politics = {
 }
 
 send_embargo = ERU
-# >>>YAG-KOM
-set_cosmetic_tag = UKA_KOM
-# <<<YAG-KOM

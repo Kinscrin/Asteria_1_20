@@ -14,6 +14,7 @@ STR_skpuppet = {
 
 
 
+
 # ===== Ягодания: косметические теги (партии) и Комиссариаты — цвет как у Ягодании =====
 YAG_COMMUNE = {
 	color = rgb { 97 85 149 }
@@ -34,13 +35,13 @@ YAG_SIRAKAWA = {
 	color = rgb { 97 85 149 }
 }
 BRO_KOM = {
-	color = rgb { 84 74 136 }
+	color = rgb { 97 85 149 }
 }
 BEF_KOM = {
-	color = rgb { 112 99 168 }
+	color = rgb { 97 85 149 }
 }
 UKA_KOM = {
-	color = rgb { 122 108 178 }
+	color = rgb { 97 85 149 }
 }
 
 # ===== Sealand Asteria Mod: косметические теги =====

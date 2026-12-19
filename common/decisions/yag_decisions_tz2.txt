@@ -11,7 +11,7 @@ yag_politics_category = {
 		cancel_trigger = { NOT = { has_idea = yag_vopros_bristolem } }
 		cancel_effect = { }
 		timeout_effect = {
-			if = { limit = { has_idea = yag_vopros_bristolem NOT = { has_country_flag = yag_bristol_revolted } NOT = { BRO = { is_subject_of = YAG } } } yag_bristol_revolt = yes }
+			if = { limit = { has_idea = yag_vopros_bristolem NOT = { has_country_flag = yag_bristol_revolted } } yag_bristol_revolt = yes }
 		}
 		ai_will_do = { factor = 0 }
 	}

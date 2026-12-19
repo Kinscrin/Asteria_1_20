@@ -68,6 +68,3 @@ set_politics = {
 # >>>TK-RECRUIT (тикеты Discord / план мода)
 recruit_character = TK_BRO_Shmelpops
 # <<<TK-RECRUIT
-# >>>YAG-KOM
-set_cosmetic_tag = BRO_KOM
-# <<<YAG-KOM
