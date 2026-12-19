@@ -2,11 +2,25 @@ capital = 37
 
 OOB = "YAG_1936"
 
+# >>>YAG-KOM (Ягодакоммисариаты)
 set_autonomy = {
 	target = UKA
-	autonomous_state =  autonomy_puppet
-	freedom_level = 0.4
+	autonomous_state = autonomy_yag_commissariat
+	freedom_level = 0.35
 }
+set_autonomy = {
+	target = BRO
+	autonomous_state = autonomy_yag_commissariat
+	freedom_level = 0.35
+}
+set_autonomy = {
+	target = BEF
+	autonomous_state = autonomy_yag_commissariat
+	freedom_level = 0.35
+}
+# <<<YAG-KOM
+
+
 
 recruit_character = YAG_Adiler
 recruit_character = YAG_L_Skori

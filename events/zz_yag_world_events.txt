@@ -1,0 +1,13 @@
+add_namespace = yag_world
+
+news_event = {
+	id = yag_world.1
+	title = yag_world.1.t
+	desc = yag_world.1.d
+	picture = GFX_news_yag_bristol_victory
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = yag_world.1.a
+	}
+}

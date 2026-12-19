@@ -13,7 +13,8 @@ state={
 		victory_points = {
 			2345 7 
 		}
-		owner = USS
+		owner = YAG
+		add_core_of = YAG
 		add_core_of = USS
 		add_core_of = SWH
 		buildings = {

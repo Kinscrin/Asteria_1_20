@@ -1,0 +1,11 @@
+yag_kom_enforce = {
+	if = {
+		limit = { country_exists = YAG }
+		YAG = {
+			every_subject_country = {
+				limit = { NOT = { has_autonomy_state = autonomy_yag_commissariat } }
+				YAG = { set_autonomy = { target = PREV autonomous_state = autonomy_yag_commissariat freedom_level = 0.35 end_wars = no end_civil_wars = no keep_subjects = yes } }
+			}
+		}
+	}
+}

@@ -7,7 +7,8 @@ state={
 		victory_points = {
 			2082 10 
 		}
-		owner = USS
+		owner = KOT
+		add_core_of = KOT
 		add_core_of = USS
 		add_core_of = SWH
 		add_core_of = VLF

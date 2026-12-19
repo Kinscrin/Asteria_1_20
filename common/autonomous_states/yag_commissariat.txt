@@ -30,13 +30,15 @@ autonomy_state = {
 		lend_lease_tension_with_overlord = -0.20
 		resistance_target = -0.1
 		faction_influence_contribution_factor = -0.5
+		conscription_factor = -0.5
 	}
 
 	ai_subject_wants_higher = { factor = 1.0 }
 	ai_overlord_wants_lower = { factor = 0.0 }
 	ai_overlord_wants_garrison = { always = yes }
 
-	allowed = { always = yes }
-	can_take_level = { always = yes }
-	can_lose_level = { always = yes }
+	# Ягодакоммисариат: только для субъектов Ягодании; статус постоянный — ни повысить, ни понизить
+	allowed = { OVERLORD = { original_tag = YAG } }
+	can_take_level = { always = no }
+	can_lose_level = { always = no }
 }

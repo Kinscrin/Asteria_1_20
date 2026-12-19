@@ -1,0 +1,6 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_news_yag_bristol_victory"
+		texturefile = "gfx/event_pictures/news_yag_bristol_victory.tga"
+	}
+}

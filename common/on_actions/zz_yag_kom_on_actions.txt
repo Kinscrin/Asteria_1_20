@@ -1,0 +1,12 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			yag_kom_enforce = yes
+			every_country = { news_event = { id = yag_world.1 } }
+		}
+	}
+	on_weekly_YAG = { effect = { yag_kom_enforce = yes } }
+	on_puppet = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
+	on_release_as_puppet = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
+	on_subject_autonomy_level_change = { effect = { if = { limit = { FROM = { original_tag = YAG } } yag_kom_enforce = yes } } }
+}

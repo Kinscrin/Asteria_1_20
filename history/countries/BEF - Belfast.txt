@@ -62,3 +62,6 @@ set_party_name = {
 	long_name = BEF_neutrality_party_russian_long
 	name = BEF_neutrality_party_russian
 }
+# >>>YAG-KOM
+set_cosmetic_tag = BEF_KOM
+# <<<YAG-KOM
