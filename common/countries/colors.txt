@@ -70,7 +70,7 @@ LES = {
 	color = rgb { 128 255 43 }
 }
 BRO = {
-	color = rgb { 65 101 117 }
+	color = rgb { 97 85 149 }
 }
 
 # США
@@ -116,7 +116,7 @@ UNR = {
 	color = rgb { 121 0 0 }
 }
 UKA = {
-	color = rgb { 255 255 95 }
+	color = rgb { 97 85 149 }
 }
 KOT = {
     color = rgb { 253 211 0 }
@@ -152,7 +152,7 @@ ANR = {
 	color = rgb { 32  32  32 }
 }
 BEF = {
-	color = rgb { 65 101 117 }
+	color = rgb { 97 85 149 }
 }
 BOB = {
 	color = rgb { 255  102  178 }

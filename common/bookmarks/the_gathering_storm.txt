@@ -104,6 +104,46 @@ bookmarks = {
 			history = history_opisanie
 		}
 
+		"BRO"={
+			minor = yes
+			history = yag_bm_BRO_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+		"BEF"={
+			minor = yes
+			history = yag_bm_BEF_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+		"FIE"={
+			minor = yes
+			history = FIE_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"KNR"={
+			minor = yes
+			history = KNR_opisanie
+			ideology = communism
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
 		"PIR"={
 			minor = yes
 			history = PIR_opisanie
@@ -117,7 +157,6 @@ bookmarks = {
 				PIR_tarkov
 			}
 		}
-
 		"SEA"={
 			minor = yes
 			history = SEA_GATHERING_STORM_DESC
@@ -131,7 +170,6 @@ bookmarks = {
 				SEA_AnimePropaganda
 			}
 		}
-
 		"USR"={
 			minor = yes
 			history = USR_opisanie
@@ -145,19 +183,6 @@ bookmarks = {
 				USR_nachalo_project_ook
 			}
 		}
-
-		"KNR"={
-			minor = yes
-			history = KNR_opisanie
-			ideology = communism
-			ideas = {
-				
-			}
-			focuses = {
-				
-			}
-		}
-
 		"UNR"={
 			minor = yes
 			history = UNR_opisanie
@@ -169,7 +194,6 @@ bookmarks = {
 				
 			}
 		}
-
 		"UKA"={
 			minor = yes
 			history = UKA_opisanie
@@ -181,38 +205,14 @@ bookmarks = {
 				
 			}
 		}
-		
-		"FIE"={
-			minor = yes
-			history = FIE_opisanie
-			ideology = democratic
-			ideas = {
-				
-			}
-			focuses = {
-				
-			}
-		}
-		
-		"BEF"={
-			minor = yes
-			history = yag_bm_BEF_desc
-			ideology = democratic
-			ideas = {
-			}
-			focuses = {
-			}
-		}
 
-		"BRO"={
-			minor = yes
-			history = yag_bm_BRO_desc
-			ideology = democratic
-			ideas = {
-			}
-			focuses = {
-			}
-		}
+
+
+
+
+		
+		
+
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
@@ -323,6 +323,46 @@ bookmarks = {
 			history = history_opisanie
 		}
 
+		"BRO"={
+			minor = yes
+			history = yag_bm_BRO_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+		"BEF"={
+			minor = yes
+			history = yag_bm_BEF_desc
+			ideology = democratic
+			ideas = {
+			}
+			focuses = {
+			}
+		}
+		"FIE"={
+			minor = yes
+			history = FIE_opisanie
+			ideology = democratic
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
+		"KNR"={
+			minor = yes
+			history = KNR_opisanie
+			ideology = communism
+			ideas = {
+				
+			}
+			focuses = {
+				
+			}
+		}
 		"PIR"={
 			minor = yes
 			history = PIR_opisanie
@@ -336,7 +376,6 @@ bookmarks = {
 				PIR_tarkov
 			}
 		}
-
 		"SEA"={
 			minor = yes
 			history = SEA_GATHERING_STORM_DESC
@@ -350,7 +389,6 @@ bookmarks = {
 				SEA_AnimePropaganda
 			}
 		}
-
 		"USR"={
 			minor = yes
 			history = USR_opisanie
@@ -364,19 +402,6 @@ bookmarks = {
 				USR_nachalo_project_ook
 			}
 		}
-
-		"KNR"={
-			minor = yes
-			history = KNR_opisanie
-			ideology = communism
-			ideas = {
-				
-			}
-			focuses = {
-				
-			}
-		}
-
 		"UNR"={
 			minor = yes
 			history = UNR_opisanie
@@ -388,7 +413,6 @@ bookmarks = {
 				
 			}
 		}
-
 		"UKA"={
 			minor = yes
 			history = UKA_opisanie
@@ -400,38 +424,14 @@ bookmarks = {
 				
 			}
 		}
-		
-		"FIE"={
-			minor = yes
-			history = FIE_opisanie
-			ideology = democratic
-			ideas = {
-				
-			}
-			focuses = {
-				
-			}
-		}
-		
-		"BEF"={
-			minor = yes
-			history = yag_bm_BEF_desc
-			ideology = democratic
-			ideas = {
-			}
-			focuses = {
-			}
-		}
 
-		"BRO"={
-			minor = yes
-			history = yag_bm_BRO_desc
-			ideology = democratic
-			ideas = {
-			}
-			focuses = {
-			}
-		}
+
+
+
+
+		
+		
+
 
 		effect = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !

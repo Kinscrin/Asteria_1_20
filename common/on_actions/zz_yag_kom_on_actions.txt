@@ -7,7 +7,7 @@ on_actions = {
 					if = { limit = { is_in_faction = no } create_faction = yag_sphere }
 				}
 			}
-			yag_kom_enforce = yes
+			if = { limit = { country_exists = YAG } YAG = { yag_kom_enforce = yes } }
 			# мировой ивент — один раз (major: его видят все страны)
 			if = { limit = { country_exists = YAG } YAG = { news_event = { id = yag_world.1 } } }
 		}

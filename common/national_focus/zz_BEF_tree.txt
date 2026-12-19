@@ -1,0 +1,17 @@
+﻿focus_tree = {
+	id = BEF_generic_tree
+	country = {
+		factor = 0
+		modifier = { add = 100 original_tag = BEF }
+	}
+	default = no
+	reset_on_civilwar = no
+	initial_show_position = {
+		focus = industrial_effort
+	}
+	shared_focus = army_effort
+	shared_focus = aviation_effort
+	shared_focus = naval_effort
+	shared_focus = industrial_effort
+	shared_focus = political_effort
+}
